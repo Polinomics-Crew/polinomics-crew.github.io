@@ -639,144 +639,215 @@
   ]
  },
  {
-  "id": "spain-snap-election-sunday",
+  "id": "spain-votes-snap-election",
   "order": 10,
   "topic": "Politics",
   "region": "Europe",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-  "headline": "Spain goes to the polls on Sunday in a snap election dominated by housing and Pedro Sánchez",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
+  "headline": "Spain votes in snap general election with the conservative Popular Party ahead and Vox potentially decisive",
   "terms": [
    {
     "term": "Snap election",
     "meaning": "An election called earlier than planned."
    },
    {
-    "term": "Coalition",
-    "meaning": "A government made up of more than one party."
+    "term": "Vox",
+    "meaning": "A Spanish far-right party."
    }
   ],
   "levels": [
    {
-    "headline": "Spain goes to the polls on Sunday in a snap election dominated by housing and Pedro Sánchez",
-    "body": "Spain holds a general election on Sunday 29 November after Prime Minister Pedro Sánchez called a snap vote. He did so after parliament rejected measures meant to ease public anger over the country's housing crisis, which had triggered mass protests.\nPolls suggest his Socialist-led coalition could lose power. Most predict a win for the right-wing Popular Party, which would then govern in coalition with the far-right party Vox. Housing, inflation and immigration are the key issues, and Mr Sánchez's relationship with US President Donald Trump has been a talking point.\nSpain has been governing without a new national budget since 2023, using the 2022 budget. Mr Sánchez skipped this week's EU budget summit in Brussels because of the election, handing his vote to French President Emmanuel Macron.",
-    "why": "A change of government in Spain, a major EU economy, could shift Europe's politics and policies on housing and migration."
+    "headline": "Spain votes in snap general election with the conservative Popular Party ahead and Vox potentially decisive",
+    "body": "Spain holds a snap general election today, Sunday 29 November 2026. More than 38.6 million people are eligible to vote for 350 members of Congress and 209 senators. Polls open at 9am and close at 8pm, with provisional results expected at a press briefing at 10.30pm.\nPrime Minister Pedro Sánchez called the vote on 5 October after parliament defeated his housing decrees. Polls put the conservative Partido Popular (PP), led by Alberto Núñez Feijóo, in front, with the far-right Vox in third. Surveys suggest the PP and Vox together could win a majority.\nIf that happens, Vox would most likely join a coalition with the PP. That would put the far right in national government for the first time since the end of Franco's dictatorship. Housing, immigration, the economy and corruption allegations involving people close to the prime minister have dominated the campaign.",
+    "why": "A change of government in Spain could shift the EU's politics on migration and housing, and bring the far right into power in a major member state."
    },
    {
-    "headline": "Spain votes on Sunday in a snap election, with housing the big issue",
-    "body": "Spaniards vote in a general election on Sunday 29 November. Prime Minister Pedro Sánchez called it early after parliament rejected measures to ease public anger over the housing crisis, which had set off large protests.\nPolls suggest his Socialist-led coalition may lose office. Most predict the right-wing Popular Party will win and form a government with the far-right party Vox. Housing, rising prices and immigration are the main issues. Mr Sánchez's difficult relations with US President Donald Trump have also featured.\nSpain has had no new national budget since 2023 and still uses the 2022 one. Mr Sánchez missed the EU's budget summit in Brussels this week because of the election and gave his vote to French President Emmanuel Macron.",
-    "why": "The result could change Spain's government and its policies on housing and migration, with effects across the EU."
+    "headline": "Spain votes today in a snap election that could bring the far right into government",
+    "body": "Spaniards vote today, Sunday 29 November, in a snap general election. More than 38.6 million people can vote. They will choose 350 members of Congress and 209 senators. Polls close at 8pm and first results are due at 10.30pm.\nPrime Minister Pedro Sánchez called the election in October after parliament rejected his housing decrees. The conservative Partido Popular, led by Alberto Núñez Feijóo, leads the polls. The far-right party Vox is third, but surveys suggest the two together could reach a majority.\nIf they do, Vox would probably enter a coalition government, the first time the far right has held national power since the Franco dictatorship ended. Housing costs, immigration, the economy and corruption claims about people close to Mr Sánchez have been the main campaign themes.",
+    "why": "The result will shape Spain's housing and migration policy and Europe's wider political balance."
    },
    {
-    "headline": "Spain votes on Sunday in a snap election dominated by housing and the future of Pedro Sánchez",
-    "body": "Spain holds a general election on Sunday 29 November. Prime Minister Pedro Sánchez called it early after parliament rejected measures meant to ease anger over the housing crisis, which had sparked mass protests.\nPolls suggest his Socialist-led coalition could lose power. Most predict a win for the right-wing Popular Party, which would govern with the far-right party Vox. Housing, prices and immigration are the main issues.\nSpain has not had a new national budget since 2023. Mr Sánchez skipped this week's EU budget summit because of the election and handed his vote to French President Emmanuel Macron.",
-    "why": "Spain is a major EU economy, so the result matters across Europe."
+    "headline": "Spain's voters decide whether the prime minister keeps power in a snap election",
+    "body": "Spain is holding a snap general election today, with polls open from 9am to 8pm. More than 38.6 million people are eligible to vote, choosing 350 members of Congress and 209 senators.\nPedro Sánchez, the Socialist prime minister, called the vote after parliament defeated his housing decrees. The conservative Partido Popular under Alberto Núñez Feijóo is ahead in the polls, and the far-right Vox party is third. Together, those two parties could win enough seats to govern.\nThat would probably mean Vox joining a coalition for the first time since the end of Franco's dictatorship in the 1970s. The campaign has focused on how hard it is to find affordable housing, on immigration and on the economy. Corruption allegations involving people close to Mr Sánchez have also played a part. Provisional results are expected around 10.30pm.",
+    "why": "The outcome could change who runs Spain and how it deals with housing and migration."
    },
    {
-    "headline": "Spain holds a snap general election on Sunday",
-    "body": "Spain will hold a general election on Sunday 29 November, earlier than planned. Prime Minister Pedro Sánchez called it after parliament voted down measures meant to calm public anger over high housing costs. Those costs had led to big protests.\nOpinion polls suggest his Socialist-led coalition could be voted out. Many expect the right-wing Popular Party to win and to govern with the far-right party Vox. People say the main issues are housing, prices and immigration.\nSpain has not passed a new national budget since 2023, so it still uses the 2022 one. Mr Sánchez did not go to this week's EU summit on the budget in Brussels. He let French President Emmanuel Macron cast his vote.",
-    "why": "Spain is one of Europe's biggest economies, so who wins matters across the EU."
+    "headline": "Spain votes today in an early election that could see the right win",
+    "body": "Spain is holding an early general election today. Voting runs from 9am to 8pm, and the first results are due at about 10.30pm. More than 38 million people can vote for the 350 members of Congress and 209 senators.\nThe prime minister, Pedro Sánchez, called the vote in October after parliament rejected his housing plans. The conservative Partido Popular is ahead in the polls, and the far-right Vox party is third. Together they could win enough seats to form a government.\nIf that happens, it would be the first time the far right has shared power in Spain since the end of Franco's dictatorship. Housing costs, immigration, the economy and corruption claims about people close to the prime minister have been the big issues.",
+    "why": "The result will decide who governs Spain and how it handles housing."
    },
    {
-    "headline": "Spain votes on Sunday in an election called early",
-    "body": "Spain is holding an election on Sunday 29 November. It was called early, which is known as a snap election. Prime Minister Pedro Sánchez called it after parliament said no to plans to deal with high housing costs. Many people have protested about how hard it is to afford a home.\nPolls say his Socialist-led group of parties may lose. Many expect the right-wing Popular Party to win and join with a far-right party called Vox to govern. The main worries for voters are housing, prices and immigration.\nSpain has not agreed a new yearly budget for a long time. Mr Sánchez did not go to the EU's budget meeting this week.",
-    "why": "Spain's choice affects housing policy and its role in Europe."
+    "headline": "Spain holds an early election today, and the right is expected to do well",
+    "body": "Spain is holding an early general election today. Voting runs from 9am until 8pm, and the first results are expected at 10.30pm. More than 38 million people can vote.\nThe prime minister, Pedro Sánchez, called the election after parliament voted down his plans on housing. Polls suggest the conservative Partido Popular is in the lead. A far-right party called Vox is in third place, but the two parties together could have enough seats to form a government.\nIf that happens, it would be the first time the far right has been part of Spain's government since the country's dictatorship ended. People have been talking mostly about housing, which has become very expensive, as well as immigration, the economy and claims of corruption linked to people close to the prime minister.",
+    "why": "The vote could change how Spain is governed and affect decisions made across Europe."
    },
    {
-    "headline": "Spain has an election on Sunday that was called early",
-    "body": "Spain is having an election on Sunday 29 November. Voters will choose who runs the country. It is early. That is why it is called a snap election. The leader, Pedro Sánchez, called it after parliament said no to his plans to help with the cost of housing. Many people have protested because homes cost so much.\nPolls say his group of parties may lose. Many people think the Popular Party will win. It is on the right of politics. It might work with another party called Vox.\nThe things people care about most are housing, prices and immigration, which is people moving to live in a new country.",
-    "why": "Housing costs worry people in many countries, and Spain's vote shows how much."
+    "headline": "Spain has an election today and the right-wing parties may win",
+    "body": "People in Spain are voting today in an election that was called early. They can vote from 9am until 8pm, and the first results should come at about 10.30pm.\nThe prime minister, Pedro Sánchez, called the vote after his plans to help with housing costs were rejected by parliament. The main opposition party, the Partido Popular, is ahead in the polls. A party on the far right, called Vox, is third. Together they might win enough seats to run the country.\nIf that happens, the far right would be part of the government for the first time since Spain's dictator, Franco, ruled the country. Voters have talked a lot about the high price of homes, about immigration, and about claims that some people close to the prime minister did wrong things.",
+    "why": "The result will decide who leads Spain and what they do about housing."
    },
    {
-    "headline": "Spain is voting on Sunday to choose who will run the country",
-    "body": "Spain is voting on Sunday to choose who will run the country. The leader, Pedro Sánchez, asked for the vote earlier than planned. This happened because many people were angry that homes cost so much. Parliament, the group that makes the laws, said no to his plans to help.\nMany people think he might lose. They think a party called the Popular Party might win. It is on the right of politics. It might need help from another party called Vox.\nPeople say the big worries are the cost of homes, the cost of food and bills, and people moving into Spain from other countries.",
-    "why": "The result decides what Spain does about housing and money."
+    "headline": "Spain is voting today to choose its next government",
+    "body": "Spain is voting today to choose its next government. Voting starts at 9am and stops at 8pm. Results should start to arrive at about 10.30pm.\nThe leader of the country, Pedro Sánchez, asked for the vote early. This happened after parliament said no to his plans about housing. A big party on the right, the Partido Popular, is ahead in the polls. A smaller party on the far right, called Vox, is third. If they win enough seats together, they could rule Spain as a team.\nMany people in Spain are worried about the cost of homes. Others care about immigration, jobs and money. Some are angry about claims that people close to the leader did wrong things. Today they all get a say.",
+    "why": "The vote decides who will run Spain and how it will deal with the high cost of housing."
    },
    {
-    "headline": "Spain is having an election to choose a leader",
-    "body": "Spain is a country in Europe. On Sunday, the people of Spain will vote to choose who runs their country. The vote is happening early because the leader, Pedro Sánchez, wanted it that way. Many people were upset because it costs so much to find a home to live in.\nSome people think he will lose. They think another party might win. Different parties want to do different things about homes, prices and people who move to Spain from other places.\nIn an election, every grown-up gets to say what they think by voting. The party with the most support gets to run the country.",
-    "why": "Elections let people choose who makes the big decisions."
+    "headline": "Spain is having an election today, and people are choosing who will lead the country",
+    "body": "Today people in Spain are voting in an election. An election is when grown-ups choose who will make the big decisions for their country. More than 38 million people can vote.\nThe leader is called Pedro Sánchez. He asked for the vote early because parliament, the group of people who make the laws, said no to his plan about homes. Homes in Spain cost a lot, so many families find it hard to get one.\nThe party that is ahead in the polls is on the right. Another party, called Vox, is further to the right. Together they might win enough votes to be in charge. People are also thinking about jobs, money and newcomers to the country. We will hear the first results tonight.",
+    "why": "The vote decides who leads Spain, and many families hope for cheaper homes."
    },
    {
-    "headline": "Spain is going to vote for a new leader",
-    "body": "Spain is a country far away from here, where it is sunny. On Sunday, grown-ups in Spain will go to vote. Voting means choosing who is in charge. The leader, Pedro Sánchez, asked for the vote early.\nMany people in Spain are upset because homes cost too much money. Some families cannot find a place to live. They want the leaders to fix this. Different groups of people have different ideas about how to do it.\nSo the grown-ups will choose. Whoever gets the most votes will lead the country for the next few years.",
-    "why": "Voting lets people choose who will help with problems like homes."
+    "headline": "Spain is choosing a new leader today",
+    "body": "Today, the people of Spain are voting. They are choosing who will lead their country. Voting is how a country decides on its leaders. Everyone who is old enough can have a say.\nThe leader now is Pedro Sánchez. He asked for this vote early. He wanted to make a plan to help people with the cost of homes. But the people who make the laws said no. So now the voters will decide.\nOther parties want to win too. One is a big party on the right. Another is a smaller party that wants very strong rules. They may get enough votes to lead together. Many families say homes cost too much. The first results will come tonight.",
+    "why": "Voting decides who will lead Spain and what they will do about homes."
    },
    {
-    "headline": "A country called Spain will choose who is in charge",
-    "body": "Imagine your class is choosing a new class captain. Everybody gets a piece of paper, writes a name and puts it in a box. Then you count the papers. The person with the most papers is the captain.\nOn Sunday, a country called Spain will do something like that, but for the whole country. It is called an election. Grown-ups will choose who is in charge.\nThe grown-ups are upset about one thing in particular. Homes cost so much money that some families cannot find a place to live. They will choose the leader they think will help the most.",
-    "why": "Voting lets everyone have a say about who is in charge."
+    "headline": "Today the grown-ups in Spain are choosing their leader",
+    "body": "Imagine your class is choosing a class captain. Everyone gets a turn to say who they want. Today, a whole country is doing something just like that.\nThe country is Spain. The grown-ups there are voting for the people who will help run it. The leader now is called Pedro Sánchez. He asked for the vote early. He had made a plan to help families with the price of homes, but the people who help make the rules said no.\nSome families find it hard to pay for a home, rather like finding that your favourite sweets suddenly cost far too much. Other parties say they have better ideas. Tonight, when the votes are counted, we will find out who the people picked.",
+    "why": "It shows how a country picks its leaders, and many families hope it helps with the price of homes."
    }
   ]
  },
  {
-  "id": "nvidia-huang-return-tech-selloff",
+  "id": "zelenskyy-trump-putin-friend",
   "order": 11,
-  "topic": "Economy",
-  "region": "United States",
+  "topic": "Politics",
+  "region": "Europe",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-  "headline": "Nvidia's reinstatement of Jensen Huang sparks a huge rally that fades within two days",
+  "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+  "headline": "Zelenskyy urges US to pressure Putin after Trump calls the Russian president a 'friend'",
   "terms": [
    {
-    "term": "Chipmaker",
-    "meaning": "A company that designs or makes computer chips."
+    "term": "Kremlin",
+    "meaning": "The Russian president's office and government."
    },
    {
-    "term": "IPO",
-    "meaning": "Initial public offering: when a company first sells shares to the public."
+    "term": "Drone",
+    "meaning": "A small pilotless aircraft."
    }
   ],
   "levels": [
    {
-    "headline": "Nvidia's reinstatement of Jensen Huang sparks a huge rally that fades within two days",
-    "body": "Nvidia's board reinstated Jensen Huang as chief executive on Monday 23 November, eleven days after he resigned on 12 November. Nvidia shares jumped about 31% that day. The S&P 500 rose 4.7% and the Nasdaq Composite 6.5%, both their best days since April 2025. President Donald Trump said he had pressed the board directly to bring Mr Huang back.\nThe rally faded quickly. Nvidia fell about 5.9% on Tuesday and a further 4% on Wednesday, and Anthropic's shares dropped below their $83 IPO price. A hot inflation reading added worries that higher rates could hurt growth stocks.\nInvestors remain concerned about artificial intelligence spending and profits, data centre approvals and chip exports to China. Some strategists think the market has bottomed, while others call the bounce a counter-trend rally. Stocks then rebounded on Friday.",
-    "why": "Nvidia is a bellwether for the AI boom, so its swings move whole markets and pension funds."
+    "headline": "Zelenskyy urges US to pressure Putin after Trump calls the Russian president a 'friend'",
+    "body": "Ukrainian President Volodymyr Zelenskyy has called on Washington to put more pressure on Vladimir Putin, in remarks reported on 28 November. In a BBC interview, he described President Donald Trump's description of Mr Putin as a \"friend\", made at a recent summit in China, as \"strange\", saying the Russian leader is \"an aggressor and a killer\".\nMr Trump defended the comment, saying: \"We want to make a deal. We want to stop the killing.\" The Kremlin said Mr Zelenskyy was \"insulting his counterpart\", according to spokesman Dmitry Peskov.\nThe row comes as US-led efforts to broker an end to the war continue. Euronews also reported that Ukraine claimed the first laser interception of a Russian jet-powered drone, while Russia said it shot down hundreds of Ukrainian drones overnight, and Mr Zelenskyy warned of a major Russian attack on Ukraine's power grid.",
+    "why": "The dispute shows how far apart Kyiv, Washington and Moscow remain on how to end the war."
    },
    {
-    "headline": "Jensen Huang returns as Nvidia chief, but the market rally fizzles",
-    "body": "Nvidia's board brought Jensen Huang back as chief executive on Monday 23 November. He had resigned on 12 November. Nvidia's shares rose about 31% that day, and the S&P 500 gained 4.7% and the Nasdaq Composite 6.5%, their best days since April 2025. President Trump said he had pressed the board to reinstate him.\nThe gains soon faded. Nvidia dropped about 5.9% on Tuesday and another 4% on Wednesday. Anthropic's shares fell below their $83 IPO price. A hot inflation reading also raised fears that higher interest rates would hurt growth stocks.\nInvestors still worry about AI spending and profits, data centre approvals and chip exports to China. Some think the market has hit bottom. Others call the bounce temporary.",
-    "why": "Nvidia sits at the centre of the AI boom, so its share price affects markets everywhere."
+    "headline": "Zelenskyy asks the US to press Putin harder after Trump's 'friend' remark",
+    "body": "Volodymyr Zelenskyy, Ukraine's president, has urged the United States to put more pressure on Vladimir Putin. In an interview with the BBC, reported on 28 November, he called Donald Trump's description of Mr Putin as a \"friend\" at a recent summit in China \"strange\". He said Mr Putin is \"an aggressor and a killer\".\nMr Trump defended himself, saying: \"We want to make a deal. We want to stop the killing.\" The Kremlin accused Mr Zelenskyy of \"insulting his counterpart\".\nPeace efforts led by the US are still under way, but the war goes on. Euronews reported that Ukraine had made the first laser shoot-down of a Russian jet drone, that Russia claimed to have downed hundreds of Ukrainian drones, and that Mr Zelenskyy fears a big attack on Ukraine's power grid.",
+    "why": "It shows the tension between Ukraine and its most important backer over how to deal with Russia."
    },
    {
-    "headline": "Nvidia's rally on Jensen Huang's return fades as AI worries come back",
-    "body": "Nvidia's board reinstated Jensen Huang as chief executive on Monday 23 November, after he resigned on 12 November. Nvidia shares rose about 31% that day, and the S&P 500 and Nasdaq had their best days since April 2025. President Trump said he had pressed the board to bring him back.\nThe gains faded. Nvidia fell about 5.9% on Tuesday and 4% on Wednesday, and Anthropic's shares dropped below their $83 IPO price. A hot inflation reading also raised worries about higher interest rates.\nInvestors still doubt whether AI spending will pay off, and are watching data centre approvals and chip exports to China.",
-    "why": "Nvidia is central to the AI boom, so its swings move whole markets."
+    "headline": "Zelenskyy wants tougher US pressure on Putin after Trump's 'friend' comment",
+    "body": "Ukraine's president, Volodymyr Zelenskyy, wants the United States to put more pressure on Russia's leader, Vladimir Putin. In a BBC interview reported on 28 November, he said it was \"strange\" that President Trump had called Mr Putin a \"friend\" at a recent summit in China. He described Mr Putin as \"an aggressor and a killer\".\nMr Trump said he was trying to end the fighting: \"We want to make a deal. We want to stop the killing.\" The Kremlin said Mr Zelenskyy was \"insulting his counterpart\".\nMeanwhile the war continues. Ukraine says it used a laser for the first time to bring down a Russian jet-powered drone. Russia says it shot down hundreds of Ukrainian drones. Mr Zelenskyy has also warned that Russia may soon launch a major attack on Ukraine's electricity network.",
+    "why": "The argument could affect whether US-led peace efforts make progress."
    },
    {
-    "headline": "Nvidia brings back Jensen Huang as chief executive, but the market boost does not last",
-    "body": "Nvidia's board has put Jensen Huang back as chief executive. The move came on Monday 23 November, after he resigned on 12 November. Shares in the chipmaker rose about 31% that day. The S&P 500 rose 4.7% and the Nasdaq 6.5%, their best days since April 2025. President Donald Trump said he had pushed the board to take Mr Huang back.\nThe good mood did not last. Nvidia fell about 5.9% on Tuesday and 4% on Wednesday. Shares in AI firm Anthropic fell below the $83 price at which they first went on sale. A high inflation figure also worried investors.\nMany still doubt whether huge spending on AI will pay off.",
-    "why": "Nvidia is so big in the AI boom that its ups and downs affect the whole stock market."
+    "headline": "Zelenskyy asks US to press Putin harder after Trump's 'friend' remark",
+    "body": "Ukraine's president, Volodymyr Zelenskyy, has asked the United States to put more pressure on Russia's president, Vladimir Putin. In a BBC interview reported on 28 November, he said it was \"strange\" that Donald Trump had called Mr Putin a \"friend\", and described the Russian leader as \"an aggressor and a killer\".\nMr Trump said: \"We want to make a deal. We want to stop the killing.\" The Kremlin, which is Russia's government, said Mr Zelenskyy was \"insulting his counterpart\".\nThe war continues. Ukraine says it shot down a Russian jet-powered drone with a laser for the first time, and Russia says it downed hundreds of Ukrainian drones overnight. Mr Zelenskyy has also warned that Russia may soon launch a major attack on Ukraine's power grid.",
+    "why": "The row shows how hard it is to agree a way to end the war."
    },
    {
-    "headline": "Nvidia puts its boss back in charge, and shares jump and then fall",
-    "body": "Nvidia is a company that makes computer chips, which are used for artificial intelligence, or AI. On Monday 23 November, its board put Jensen Huang back in charge as chief executive. He had resigned on 12 November. Nvidia's shares rose about 31% that day. The main US share index, the S&P 500, rose 4.7%. The tech-heavy Nasdaq rose 6.5%.\nPresident Donald Trump said he had pushed for the move.\nBut the good news did not last. Nvidia's shares fell on Tuesday and Wednesday. Shares in AI company Anthropic fell below the price they started at, $83. A high inflation figure also worried people.\nMany investors are still unsure if all the spending on AI will pay off.",
-    "why": "Nvidia is so important to AI that its share price can move the whole market."
+    "headline": "Zelenskyy asks the US to push Putin harder, after Trump called him a friend",
+    "body": "Ukraine's president, Volodymyr Zelenskyy, has asked the United States to push Russia's leader, Vladimir Putin, harder to end the war. He spoke to the BBC, and his words were reported on 28 November.\nHe said it was \"strange\" that US President Donald Trump called Mr Putin a \"friend\" at a recent meeting in China. Mr Zelenskyy said Mr Putin is \"an aggressor and a killer\". Mr Trump replied that he wants a deal: \"We want to stop the killing.\" Russia's government said Mr Zelenskyy was being rude to its leader.\nThe fighting has not stopped. Ukraine says it used a laser for the first time to shoot down a Russian drone with a jet engine. Russia says it brought down hundreds of Ukrainian drones. Mr Zelenskyy also fears Russia may soon attack Ukraine's power supply.",
+    "why": "Disagreements between allies can slow down efforts to end a long and deadly war."
    },
    {
-    "headline": "The boss of Nvidia is back, but the happy mood on the stock market did not last",
-    "body": "Nvidia makes computer chips that are used for artificial intelligence, or AI. Its boss, Jensen Huang, had resigned on 12 November. On Monday 23 November, the company brought him back. Nvidia's share price jumped about 31% that day. The main US share index, the S&P 500, rose 4.7%.\nPresident Donald Trump said he had pushed the company to bring him back.\nThe good mood faded fast. Nvidia's shares fell on Tuesday and Wednesday. Shares in Anthropic, another AI company, fell below the price they started at. People were also worried by a high inflation number, which means prices are rising fast.\nMany still wonder if AI is worth the money.",
-    "why": "Nvidia is so important to AI that when its shares move, many others do too."
+    "headline": "Ukraine's leader says the US should push Russia's leader harder",
+    "body": "The president of Ukraine, Volodymyr Zelenskyy, says the United States should push Russia's leader, Vladimir Putin, much harder. He said this in a BBC interview, which was reported on 28 November.\nHe was upset because US President Donald Trump had called Mr Putin a \"friend\". Mr Zelenskyy called that \"strange\". He said Mr Putin started a war and has hurt many people. Mr Trump said he just wants to make a deal and stop the killing. Russia's government said Mr Zelenskyy was being rude.\nThe war is still going on. Ukraine says it shot down a Russian drone with a laser for the first time. Russia says it stopped hundreds of Ukrainian drones. Mr Zelenskyy also worries that Russia may soon attack the power stations that give Ukraine its electricity.",
+    "why": "A long war affects millions of people, and its leaders disagree on how to end it."
    },
    {
-    "headline": "Nvidia's old boss came back, and share prices jumped and then dropped",
-    "body": "Nvidia is a big company that makes computer chips. The chips help AI, which is computers that can learn, to work. The boss of Nvidia, Jensen Huang, left his job on 12 November. On 23 November, he came back. That day, the price of Nvidia's shares rose a lot, and so did lots of other shares.\nThe US president, Donald Trump, said he asked for Mr Huang to come back.\nBut the happy mood did not last. On Tuesday and Wednesday, Nvidia's share price went down again. Some people worry that companies are spending too much on AI. They are not sure the money will come back.",
-    "why": "When a big company's shares move, many other prices move too."
+    "headline": "Ukraine's president asks America to press Russia's president to stop the war",
+    "body": "The leader of Ukraine, Volodymyr Zelenskyy, wants America to do more to make Russia's leader, Vladimir Putin, stop the war. He spoke about it in a TV interview with the BBC.\nHe was unhappy because the American president, Donald Trump, called Mr Putin a \"friend\". Mr Zelenskyy said that was strange, because Mr Putin began the war and has hurt many people. Mr Trump said he only wants a deal that stops the killing. Russia's government said Mr Zelenskyy was being rude.\nThe war has not stopped. Ukraine says it used a laser to shoot down a Russian drone, which is a flying machine with no pilot. Russia says it brought down lots of Ukrainian drones. Ukraine also fears attacks on its power stations before winter gets colder.",
+    "why": "When allies disagree it can make it harder to end a war that hurts many people."
    },
    {
-    "headline": "A big computer company's boss is back, and share prices bounced up and down",
-    "body": "There is a big company called Nvidia. It makes the parts that help computers think. Its boss, Jensen Huang, had left his job. Then, on 23 November, he came back. When he came back, the price of shares in the company jumped up. A share is a tiny piece of a company.\nBut the happy mood did not last long. After two days, the price went down again. Some people are worried that firms are spending lots of money on computers that can learn, called AI, and may not get the money back.\nSo prices have been going up and down like a seesaw.",
-    "why": "When big companies go up and down, other prices move with them."
+    "headline": "Ukraine's president says America should be tougher on Russia's president",
+    "body": "Ukraine is a country that has been at war with its neighbour, Russia, for years. Now Ukraine's president, Volodymyr Zelenskyy, has asked America to be tougher on Russia's president, Vladimir Putin.\nHe was upset because America's president, Donald Trump, called Mr Putin a \"friend\". Mr Zelenskyy said that is strange, because Mr Putin started the fighting. Mr Trump said he wants to make a deal to stop people being hurt. Russia's government said Mr Zelenskyy was rude.\nThe fighting is still going on. Both sides use drones, which are small flying machines with no pilot. Ukraine says it used a laser beam to stop one for the first time. Ukraine also worries that Russia may hit its power stations, which would leave people without light and heat.",
+    "why": "It matters because the war hurts many people, and it needs leaders to agree before it can end."
    },
    {
-    "headline": "A big company's boss came back, and prices went up and down",
-    "body": "There is a very big company that makes the brains inside smart computers. Its boss left, and then he came back. When he came back, lots of people were happy. They bought pieces of the company, called shares, and the price shot up.\nBut a few days later, people felt worried again. Some thought the company might not make as much money as hoped. So many people sold their pieces and the price came back down.\nIt is like a seesaw. Everyone is waiting to see if the clever computers will really earn lots of money.",
-    "why": "Prices go up and down when people feel happy or worried."
+    "headline": "Two leaders are arguing about how to stop a war",
+    "body": "A war has been going on between two countries, Ukraine and Russia. Many people have been hurt, and the leaders of other countries are trying to help stop it.\nThe leader of Ukraine, Volodymyr Zelenskyy, says America should be tougher on Russia's leader, Vladimir Putin. He was upset that America's president, Donald Trump, called Mr Putin a \"friend\". It is a bit like someone calling the playground bully a friend when the bully has been unkind to your pal. Mr Trump said he just wants to stop people being hurt.\nBoth sides use drones, which are little flying machines with no pilot. Ukraine says it used a laser to stop one. Ukraine also worries about its power stations, because people need them for light and heat in winter.",
+    "why": "Grown-ups in charge need to agree before a war can stop, and that is hard."
    },
    {
-    "headline": "A seesaw of happy and worried feelings about computers",
-    "body": "Imagine a toy shop that sells a very special toy. Everyone wants one. One day, the shop's boss, who had gone away, comes back. Everyone is so happy that they rush to buy toys, and the toys cost more.\nBut a few days later, people start to wonder, \"Do we really need so many?\" Some people feel worried and stop buying. The price goes back down.\nThat is a bit like what happened with a big company that makes parts for clever computers. Its shares went up and then down, like a seesaw, because people's feelings kept changing.",
-    "why": "Feelings of happiness and worry can change prices."
+    "headline": "Leaders are arguing about how to help end a war",
+    "body": "Sometimes two groups fall out, and everybody else wants them to make up. That is a bit like what is happening with two countries called Ukraine and Russia. They have been fighting for a long time.\nThe leader of Ukraine, Volodymyr Zelenskyy, asked America to be tougher on the Russian leader, Vladimir Putin. He was not happy that America's leader, Donald Trump, called Mr Putin a \"friend\". Think of the playground bully being called a friend by the teacher. Mr Trump says he just wants the fighting to stop.\nBoth sides send drones, which are small flying machines that nobody sits in. Ukraine says it used a laser to stop one. People also worry about power stations, which give homes light and heat.",
+    "why": "Everyone hopes the leaders can agree, because the fighting hurts many people."
+   }
+  ]
+ },
+ {
+  "id": "anthropic-below-ipo-price",
+  "order": 12,
+  "topic": "Economy",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+  "headline": "Anthropic shares slip below $83 IPO price as Nvidia's rally from Jensen Huang's return fades",
+  "terms": [
+   {
+    "term": "IPO",
+    "meaning": "Initial public offering: when a company first sells shares to the public."
+   },
+   {
+    "term": "Share",
+    "meaning": "A small part-ownership of a company."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Anthropic shares slip below $83 IPO price as Nvidia's rally from Jensen Huang's return fades",
+    "body": "Shares in Anthropic, the maker of the Claude AI assistant, have traded below their $83 initial public offering (IPO) price since the week beginning 23 November, according to CNBC. The stock, listed under the ticker ANT, opened at $111.50 on its debut on Thursday 19 November and gained 17% on the day, but fell 8.5% the next day. It closed down 6.5% on Tuesday 24 November, taking it under the IPO price.\nNvidia, the chip maker, jumped sharply on Monday 23 November after announcing that Jensen Huang had been reinstated as chief executive. That rally faded over the following days, with the shares falling about 5.9% on Tuesday and a further 4% on Wednesday.\nThe moves came during a volatile period for AI-related shares, which has left investors questioning how much their valuations should reflect future growth.",
+    "why": "Anthropic's weak start and Nvidia's fading rally show how nervous investors are about the AI boom."
+   },
+   {
+    "headline": "Anthropic stock falls under its IPO price as Nvidia's Huang rally fades",
+    "body": "Anthropic, the company behind the Claude AI assistant, has seen its shares fall below the $83 price at which it floated on the stock market, CNBC reports. The shares trade under the ticker ANT. They opened at $111.50 on their first day, Thursday 19 November, and rose 17%, then fell 8.5% the following day. On Tuesday 24 November they closed down 6.5%, below the IPO price.\nSeparately, shares in Nvidia rose sharply on Monday 23 November when it said Jensen Huang had been put back in charge as chief executive. The gain did not last. The shares dropped about 5.9% on Tuesday and another 4% on Wednesday.\nThe swings come as investors weigh whether the large sums being spent on artificial intelligence will pay off.",
+    "why": "The slide suggests investors are less sure that AI companies deserve their high share prices."
+   },
+   {
+    "headline": "Anthropic's shares drop below IPO price while Nvidia's rally fizzles",
+    "body": "Shares in Anthropic, which makes the Claude AI assistant, have fallen below the $83 price they were sold at when the company listed, CNBC reports. Trading under the ticker ANT, the shares opened at $111.50 on 19 November and rose 17% on day one. They fell 8.5% the next day and closed down 6.5% on Tuesday 24 November, dipping under the IPO price.\nNvidia, the AI chip maker, saw its shares jump on Monday 23 November after Jensen Huang returned as chief executive. But that gain faded, with falls of about 5.9% on Tuesday and 4% on Wednesday.\nBoth stories show investors becoming more cautious about companies tied to artificial intelligence after a strong run.",
+    "why": "It shows that even leading AI firms can see their share prices swing sharply."
+   },
+   {
+    "headline": "Anthropic shares fall below IPO price as Nvidia's boost fades",
+    "body": "Anthropic, which makes the Claude AI assistant, sold its shares to the public this month at $83 each in what is called an initial public offering, or IPO. CNBC reports that the price has now fallen below that. The shares opened at $111.50 on 19 November and rose 17% on the first day, but fell 8.5% the next day and closed down 6.5% on Tuesday 24 November.\nNvidia, which makes chips for AI, jumped on Monday 23 November when Jensen Huang returned as chief executive. The gain faded, with falls of about 5.9% on Tuesday and 4% on Wednesday.\nInvestors are now more cautious about how much AI companies are worth.",
+    "why": "It shows how nervous investors are about AI company valuations."
+   },
+   {
+    "headline": "Anthropic's share price falls below the level it started at, and Nvidia's boost fades",
+    "body": "Anthropic, the company that makes the Claude AI assistant, listed its shares on the stock market this month at $83 each. CNBC reports that the price has now fallen below that level. The shares, known as ANT, opened at $111.50 on 19 November and rose 17% on the first day. They then fell 8.5% the next day, and on Tuesday 24 November they fell another 6.5%, ending below $83.\nNvidia, which makes chips used for AI, had a big jump on Monday 23 November when Jensen Huang came back as its chief executive. That did not last. Its shares fell about 5.9% on Tuesday and about 4% on Wednesday.\nInvestors are now less sure how much AI companies are really worth.",
+    "why": "It shows that investors are becoming more careful about AI companies."
+   },
+   {
+    "headline": "Anthropic's shares are now worth less than when they first went on sale",
+    "body": "Anthropic is the company that makes the Claude AI assistant. This month it began selling its shares on the stock market for $83 each. CNBC reports that the price is now below that. The shares first rose a lot, opening at $111.50 and gaining 17% on the first day. Then they began to fall, and on Tuesday 24 November they dropped under $83.\nAnother AI company, Nvidia, which makes computer chips, jumped in value on Monday 23 November when its boss Jensen Huang returned. But the jump faded, and the price fell again on Tuesday and Wednesday.\nThis shows that people who buy shares are not sure how much AI companies are worth. Share prices can go up and down quickly.",
+    "why": "It shows that share prices can rise and fall fast, even for famous companies."
+   },
+   {
+    "headline": "The price of Anthropic's shares has dropped below where it started",
+    "body": "A share is a small piece of a company. When a company first sells shares to the public, this is called an IPO. This month, Anthropic, which makes the Claude AI assistant, sold its shares for $83 each. On their first day the price went up a lot, to over $111.\nBut then it went down again. On Tuesday 24 November the price fell below $83. That means people who bought at the start now have shares worth less than they paid.\nAnother company, Nvidia, which makes chips for AI, also saw its price jump on Monday 23 November when its boss Jensen Huang came back. The price then fell again. Many people are asking whether AI companies are really worth as much as people first thought.",
+    "why": "It shows that share prices can fall as well as rise, which matters to anyone saving or investing."
+   },
+   {
+    "headline": "Anthropic's shares are now cheaper than when they first went on sale",
+    "body": "A share is a tiny piece of a company. If you own a share, you own a very small part of that company. Anthropic is a company that makes a computer helper called Claude. This month it sold its shares to the public for $83 each.\nOn the first day, people wanted them so much that the price shot up above $111. But then the price slipped. On Tuesday 24 November it fell below $83. So people who bought at the start would now get less money back if they sold.\nAnother company, Nvidia, makes the special computer chips that help AI work. Its price jumped on Monday 23 November when its boss came back, but then fell again. Share prices go up and down, and nobody can be sure which way.",
+    "why": "Share prices can fall as well as rise, so people who invest can lose money."
+   },
+   {
+    "headline": "Anthropic's shares are worth less than when they were first sold",
+    "body": "Imagine you sell little pieces of your sweet shop to people. Each piece is called a share. Anthropic, a company that makes a computer helper called Claude, did that this month. It sold its shares for $83 each.\nOn the first day, people wanted them so much that the price went up. But then the price went down, and now it is lower than $83. So people who bought a piece at the start could get less money if they sold it today.\nAnother company, called Nvidia, makes the chips that help computers think. Its price shot up on Monday when its boss came back, but then it dropped again. Prices can go up and down like a seesaw.",
+    "why": "Share prices can go down as well as up, so people can lose money."
+   },
+   {
+    "headline": "A company's shares have gone down in price after going up",
+    "body": "Think of a toy swap at school. A boy sells a toy for 8 coins, and everyone wants one. The next day, kids will pay 11 coins for it. A few days later nobody wants to pay more than 7. Something like that has happened to a company called Anthropic.\nAnthropic makes a clever computer helper called Claude. This month it let people buy tiny pieces of the company, called shares, for $83 each. At first the price went up a lot. Then it fell below $83.\nAnother company, Nvidia, makes the chips inside computers. Its price jumped up on Monday, then fell back. Prices go up and down like a seesaw. Nobody can be sure which way they will go next.",
+    "why": "It shows that prices can drop as well as rise, so grown-ups must be careful with money."
    }
   ]
  }
