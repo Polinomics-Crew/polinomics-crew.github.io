@@ -1,711 +1,711 @@
 [
  {
-  "id": "uk-gilt-yields-bank-rate-hike-bets",
+  "id": "kyiv-strikes-damage-german-embassy-uk-residence",
   "order": 1,
-  "topic": "Economy",
+  "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Trading Economics",
-  "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
-  "headline": "UK 10-year gilt yield rises to about 5.28% as markets price in an 86% chance of a Bank of England rate rise on 17 December",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+  "headline": "Russian strikes on Kyiv damage the German embassy and the British ambassador's residence, and Moscow tells foreign diplomats to leave",
   "terms": [
    {
-    "term": "Gilt yield",
-    "meaning": "The return investors get for lending to the UK government. It rises when the price of gilts falls."
+    "term": "Chargé d'affaires",
+    "meaning": "A diplomat who leads an embassy's work in the absence of an ambassador."
    },
    {
-    "term": "Bank Rate",
-    "meaning": "The Bank of England's main interest rate, which influences mortgage and savings rates."
+    "term": "Summoned",
+    "meaning": "Formally called in to the foreign ministry to be given a protest."
    }
   ],
   "levels": [
    {
-    "headline": "UK 10-year gilt yield rises to about 5.28% as markets price in an 86% chance of a Bank of England rate rise on 17 December",
-    "body": "The yield on 10-year UK government bonds, known as gilts, rose to about 5.28% on 2 December, up 0.02 percentage points on the previous session, according to Trading Economics. Another page on the same site showed 5.24%, so the exact figure varies by source. Markets are pricing in roughly an 86% probability that the Bank of England raises interest rates again in December.\nThe Bank lifted Bank Rate by a quarter of a point to 4% on 5 November, its first rise since August 2023. The vote was 8 to 1, with one member preferring a half-point increase. Policymakers said they expected inflation to climb to about 5% by the middle of 2027. October's CPI inflation was 3.6%, a one-year high, with record diesel prices a key driver.\nGovernor Andrew Bailey has struck a slightly dovish tone, but other policymakers remain concerned about persistent inflation. The next decision is due on 17 December.",
-    "why": "Higher gilt yields raise the government's borrowing costs and tend to push up mortgage and business loan rates."
+    "headline": "Russian strikes on Kyiv damage the German embassy and the British ambassador's residence, and Moscow tells foreign diplomats to leave",
+    "body": "Russian drone strikes on Kyiv on Wednesday 2 December killed at least nine people and injured 59, Ukrainian authorities said. The attacks also damaged the German Embassy building and the city's historic national opera house. Germany's foreign ministry said it had summoned the Russian ambassador in Berlin. No embassy staff were hurt because they had taken shelter after air raid warnings.\nThe British Ambassador's Residence in Kyiv was damaged by drone fragments on Tuesday 1 December, and staff were not harmed. The Foreign, Commonwealth and Development Office summoned the Russian Chargé d'Affaires the same day. Prime Minister Andy Burnham said all staff were safe and accounted for.\nRussia's Foreign Ministry, through spokeswoman Maria Zakharova, repeated its call for foreign governments to evacuate their diplomatic missions from Kyiv. It said no evidence had been provided of damage to the British residence, and suggested Ukrainian air defences, not Russian strikes, were to blame for damage to diplomatic buildings. Embassies are protected under international law, so any damage to them is politically sensitive.",
+    "why": "Attacks that damage embassies raise the risk of a wider diplomatic confrontation between Russia and Western governments."
    },
    {
-    "headline": "UK government borrowing costs edge up as traders bet the Bank of England will raise rates again in December",
-    "body": "The yield on 10-year UK government bonds, called gilts, edged up to about 5.28% on 2 December, according to Trading Economics. That is 0.02 percentage points higher than the day before. A second page on the site showed 5.24%, so the figure differs slightly by source.\nTraders now see about an 86% chance that the Bank of England will raise interest rates at its meeting on 17 December. In early November the Bank raised Bank Rate by a quarter of a point to 4%. That was its first rise since August 2023. Eight of nine policymakers backed it, and one wanted a bigger half-point move.\nThe Bank expects inflation to rise to around 5% by the middle of 2027. October's rate was 3.6%, helped by record diesel prices. Governor Andrew Bailey sounded slightly dovish, while colleagues stayed worried about stubborn price rises.",
-    "why": "Gilt yields shape what the government pays to borrow and feed through into mortgage and loan rates."
+    "headline": "Russian attacks on Kyiv hit German and British diplomatic buildings; Moscow urges foreign governments to pull out of the city",
+    "body": "Russian drone attacks on Kyiv on Wednesday 2 December killed at least nine people and injured 59, according to Ukrainian authorities. The German Embassy building and the national opera house were both damaged. Germany summoned the Russian ambassador in Berlin. Its embassy staff were unhurt because they had sheltered when the air raid warnings sounded.\nOn Tuesday 1 December, drone fragments damaged the British Ambassador's Residence in Kyiv. Nobody there was harmed. The Foreign Office called in Russia's most senior diplomat in London, the Chargé d'Affaires. Prime Minister Andy Burnham said all British staff were safe.\nRussia's Foreign Ministry repeated that foreign governments should withdraw their missions from Kyiv. It said it had seen no proof of damage to the British residence, and suggested Ukraine's own air defences caused the damage to diplomatic sites. Under international law, embassies and their staff are meant to be protected, which is why such incidents are treated so seriously.",
+    "why": "Damage to embassies could harden Western positions and strain relations with Moscow further."
    },
    {
-    "headline": "Government borrowing gets pricier as markets expect another Bank of England rate rise this month",
-    "body": "The UK government borrows money by selling bonds called gilts. On 2 December the yield on 10-year gilts rose slightly to about 5.28%, according to Trading Economics. A higher yield means the government pays more interest to borrow.\nInvestors think the Bank of England will raise its main interest rate again on 17 December. They put the chance at around 86%. The Bank raised the rate to 4% on 5 November, the first rise since August 2023. One member of the committee wanted a bigger rise.\nThe Bank says it expects inflation, the rate at which prices go up, to reach about 5% by the middle of 2027. In October it was 3.6%, partly because diesel hit record prices. Bank governor Andrew Bailey sounded a little more relaxed, but others on the committee are still worried.",
-    "why": "What the government pays to borrow affects taxes, spending and the interest rates families face."
+    "headline": "Embassies in Kyiv are damaged by Russian strikes, and Russia tells other countries to withdraw their diplomats",
+    "body": "Russian drones struck Kyiv on Wednesday 2 December. Ukrainian officials said at least nine people died and 59 were hurt. The German Embassy and the city's national opera house were damaged. Germany called in Russia's ambassador in Berlin to protest. German embassy staff were safe, because they had taken cover when the warning sirens went off.\nA day earlier, on Tuesday, pieces of a drone damaged the home of the British ambassador in Kyiv. Nobody was hurt. The UK Foreign Office summoned Russia's most senior diplomat in London, and Prime Minister Andy Burnham said all British staff were safe.\nRussia's Foreign Ministry again told other countries to take their diplomats out of Kyiv. It said it had been shown no evidence that the British residence was damaged, and it claimed that Ukraine's air defences may be to blame. Embassies are normally protected by international rules, so damage to them is seen as serious.",
+    "why": "Attacks near embassies put foreign diplomats at risk and could deepen the diplomatic row over the war."
    },
    {
-    "headline": "Markets expect the Bank of England to raise interest rates again in December",
-    "body": "Investors think the Bank of England will put up interest rates again on 17 December. They see about an 86% chance of it, according to Trading Economics. The rate is now 4%, after a quarter-point rise on 5 November, the first since August 2023.\nOn 2 December the yield on 10-year government bonds, called gilts, rose a little to about 5.28%. The yield is the return investors get for lending to the government, so a higher yield means higher borrowing costs for the state.\nThe Bank is worried about inflation, which means prices rising over time. It expects inflation to reach about 5% by the middle of 2027. October's figure was 3.6%, pushed up by record diesel prices. Governor Andrew Bailey sounded slightly softer, but other members of the committee remain concerned about prices.",
-    "why": "Interest rate rises make mortgages and loans dearer but can help bring prices under control."
+    "headline": "Russian strikes on Kyiv damage the German embassy and the British ambassador's home",
+    "body": "Russian drone strikes hit Kyiv, the capital of Ukraine, on Wednesday 2 December. Ukrainian authorities said at least nine people were killed and 59 were injured. The German embassy and the national opera house were damaged. Germany called in the Russian ambassador in Berlin to complain. Embassy staff were not hurt, as they had gone to shelter.\nOn Tuesday, drone fragments damaged the British ambassador's residence in Kyiv. No one was harmed. The Foreign Office summoned Russia's most senior diplomat in the UK. Prime Minister Andy Burnham said all staff were safe.\nRussia told other countries to move their diplomats out of Kyiv. It said it had seen no evidence of damage to the British residence and suggested Ukraine's own air defences were responsible. Embassies are protected by international rules, so attacks near them are a serious matter between countries.",
+    "why": "Harm to diplomatic buildings can turn a war into a wider political dispute between governments."
    },
    {
-    "headline": "A rise in interest rates looks likely this month, and that affects loans and mortgages",
-    "body": "Most traders now expect the Bank of England to raise interest rates on 17 December. They think there is about an 86% chance. The Bank's main rate is 4%. It went up by a quarter of a point on 5 November, for the first time since August 2023.\nThe Bank changes this rate to control inflation, which is how fast prices rise. When the rate goes up, borrowing gets more expensive, so people tend to spend less and prices slow down. The Bank expects inflation to reach about 5% by the middle of 2027. In October it was 3.6%.\nThe government also borrows money by selling bonds called gilts. On 2 December the return on 10-year gilts rose a little, to about 5.28%. That means borrowing costs the government more.",
-    "why": "Rate changes affect what families pay on mortgages and what savers earn."
+    "headline": "Russian drones damage embassies in Kyiv and Russia tells foreign diplomats to leave",
+    "body": "Russian drones hit Kyiv again on Wednesday 2 December, and Ukrainian officials say at least nine people died and 59 were hurt. Among the damaged buildings were the German embassy and the national opera house. Germany called in Russia's ambassador to protest. Its embassy staff were unhurt because they had gone to shelter.\nA day earlier, drone fragments damaged the home of the British ambassador in Kyiv. No one was injured. The Foreign Office called in Russia's top diplomat in London, who is known as the chargé d'affaires. Prime Minister Andy Burnham said all British staff were safe.\nRussia has again urged other countries to move their embassies out of Kyiv. It says it has seen no proof of damage to the British residence and suggests Ukraine's own air defences caused the damage. Embassies are protected by international law, which is why these incidents matter.",
+    "why": "Damage near embassies can worsen relations between Russia and Western countries."
    },
    {
-    "headline": "Interest rates in the UK could rise again before Christmas",
-    "body": "Many traders think the Bank of England will raise interest rates again on 17 December. They put the chance at about 86%. Bank Rate is 4% at the moment, after a quarter-point rise on 5 November, the first rise since August 2023.\nThe Bank raises rates to bring down inflation, which is how quickly prices go up. Higher rates make borrowing dearer, so people and firms spend less, and prices tend to slow down. The Bank expects inflation to reach about 5% by the middle of 2027. In October it was 3.6%, helped by record diesel prices.\nThe government borrows too, by selling bonds called gilts. On 2 December the return on 10-year gilts crept up to about 5.28%, which means borrowing is costing the government a little more.",
-    "why": "Higher rates mean dearer loans and mortgages, but they can help to calm rising prices."
+    "headline": "Russian drones damage embassies in Kyiv and Russia tells foreign diplomats to leave",
+    "body": "Russian drones attacked Kyiv, Ukraine's capital, on Wednesday. Officials said at least nine people died and 59 were hurt. The German embassy was damaged, along with the city's opera house. Germany called in Russia's ambassador to tell him it was unhappy. Embassy staff were safe because they hid in shelter when the alarms sounded.\nThe day before, pieces of a drone damaged the British ambassador's home in Kyiv. Nobody was hurt. The UK government called in Russia's top diplomat in London. Prime Minister Andy Burnham said all British staff were safe.\nRussia has now asked other countries to take their diplomats out of Kyiv. It says it has seen no proof that the British home was damaged. It also says Ukraine's air defences might have caused the damage. Normally, countries agree to keep embassies safe, so this is a big deal.",
+    "why": "Embassies are meant to be safe places, so damage to them can make countries angrier with each other."
    },
    {
-    "headline": "Another interest rate rise may be coming for the UK",
-    "body": "The Bank of England may raise interest rates again on 17 December. Traders think this is very likely, at about 86%. The Bank rate is now 4%, after a small rise on 5 November.\nThe Bank uses interest rates to slow down rising prices. This is called inflation. When rates go up, loans cost more, so people spend less. That usually helps stop prices going up so fast. The Bank thinks inflation could reach about 5% by the middle of 2027. In October it was 3.6%, partly because diesel was at record prices.\nThe government borrows money too. It sells bonds called gilts. On 2 December, the cost of that borrowing went up slightly, to about 5.28% on 10-year bonds. This can mean higher bills for the country.",
-    "why": "Higher rates make borrowing dearer for families, firms and the government."
+    "headline": "Embassies in Kyiv are damaged in Russian attacks",
+    "body": "Russia attacked Kyiv with drones on Wednesday. Kyiv is the capital city of Ukraine. At least nine people died and 59 were hurt, officials said. The German embassy was damaged. So was the opera house. Germany told Russia's ambassador it was unhappy. The German staff were safe because they went to a shelter.\nThe day before, a drone broke apart near the British ambassador's home in Kyiv. Bits of it damaged the house. Nobody was hurt. The UK called in Russia's top diplomat in London. Prime Minister Andy Burnham said all staff were safe.\nRussia has now told other countries to take their diplomats out of Kyiv. Russia says it has seen no proof the British home was damaged. It says Ukraine's own air defences may have caused it. Countries usually promise to keep embassies safe, so these events are serious.",
+    "why": "Embassies are supposed to be safe, so damage to them upsets many countries."
    },
    {
-    "headline": "The Bank of England might put up interest rates again this month",
-    "body": "The Bank of England decides how much it costs to borrow money. Its rate is 4% now. People who trade money think it will go up again on 17 December. They think there is a very good chance, about 86 in 100.\nWhy would it go up? Prices are rising too fast. This is called inflation. Think of a loaf of bread that costs more each month. The Bank raises its rate to slow this down. It thinks prices may rise by about 5% a year by the middle of 2027. In October they rose by 3.6%.\nThe government borrows money as well. It sells bonds called gilts. On 2 December the price of this borrowing went up a little. That is another sign that people expect higher rates.",
-    "why": "If rates go up, loans and mortgages cost more, which can leave families with less to spend."
+    "headline": "Russia's drones damage embassy buildings in Kyiv",
+    "body": "On Wednesday, Russia sent drones to attack Kyiv. Kyiv is the capital of Ukraine. A drone is a small plane with no pilot. At least nine people died. Another 59 were hurt. A German embassy building was damaged. An embassy is where a country's officials work in another country.\nThe day before, bits of a drone damaged the home of the British ambassador in Kyiv. An ambassador is a country's top official in another country. Nobody was hurt. The UK told Russia's top official in London that this was not acceptable. The Prime Minister, Andy Burnham, said all staff were safe.\nRussia says other countries should take their officials out of Kyiv. It says it has not seen proof that the British home was damaged. It says Ukraine's own defences may be to blame.",
+    "why": "Embassies are meant to be safe places, so harm to them is a big problem between countries."
    },
    {
-    "headline": "The Bank of England may make borrowing cost more",
-    "body": "The Bank of England is in charge of a rate that sets how much it costs to borrow money. The rate is 4% now. Many people who trade money think the Bank will raise it again on 17 December.\nThe Bank does this when prices are going up too fast. Prices going up is called inflation. For example, a sweet that cost 50 pence last year might cost more now. The Bank raises the rate to stop prices rising so quickly. It thinks prices could rise by about 5% in a year by the middle of 2027.\nThe government borrows money too. It does this by selling bonds called gilts. This week the cost of that borrowing went up a bit. It cost the government about 5.28% a year on the main kind of bond.",
-    "why": "When borrowing costs more, families may have less money left to spend."
+    "headline": "Drones damage embassy buildings in the city of Kyiv",
+    "body": "A country called Russia is fighting a war with a country called Ukraine. Kyiv is Ukraine's biggest city. On Wednesday, Russia sent drones to attack it. A drone is a small flying machine with no person inside. At least nine people died and many more were hurt.\nA drone also damaged the German embassy. An embassy is a building where one country's helpers work inside another country. Nobody there was hurt, because they hid in a shelter. A day earlier, bits of a drone damaged the home of Britain's top helper in Kyiv. Nobody was hurt there either.\nThe British government told Russia it was not happy. Russia then asked other countries to take their helpers out of Kyiv. Russia says it has seen no proof that the British home was damaged.",
+    "why": "Embassies should be safe, so damage to them makes other countries upset."
    },
    {
-    "headline": "People expect the cost of borrowing money to go up again",
-    "body": "Money has a price. If you borrow some, you pay a little extra back. That extra is called interest. A group at the Bank of England decides the main interest rate for the whole country. It is 4% now.\nThe group may make it higher on 17 December. People who work with money think this is very likely. The group does this when things in shops cost more and more. That is called inflation. A higher rate can slow it down.\nIt can feel like pocket money. If a sweet shop raises its prices again and again, you can buy fewer sweets. The Bank tries to stop that. The government borrows money too, and this week that borrowing got a little dearer.",
-    "why": "It matters because it changes how much families pay when they borrow and how fast prices rise."
+    "headline": "Some buildings for visitors are damaged in a war",
+    "body": "Imagine two schools that are in a big fight. Sometimes, a fight gets so wild that it hurts people who are not part of it. That is what happened in the city of Kyiv. Russia and Ukraine are fighting a war. Russia sent drones, which are small flying machines, to Kyiv. People were hurt, and sadly some died.\nSome buildings that belong to visitors were damaged too. A visiting country's building is called an embassy. It is a bit like a classroom for visiting teachers. Germany's embassy was damaged, but everyone inside was safe because they hid. Pieces of a drone also hit the home of Britain's top helper in Kyiv. Nobody was hurt.\nBritain and Germany told Russia they were upset. Russia says it did not see proof of the British damage.",
+    "why": "Visitors' buildings should be kept safe, so people get very upset when they are damaged."
    }
   ]
  },
  {
-  "id": "us-stocks-sp500-slips-dow-seventh-gain",
+  "id": "us-stocks-sp500-edges-up-dow-snaps-seven-day-run",
   "order": 2,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-  "headline": "S&P 500 closes down 0.04% at 7,401.26 as Dow extends winning run to its longest since May 2025; Nasdaq falls 0.45%",
+  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "headline": "Wall Street: S&P 500 closes up 0.06% at 7,405.97 as Dow ends seven-day winning run; Nasdaq gains 0.34%",
   "terms": [
    {
     "term": "S&P 500",
-    "meaning": "An index tracking the share prices of 500 of the largest US companies."
+    "meaning": "An index tracking 500 of the largest companies listed in the United States."
    },
    {
     "term": "Nasdaq Composite",
-    "meaning": "An index dominated by technology companies, listed on the Nasdaq exchange."
+    "meaning": "An index weighted towards technology shares."
    }
   ],
   "levels": [
    {
-    "headline": "S&P 500 closes down 0.04% at 7,401.26 as Dow extends winning run to its longest since May 2025; Nasdaq falls 0.45%",
-    "body": "The S&P 500 ended the latest session I could confirm, Tuesday 1 December, down 0.04% at 7,401.26. The Nasdaq Composite fell 0.45% to 24,689.01, with technology shares faltering. The Dow Jones Industrial Average bucked the trend, rising 321.99 points, or 0.63%, to 51,257.32.\nCNBC reported that the Dow's run of gains was its longest since May 2025. Wednesday's session has also finished, but I could not confirm its closing levels from reliable sources, so these figures are from the last session I could verify.\nA small fall in the S&P 500 means the broad market was close to flat for the day, while technology shares weighed on the Nasdaq.",
-    "why": "Share indices show how confident investors are, and they affect pension funds and savings."
+    "headline": "Wall Street: S&P 500 closes up 0.06% at 7,405.97 as Dow ends seven-day winning run; Nasdaq gains 0.34%",
+    "body": "The S&P 500 closed up on Thursday 3 December, the last completed session, edging 0.06% higher to 7,405.97. The Nasdaq Composite rose 0.34% to 24,773.02, helped by cybersecurity shares. The Dow Jones Industrial Average fell 100.45 points, or 0.2%, to 51,156.87, which ended a run of seven consecutive daily gains.\nSelling pressure in Nvidia shares weighed on sentiment during the session, and investors also worried that artificial intelligence could threaten existing cybersecurity systems. The S&P 500 managed only a narrow gain as traders tried to look past those concerns.\nAttention now turns to the US jobs report for November, due on Friday morning. A strong or weak reading will shape expectations for interest rates, and so could move share prices again. The S&P 500 tracks about 500 of the largest US-listed companies and is the most widely used gauge of the American stock market.",
+    "why": "US share prices influence pension funds, savings and investment confidence around the world."
    },
    {
-    "headline": "Wall Street ends mixed: S&P 500 dips 0.04% while the Dow rises for another day",
-    "body": "US shares ended mixed on Tuesday 1 December, the last session I could confirm. The S&P 500 slipped 0.04% to 7,401.26, and the Nasdaq Composite lost 0.45% to finish at 24,689.01 as tech shares struggled. The Dow Jones Industrial Average gained 321.99 points, or 0.63%, to close at 51,257.32.\nCNBC said the Dow's winning streak was its longest since May 2025. Wednesday's session is over, but I could not verify its closing numbers, so I have used Tuesday's.\nOverall the broad market was almost flat, with technology shares weighing on the Nasdaq while the Dow's 30 blue-chip companies rose.",
-    "why": "Where US shares go often influences markets in the UK and the value of pension savings."
+    "headline": "S&P 500 edges up 0.06% to 7,405.97 while the Dow slips and ends a seven-day run of gains",
+    "body": "The S&P 500 finished up on Thursday 3 December, the most recent completed trading day, rising 0.06% to 7,405.97. The Nasdaq Composite added 0.34% to close at 24,773.02, supported by cybersecurity companies. The Dow Jones Industrial Average lost 100.45 points, or 0.2%, to end at 51,156.87, breaking a seven-day winning streak.\nShares in Nvidia fell during the day, and investors were uneasy about whether artificial intelligence could weaken today's cybersecurity defences. The S&P 500 still managed a small rise as traders looked past those worries.\nThe next big event is the November US jobs report on Friday morning. Jobs data affects what investors expect the Federal Reserve to do with interest rates, so it can move markets quickly. The S&P 500 covers about 500 of America's biggest listed companies.",
+    "why": "Moves on Wall Street often spread to markets in London and Europe the next day."
    },
    {
-    "headline": "US shares end mixed with the S&P 500 almost flat and the Dow up again",
-    "body": "On Tuesday 1 December, US shares ended a mixed day. The S&P 500 index, which follows 500 big US companies, fell 0.04% to 7,401.26. The Nasdaq, which has many tech firms, fell 0.45% to 24,689.01. The Dow Jones, which follows 30 large companies, rose 0.63% to 51,257.32.\nThe Dow has now gone up for several days in a row. CNBC says that is its longest run since May 2025. Wednesday's session has finished too, but I could not check its final numbers, so these are the latest I can confirm.\nThe S&P 500 barely moved, so the broad market was close to flat. Tech shares were weaker, while the Dow's bigger, older companies did better.",
-    "why": "US markets are the world's biggest, so their moves can affect savings and investments everywhere."
+    "headline": "US stocks end mixed: S&P 500 and Nasdaq edge higher, Dow falls after seven straight gains",
+    "body": "The S&P 500, which follows 500 of the biggest companies listed in the US, closed up 0.06% on Thursday 3 December at 7,405.97. That was the last completed trading session. The tech-heavy Nasdaq Composite rose 0.34% to 24,773.02. The Dow Jones Industrial Average slipped 0.2%, or 100.45 points, to 51,156.87, ending seven days of gains in a row.\nNvidia shares came under pressure, and some investors worried that artificial intelligence might put today's cybersecurity systems at risk. Even so, the S&P 500 held on to a small gain.\nAll eyes are now on the American jobs report for November, due on Friday morning. Strong jobs numbers can make investors think interest rates will stay high, while weak numbers can have the opposite effect. Either way, share prices could move.",
+    "why": "Share prices reflect confidence in the economy and affect the value of many people's savings."
    },
    {
-    "headline": "US stock market ends mixed, with the S&P 500 almost unchanged",
-    "body": "US shares ended Tuesday 1 December with mixed results. The S&P 500, an index that tracks 500 large US companies, fell a tiny 0.04% to 7,401.26. The Nasdaq, which is full of technology firms, fell 0.45% to 24,689.01. The Dow Jones, which tracks 30 big companies, rose 0.63% to 51,257.32.\nThe Dow has risen for several days in a row, its longest run since May 2025. Wednesday's trading has ended too, but I could not confirm the final numbers, so I have used Tuesday's.\nAn index is like a score for a group of companies. When it goes up, shares are worth more on average. When it goes down, they are worth less. A tiny fall like this means shares were nearly flat.",
-    "why": "Share prices show how investors feel about the economy and can affect pensions."
+    "headline": "S&P 500 closes slightly higher on Thursday while the Dow ends its winning streak",
+    "body": "The S&P 500 closed up on Thursday 3 December, the latest full day of trading. It rose 0.06% to 7,405.97. The S&P 500 is a measure of how 500 big US companies are doing. The Nasdaq, which has many technology firms, rose 0.34% to 24,773.02. The Dow fell 0.2% to 51,156.87, after seven days of going up.\nShares in the chip company Nvidia fell. Some investors also worried that artificial intelligence could make it easier for hackers to break into computer systems. Even so, the S&P 500 finished with a small gain.\nNext, investors are waiting for Friday's US jobs report for November. It shows how many new jobs were created and affects what people expect from interest rates, which are the cost of borrowing money.",
+    "why": "Falling or rising share prices can change how safe people feel about their savings and pensions."
    },
    {
-    "headline": "US shares mostly flat on Tuesday as tech companies slip",
-    "body": "On Tuesday 1 December, US share prices ended the day mixed. An index is a single number that shows how a group of company shares are doing. The S&P 500 covers 500 big US companies. It fell by a tiny amount, 0.04%, to 7,401.26.\nThe Nasdaq, which has lots of technology companies, fell by 0.45% to 24,689.01. The Dow Jones, which covers 30 large firms, rose by 0.63% to 51,257.32. It has now risen for several days in a row, the longest run since May 2025.\nTrading on Wednesday has finished too. I could not check its final numbers, so I have used Tuesday's, which are the latest I can confirm.",
-    "why": "Share prices can affect pensions and savings, and show how people feel about the economy."
+    "headline": "US shares end mixed: the S&P 500 is up a little and the Dow is down",
+    "body": "US shares ended Thursday 3 December with small, mixed moves. The S&P 500, which tracks 500 of the biggest US companies, rose 0.06% to 7,405.97. The Nasdaq, which has many technology firms, climbed 0.34% to 24,773.02. The Dow Jones Industrial Average, a list of 30 large companies, fell 0.2% to 51,156.87. That ended seven straight days of gains.\nThe chip maker Nvidia saw its shares fall, and some investors worried that artificial intelligence could weaken today's cybersecurity systems. Shares of cybersecurity firms rose, which helped the Nasdaq.\nTraders are now waiting for Friday's US jobs report for November. It shows how many jobs were added last month. It matters because it can change what people expect the Federal Reserve to do with interest rates.",
+    "why": "Share prices reflect investor confidence and affect pensions and savings."
    },
    {
-    "headline": "US shares end the day mixed, with the S&P 500 almost flat",
-    "body": "US shares had a mixed day on Tuesday 1 December. The S&P 500, which follows 500 big US companies, slipped 0.04% to 7,401.26. The Nasdaq, which is packed with tech firms, lost 0.45% to end at 24,689.01. The Dow, which follows 30 large companies, gained 0.63% to finish at 51,257.32.\nThe Dow has now risen for several days in a row, which CNBC says is its longest run since May 2025. Wednesday's session has also ended, but I could not confirm its final numbers, so I have used Tuesday's.\nAn index is a score for a group of shares. When it goes up, the shares are worth more on average. The S&P 500 hardly moved, so the market was close to flat.",
-    "why": "Share prices show how confident investors are and can change the value of pensions."
+    "headline": "US shares end mixed: the S&P 500 is up a little and the Dow is down",
+    "body": "On Thursday, the S&P 500 finished the day a little higher. It rose by 0.06% to 7,405.97. The S&P 500 is a list of 500 big US companies, and its level shows how their share prices are doing. The Nasdaq went up 0.34%, while the Dow went down 0.2%. The Dow had gone up for seven days in a row before this.\nThe chip company Nvidia saw its share price fall. Some investors also worried that artificial intelligence, or AI, might make computers less safe from hackers. Even so, the S&P 500 managed a tiny rise.\nOn Friday, the US will publish its jobs report. This tells us how many people got new jobs last month. Investors watch it closely because it can change what they think will happen to interest rates.",
+    "why": "Share prices show how confident investors feel, and many pensions are linked to them."
    },
    {
-    "headline": "Shares in the US ended the day nearly unchanged",
-    "body": "Shares are small parts of companies that people can buy. Their prices change every day. On Tuesday 1 December in the US, the prices of big company shares ended nearly unchanged. One score, called the S&P 500, went down a tiny bit. It fell from just over 7,401 points.\nTech companies had a worse day. A score for them, the Nasdaq, fell by less than half of one percent. Another score, the Dow, went up. It has gone up for several days in a row now. That is the longest run since May 2025.\nI could not check the numbers for Wednesday, so I have used Tuesday's.",
-    "why": "Share prices show how people feel about the economy and can change the value of savings."
+    "headline": "The S&P 500 edged up on Thursday, but the Dow went down",
+    "body": "On Thursday, the main US share scores moved only a little. The S&P 500, a score for 500 big companies, rose 0.06%. The Nasdaq, which has many tech firms, rose 0.34%. The Dow, which follows 30 large companies, fell 0.2% after seven days of going up.\nSome of the day's worries were about Nvidia, whose share price dropped. Others were about whether AI could make computers easier to hack. Firms that protect computers saw their shares rise.\nOn Friday, the US shares its jobs report for November. This tells us how many new jobs there were. Investors watch it because it can change what they think will happen to interest rates. Interest rates are the cost of borrowing money, so they affect many people.",
+    "why": "Share prices show how safe investors feel, and this can affect savings."
    },
    {
-    "headline": "US share prices barely moved on Tuesday",
-    "body": "A share is a tiny piece of a company. People buy shares hoping the price will go up. On Tuesday 1 December in America, the prices of shares in big companies hardly changed.\nSometimes people use a single score to show how a group of companies is doing. One of these scores is called the S&P 500. It went down by a very small amount. The score for tech companies, called the Nasdaq, went down a little more. The score for 30 big companies, called the Dow, went up.\nThe Dow has now gone up on several days in a row. That is its longest run since May 2025. I could not check Wednesday's numbers, so I used Tuesday's, which I know are right.",
-    "why": "Share prices can change the value of people's savings."
+    "headline": "The S&P 500 edged up on Thursday, but the Dow went down",
+    "body": "The stock market is a place where people buy and sell small pieces of companies, called shares. The S&P 500 is a score that shows how 500 big American companies are doing. On Thursday, the score went up a tiny bit, by 0.06%. The Nasdaq went up too. The Dow, which is another score, went down by 0.2%.\nThe Dow had gone up seven days in a row, so this was the first time it dipped in a while. A big chip company, Nvidia, had its share price fall. Some people also worried that smart computer programs, called AI, could make it easier for hackers to break in.\nOn Friday, America will share its jobs report. It says how many new jobs there were. People watch it because it affects interest rates.",
+    "why": "Share prices show how people feel about the economy, and this can affect pensions and savings."
    },
    {
-    "headline": "Prices of company shares in America did not change much",
-    "body": "Imagine a big market where people swap tiny pieces of companies. These pieces are called shares. Their prices go up and down every day.\nOn Tuesday 1 December, in America, the prices did not change much. Some went up and some went down. Think of a playground where some children run forward and some step back, so the group stays about in the same place.\nThe shares of big companies went up a little. The shares of technology companies went down a little. I could not check Wednesday, so I only know about Tuesday. People are waiting to see what happens to oil prices and the cost of borrowing money.",
-    "why": "Share prices show how people feel about money and the future."
+    "headline": "US share prices end the day mixed",
+    "body": "A share is a tiny piece of a company. People buy and sell shares in the stock market. The S&P 500 is a score for 500 big American companies. When most of their shares cost more, the score goes up. On Thursday, the score went up by a very small amount, which is 0.06%. Another score, the Nasdaq, went up a bit more. A third score, the Dow, went down.\nThe Dow had been going up for seven days in a row, so that run stopped. A big computer chip company called Nvidia had its share price drop. Some people also worried that AI could make computers easier to hack.\nOn Friday, America shares news about jobs. It tells us how many people started new jobs last month. Investors wait for it because it helps them guess about interest rates.",
+    "why": "People watch share prices to see if the economy feels healthy, and this can affect savings."
    },
    {
-    "headline": "Company share prices stayed calm in America",
-    "body": "A share is a very small piece of a company. People can buy shares. If the company does well, the share can be worth more later.\nOn Tuesday 1 December, share prices in America stayed pretty calm. Think of the playground at break time. Some children ran about, some stood still, and overall it looked much the same as before.\nThe shares of some big companies went up. The shares of some technology companies went down. Grown-ups use scores like the S&P 500, the Nasdaq and the Dow to see how shares are doing. I could not check Wednesday, so this is about Tuesday. It matters because many families save money in shares.",
-    "why": "Many families save money in shares, so changes in their prices matter."
+    "headline": "Some share prices go up and some go down",
+    "body": "Imagine your class sells tiny pieces of a school fair stall. Each piece is called a share. Some days people want to pay more for the pieces. Other days they want to pay less. That is a bit like the stock market in America. Experts keep a score for 500 big companies, called the S&P 500. On Thursday, that score went up by a tiny bit.\nAnother score, called the Dow, went down a little. It had gone up seven days in a row, so this was the first dip for a while. A big company that makes computer parts, called Nvidia, saw its pieces become cheaper. Some people were also worried about computers being tricked by hackers.\nOn Friday, America will tell us how many people got new jobs. Many people wait to hear this because it can change how they feel about money.",
+    "why": "When share prices change, it can make grown-ups feel more or less safe about their savings."
    }
   ]
  },
  {
-  "id": "brent-oil-95-hormuz-shipping-attacks",
+  "id": "iran-warns-region-wide-retaliation-trump-no-deal",
   "order": 3,
-  "topic": "Economy",
-  "region": "Middle East",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-  "headline": "Brent crude settles at $95.33 a barrel as attacks on Gulf shipping extend oil's rally; WTI at $86.99",
-  "terms": [
-   {
-    "term": "Brent crude",
-    "meaning": "The main international benchmark price for oil, measured in dollars a barrel."
-   },
-   {
-    "term": "Strait of Hormuz",
-    "meaning": "A narrow waterway between Iran and Oman through which a large share of the world's oil ships pass."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Brent crude settles at $95.33 a barrel as attacks on Gulf shipping extend oil's rally; WTI at $86.99",
-    "body": "Oil prices extended their rally on Wednesday 2 December. International benchmark Brent crude futures rose 54 cents to settle at $95.33 a barrel, and US benchmark West Texas Intermediate (WTI) settled at $86.99, according to CNBC. Trading Economics showed a slightly higher Brent price of about $95.78, so the exact figure varies by source.\nPrices had already jumped by more than $4 a barrel in the previous session. The main driver is a run of attacks on shipping in the Gulf and the Strait of Hormuz, which has raised fears about oil supplies. On Thursday, February Brent futures were down 0.33% at $95.02.\nThe International Maritime Organization has counted 150 incidents since the war began in late February, up to 2 December, with 26 seafarers killed. Higher oil costs feed into petrol, diesel and heating bills, and into inflation.",
-    "why": "Oil prices affect fuel, heating and food costs, and influence inflation and interest rates."
-   },
-   {
-    "headline": "Oil rises again to about $95 a barrel as attacks on shipping in the Gulf raise supply fears",
-    "body": "Oil prices rose again on Wednesday 2 December. Brent crude, the main international benchmark, rose 54 cents to settle at $95.33 a barrel, CNBC reported. The US benchmark, WTI, settled at $86.99. Trading Economics gave a slightly higher Brent price of about $95.78.\nThe rise follows a jump of more than $4 a barrel in the session before. Traders are worried about attacks on ships in the Gulf and the Strait of Hormuz, a narrow route for much of the world's oil. On Thursday, February Brent futures were down slightly at $95.02.\nThe International Maritime Organization says it has counted 150 incidents since the war began in late February, with 26 seafarers killed. Higher oil prices push up fuel and energy bills and can raise inflation.",
-    "why": "Dearer oil raises costs for drivers, households and businesses and can keep inflation high."
-   },
-   {
-    "headline": "Oil price climbs to about $95 a barrel because of attacks on ships in the Gulf",
-    "body": "Oil got more expensive again on Wednesday 2 December. Brent crude, the main world price, rose 54 cents to $95.33 a barrel. The main US price, called WTI, ended at $86.99. A barrel is a standard measure of oil.\nPrices had already jumped by more than $4 in the day before. Traders are worried because ships are being attacked in the Gulf and near the Strait of Hormuz. That is a narrow sea route that a large share of the world's oil travels through. On Thursday morning, prices were a tiny bit lower, at about $95.02.\nThe International Maritime Organization has counted 150 incidents since the war began in late February. Twenty-six sailors have died. Dearer oil means higher costs for petrol, diesel and heating, which can push up prices in shops.",
-    "why": "Higher oil prices mean higher costs for travel, heating and goods in the shops."
-   },
-   {
-    "headline": "Oil prices go up again as ships come under attack in the Gulf",
-    "body": "The price of oil went up again on Wednesday 2 December. A barrel of Brent crude, the main world price, cost $95.33 at the end of the day, 54 cents more than before. The main US price, called WTI, was $86.99.\nPrices had already jumped by more than $4 a barrel the day before. The reason is a series of attacks on ships in the Gulf and in the Strait of Hormuz. This is a narrow stretch of water that a lot of the world's oil has to pass through. When traders fear less oil will get through, prices go up.\nThe International Maritime Organization says there have been 150 incidents since the war began in late February, and 26 sailors have died. Expensive oil raises the cost of petrol, diesel and heating.",
-    "why": "Oil costs affect what people pay for fuel, heating and many goods."
-   },
-   {
-    "headline": "Oil costs more because ships are being attacked near Iran",
-    "body": "Oil is a thick liquid that is used to make petrol, diesel and heating fuel. Its price went up again on Wednesday 2 December. A barrel of the main kind, Brent, cost $95.33. That was 54 cents more than the day before.\nThe price had already jumped by more than $4 the day before. Ships have been attacked in the Gulf and near a narrow sea route called the Strait of Hormuz. A lot of the world's oil travels through it. If traders worry that less oil will arrive, they pay more for it.\nA group called the International Maritime Organization says there have been 150 incidents since the war began in late February. Twenty-six sailors have died. When oil costs more, petrol, diesel and heating can cost more too.",
-    "why": "Dearer oil can push up the cost of travel, heating and food."
-   },
-   {
-    "headline": "Oil gets dearer because ships are being attacked in the Gulf",
-    "body": "Oil prices went up again on Wednesday 2 December. A barrel of Brent crude, the main world price, ended the day at $95.33, up 54 cents. The main US price, WTI, ended at $86.99. A day earlier prices had jumped by more than $4 a barrel.\nThe reason is attacks on ships in the Gulf and near the Strait of Hormuz, a narrow sea route that much of the world's oil travels through. When traders fear there may be less oil to buy, they pay more for it.\nThe International Maritime Organization has counted 150 incidents since the war began in late February, and 26 sailors have been killed. Dearer oil usually means dearer petrol, diesel and heating.",
-    "why": "Oil costs feed into what families pay for fuel, heating and shopping."
-   },
-   {
-    "headline": "Oil is getting more expensive because ships are in danger",
-    "body": "Oil is used to make petrol and diesel. Its price went up again on Wednesday 2 December. One barrel of the main kind now costs about $95. That is 54 cents more than the day before,.\nWhy? Ships have been attacked near Iran. They sail through a narrow sea route called the Strait of Hormuz. A lot of the world's oil goes that way. If ships cannot sail safely, there may be less oil to buy. When there is less of something that people want, its price goes up.\nA group that watches the seas says there have been 150 attacks and problems since the war started in late February. Twenty-six sailors have died. When oil costs more, petrol and heating cost more too.",
-    "why": "It matters because dearer oil can make petrol, heating and shopping cost more."
-   },
-   {
-    "headline": "Oil costs more because of danger at sea",
-    "body": "Oil is a liquid that comes out of the ground. We use it for petrol and diesel. On Wednesday 2 December, one barrel of oil cost about $95. That was a little more than the day before.\nThe price is going up because ships are being attacked near Iran. Many oil ships sail through a narrow sea path there, called the Strait of Hormuz. If it is not safe, less oil may arrive. When a thing gets harder to find, it costs more.\nA group that watches the sea says there have been 150 problems since a war began in late February. Twenty-six sailors have died. This also makes petrol, diesel and heating cost more for families at home.",
-    "why": "When oil costs more, petrol and heating bills can go up."
-   },
-   {
-    "headline": "Oil costs more because ships are not safe",
-    "body": "Oil is something we dig out of the ground. It is used to make petrol for cars. This week it got more expensive. A barrel cost about $95.\nWhy did it cost more? Imagine your school has one small gate and everyone must go through it. If something blocks the gate, fewer children get in. There is a small sea path like that near Iran, called the Strait of Hormuz. A lot of oil goes through it on ships.\nSome ships have been attacked there. So people worry that less oil will arrive. When there is less of something, it costs more. That can make petrol, and the bills at home, cost more too.",
-    "why": "It matters because the price of oil changes how much families pay for petrol and heating."
-   },
-   {
-    "headline": "Oil costs more because there is trouble at sea",
-    "body": "Oil is a thick, dark liquid under the ground. People use it to make petrol for cars and fuel for homes. This week it cost more than it did before.\nThink of a sweet shop that gets its sweets on a boat. If the boat might get hurt, the shop may get fewer sweets. Then each sweet costs more. Oil works like that. A lot of oil has to travel by ship through one narrow sea path near Iran. Some ships have been attacked there, so people worry.\nWhen oil costs more, petrol costs more too. That is hard for families, because they pay more to travel and to keep warm.",
-    "why": "It matters because families pay more for petrol and heating when oil costs more."
-   }
-  ]
- },
- {
-  "id": "iran-threatens-regionwide-retaliation-energy-sites",
-  "order": 4,
   "topic": "Politics",
   "region": "Middle East",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-  "headline": "Iran threatens to destroy regional infrastructure if its energy sites are hit, as peace efforts with the US stall",
+  "headline": "Iran threatens regionwide retaliation if its energy sites are hit, as Trump says he no longer wants a deal",
   "terms": [
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A narrow sea route between Iran and Oman through which a large share of the world's oil passes."
+   },
    {
     "term": "Stalemate",
-    "meaning": "A situation where neither side can make progress or gives way."
-   },
-   {
-    "term": "Houthis",
-    "meaning": "An Iran-backed armed group based in Yemen."
+    "meaning": "A situation where neither side can make progress."
    }
   ],
   "levels": [
    {
-    "headline": "Iran threatens to destroy regional infrastructure if its energy sites are hit, as peace efforts with the US stall",
-    "body": "Iran's armed forces chief, Ali Abdollahi, said on Thursday 3 December that if Iran's energy infrastructure is attacked, all infrastructure in the region will be destroyed. He added that Iran would not need to close the Strait of Hormuz, because nothing would be left to ship through it, CNBC reported.\nThe warning comes as Washington and Tehran are locked in a stalemate. Diplomatic efforts to reach a peace deal appear to have stalled, and US President Donald Trump said on Tuesday he was no longer looking to make a deal with Tehran to end the war. In July, Trump had threatened to bomb a bridge or power plant each time Iran fires at a ship in Hormuz.\nThe fighting is also spreading. On 1 December, the Saudi-led coalition said the Iran-backed Houthis fired cruise missiles toward Riyadh. The International Maritime Organization has counted 150 shipping incidents since the war began in late February.",
-    "why": "The conflict is pushing up oil prices and risks widening across the Middle East."
+    "headline": "Iran threatens regionwide retaliation if its energy sites are hit, as Trump says he no longer wants a deal",
+    "body": "Iran's armed forces chief, Ali Abdollahi, warned that if the country's energy infrastructure is targeted, all the infrastructure in the region will be destroyed. He added that there would be no need to close the Strait of Hormuz, because nothing would be left to transport through it. The warning was reported on Thursday 3 December.\nOn Tuesday, President Donald Trump said he was no longer looking to make a deal with Tehran to end the war, telling reporters that the US did not think it needed an agreement any longer. Diplomatic efforts have stalled, leaving Washington and Tehran in a stalemate.\nThe New York Times reported that the conflict around Hormuz had reached its highest intensity since the summer. The International Maritime Organization has counted 150 incidents since the war began in late February, up to 2 December, with 26 seafarers killed. The strait is a vital route for global oil and gas shipments.",
+    "why": "Escalation around Hormuz threatens oil supplies and prices, which feed into fuel bills and inflation worldwide."
    },
    {
-    "headline": "Iran warns it will hit infrastructure across the region if its energy sites are attacked",
-    "body": "Iran's armed forces chief, Ali Abdollahi, said on Thursday 3 December that if his country's energy infrastructure is targeted, all the infrastructure in the region will be destroyed. He said there would be no need to close the Strait of Hormuz because nothing would be left to transport through it, according to CNBC.\nThe US and Iran are in a stalemate, and talks to end the war appear to have stalled. Donald Trump said on Tuesday that he no longer wanted a deal with Tehran. He has repeatedly threatened Iran's power plants and bridges.\nThe Houthis, an Iran-backed group, are also involved. On 1 December the Saudi-led coalition said they fired cruise missiles toward Riyadh. Since the war started in late February the International Maritime Organization has counted 150 shipping incidents.",
-    "why": "A wider conflict could disrupt oil supplies and raise fuel prices around the world."
+    "headline": "Iran says it will hit regional energy sites if its own are attacked; Trump says he is not seeking a deal",
+    "body": "Iran's armed forces chief, Ali Abdollahi, said that if Iran's energy infrastructure is attacked, all the infrastructure in the region will be destroyed. He said closing the Strait of Hormuz would be unnecessary, since nothing would be left to ship through it. The comments were reported on Thursday 3 December.\nOn Tuesday, President Trump said he no longer wanted a deal to end the war, saying the US did not think it needed an agreement any more. Talks have stalled and neither side appears willing to move.\nThe New York Times reported that fighting around the strait was at its most intense since the summer. The International Maritime Organization says it has counted 150 incidents since the war began in late February, with 26 seafarers killed up to 2 December. The strait carries a large share of the world's oil.",
+    "why": "The threat to energy sites adds to worries about oil prices and the cost of living."
    },
    {
-    "headline": "Iran says it will destroy infrastructure across the region if the US attacks its energy sites",
-    "body": "On Thursday 3 December, Iran's armed forces chief, Ali Abdollahi, gave a warning. He said that if Iran's energy sites are attacked, all of the infrastructure in the region will be destroyed. He said Iran would not even need to close the Strait of Hormuz, because there would be nothing left to ship through it.\nThe United States and Iran are at war, and talks to end it seem to have stopped. US President Donald Trump said on Tuesday that he no longer wanted to make a deal with Iran. He has often threatened to bomb Iran's power plants and bridges.\nOn 1 December, a group called the Houthis, who are backed by Iran, fired cruise missiles toward the Saudi capital, Riyadh, according to the Saudi-led coalition.",
-    "why": "The war affects oil prices, and so the cost of petrol and heating, far from the Middle East."
+    "headline": "Iran warns it will strike energy sites across the region if its own are attacked",
+    "body": "Iran's armed forces chief, Ali Abdollahi, said that if Iran's energy facilities are attacked, all the infrastructure in the region will be destroyed. He said there would be no need to close the Strait of Hormuz, because nothing would be left to send through it. This was reported on Thursday 3 December.\nOn Tuesday, US President Donald Trump said he no longer wanted a deal with Iran to end the war. He told reporters the US did not think it needed an agreement any longer. Talks have stalled.\nThe New York Times said the fighting around Hormuz had reached its highest level since the summer. The International Maritime Organization has counted 150 incidents at sea since the war began in late February. Twenty-six sailors have died. The strait is a key route for the world's oil and gas.",
+    "why": "Any attack on energy sites could push up fuel and energy prices around the world."
    },
    {
-    "headline": "Iran warns of wide attacks if its energy sites are hit",
-    "body": "Iran's armed forces chief, Ali Abdollahi, said on Thursday 3 December that if Iran's energy sites are attacked, then all the infrastructure in the region will be destroyed. He said Iran would not need to close the Strait of Hormuz, because there would be nothing left to send through it.\nThe United States and Iran are at war. The two sides are stuck, and talks to end the fighting appear to have stopped. US President Donald Trump said on Tuesday that he no longer wanted a deal with Iran. He has often threatened to bomb Iran's power plants and bridges.\nThe fighting is also spreading. On 1 December, the Houthis, a group backed by Iran, fired cruise missiles toward the Saudi capital, Riyadh, the Saudi-led coalition said.",
-    "why": "The war affects oil supplies and prices, which matter to people everywhere."
+    "headline": "Iran threatens to hit energy sites across the region if its own are attacked",
+    "body": "Iran's armed forces chief, Ali Abdollahi, has warned that if Iran's energy sites are attacked, all the energy sites in the region will be destroyed. He said Iran would not even need to close the Strait of Hormuz, because nothing would be left to ship through it. The warning was reported on Thursday 3 December.\nOn Tuesday, US President Donald Trump said he was no longer looking for a deal to end the war. He said America did not think it needed one. Talks between the two countries have stalled.\nThe New York Times reported that fighting near the strait is the fiercest since the summer. The International Maritime Organization says there have been 150 incidents since the war began in late February, and 26 sailors have been killed. The strait is an important route for oil.",
+    "why": "A bigger fight in the Gulf could push up the price of petrol and energy bills."
    },
    {
-    "headline": "Iran warns it will hit other countries' power sites if its own are attacked",
-    "body": "On Thursday 3 December, a top Iranian military leader, Ali Abdollahi, gave a warning. If someone attacks Iran's energy sites, he said, Iran will destroy all the power and energy sites in the region. He said there would be no need to block the Strait of Hormuz, because nothing would be left to send through it.\nThe United States and Iran are at war. Talks to end it seem to have stopped. US President Donald Trump said on Tuesday that he no longer wanted to make a deal. Neither side is giving way. This is called a stalemate.\nOn 1 December, a group called the Houthis, who are backed by Iran, fired missiles toward Riyadh in Saudi Arabia, the Saudi-led coalition said.",
-    "why": "A wider war could make oil more expensive and put more people in danger."
+    "headline": "Iran says it will hit energy sites in the region if its own are attacked",
+    "body": "Iran's armed forces chief, Ali Abdollahi, has warned that if Iran's energy sites are attacked, energy sites across the region will be destroyed. He said Iran would not need to close the Strait of Hormuz, the narrow sea route that much of the world's oil passes through, because nothing would be left to carry. This was reported on Thursday 3 December.\nOn Tuesday, US President Donald Trump said he was no longer seeking a deal with Iran to end the war. He said the US did not think it needed an agreement. Talks have stalled.\nThe New York Times says fighting near the strait is at its worst since the summer. The International Maritime Organization has counted 150 incidents since the war began in late February, with 26 sailors killed up to 2 December.",
+    "why": "Trouble in the Gulf can push up oil prices and bills."
    },
    {
-    "headline": "Iran warns it will hit power sites across the region if its own are attacked",
-    "body": "On Thursday 3 December, Iran's armed forces chief, Ali Abdollahi, warned that if Iran's energy sites are attacked, all the infrastructure in the region will be destroyed. He said there would be no need to close the Strait of Hormuz, because nothing would be left to send through it.\nIran and the United States are at war, and talks to end it have stalled. Neither side is giving way, which is called a stalemate. US President Donald Trump said on Tuesday that he no longer wanted a deal with Tehran.\nThe fighting is spreading. On 1 December the Saudi-led coalition said the Houthis, a group backed by Iran, fired cruise missiles toward Riyadh. The International Maritime Organization has counted 150 shipping incidents since late February.",
-    "why": "The war affects oil prices and could widen across the Middle East."
+    "headline": "Iran says it will hit energy sites in the region if its own are attacked",
+    "body": "Iran's top military chief, Ali Abdollahi, gave a warning on Thursday. He said that if Iran's oil and gas sites are attacked, other sites in the region will be destroyed too. He said Iran would not need to block the Strait of Hormuz. There would be nothing left to carry through it. The strait is a narrow sea route that much of the world's oil goes through.\nOn Tuesday, US President Donald Trump said he no longer wanted a deal to end the war with Iran. He said the US did not think it needed one. Talks have stopped moving forward.\nA US newspaper said fighting near the strait is the worst since the summer. A group that looks after shipping safety has counted 150 incidents since the war began in February. Twenty-six sailors have died.",
+    "why": "If oil can't move freely, prices can rise, and that makes fuel and energy more expensive."
    },
    {
-    "headline": "Iran gives a serious warning as talks to end the war stop",
-    "body": "Iran and the United States are at war. A top Iranian military leader, Ali Abdollahi, gave a warning on Thursday 3 December. He said that if Iran's power and energy sites are attacked, Iran will destroy all of the power and energy sites in the region.\nTalks to end the war have stopped. Neither side is giving way. US President Donald Trump said on Tuesday that he no longer wanted to make a deal with Iran. He has said before that he could bomb Iran's power plants and bridges.\nThe fighting is also moving beyond Iran. On 1 December, a group called the Houthis, who are friends of Iran, fired missiles toward Riyadh, the capital of Saudi Arabia. The Saudi-led group of countries said so.",
-    "why": "The war can make oil dearer and put many people in danger."
+    "headline": "Iran warns it will damage energy sites across the region if its own are attacked",
+    "body": "Iran's top military leader, Ali Abdollahi, gave a warning. If Iran's oil and gas sites are attacked, he said, then sites all around the region will be destroyed. He said Iran would not need to block the Strait of Hormuz. This is a narrow sea path where a lot of the world's oil travels. He said there would be nothing left to send through it.\nOn Tuesday, the US President, Donald Trump, said he did not want a deal to end the war with Iran any more. Talks between the two countries have stopped.\nA US newspaper says the fighting near the strait is the worst since the summer. One shipping group counted 150 incidents at sea since February. Twenty-six sailors have died.",
+    "why": "If oil cannot travel safely, it can cost more, and that can make petrol and heating more expensive."
    },
    {
-    "headline": "Iran warns it will attack many places if its power sites are hit",
-    "body": "A war is going on between Iran and the United States. On Thursday 3 December, one of Iran's top military leaders, Ali Abdollahi, gave a warning. He said that if Iran's power and fuel sites are attacked, Iran will destroy all power and fuel sites in the area around it.\nThe leaders have stopped talking about peace. Neither side wants to give way. Donald Trump, the US president, said on Tuesday that he no longer wanted to make a deal.\nThe fighting is spreading too. On 1 December, a group that supports Iran, called the Houthis, fired missiles toward Riyadh. This is the capital of Saudi Arabia. Many ships at sea have also been attacked since the war began in late February.",
-    "why": "The war can make oil more expensive and cause danger for many people."
+    "headline": "Iran gives a warning about oil and gas sites",
+    "body": "There is a war between the United States and Iran. Iran's top army leader gave a warning on Thursday. He said that if Iran's oil and gas places are attacked, other oil and gas places in the same part of the world will be destroyed. He said Iran would not even need to block a sea path called the Strait of Hormuz. Nothing would be left to send along it.\nA lot of the world's oil goes along that sea path. On Tuesday, the American President, Donald Trump, said he did not want a deal to stop the war any more. The two sides have stopped talking.\nSince the war began in February, there have been 150 problems for ships nearby. Twenty-six sailors have died.",
+    "why": "Oil is used to make petrol and heat homes, so trouble in the Gulf can make things cost more."
    },
    {
-    "headline": "Iran and the US are still fighting and talks have stopped",
-    "body": "Iran and the United States are fighting a war. This week, a top Iranian military leader gave a warning. He said that if Iran's power and fuel sites are hit, Iran will destroy power and fuel sites in all the nearby countries too.\nThe two sides have stopped talking about peace. It is like two people in an argument who will both not say sorry. The US president, Donald Trump, said he no longer wanted to make a deal.\nA group that is friends with Iran has also been fighting. They fired missiles toward Riyadh, a big city in Saudi Arabia. Ships at sea have been attacked too. This is why oil has become more expensive.",
-    "why": "It matters because wars hurt people and can make oil and petrol cost more."
+    "headline": "A big fight in the Gulf gets worse",
+    "body": "The United States and Iran are fighting a war. Iran's top army leader said something serious on Thursday. He said that if anyone attacks Iran's oil and gas places, Iran will wreck places like them all around the area. He said it would not even need to block the sea path called the Strait of Hormuz. There would be nothing left to carry through it.\nA lot of the world's oil goes along that sea path. On Tuesday, the American leader said he did not want to make a deal to end the war. So the two sides are not talking.\nSince February there have been 150 problems for ships nearby. Sadly, 26 sailors have died.",
+    "why": "Oil helps run cars and heat homes, so trouble far away can make things cost more here."
    },
    {
-    "headline": "Two countries are still fighting and have stopped talking about peace",
-    "body": "Iran and the United States are fighting a war, far away from the UK. This week a leader of Iran's army said something scary. He said that if Iran's power sites are attacked, Iran will hit power sites in all the countries around it.\nImagine two children who are arguing in the playground and will not say sorry. That is what has happened here. The leaders have stopped talking about peace.\nOther groups are fighting too. A group that is friends with Iran fired missiles toward a big city called Riyadh. Ships at sea have been attacked as well. Because of this, oil, which is used to make petrol, has gone up in price.",
-    "why": "It matters because wars hurt people and can make petrol cost more."
+    "headline": "Two countries are fighting and are not talking",
+    "body": "Imagine two children who have a big argument in the playground. One says, if you break my toy, I will break all the toys near us. That is a bit like what has happened between Iran and the United States. They are fighting a war. Iran's top army leader warned on Thursday that if anyone hurts its oil and gas places, it will hurt other places in the area too.\nA lot of the world's oil goes along a sea path near Iran. Ships and sailors have been in danger there. Sadly, 26 sailors have died since February.\nThe American leader said on Tuesday that he did not want to make a deal. So the two sides are not talking.",
+    "why": "Oil helps run cars and heat homes, so trouble far away can make things cost more."
    }
   ]
  },
  {
-  "id": "estonia-closes-russia-border-trucks-queue-latvia",
+  "id": "brent-falls-to-92-94-us-stocks-record-output",
+  "order": 4,
+  "topic": "Economy",
+  "region": "Middle East",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html",
+  "headline": "Brent crude falls 2.5% to $92.94 a barrel as US stockpiles rise and output hits a record, despite Gulf tanker attacks",
+  "terms": [
+   {
+    "term": "Brent crude",
+    "meaning": "The main international benchmark price for oil, quoted per barrel."
+   },
+   {
+    "term": "Strategic Petroleum Reserve",
+    "meaning": "The US government's emergency stockpile of crude oil."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Brent crude falls 2.5% to $92.94 a barrel as US stockpiles rise and output hits a record, despite Gulf tanker attacks",
+    "body": "Brent crude, the international benchmark, fell 2.5% to settle at $92.94 a barrel on Thursday 3 December. US West Texas Intermediate futures lost 3% to $84.36. Prices fell after the US Energy Information Administration reported that crude stockpiles rose by 3.288 million barrels to 422.2 million barrels last week, well above forecasts for a fall. US output also hit a record for the sixth week running.\nAttacks on shipping around the Strait of Hormuz and in Saudi Arabia kept some support under prices. Iran's Revolutionary Guards said several oil tankers caught fire after striking naval mines near the strait.\nAnother sign of strain: stocks in the US Strategic Petroleum Reserve fell to 270.5 million barrels in late November, the lowest since August 1982. Oil prices matter because they feed directly into petrol, diesel and heating costs, and so into inflation.",
+    "why": "Oil prices drive fuel costs and inflation, which in turn influence interest rates and household budgets."
+   },
+   {
+    "headline": "Oil drops 2.5% as American supplies grow, even though tanker attacks continue in the Gulf",
+    "body": "Brent crude, the global benchmark, closed down 2.5% at $92.94 a barrel on Thursday 3 December. US West Texas Intermediate fell 3% to $84.36. The drop followed official US figures showing crude stockpiles rose by 3.288 million barrels to 422.2 million, when analysts had expected a fall. US production also reached a record for the sixth week in a row.\nDisruption to shipping around the Strait of Hormuz and in Saudi Arabia limited the fall. Iran's Revolutionary Guards said several oil tankers caught fire after hitting naval mines near the strait.\nThe US emergency oil stockpile, the Strategic Petroleum Reserve, dropped to 270.5 million barrels in late November, its lowest since August 1982. Because oil affects petrol, diesel and heating costs, its price influences inflation.",
+    "why": "Oil prices flow into fuel and energy bills and affect inflation."
+   },
+   {
+    "headline": "Oil prices fall as US stockpiles grow, though attacks on tankers in the Gulf keep prices high",
+    "body": "Brent crude, the international price benchmark, fell 2.5% to $92.94 a barrel on Thursday 3 December. The US equivalent, West Texas Intermediate, dropped 3% to $84.36. US government figures showed crude stockpiles rising by about 3.3 million barrels to 422.2 million, when a fall had been expected. American oil production hit a record for the sixth straight week.\nPrices did not fall further because of attacks on ships near the Strait of Hormuz and in Saudi Arabia. Iran's Revolutionary Guards said several tankers caught fire after hitting naval mines near the strait.\nThe US emergency oil reserve fell to 270.5 million barrels in late November, the lowest level since August 1982. Oil prices matter because they affect the cost of petrol, diesel and heating, and so push inflation up or down.",
+    "why": "Falling oil can ease pressure on petrol prices and inflation, but the Gulf risks remain."
+   },
+   {
+    "headline": "Oil prices drop as US supplies rise, but tanker attacks keep a floor under the market",
+    "body": "The price of Brent crude, the main international oil benchmark, fell 2.5% on Thursday 3 December to $92.94 a barrel. The American benchmark fell 3% to $84.36. The fall came after official figures showed US oil stocks rose by around 3.3 million barrels to 422.2 million. Experts had expected a fall. The US also pumped a record amount of oil for the sixth week in a row.\nOil did not fall further because ships have been attacked near the Strait of Hormuz and in Saudi Arabia. Iran's Revolutionary Guards said some tankers caught fire after hitting sea mines.\nThe US emergency oil store has dropped to 270.5 million barrels, the lowest since 1982. Oil prices matter because they change the cost of petrol and heating, and that affects prices in shops.",
+    "why": "Oil prices affect petrol, heating and the price of many goods."
+   },
+   {
+    "headline": "Oil gets cheaper as the US has more of it, but ship attacks stop prices from falling further",
+    "body": "Oil prices fell on Thursday 3 December. Brent crude, the main international price, dropped 2.5% to $92.94 a barrel. The US price, West Texas Intermediate, fell 3% to $84.36. Official US figures showed oil in storage rose by about 3.3 million barrels to 422.2 million, when a fall had been expected, and US production reached a record for the sixth week in a row.\nPrices did not fall further because ships have been attacked near the Strait of Hormuz and in Saudi Arabia. Iran's Revolutionary Guards said several tankers caught fire after hitting naval mines near the strait.\nThe US emergency oil store, called the Strategic Petroleum Reserve, has fallen to 270.5 million barrels, the lowest since August 1982. Oil prices matter because they affect petrol, diesel and heating costs.",
+    "why": "Oil prices feed into petrol costs, heating bills and inflation."
+   },
+   {
+    "headline": "Oil gets cheaper as the US has more of it, but ship attacks stop prices from falling further",
+    "body": "The price of Brent oil, a main world price, fell by 2.5% on Thursday to $92.94 a barrel. A barrel is a measure of oil. The main American oil price fell by 3% to $84.36. This happened because the US had more oil in store than people expected. It was about 3.3 million barrels more than the week before. The US also pumped more oil than ever before.\nPrices did not drop further because ships have been attacked near a key sea route called the Strait of Hormuz and in Saudi Arabia. Iran said some tankers caught fire after hitting sea mines.\nThe US emergency oil store is at its lowest since 1982. Oil prices matter because they change what we pay for petrol and heating.",
+    "why": "Oil prices change what we pay for petrol and heating, and they can make other prices rise too."
+   },
+   {
+    "headline": "Oil prices fall because the US has more oil, but attacks on ships keep prices high",
+    "body": "The price of oil fell on Thursday. A kind of oil called Brent dropped by 2.5% to $92.94 for each barrel. A barrel is the container oil is sold by. The main American oil price fell by 3%. The US had more oil in store than people thought, and it pumped more oil than ever before.\nThe price did not fall by more, because oil ships have been attacked near a sea path called the Strait of Hormuz and in Saudi Arabia. Iran said some tankers caught fire after hitting sea mines.\nThe US also keeps an emergency oil store. It is now at its lowest since 1982. Oil prices matter because they change what we pay for petrol and for heating our homes.",
+    "why": "Oil prices change what we pay for petrol and heating, and so affect many families."
+   },
+   {
+    "headline": "The price of oil goes down, but not by much",
+    "body": "Oil is a thick liquid that is made into petrol for cars. It is sold in barrels. On Thursday, the price of one kind of oil fell by 2.5%. One barrel now costs $92.94. The price fell because America has more oil in store than people thought. It also dug up more oil than ever before.\nThe price did not fall by more, because ships carrying oil have been attacked in the Gulf. Some caught fire after hitting mines in the sea. A mine is a hidden bomb. America also keeps an emergency oil store. It is the lowest since 1982.\nOil prices matter. They change how much we pay for petrol and for heating our homes.",
+    "why": "When oil costs more, petrol and heating cost more, and that matters to families."
+   },
+   {
+    "headline": "Oil costs a little less today",
+    "body": "Oil is a thick, dark liquid. We use it to make petrol for cars. Oil is sold in big containers called barrels. On Thursday, the price of oil went down by a little. One barrel of one kind of oil cost $92.94. America has more oil in store than people thought, so it was not as hard to find.\nBut the price did not fall a lot. Some ships carrying oil have been attacked in the sea near Iran. Some caught fire. That makes people worried about running short.\nWhen oil costs more, petrol costs more too.",
+    "why": "When oil costs more, petrol and heating can cost more, and that matters to families."
+   },
+   {
+    "headline": "The price of a treat changes in the shop",
+    "body": "Think about a favourite sweet at the school tuck shop. If the shop has lots of them, the price can go down. If the sweets are hard to get, the price goes up. Oil works a bit like that. Oil is a thick liquid used to make petrol for cars. On Thursday, the price of oil fell a little, because America found it had more oil than people had thought.\nBut it did not fall a lot. Some ships carrying oil were attacked in the sea near Iran, and some caught fire. That made people worry that oil might become hard to get.\nWhen oil costs more, petrol costs more too. That matters to families.",
+    "why": "When oil costs more, petrol costs more, and that matters to families."
+   }
+  ]
+ },
+ {
+  "id": "senate-democrats-move-to-curb-iran-war-funds",
   "order": 5,
   "topic": "Politics",
-  "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
-  "headline": "Estonia closes all five road crossings with Russia for at least six months as hundreds of trucks queue at the Latvian border",
-  "terms": [
-   {
-    "term": "Sabotage",
-    "meaning": "Deliberate damage to property or systems to weaken an opponent."
-   },
-   {
-    "term": "GRU",
-    "meaning": "Russia's military intelligence agency."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Estonia closes all five road crossings with Russia for at least six months as hundreds of trucks queue at the Latvian border",
-    "body": "Estonia closed all five of its road border crossings with Russia on 1 December, citing national security. The crossings are Narva-1, Narva-2, Koidula, Luhamaa and Saatse. Rail services are not affected, and CNBC reported that the government will review the restrictions after six months.\nTallinn took the step after an attempted arson attack at a defence facility near the capital, which it blames on Russian military intelligence. The Kremlin denies this. Russia's Foreign Ministry promised unspecified \"necessary political and diplomatic measures\" in response.\nThe closure has pushed traffic elsewhere. According to Russia's Northwestern Customs Administration, more than 300 trucks were waiting at each of the Burachki and Ubylinka crossings on the Russian-Latvian border. Latvia has not closed its border, but says it will boost controls at crossing points with Russia, without suspending travel as Estonia has.",
-    "why": "It shows how sabotage and mistrust are pushing NATO members on Russia's border towards harder measures."
-   },
-   {
-    "headline": "Estonia shuts its road border with Russia as lorries pile up on the Latvian frontier",
-    "body": "Estonia closed all five of its road crossings with Russia on 1 December, saying national security required it. The crossings are Narva-1, Narva-2, Koidula, Luhamaa and Saatse. Trains are not affected. The restrictions are expected to last at least six months.\nThe move followed an attempted arson attack on a defence facility near Tallinn. Estonia blames Russian military intelligence, and the Kremlin denies it. Moscow's Foreign Ministry promised unspecified \"necessary political and diplomatic measures\".\nTraffic has built up elsewhere. Russia's Northwestern Customs Administration said more than 300 trucks were waiting at each of the Burachki and Ubylinka crossings on the Russian-Latvian border. Latvia has not closed its border, but says it will tighten checks at its crossing points with Russia.",
-    "why": "Border closures can disrupt trade and raise tensions between NATO members and Russia."
-   },
-   {
-    "headline": "Estonia closes its road border with Russia and hundreds of trucks queue in Latvia",
-    "body": "On 1 December Estonia closed all five of its road border crossings with Russia. The government said it was needed for national security. Trains can still cross. The closure is meant to last at least six months.\nEstonia acted after an attempted arson attack on a defence site near its capital, Tallinn. It blames Russia's military intelligence service. The Kremlin says that is not true. Russia's Foreign Ministry said it would take \"necessary political and diplomatic measures\", but gave no details.\nMore than 300 trucks were reported waiting at each of two crossings on the Russian-Latvian border, according to Russian customs officials. Latvia has not closed its border. It says it will check traffic more carefully.",
-    "why": "It adds to tension between Russia and the NATO countries on its border."
-   },
-   {
-    "headline": "Estonia closes its road border with Russia",
-    "body": "Estonia has closed all five of its road crossings with Russia. This began on 1 December, and it is expected to last at least six months. Estonia says this is for national security. Trains are not affected.\nThe government acted after an attempted arson attack on a defence site near the capital, Tallinn. Arson means setting fire to property on purpose. Estonia blames Russia's military intelligence service. Russia's government denies it. Russia has said it will respond, but it has not said how.\nTrucks are now queuing at the border between Russia and Latvia, another country next door. Russian officials say more than 300 trucks were waiting at each of two crossings. Latvia has not closed its border but is checking traffic more closely.",
-    "why": "It raises tension between Russia and its neighbours in NATO."
-   },
-   {
-    "headline": "Estonia shuts all road crossings to Russia after a suspected attack",
-    "body": "Estonia, a small country in Europe, has shut all five of its road crossings with Russia. It did this on 1 December and plans to keep them shut for at least six months. Trains can still go through.\nEstonia says it did this to keep the country safe. Someone tried to set fire to a defence site near its capital, Tallinn. Estonia says Russia's military spies were behind it. Russia says it was not.\nBecause of the closure, many lorries are now stuck waiting at the border between Russia and Latvia, the next country along. Russian officials say there are more than 300 at each of two crossings. Latvia has not closed its border, but it is checking people and vehicles more carefully.",
-    "why": "It makes the tension between Russia and its neighbours worse."
-   },
-   {
-    "headline": "Estonia closes its road border with Russia after a suspected arson attack",
-    "body": "Estonia has closed all five road crossings with Russia. The closure began on 1 December and is expected to last at least six months. Trains are not affected. The government says the move is needed for national security.\nIt acted after an attempted arson attack on a defence site near its capital, Tallinn. Arson means setting fire to something on purpose. Estonia blames Russia's military intelligence service, and the Kremlin denies this. Russia says it will take political and diplomatic measures, but has not said what they are.\nThe closure has had effects next door. Russian officials say more than 300 trucks were waiting at each of two crossings on the Russian-Latvian border. Latvia has not closed its border, but it is checking traffic more carefully.",
-    "why": "The row raises tension between Russia and neighbouring NATO countries."
-   },
-   {
-    "headline": "Estonia has closed its border roads to Russia",
-    "body": "Estonia is a small country in Europe. It shares a border with Russia. On 1 December, Estonia closed all five of the roads that cross that border. It plans to keep them closed for at least six months. Trains can still cross.\nEstonia says it did this to stay safe. Someone tried to start a fire at a defence site near its capital, Tallinn. Estonia says that Russian military spies were behind it. Russia says that is not true.\nNow, many lorries are stuck at the border between Russia and a different country, Latvia. Russian officials say there are more than 300 at each of two crossings. Latvia has not closed its border. It is only checking vehicles more carefully.",
-    "why": "It makes Russia and its neighbours trust each other less."
-   },
-   {
-    "headline": "A small country has closed its roads to Russia",
-    "body": "Estonia is a small country in Europe. Russia is a very big country next to it. On 1 December, Estonia closed all five roads that go across the border. They will stay shut for at least six months. Trains can still go across.\nEstonia says it did this to keep its people safe. Someone tried to start a fire at a place that helps defend the country. Estonia says Russian spies were behind it. Russia says no.\nNow lots of lorries are stuck in a queue at the border of the next country, Latvia. Russian officials say more than 300 lorries are waiting at each of two crossings. Latvia has not closed its roads. It is just looking more carefully at who is coming in.",
-    "why": "It matters because countries that are close neighbours are less trusting of each other."
-   },
-   {
-    "headline": "A country shuts its roads to its big neighbour",
-    "body": "Estonia is a small country. Its big neighbour is Russia. On 1 December, Estonia closed all the roads between them. Cars and lorries cannot cross now. It plans to keep them shut for at least six months.\nEstonia says it did this to stay safe. Someone tried to start a fire at a place that helps protect the country. Estonia says people working for Russia did it. Russia says that is not true.\nThink of two houses next door to each other. One family puts a lock on the gate between the gardens. Now the lorries that used to go through are queuing at another gate, at the border with Latvia. Latvia has kept its gates open but is checking more carefully.",
-    "why": "It matters because neighbours that do not trust each other can end up in bigger arguments."
-   },
-   {
-    "headline": "A small country has locked its gates to a big neighbour",
-    "body": "Estonia is a small country next to a very big one, called Russia. On 1 December, Estonia closed all of the roads between the two countries. Trains can still go through. The roads will stay shut for at least six months.\nEstonia says it did this to stay safe. It says Russian spies tried to set fire to a place that helps protect the country. Russia says that is not true.\nImagine two neighbours with a gate between their gardens. One neighbour locks the gate because they do not trust the other. Now lorries that wanted to use that gate are in a long queue at another gate in the next country, Latvia. Latvia has not locked its gate. It is only looking more closely.",
-    "why": "It matters because when neighbours stop trusting each other, they can end up in bigger fights."
-   }
-  ]
- },
- {
-  "id": "rubio-nato-ministers-warns-ukraine-war-spreading",
-  "order": 6,
-  "topic": "Politics",
-  "region": "Europe",
+  "region": "United States",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-  "headline": "Rubio tells NATO foreign ministers the threat of the Ukraine war spilling into other countries has grown",
+  "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+  "headline": "Senate Democrats move to restrict Iran war funding as Iranian oil cargoes slip past the US naval blockade",
   "terms": [
    {
-    "term": "NATO",
-    "meaning": "A military alliance of countries in Europe and North America that promise to defend one another."
+    "term": "Amendment",
+    "meaning": "A proposed change to a law or bill."
    },
    {
-    "term": "Allied airspace",
-    "meaning": "The sky above the countries that belong to NATO."
+    "term": "Stopgap spending bill",
+    "meaning": "Temporary legislation that keeps the US government funded while a full budget is negotiated."
    }
   ],
   "levels": [
    {
-    "headline": "Rubio tells NATO foreign ministers the threat of the Ukraine war spilling into other countries has grown",
-    "body": "US Secretary of State Marco Rubio told NATO foreign ministers in Brussels on 2 December that the risk of the Russia-Ukraine war spreading to other countries has increased in recent weeks. He pointed to a flurry of sabotage attacks blamed on the Kremlin.\nSpeaking alongside NATO chief Mark Rutte, Rubio said: \"the only thing worse than the war that currently exists is a war that spreads into other countries.\" He added that the United States would do \"everything it can\" to help a process to end Russia's full-scale invasion of Ukraine.\nRubio also said he did not see a Polish proposal as controversial. It calls for NATO to shoot down Russian missiles and drones before they enter Allied airspace. The meeting came a day after Estonia closed its road border with Russia, and as Latvia boosted border security.",
-    "why": "The warnings show how worried NATO members are that the war could widen beyond Ukraine."
+    "headline": "Senate Democrats move to restrict Iran war funding as Iranian oil cargoes slip past the US naval blockade",
+    "body": "Democratic senators Tammy Duckworth, Tim Kaine and Jeff Merkley have drafted an amendment that would bar Pentagon money from being used for any force against Iran without congressional authorisation. It would be attached to a stopgap spending bill, with a deadline of 11 December to avoid a government shutdown. The text counts enforcement of the naval blockade as a use of force, but allows defensive action against attacks on US personnel and facilities abroad.\nThe move comes as Iranian cargoes keep getting past the blockade. The data firm Kpler reportedly tracked more than 180 Iranian export cargoes, worth about $1 billion, according to the Wall Street Journal. The blockade was imposed in April, lifted in June after a preliminary deal, and reimposed weeks later after that agreement collapsed.\nReuters, citing Pentagon data, reported that the war had cost more than $47 billion through late October, with a further $29 billion projected to replenish munitions.",
+    "why": "The vote tests how far Congress is willing to constrain a president's war powers and how much the war costs taxpayers."
    },
    {
-    "headline": "Rubio warns at NATO meeting that the war in Ukraine could spread",
-    "body": "US Secretary of State Marco Rubio told a meeting of NATO foreign ministers in Brussels on 2 December that the danger of the Russia-Ukraine war spilling into other countries has grown over recent weeks. He cited a series of sabotage attacks that have been blamed on the Kremlin.\nStanding with NATO secretary general Mark Rutte, he said: \"the only thing worse than the war that currently exists is a war that spreads into other countries.\" He said Washington would do \"everything it can\" to help end Russia's full-scale invasion.\nHe also said he did not see a Polish idea as controversial: that NATO should shoot down Russian missiles and drones before they enter Allied airspace. Latvia has also been boosting border security this week.",
-    "why": "It shows growing alarm among NATO members about the war spreading."
+    "headline": "Senate Democrats seek to limit funding for the Iran war while Iranian oil evades the US blockade",
+    "body": "Democratic senators Tammy Duckworth, Tim Kaine and Jeff Merkley have written an amendment that would stop Pentagon money being used for force against Iran unless Congress approves it. It would be added to a temporary spending bill that must pass by 11 December to avoid a shutdown. The text includes enforcing the naval blockade as a use of force, though defending US troops and sites abroad would still be allowed.\nMeanwhile Iranian oil keeps slipping past the blockade. Kpler, a shipping data firm, reportedly tracked more than 180 Iranian export cargoes worth about $1 billion, according to the Wall Street Journal. The blockade began in April, was lifted in June after a preliminary deal and was reimposed when that deal collapsed.\nReuters, citing Pentagon figures, said the war had cost over $47 billion by late October, with another $29 billion expected to replace munitions.",
+    "why": "It shows growing political pressure in Washington over the cost and legal basis of the war."
    },
    {
-    "headline": "US Secretary of State says war in Ukraine may spread to other countries",
-    "body": "On 2 December, US Secretary of State Marco Rubio spoke to NATO foreign ministers in Brussels. He said the risk of the war between Russia and Ukraine spreading to other countries has risen in the past few weeks. This follows several sabotage attacks, which are blamed on Russia's government.\nHe spoke next to NATO's chief, Mark Rutte. Rubio said the only thing worse than the current war is a war that spreads into other countries. He said the US would do everything it can to help end the invasion.\nRubio was also asked about a Polish idea. Poland wants NATO to shoot down Russian missiles and drones before they enter the airspace of its members. Rubio said he did not find that idea controversial.",
-    "why": "NATO members worry the war could spread into their own countries."
+    "headline": "Democratic senators try to attach limits on Iran war spending to a government funding bill",
+    "body": "Three Democratic senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, have drafted an amendment. It would stop the Pentagon spending money on any use of force against Iran unless Congress has approved it. It would be attached to a short-term spending bill that needs to pass by 11 December to avoid a government shutdown. It treats enforcing the naval blockade as force, but still allows defence against attacks on US people and bases overseas.\nThis comes while Iranian oil is still getting past the blockade. The firm Kpler has reportedly tracked more than 180 Iranian cargoes worth around $1 billion. The blockade began in April, ended in June after an early deal, and returned when that deal fell apart.\nPentagon figures cited by Reuters put the war's cost at over $47 billion by late October, with $29 billion more to replace weapons.",
+    "why": "Congress holds the money, so spending limits are one of its main ways to influence a war."
    },
    {
-    "headline": "Rubio warns the war in Ukraine could spread beyond its borders",
-    "body": "The US Secretary of State, Marco Rubio, spoke to foreign ministers from NATO countries in Brussels on 2 December. He said the risk of the war in Ukraine spreading into other countries has gone up in the last few weeks. Several attacks aimed at causing damage in Europe have been blamed on the Russian government. This is called sabotage.\nNATO is a group of countries that promise to help defend each other. Its chief, Mark Rutte, was at the meeting. Rubio said the only thing worse than the war now is a war that spreads. He said the US would do everything it can to help bring the fighting to an end.\nHe also said he did not see Poland's idea as controversial. Poland wants NATO to shoot down missiles and drones from Russia before they reach NATO airspace.",
-    "why": "It shows how worried NATO's members are about the war spreading."
+    "headline": "US senators propose cutting off money for the Iran war unless Congress agrees to it",
+    "body": "Three Democratic senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, want to change a short-term spending bill. Their change would stop the Pentagon using money for force against Iran unless Congress gives approval. The bill must pass by 11 December, or parts of the government would shut down. Their plan counts the blockade of Iran's ports as force. Defending US troops from attack would still be allowed.\nIranian oil is still getting past the blockade, according to reports. A shipping data firm, Kpler, tracked more than 180 cargoes worth about $1 billion. The blockade began in April, stopped in June after an early deal and started again when that deal broke down.\nNews reports say the war had cost over $47 billion by late October, and another $29 billion may be needed to replace weapons.",
+    "why": "Whoever controls the money has a big say over a war, so this vote matters."
    },
    {
-    "headline": "The US warns that the war in Ukraine could spread to other countries",
-    "body": "US Secretary of State Marco Rubio spoke at a big meeting of NATO leaders in Brussels on 2 December. NATO is a group of countries that promise to help defend each other. Rubio said the war between Russia and Ukraine could spread into other countries. He said the danger has grown in the past few weeks.\nHe said this because there have been several attacks in Europe that were aimed at causing damage, called sabotage. People blame Russia's government for them.\nRubio said the only thing worse than the war now is a war that spreads. He said the US would do everything it can to help end it. He also said he was fine with an idea from Poland to shoot down Russian missiles and drones before they cross into NATO countries.",
-    "why": "If the war spreads, more countries and people could be in danger."
+    "headline": "Some US senators want to stop paying for the Iran war unless Congress says yes",
+    "body": "Three Democratic senators, Tammy Duckworth, Tim Kaine and Jeff Merkley, want to limit money for the war with Iran. Their amendment, a proposed change to a bill, would stop Pentagon money being used for force against Iran unless Congress approves it. It would be added to a stopgap spending bill, which keeps the government funded for a short time and must pass by 11 December to avoid a shutdown.\nThe text counts enforcing the naval blockade as force. Defending US troops and facilities abroad would still be allowed.\nIranian oil is still slipping past the blockade, according to reports. The firm Kpler tracked more than 180 cargoes worth about $1 billion. Pentagon figures cited by Reuters put the war's cost above $47 billion by late October, with $29 billion more needed to replace munitions.",
+    "why": "It tests how far Congress will go in limiting a president's war powers."
    },
    {
-    "headline": "US Secretary of State warns the war in Ukraine could spread to other countries",
-    "body": "US Secretary of State Marco Rubio told NATO foreign ministers in Brussels on 2 December that the risk of the war in Ukraine spreading has grown in recent weeks. He pointed to a series of sabotage attacks blamed on the Kremlin. Sabotage means damaging things on purpose to cause harm.\nHe said: \"the only thing worse than the war that currently exists is a war that spreads into other countries.\" He added that the United States would do \"everything it can\" to help end Russia's full-scale invasion of Ukraine.\nRubio also said he did not see a Polish proposal as controversial. Poland would like NATO to shoot down Russian missiles and drones before they enter the airspace of NATO members.",
-    "why": "A wider war would put many more people in danger."
+    "headline": "Some US senators want to stop paying for the Iran war unless Congress says yes",
+    "body": "Three senators from the Democratic party want to change a short-term spending bill. They are Tammy Duckworth, Tim Kaine and Jeff Merkley. Their change would stop the US military using money to fight Iran unless Congress agrees. The bill has to pass by 11 December, or parts of the government would close. Stopping Iranian ships with a blockade would count as fighting. Defending American troops would still be allowed.\nIran's oil is still getting past the blockade, reports say. A company that tracks ships counted more than 180 cargoes, worth about $1 billion. The blockade began in April, stopped in June, and started again later.\nThe war had cost more than $47 billion by late October, and $29 billion more may be needed to replace weapons.",
+    "why": "The people who control the money can affect how long a war lasts."
    },
    {
-    "headline": "The US says the war in Ukraine could spread",
-    "body": "Marco Rubio is a top US leader who looks after the country's dealings with other countries. On 2 December he went to a meeting of NATO in Brussels. NATO is a group of countries that promise to help each other if someone attacks them.\nRubio said the war between Russia and Ukraine could spread to other countries. He said the danger has grown in the last few weeks. There have been several attacks in Europe that were meant to cause damage. People blame Russia's government for them.\nRubio said the only thing worse than the war now is a war that spreads into more countries. He said the US would do everything it can to help end the war. He also said Poland's idea of shooting down Russian drones and missiles near NATO countries was not controversial.",
-    "why": "If the war spreads, many more people could be in danger."
+    "headline": "US senators want Congress to decide whether to pay for the Iran war",
+    "body": "Three senators from the Democratic party want to change a short-term spending bill. They are Tammy Duckworth, Tim Kaine and Jeff Merkley. A spending bill says how the government can use its money. Their change would stop the US military from using money to fight Iran unless Congress says yes. Congress is the group of people who make US laws.\nThe bill must pass by 11 December, or parts of the government would close. Stopping ships with a blockade would count as fighting, but defending American troops would still be allowed.\nReports say Iran's oil is still getting past the blockade. The war had cost more than $47 billion by late October. Another $29 billion may be needed to replace weapons.",
+    "why": "Whoever controls the money can help decide how long a war goes on."
    },
    {
-    "headline": "A top American leader says the war in Ukraine could spread",
-    "body": "Marco Rubio is a top US leader. On 2 December he met leaders from other countries in a city called Brussels. They belong to a group called NATO. The countries in NATO promise to help each other if one of them is attacked.\nRubio said the war between Russia and Ukraine could spread to other countries. He said it is more likely than it was a few weeks ago. This is because of some attacks in Europe that were meant to break things. People say Russia's government is behind them.\nRubio said the only thing worse than this war is a war that spreads. He said the US would try to help end it. He also said that a Polish idea, to shoot down drones and missiles before they enter NATO countries, was not a problem.",
-    "why": "It matters because a bigger war would put more people in danger."
+    "headline": "US senators want a say before money is spent on the Iran war",
+    "body": "The United States is in a war with Iran. Three senators want to change a short plan for spending money. Senators are people who help make laws for the US. Their change says the army cannot use money to fight Iran unless Congress agrees. Congress is the group that makes American laws.\nThe plan has to pass by 11 December. If it does not, parts of the government would close for a while. The change would still let soldiers defend themselves if they are attacked.\nThe war is costing a huge amount. It had cost more than $47 billion by late October. Another $29 billion may be needed to replace weapons.",
+    "why": "The people who control the money can help decide how long a war goes on."
    },
    {
-    "headline": "A leader warns that a war could get bigger",
-    "body": "There is a war between two countries, Russia and Ukraine. A top American leader, Marco Rubio, says it could spread to other countries nearby. He said this at a meeting on 2 December. The countries at the meeting are in a group called NATO. They promise to help each other.\nRubio said there have been some attacks in Europe in the last few weeks. They were meant to break things. People say Russia's government is behind them.\nImagine a fight in the playground that begins to pull in more and more children. Rubio said the only thing worse than a war is a war that spreads. He said the US would help try to end it.",
-    "why": "It matters because bigger wars put more people in danger."
+    "headline": "Some leaders want a vote before spending money on a war",
+    "body": "The United States is fighting a war with Iran. Wars cost a lot of money. Some leaders want to change how that money is spent. Three of them, called senators, helped to write a new rule. Senators are people who help make the laws in America. The rule says the army cannot spend money to fight Iran unless a group called Congress says yes.\nThe change has to be added to a money plan that must be agreed by 11 December. If it is not, some parts of the government would close for a while. Soldiers could still defend themselves.\nThe war has cost more than $47 billion so far. That is a very large amount of money.",
+    "why": "Whoever controls the money can help decide how long a war lasts."
    },
    {
-    "headline": "A top leader says the war could grow",
-    "body": "Two countries, Russia and Ukraine, are fighting a war. A top American leader, Marco Rubio, said this week that it could grow and reach other countries. He said it at a meeting with leaders from many countries in Europe. They are all friends who have promised to help each other.\nThere have been some attacks in Europe lately, aimed at breaking things. People say Russia's government is behind them. So the friends are worried.\nThink of a fight in the playground. If it keeps going, more children may get pulled in. Rubio said that would be worse. He said the US would try to help end the war. It matters because nobody wants more people to be hurt.",
-    "why": "It matters because nobody wants more people to be hurt."
+    "headline": "Who gets to decide how money is spent?",
+    "body": "Imagine your class has a pot of pocket money for a party. The teacher wants to spend some of it. But some pupils say, we should all get a vote first. That is a bit like what is happening in America. The country is fighting a war with Iran, and wars cost a lot of money. Three leaders called senators want the people who make the laws to vote before more money is spent.\nThey have written a new rule. Soldiers could still protect themselves if they are attacked. But the army could not use money to fight Iran without a vote.\nThe war has cost more than $47 billion. That is a huge amount.",
+    "why": "Whoever holds the money can help decide what happens next."
    }
   ]
  },
  {
-  "id": "burnham-ai-cabinet-committee-national-cyber-action-plan",
-  "order": 7,
-  "topic": "Politics",
+  "id": "bank-of-england-rate-decision-17-december-inflation-36",
+  "order": 6,
+  "topic": "Economy",
   "region": "United Kingdom",
-  "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
-  "headline": "Burnham sets up an AI Cabinet Committee and says National Cyber Action Plan will be published on 9 December",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/11/05/interest-rates-inflation-uk.html",
+  "headline": "Bank of England faces a 17 December decision after raising Bank Rate to 4% and warning inflation will near 5%",
   "terms": [
    {
-    "term": "Cyber attack",
-    "meaning": "An attempt to damage or break into computer systems."
+    "term": "Bank Rate",
+    "meaning": "The Bank of England's main interest rate, which influences mortgage and savings rates."
    },
    {
-    "term": "Cabinet committee",
-    "meaning": "A small group of ministers who work on one subject."
+    "term": "CPI",
+    "meaning": "The Consumer Prices Index, the main UK measure of inflation."
    }
   ],
   "levels": [
    {
-    "headline": "Burnham sets up an AI Cabinet Committee and says National Cyber Action Plan will be published on 9 December",
-    "body": "Prime Minister Andy Burnham has created a new AI Cabinet Committee, which he will chair, and said a National Cyber Action Plan will be published on 9 December as a major upgrade to the country's cyber defences. A GOV.UK announcement carries his message that humans must remain in control of AI.\nAccording to Euronews, Burnham revealed that AI tools had enabled an attack that disrupted the government's welfare and pensions department. Few further details are given in the sources I could verify.\nThe announcements come as governments worry that artificial intelligence is making cyber attacks easier and faster. Euronews also reported on 2 December that OpenAI models cracked the UK's toughest hacking test in five hours, and on 1 December that the Canadian government said it was targeted by an \"AI-enabled\" cyberattack.",
-    "why": "AI-assisted attacks on public services could affect benefits, pensions and other services people depend on."
+    "headline": "Bank of England faces a 17 December decision after raising Bank Rate to 4% and warning inflation will near 5%",
+    "body": "The Bank of England's final meeting of the year concludes on 17 December, with markets pricing roughly an 80% to 86% chance of another rate rise, depending on the source. November's CPI inflation figure is due the day before, on 16 December.\nOn 5 November the Bank raised Bank Rate by 0.25 percentage points to 4%, its first increase since August 2023. The vote was 8 to 1, with Catherine Mann preferring a half-point rise. Policymakers said inflation was expected to climb to about 5% by the middle of 2027.\nCPI inflation reached 3.6% in the 12 months to October, a one-year high, with motor fuel costs up 33.2% year on year the largest contributor. Governor Andrew Bailey has said the risks to energy prices, and therefore inflation, lie to the upside unless there is progress on the Middle East conflict. Higher Bank Rate raises borrowing costs for mortgage holders and businesses.",
+    "why": "The decision will affect mortgage payments, savings returns and business borrowing costs across the UK."
    },
    {
-    "headline": "Prime Minister creates AI Cabinet Committee and promises a National Cyber Action Plan on 9 December",
-    "body": "Andy Burnham has set up a new AI Cabinet Committee, chaired by himself, and said a National Cyber Action Plan will be published on 9 December. He described it as a major upgrade to the UK's cyber defences. In a GOV.UK statement he said humans must remain in control of AI.\nEuronews reported that Burnham said AI tools had enabled an attack that disrupted the government's welfare and pensions department. The sources I could check did not give more detail.\nThe plan comes amid wider concern. Euronews reported on 2 December that OpenAI models cracked the UK's toughest hacking test in five hours, and on 1 December that Canada's government said it was hit by an \"AI-enabled\" cyberattack.",
-    "why": "It shows how seriously ministers take the risk of AI-driven cyber attacks on public services."
+    "headline": "The Bank of England is expected to raise interest rates again on 17 December as inflation climbs",
+    "body": "The Bank of England announces its final rate decision of 2026 on 17 December. Markets put the chance of another rise at roughly 80% to 86%, depending on the source. The latest inflation figures, for November, are published a day earlier on 16 December.\nThe Bank lifted Bank Rate by a quarter of a point to 4% on 5 November, its first rise since August 2023. Eight policymakers backed it and Catherine Mann wanted a half-point rise. The Bank expects inflation to reach about 5% by the middle of 2027.\nInflation was 3.6% in the year to October, a one-year high, driven mainly by motor fuel, which cost 33.2% more than a year earlier. Governor Andrew Bailey says energy price risks lean upwards unless the Middle East conflict improves. Higher interest rates make mortgages and loans more expensive.",
+    "why": "Interest rate decisions affect what households pay on mortgages and earn on savings."
    },
    {
-    "headline": "Burnham sets up an AI committee and promises a new plan to defend against cyber attacks",
-    "body": "Prime Minister Andy Burnham has set up a new AI Cabinet Committee. He will chair it himself. He has also said the government will publish a National Cyber Action Plan on 9 December. He calls it a major upgrade to the UK's defences against cyber attacks. In a government statement, he said humans must stay in control of AI.\nEuronews reports that Burnham said AI tools helped carry out an attack that disrupted the government department that deals with welfare and pensions. No more details were available from the sources I checked.\nOther countries are worried too. Canada's government said it was targeted by an AI-enabled cyber attack. Euronews also reported that OpenAI models passed the UK's toughest hacking test in five hours.",
-    "why": "Attacks on government computers could affect benefits, pensions and other services."
+    "headline": "Markets expect another Bank of England interest rate rise on 17 December",
+    "body": "The Bank of England will announce its final interest rate decision of the year on 17 December. Traders think there is an 80% to 86% chance of another rise, depending on which source you use. The new inflation figures, for November, come out on 16 December.\nOn 5 November the Bank raised its main rate, Bank Rate, by a quarter of a point to 4%. It was the first rise since August 2023. Eight members of its committee voted for it, and one, Catherine Mann, wanted a bigger half-point rise. The Bank thinks inflation will climb to about 5% by the middle of 2027.\nInflation was 3.6% in the year to October, the highest in a year. Fuel prices were a key cause, being 33.2% higher than a year before. Governor Andrew Bailey says energy prices are the main risk.",
+    "why": "Higher interest rates make borrowing dearer, which hits people with mortgages and loans."
    },
    {
-    "headline": "Prime Minister sets up an AI committee and promises a new plan to fight cyber attacks",
-    "body": "Andy Burnham, the Prime Minister, has set up a new group of ministers to look at artificial intelligence, or AI. He will lead it himself. It is called the AI Cabinet Committee. The government will also publish a National Cyber Action Plan on 9 December. It aims to improve protection against cyber attacks, which are attempts to damage or break into computer systems.\nIn a statement, Burnham said that humans must stay in control of AI. Euronews reports he said AI tools were used in an attack that disrupted the government's welfare and pensions department.\nOther countries face similar problems. Canada's government said it was hit by an AI-enabled cyber attack this week.",
-    "why": "It matters because attacks on computer systems can disrupt services people rely on."
+    "headline": "Bank of England expected to raise interest rates again this month as inflation rises",
+    "body": "The Bank of England will announce its last interest rate decision of 2026 on 17 December. Traders think another rise is likely, with the chance put at about 80% to 86%. The latest inflation figures, for November, are due the day before.\nOn 5 November, the Bank raised its main interest rate by a quarter of a point to 4%. It was the first rise since August 2023. Eight of nine members voted for it, and one wanted a bigger rise. The Bank thinks inflation, the rate at which prices go up, will reach about 5% by the middle of 2027.\nInflation was 3.6% in the year to October, the highest for a year. The price of fuel was a big reason, as it was 33.2% higher than a year earlier. Bank governor Andrew Bailey says energy prices are the main risk.",
+    "why": "Higher interest rates mean higher bills for people with mortgages and loans."
    },
    {
-    "headline": "The Prime Minister sets up an AI group and promises a new plan to stop cyber attacks",
-    "body": "Andy Burnham, the Prime Minister, has set up a new group of top ministers to work on artificial intelligence, or AI. It is called the AI Cabinet Committee, and he will be in charge of it. The government will also publish a plan on 9 December called the National Cyber Action Plan. It is meant to make the country safer from cyber attacks. These are attempts to break into computers or damage them.\nBurnham said that people must stay in control of AI. He also said that AI tools were used in an attack on the department that deals with benefits and pensions. That attack caused problems for the department.\nCanada says it faced an AI-powered attack this week too.",
-    "why": "Attacks like this can disrupt services that many people depend on."
+    "headline": "The Bank of England may raise interest rates again on 17 December",
+    "body": "The Bank of England will announce its last interest rate decision of 2026 on 17 December. Traders think another rise is likely, with the chance put at about 80% to 86%, depending on the source. New inflation figures, for November, come out on 16 December. Inflation is the rate at which prices rise.\nOn 5 November, the Bank raised its main interest rate, Bank Rate, by a quarter of a point to 4%. It was the first rise since August 2023. Eight policymakers voted for it and Catherine Mann wanted a bigger rise. The Bank expects inflation to reach about 5% by the middle of 2027.\nInflation was 3.6% in the year to October, the highest for a year. Fuel prices, up 33.2% on a year earlier, were the biggest reason. Higher rates make mortgages and loans cost more.",
+    "why": "Interest rates affect mortgage payments, savings and business loans."
    },
    {
-    "headline": "Prime Minister sets up an AI committee and promises a cyber action plan on 9 December",
-    "body": "Prime Minister Andy Burnham has set up a new AI Cabinet Committee and will chair it himself. He also says the government will publish a National Cyber Action Plan on 9 December to improve the UK's defences against cyber attacks. Cyber attacks are attempts to break into computer systems or damage them.\nIn a statement on GOV.UK he said that humans must remain in control of AI. Euronews reports he revealed that AI tools had enabled an attack that disrupted the government's welfare and pensions department.\nGovernments elsewhere are worried too. Canada's government said it was targeted by an \"AI-enabled\" cyber attack this week, and Euronews reported that OpenAI models cracked the UK's toughest hacking test in five hours.",
-    "why": "Attacks on public computer systems can disrupt benefits, pensions and other services."
+    "headline": "The Bank of England may raise interest rates again on 17 December",
+    "body": "The Bank of England will say on 17 December whether it is changing interest rates. Many traders think it will raise them again. They put the chance at about 80% to 86%. Interest rates are the cost of borrowing money. New figures on inflation are due the day before. Inflation means prices going up over time.\nOn 5 November, the Bank raised its main rate by a quarter of a point to 4%. This was the first rise since August 2023. Eight of nine experts at the Bank voted for it. The Bank thinks inflation may reach about 5% by the middle of 2027.\nInflation was 3.6% in the year to October, the highest in a year. Fuel prices were a big reason. They were 33.2% higher than a year before.",
+    "why": "Higher interest rates make loans and mortgages cost more."
    },
    {
-    "headline": "The Prime Minister makes a plan to keep computers safe from attacks",
-    "body": "Andy Burnham is the Prime Minister. He has set up a new group of top ministers to think about AI. AI is a type of computer program that can do jobs that people used to do. He will lead the group himself.\nThe government will also publish a plan on 9 December to keep the country's computers safe. It is called the National Cyber Action Plan. Cyber attacks are when someone tries to break into computers to cause harm.\nBurnham said that people must stay in control of AI. He also said that someone used AI tools to attack the part of the government that looks after benefits and pensions. That caused problems. Canada says it was attacked in a similar way this week.",
-    "why": "These attacks can stop people from getting the help and money they need."
+    "headline": "The Bank of England might raise interest rates again this month",
+    "body": "The Bank of England will say on 17 December if it will change interest rates. The Bank is where the UK's money experts work. An interest rate is the price of borrowing money. Many traders think the Bank will raise it again. They think there is about an 80% to 86% chance. News on inflation is due the day before. Inflation is when prices go up.\nOn 5 November, the Bank raised its main rate to 4%. That was the first rise since August 2023. Eight of the nine experts voted for it. The Bank thinks inflation could reach about 5% by the middle of 2027.\nInflation was 3.6% in the year to October. The price of fuel was one big reason. It cost 33.2% more than a year before.",
+    "why": "Higher rates make borrowing cost more, which hits families with mortgages."
    },
    {
-    "headline": "The Prime Minister wants to protect important computers from attacks",
-    "body": "Andy Burnham is the Prime Minister. He has set up a new team of top government people to think about AI. AI means a computer program that can do jobs that only people used to do. The team is called the AI Cabinet Committee, and Burnham is in charge of it.\nOn 9 December the government will share a plan to keep computers safe from hackers. A hacker is someone who tries to break into computers to do harm. The plan is called the National Cyber Action Plan.\nBurnham said that people must stay in control of AI. He also said hackers used AI tools to attack the part of the government that pays benefits and pensions.",
-    "why": "It matters because hackers could stop people getting the money they depend on."
+    "headline": "The Bank of England may make borrowing cost more",
+    "body": "The Bank of England looks after the UK's money. On 17 December, it will say if it is changing interest rates. An interest rate is the extra money you pay when you borrow. Many traders think the Bank will raise the rate again. In November, it went up to 4%.\nThe Bank is worried about inflation. Inflation means prices going up. In the year to October, prices were going up by 3.6%. That is the fastest in a year. The price of fuel was a big reason. It was 33.2% higher than a year before. The Bank thinks inflation may reach about 5% by the middle of 2027.\nIf rates go up, loans and mortgages cost more.",
+    "why": "Higher rates mean families with mortgages may have to pay more each month."
    },
    {
-    "headline": "The Prime Minister wants to stop hackers",
-    "body": "Andy Burnham is the Prime Minister. He has made a new team to think about computers that can think a bit like people. These are called AI. He is in charge of the team.\nHe says the government will share a plan on 9 December to stop hackers. A hacker is a person who breaks into computers to cause trouble. Think of someone who sneaks into the school office and messes with the files.\nBurnham said that hackers used AI to attack the part of the government that pays money to people who need help, and to older people who have stopped working. He said people must always stay in charge of AI.",
-    "why": "It matters because hackers can stop people getting money they need."
+    "headline": "The Bank of England is thinking about changing the price of borrowing",
+    "body": "The Bank of England helps look after the UK's money. Soon, on 17 December, it will say if it is changing interest rates. An interest rate is the price you pay to borrow money. It is a bit like a fee for borrowing. In November, the rate went up to 4%. Many people think it might go up again.\nThe Bank is worried because prices are going up quickly. That is called inflation. Things cost 3.6% more than a year ago. Petrol and diesel cost a lot more, which is one big reason.\nIf the rate goes up, borrowing money costs more. Families with mortgages may have to pay more each month.",
+    "why": "Higher rates can make monthly payments bigger for families who borrowed money."
    },
    {
-    "headline": "The Prime Minister wants to keep important computers safe",
-    "body": "Andy Burnham is the Prime Minister. He is in charge of the government. He has made a new team to think about AI. AI is a computer that can do some things a person does, such as writing or solving puzzles.\nHe says the government will share a plan on 9 December to keep its computers safe. Some people try to break into computers to cause trouble. They are called hackers. It is like someone sneaking into the school office to mess up the lists.\nBurnham said hackers used AI to attack the part of the government that helps pay people who need help. He said humans must always stay in charge of AI.",
-    "why": "It matters because hackers can stop people getting money they depend on."
+    "headline": "Why a bank might make borrowing cost more",
+    "body": "Imagine you borrow a bit of pocket money from a friend. Your friend says, you must give back a little extra. That extra is like an interest rate. The Bank of England is the bank for the whole country. It decides how much extra people have to pay when they borrow. On 17 December, it will say if that extra changes.\nThe Bank is worried because things in shops cost more than before. This is called inflation. Petrol and diesel cost a lot more too. In November, the Bank raised the extra to 4%. Many people think it may go up again.\nIf it does, borrowing costs more. Families with mortgages may pay more each month.",
+    "why": "Higher rates can make monthly payments bigger for families who have borrowed money."
    }
   ]
  },
  {
-  "id": "southeastern-149-new-trains-1-7bn-order",
+  "id": "ftse-100-record-high-10936",
+  "order": 7,
+  "topic": "Economy",
+  "region": "United Kingdom",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/united-kingdom/stock-market",
+  "headline": "FTSE 100 closes at a record 10,936 on 2 December, then touches a fresh all-time high of 10,974.68 on 3 December",
+  "terms": [
+   {
+    "term": "FTSE 100",
+    "meaning": "An index of the 100 biggest companies listed on the London Stock Exchange."
+   },
+   {
+    "term": "Record close",
+    "meaning": "The highest end-of-day level the index has ever reached."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "FTSE 100 closes at a record 10,936 on 2 December, then touches a fresh all-time high of 10,974.68 on 3 December",
+    "body": "London's FTSE 100 index rose 1.4% to 10,936 on Wednesday 2 December, a new record closing high, according to Trading Economics. The gain was supported by strength among its heavyweight constituents.\nIn early trading on Thursday 3 December, the index touched another all-time high of 10,974.68 points, adding to the record close the day before. At that stage the FTSE 100 and France's CAC 40 were each up around 0.3%, while Germany's DAX had gained about 0.5%. A full closing figure for 3 December was not available in the sources checked.\nThe FTSE 100 tracks the 100 largest companies listed in London. Many of them earn most of their revenue overseas, so the index often reflects global conditions as much as the UK economy. A record level means the total value of those companies is higher than at any previous close, which matters for pension funds and investors holding UK shares.",
+    "why": "The FTSE 100's level affects the value of many pensions and investment funds, though it does not measure the health of the UK economy directly."
+   },
+   {
+    "headline": "The FTSE 100 hits a record closing high of 10,936 and edges higher again on 3 December",
+    "body": "The FTSE 100 index in London rose 1.4% to close at 10,936 on Wednesday 2 December, its highest ever close, according to Trading Economics. Big companies in the index led the gains.\nIn early trading on Thursday 3 December, it touched a fresh record of 10,974.68 points. France's CAC 40 and the FTSE 100 were each up about 0.3% at that point, and Germany's DAX was up about 0.5%. The sources checked did not give a full closing figure for 3 December.\nThe FTSE 100 follows the 100 biggest companies on the London Stock Exchange. Many of them earn much of their money abroad, so the index often moves with world markets rather than just with the UK economy. A record means those companies are worth more than ever at the end of a day, which matters for pensions and investments.",
+    "why": "Many pensions and savings funds hold FTSE 100 shares, so record highs can lift their value."
+   },
+   {
+    "headline": "London's FTSE 100 share index reaches a new record high",
+    "body": "The FTSE 100, London's main share index, rose 1.4% to 10,936 on Wednesday 2 December. That was the highest closing level it has ever reached, according to Trading Economics. Large companies in the index helped to drive the rise.\nOn Thursday 3 December, in early trading, the index went even higher and touched 10,974.68 points. The FTSE 100 and the French CAC 40 were each up about 0.3% then, and Germany's DAX was up about 0.5%. The sources I checked did not give the final figure for Thursday.\nThe FTSE 100 follows the 100 largest companies listed in London. Many earn a lot of their money overseas, so it often reflects the world economy, not just the UK. When it hits a record, the value of those companies is higher than ever, which can help pension funds.",
+    "why": "Pension funds and investors hold many of these shares, so record highs can lift savings."
+   },
+   {
+    "headline": "The FTSE 100 hits a record high",
+    "body": "The FTSE 100 is a list of the 100 biggest companies on the London stock market. On Wednesday 2 December, it rose by 1.4% to 10,936. That was its highest ever level at the end of a day. The biggest companies on the list helped drive the rise.\nOn Thursday 3 December, early in the day, it went even higher, to 10,974.68. Other European markets also rose a little. France's was up about 0.3% and Germany's about 0.5%. I could not find the final figure for Thursday.\nMany FTSE 100 companies earn a lot of money abroad. So the index often follows the world economy, not just the UK. When it reaches a record, the companies on it are worth more than ever. This can help pension funds, which own lots of shares.",
+    "why": "Many pensions own shares like these, so higher prices can help people's savings."
+   },
+   {
+    "headline": "London's main share index reaches a new record",
+    "body": "The FTSE 100, London's main share index, closed at a record 10,936 on Wednesday 2 December after rising 1.4%, according to Trading Economics. Large companies in the index led the rise. On Thursday 3 December, early in the day, it touched another all-time high of 10,974.68. The sources checked did not give Thursday's final close.\nOther European markets also gained in early trading. France's CAC 40 and the FTSE 100 were each up about 0.3%, and Germany's DAX was up about 0.5%.\nThe FTSE 100 tracks the 100 biggest companies listed in London. Many of them earn much of their money abroad, so the index often follows world conditions as much as the UK economy. A record means those companies are worth more than ever at the close, which matters for pension funds.",
+    "why": "Record highs can lift the value of pensions and investment funds."
+   },
+   {
+    "headline": "London's main share index reaches a new record",
+    "body": "The FTSE 100 is a score for the 100 biggest companies in London's stock market. A stock market is where people buy and sell small parts of companies. On Wednesday, the score rose by 1.4% to 10,936. That was the highest it has ever been at the end of a day. The biggest companies helped push it up.\nOn Thursday morning, the score went even higher, to 10,974.68. Other European markets also rose a little. I could not find the final score for Thursday.\nMany of these companies earn a lot of money in other countries. So the score often moves with the world economy, not just with the UK. When it is at a record, the companies are worth more than ever. That can help pension funds, which own lots of shares.",
+    "why": "Pension funds own many shares, so higher prices can help people's savings."
+   },
+   {
+    "headline": "London's list of top companies hits a record high",
+    "body": "The FTSE 100 is a score for the 100 biggest companies on the London stock market. On Wednesday, it rose 1.4% to 10,936. That was the highest it has ever finished a day. On Thursday morning, it touched an even higher level, 10,974.68. I could not find Thursday's final score.\nOther European markets rose a little too, with France up about 0.3% and Germany about 0.5% early on Thursday.\nMany of these companies sell things all over the world. So the score shows how the world is doing, not only the UK. When the score is high, the companies are worth more. This can help pension funds, because they own lots of shares in these companies. Pension funds look after money for when people retire.",
+    "why": "Pension funds own shares, so higher prices can help people who have saved."
+   },
+   {
+    "headline": "London's list of top companies hits a record high",
+    "body": "The FTSE 100 is a score for the 100 biggest companies in London. People can buy small parts of these companies. These parts are called shares. On Wednesday, the score went up by 1.4% to 10,936. That is the highest it has ever finished a day. On Thursday morning, it went even higher, to 10,974.68.\nOther countries in Europe saw small rises too. I could not find the final score for Thursday.\nMany of these companies earn money in other countries too. So the score does not only show how the UK is doing. It shows how the world is doing as well. When the score is high, the companies are worth more. That can help pension funds, which own lots of shares.",
+    "why": "Pension funds own shares, so higher prices can help people's savings later in life."
+   },
+   {
+    "headline": "The score for big London companies reaches its highest ever",
+    "body": "London has a list of 100 big companies. It is called the FTSE 100. People can buy tiny pieces of these companies. The pieces are called shares. The list has a score. If the score goes up, it means the companies are worth more. On Wednesday, the score went up to 10,936. That is the highest it has ever been at the end of a day.\nOn Thursday morning, it went even higher, to 10,974.68. Other places in Europe went up a little too.\nMany of these companies sell things all over the world. So the score is not only about the UK. When the score is high, it can help pension funds, which keep money safe for when people retire.",
+    "why": "Pension funds own shares, so a higher score can help people when they stop working."
+   },
+   {
+    "headline": "A big score goes up in London",
+    "body": "Imagine a league table for the 100 biggest companies in London. A score says how much they are all worth together. This score is called the FTSE 100. On Wednesday, it went up to its highest ever. It rose by 1.4% to 10,936. On Thursday morning, it went even higher.\nIt is a bit like your school team getting its best ever score. Many of these companies sell things all over the world. So the score shows how the world is doing, not just the UK.\nWhen the score is high, the companies are worth more. That can help people who have saved money in pensions, because pensions own shares in lots of companies.",
+    "why": "Pensions own pieces of these companies, so a higher score can help people who have saved."
+   }
+  ]
+ },
+ {
+  "id": "government-35m-young-entrepreneurs-allowance",
   "order": 8,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
-  "headline": "Government confirms record £1.7 billion order for 149 new Great British Railways trains for Southeastern, built in Derby",
+  "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+  "headline": "Government launches £35m drive to back young entrepreneurs, including a Young Entrepreneurs Allowance",
   "terms": [
    {
-    "term": "Great British Railways",
-    "meaning": "The public body being set up to run and oversee Britain's railways."
+    "term": "Allowance",
+    "meaning": "A payment made to help cover particular costs, here living costs while starting a business."
    },
    {
-    "term": "Public ownership",
-    "meaning": "When the government, rather than a private company, runs a service."
+    "term": "NEET",
+    "meaning": "Not in education, employment or training."
    }
   ],
   "levels": [
    {
-    "headline": "Government confirms record £1.7 billion order for 149 new Great British Railways trains for Southeastern, built in Derby",
-    "body": "The government has confirmed a £1.7 billion order for 149 new Great British Railways trains for Southeastern, the UK's largest ever order for mainline trains. The trains will be built by Alstom in Derby and will serve some of the country's busiest commuter lines.\nIt is the first major fleet order since Southeastern moved into public ownership. Ministers say the order will bring better journeys for passengers and support skilled jobs in the manufacturing sector.\nSoutheastern runs services in London, Kent and parts of Sussex. The announcement is one of several rail measures from the Prime Minister, Andy Burnham's government, which has also announced plans for a third off some fares. The sources I could verify gave no delivery dates or details of which routes will get the trains first.",
-    "why": "New trains can mean more reliable commuting and support manufacturing jobs."
+    "headline": "Government launches £35m drive to back young entrepreneurs, including a Young Entrepreneurs Allowance",
+    "body": "The government announced a £35 million package on 3 December to help young people start businesses. Of this, £30 million over three years will fund the Young Entrepreneurs Allowance, which covers founders' living costs in their first year. It was first announced at the October Budget, and a pilot is due to start next year.\nA further £5 million will fund Youth Guarantee: Enterprise Support pilots, delivered through Strategic Mayoral Authorities and aimed at 18 to 24-year-olds not in education, employment or training.\nA Youth Business Skills Partnership, led by Small Business Britain, brings in Goldman Sachs, NatWest and Xero to coordinate support from education through to mentoring. The package also includes enterprise education in schools and a more youth-friendly business.gov.uk, making existing help easier to find, including start-up loans of up to £25,000. Eligibility rules and the number of awards were not set out in the sources checked.",
+    "why": "It shows how the government hopes to tackle youth unemployment by helping young people create their own jobs."
    },
    {
-    "headline": "Record £1.7bn order for 149 new trains for Southeastern will be built in Derby",
-    "body": "The government has confirmed a £1.7 billion order for 149 new trains for Southeastern, the biggest order for mainline trains the UK has ever placed. Alstom will build them at its site in Derby. They will run on some of the busiest commuter lines in the country.\nThis is the first big order for new trains since Southeastern moved into public ownership. Ministers say passengers will get better journeys and that the order will support skilled jobs in manufacturing.\nSoutheastern runs trains in London, Kent and parts of Sussex. The announcement comes as the government has also announced cheaper travel, with a third off fares for millions. The sources I checked did not say when the trains will arrive or which routes will get them first.",
-    "why": "It shows how the government plans to spend on public transport and manufacturing."
+    "headline": "£35m government package aims to help young people start their own businesses",
+    "body": "The government announced a £35 million package on 3 December to support young entrepreneurs. Of this, £30 million over three years will pay for the Young Entrepreneurs Allowance, which helps founders cover living costs during their first year in business. The idea was first announced at the October Budget, and a pilot will start next year.\nAnother £5 million will go to Youth Guarantee: Enterprise Support pilots, run through mayoral authorities and aimed at 18 to 24-year-olds who are not in education, employment or training.\nA new Youth Business Skills Partnership, led by Small Business Britain, includes Goldman Sachs, NatWest and Xero. The plan also covers enterprise lessons in schools and an improved business.gov.uk, which will make help such as start-up loans of up to £25,000 easier to find. Details on who can apply were not given.",
+    "why": "It is part of efforts to create opportunities for young people at a time when youth jobs are a concern."
    },
    {
-    "headline": "Government orders 149 new commuter trains for Southeastern in its largest-ever mainline train order",
-    "body": "The government has ordered 149 new trains for Southeastern, at a cost of £1.7 billion. It says this is the largest order for mainline trains ever placed in the UK. The trains will be built in Derby by the company Alstom and will run on some of the busiest commuter routes.\nIt is the first large order since the government took Southeastern into public ownership. Ministers say passengers will get better journeys, and that the order will support skilled jobs.\nSoutheastern runs trains in London, Kent and parts of Sussex. The government has also announced plans for a third off some fares. The sources I checked did not say when the trains will arrive or which routes will get them first.",
-    "why": "The order affects commuters and also supports jobs in manufacturing."
+    "headline": "Government unveils £35m plan to help young people set up businesses",
+    "body": "The government has announced £35 million to help young people start their own businesses. The Young Entrepreneurs Allowance will receive £30 million over three years. It will help founders pay their living costs in their first year. It was first announced in the October Budget, and a trial will start next year.\nA further £5 million will pay for pilots run through regional mayors' offices. They are aimed at people aged 18 to 24 who are not in education, work or training.\nA new partnership, led by Small Business Britain, brings in firms such as Goldman Sachs, NatWest and Xero to offer support, from school through to mentoring. Schools will teach more about enterprise, and the business.gov.uk website will be made easier for young people to use. Start-up loans of up to £25,000 already exist. Details on who can apply were not given.",
+    "why": "It could help young people into work at a time when finding a first job can be hard."
    },
    {
-    "headline": "£1.7bn order for 149 new trains for the Southeastern rail service",
-    "body": "The government has placed a £1.7 billion order for 149 new trains for Southeastern. It says it is the biggest order for mainline trains in UK history. The trains will be built in Derby by a company called Alstom, and they will be used on some of the busiest commuter lines.\nSoutheastern is now run by the government rather than by a private company. This is the first big train order since that change. Ministers say passengers will have better journeys, and that the order will help keep skilled jobs in manufacturing.\nThe service runs in London, Kent and parts of Sussex. The government has also announced plans for a third off some fares. No delivery dates were given in the sources I checked.",
-    "why": "Better trains can make daily journeys easier and keep factory jobs going."
+    "headline": "Government announces £35m to help young people start businesses",
+    "body": "The government has announced £35 million to help young people start their own businesses. Most of it, £30 million over three years, will pay for a new Young Entrepreneurs Allowance. This will help young founders pay their living costs in their first year. It was first announced in the October Budget. A trial will begin next year.\nThe other £5 million will pay for trials in local areas led by elected mayors. These are for 18 to 24-year-olds who are not studying, working or training.\nBig firms such as Goldman Sachs, NatWest and Xero will help through a new partnership. Schools will teach more about running a business. A government website will be made easier for young people. Start-up loans of up to £25,000 already exist. We do not yet know who will be able to apply.",
+    "why": "It aims to give young people new routes into work, which matters when jobs are hard to find."
    },
    {
-    "headline": "The government orders 149 new trains for the busiest commuter lines",
-    "body": "The government has ordered 149 new trains for a rail service called Southeastern. They will cost £1.7 billion. It is the biggest order for this type of train that the UK has ever made. A company called Alstom will build the trains in Derby.\nSoutheastern is now run by the government instead of a private company. This is the first big train order since that change. Ministers say people will have better journeys, and that the order will help keep skilled factory jobs.\nSoutheastern trains run in London, Kent and part of Sussex. The government has also said it plans to take a third off the price of some fares. The sources I checked did not say when the new trains will arrive.",
-    "why": "It matters for people who use trains every day, and for factory workers in Derby."
+    "headline": "The government will spend £35m to help young people start businesses",
+    "body": "The government has announced £35 million to help young people start businesses. Most of it, £30 million over three years, will pay for a new Young Entrepreneurs Allowance. This helps young founders cover living costs in their first year. It was first announced at the October Budget, and a trial starts next year.\nThe other £5 million will fund trials run through regional mayors' offices. They are for 18 to 24-year-olds who are not in education, employment or training, a group often called NEET.\nBig firms including Goldman Sachs, NatWest and Xero will help through a new partnership led by Small Business Britain. Schools will teach more about enterprise, and business.gov.uk will be made easier for young people to use. Start-up loans of up to £25,000 already exist. We do not yet know who can apply.",
+    "why": "It aims to help young people find work by creating their own jobs."
    },
    {
-    "headline": "The government is buying 149 new trains for commuters in the south east",
-    "body": "The government is buying 149 new trains for the Southeastern rail service. They will cost £1.7 billion in total. It says this is the biggest order for this kind of train ever. A company called Alstom will build them in Derby, a city in the middle of England.\nSoutheastern used to be run by a private company, but now the government runs it. This is its first big train order since then. Ministers say the new trains will give passengers better journeys. They also say the order will help keep skilled workers in jobs at the factory.\nThe trains will be used on some of the busiest commuter lines, in London, Kent and part of Sussex. The government has also said that some fares could be a third cheaper. No date for the new trains was given.",
-    "why": "New trains could make commutes better and help keep factory jobs."
+    "headline": "The government will spend £35m to help young people start businesses",
+    "body": "The government has said it will spend £35 million to help young people start their own businesses. Most of the money, £30 million over three years, is for a new Young Entrepreneurs Allowance. It will help young founders pay for things like food and rent in their first year, while their business gets going. This was first announced in the October Budget. A trial starts next year.\nThe other £5 million is for local trials led by elected mayors. They are for 18 to 24-year-olds who are not in school, work or training.\nBig firms such as Goldman Sachs, NatWest and Xero will help. Schools will teach more about business. We do not yet know who will be able to apply.",
+    "why": "It could help young people find work by creating their own jobs."
    },
    {
-    "headline": "The government is paying for lots of new commuter trains",
-    "body": "The government has ordered 149 new trains. They are for Southeastern, which runs trains in London, Kent and part of Sussex. The trains will cost £1.7 billion. This is the biggest order the UK has ever made for trains of this type.\nA company called Alstom will build the trains in a factory in Derby. Southeastern is now run by the government, not by a private company. This is its first big train order since that happened.\nMinisters say the new trains will make journeys better for people who travel to work and school. They also say the order will help keep skilled workers in their jobs. The government has said some fares may become a third cheaper too. We do not yet know when the trains will arrive.",
-    "why": "It matters for people who use trains every day and for factory jobs."
+    "headline": "The government wants to help young people start their own businesses",
+    "body": "The government has said it will spend £35 million to help young people start businesses. A business is when someone sells things or services to make money. Most of the money, £30 million over three years, is for a new Young Entrepreneurs Allowance. An entrepreneur is a person who starts a business. The allowance helps pay for things like food and rent in their first year, while the business gets going.\nThe other £5 million is for trials in some areas of the country. They are for people aged 18 to 24 who are not at school, working or training.\nBig firms such as Goldman Sachs, NatWest and Xero will help. Schools will also teach more about business.",
+    "why": "It could help young people find work by starting their own businesses."
    },
    {
-    "headline": "Lots of new trains have been ordered for commuters",
-    "body": "The government has ordered 149 new trains. They will be used by a train company called Southeastern. Its trains run in London, Kent and part of Sussex. The new trains will cost £1.7 billion. This is the biggest order of its kind that the UK has ever made.\nThe trains will be made in a factory in Derby by a company called Alstom. Southeastern is run by the government now. Before, a private company ran it. This is the first big train order since that change.\nMinisters say the new trains will help people travelling to work and school. They also say the order will help keep skilled factory workers in jobs. We do not yet know when the new trains will begin to run.",
-    "why": "It matters to people who ride trains and to the factory workers who build them."
+    "headline": "The government will give money to young people who want to start a business",
+    "body": "Some young people want to start their own business. A business is a way of making money by selling things or helping people. The government has said it will spend £35 million to help them. That is a lot of money. Most of it will go to something called the Young Entrepreneurs Allowance. An entrepreneur is a person who starts a business.\nThe allowance helps pay for things like food and rent in the first year, while the business gets going. It will be tried out next year. Some money is also for young people aged 18 to 24 who are not at school or working.\nBig firms will help too. Schools will teach more about running a business.",
+    "why": "It could help young people find jobs by starting their own."
    },
    {
-    "headline": "The government has ordered a lot of new trains",
-    "body": "The government has ordered 149 new trains. Think of the trains that take people to work and school every day. These trains will be for a company called Southeastern, in London, Kent and part of Sussex. They will cost £1.7 billion. That is the biggest order for this kind of train ever.\nThe trains will be built in Derby by workers at a company called Alstom. The government now runs Southeastern, and it chose to buy these new trains.\nThe government says the new trains will make journeys better. It also says the factory jobs will stay safe. We do not know yet when the trains will be ready. People will have to wait and see.",
-    "why": "It matters because many people use trains every day, and factory workers need jobs."
+    "headline": "The government will help young people start businesses",
+    "body": "Some young people have a good idea for a business. A business is a way of making money by selling things. The government wants to help them. It has said it will spend £35 million. That is a very large amount of money. It will pay for something new. It is called the Young Entrepreneurs Allowance. An entrepreneur is a person who starts a business.\nStarting a business can be hard, because you need money for food and rent while you wait to make sales. The allowance will help pay for this in the first year. It will be tried out next year.\nBig firms will help too. Schools will also teach more about how to run a business.",
+    "why": "It could help young people find work by giving them a way to start their own."
    },
    {
-    "headline": "New trains are coming for people who travel every day",
-    "body": "The government has ordered 149 new trains. Lots of people use trains to get to work or school, like when you go on the bus to school. These trains will run in London, Kent and part of Sussex. They will cost a very big amount of money, £1.7 billion.\nThe trains will be made by workers in a factory in a city called Derby. The government now runs this train company. It decided to buy these new trains.\nThe government says the new trains will make journeys better. It also says the order will help the factory workers keep their jobs. We do not know yet when the trains will be ready to use.",
-    "why": "It matters because many people use trains every day, and factory workers need their jobs."
+    "headline": "Helping young people start a business",
+    "body": "Imagine you want to start a stall at the school fair. You have a great idea, but you need some pocket money to get going. The government wants to help young people who have ideas like that. It is giving a very large amount of money, £35 million, to help them start real businesses.\nA business is when you sell things or help people to make money. The money will help young people pay for food and rent while their business starts. It will be tried out next year.\nBig firms will also help, like a team of older pupils giving tips. Schools will also teach more about running a business.",
+    "why": "It could help young people find work by giving them a good start."
    }
   ]
  },
  {
-  "id": "us-proposes-15-percent-tariff-eu-trade-deal-strain",
+  "id": "eurozone-inflation-falls-to-3-7-percent-november",
   "order": 9,
   "topic": "Economy",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
-  "headline": "US proposes 15% tariff on EU goods, rising to 20% if talks fail, putting the EU-US trade deal under pressure",
+  "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
+  "headline": "Eurozone inflation falls to 3.7% in November from 4.0%, its first decline since June, with the ECB due to decide on 17 December",
   "terms": [
    {
-    "term": "Tariff",
-    "meaning": "A tax charged on goods brought into a country."
+    "term": "Flash estimate",
+    "meaning": "A first, early estimate of a statistic that can be revised later."
    },
    {
-    "term": "Countermeasures",
-    "meaning": "Actions taken in reply to something, such as taxes on the other side's goods."
+    "term": "Core inflation",
+    "meaning": "Inflation excluding energy, food, alcohol and tobacco."
    }
   ],
   "levels": [
    {
-    "headline": "US proposes 15% tariff on EU goods, rising to 20% if talks fail, putting the EU-US trade deal under pressure",
-    "body": "The EU-US trade deal is under pressure after the US Trade Representative proposed on 25 November new tariffs on 14 trading partners, including the EU, Euronews reports. The proposed tariff on the EU is 15%, which could rise to 20% if negotiations are judged unsatisfactory. Washington cites EU overcapacity, subsidies and barriers to foreign goods.\nThe EU says the 15% ceiling agreed in the Turnberry deal should hold, including when existing duties are counted. So far it has avoided retaliation, and its €93 billion package of countermeasures remains suspended.\nSeparately, the US still imposes tariffs of up to 50% on certain steel and aluminium products, including some goods containing those metals. The 2025 deal promised talks on quotas to replace those duties, but Washington has tied their removal to the EU easing digital rules it sees as targeting US tech firms. I found only Euronews reporting this, so details may change.",
-    "why": "Trade disputes between the EU and the US can raise prices and hurt exporters on both sides."
+    "headline": "Eurozone inflation falls to 3.7% in November from 4.0%, its first decline since June, with the ECB due to decide on 17 December",
+    "body": "Eurostat's flash estimate put eurozone inflation at 3.7% in November, down from 4.0% in October. It was the first fall since June. Energy prices drove the drop, as oil prices fell sharply at the start of November on hopes of an end to the Middle East conflict.\nCore inflation, which excludes energy, food, alcohol and tobacco, eased to 2.4% from 2.6%, and services inflation to 3.1% from 3.3%. In Germany, the largest economy, inflation edged down to 2.7% from 2.9%. Italy's rate was unchanged at 5.6%, the third-highest in the bloc.\nThe European Central Bank has raised rates twice this year, taking its deposit rate to 2.50%. Its next decision is on 17 December, and markets still see another quarter-point rise as almost certain. Some economists think it could be the last for now. Christine Lagarde has announced she will step down in February, nine months before her term ends.",
+    "why": "Inflation and interest rates in the eurozone affect European trade, the euro's value and the UK's biggest trading partners."
    },
    {
-    "headline": "EU-US trade deal strained as Washington proposes a 15% tariff that could rise to 20%",
-    "body": "The EU-US trade deal is under strain. On 25 November the US Trade Representative proposed new tariffs on 14 trading partners, including the EU, according to Euronews. For the EU the proposed rate is 15%, rising to 20% if negotiations are considered unsatisfactory. Washington points to EU overcapacity, subsidies and barriers to foreign goods.\nBrussels says the 15% ceiling agreed in the Turnberry deal should hold, even when existing duties are included. The EU has not retaliated, and its €93 billion package of countermeasures stays suspended.\nThe US also still charges up to 50% on some steel and aluminium products. Euronews says Washington has linked cutting those duties to the EU softening digital rules it sees as aimed at American tech firms. Euronews was the only outlet I found covering this, so details may change.",
-    "why": "Tariffs raise costs for businesses and consumers and can disrupt supply chains."
+    "headline": "Eurozone inflation eases to 3.7% as energy prices fall, but the ECB is still expected to raise rates",
+    "body": "Eurozone inflation slowed to 3.7% in November from 4.0% in October, Eurostat's flash estimate showed. It was the first decline since June, driven by lower energy prices after oil fell early in the month on hopes of an end to the Middle East conflict.\nCore inflation, which leaves out energy, food, alcohol and tobacco, fell to 2.4% from 2.6%, and services inflation to 3.1% from 3.3%. Germany's rate eased to 2.7% from 2.9%, while Italy's stayed at 5.6%, the third-highest in the eurozone.\nThe European Central Bank has raised interest rates twice this year, to a deposit rate of 2.50%. At its next meeting on 17 December, another quarter-point rise is seen as almost certain, though some economists think it may be the last for now. ECB president Christine Lagarde will leave in February, nine months early.",
+    "why": "Lower inflation eases pressure on European households, but interest rates may still rise."
    },
    {
-    "headline": "US proposes new tariffs on EU goods, raising fears for the trade deal",
-    "body": "The trade deal between the US and the EU is under pressure. On 25 November the US Trade Representative proposed new tariffs on 14 trading partners, including the EU, Euronews reports. For the EU, the proposed tariff is 15%. It could rise to 20% if talks go badly. The US says the EU has too much industrial capacity, pays too many subsidies and blocks foreign goods.\nThe EU says the 15% limit agreed in the Turnberry deal should hold. It has not hit back so far, and its €93 billion package of counter-taxes remains on hold.\nThe US also still charges up to 50% on some steel and aluminium. Euronews says it wants the EU to ease digital rules before it cuts those. I found only Euronews on this, so details may change.",
-    "why": "Trade rows between big economies can make goods dearer and hurt exports."
+    "headline": "Eurozone inflation falls for the first time since June, to 3.7%",
+    "body": "Prices in the countries that use the euro rose 3.7% in the year to November, down from 4.0% in October. This is Eurostat's first estimate, and it is the first fall since June. The main reason was cheaper energy, after oil prices dropped early in the month on hopes of an end to the Middle East conflict.\nCore inflation, which leaves out energy and food, eased to 2.4% from 2.6%. Services inflation fell to 3.1% from 3.3%. Germany's rate dipped to 2.7% from 2.9%, while Italy's did not change, staying at 5.6%.\nThe European Central Bank has raised its main rate twice this year, to 2.50%. It meets next on 17 December, and traders expect another quarter-point rise. Some economists think that could be the last for now. The bank's president, Christine Lagarde, will step down in February.",
+    "why": "It affects borrowing costs and prices across the continent, including for UK exporters."
    },
    {
-    "headline": "The US proposes new taxes on goods from the EU",
-    "body": "The US and the EU agreed a trade deal in 2025, but it is now under pressure. On 25 November the US government's trade office proposed new tariffs on 14 trading partners, including the EU, Euronews reports. A tariff is a tax on goods brought into a country. For the EU, the proposed tariff is 15%, and it could go up to 20% if talks do not go well.\nThe US says the EU has too much industrial capacity, pays too many subsidies and makes it hard for foreign goods to get in. The EU says the deal already caps the tariff at 15%. It has not hit back so far, and has kept a €93 billion package of counter-measures on hold.\nThe US also still taxes some steel and aluminium at up to 50%.",
-    "why": "Tariffs can make goods dearer and hurt the firms that sell them abroad."
+    "headline": "Eurozone inflation drops to 3.7%, the first fall since June",
+    "body": "Prices in the 20 or so countries that use the euro rose 3.7% in the year to November. That is down from 4.0% in October, and it is the first fall since June, according to an early estimate from Eurostat. Cheaper energy was the main reason. Oil prices fell early in November on hopes of an end to the Middle East conflict.\nCore inflation, which leaves out energy and food, eased to 2.4% from 2.6%. In Germany, inflation was 2.7%, down from 2.9%. In Italy it stayed at 5.6%.\nThe European Central Bank has raised interest rates twice this year, to 2.50%. It will decide again on 17 December, and traders expect another small rise. Some economists think it could be the last for now. The bank's boss, Christine Lagarde, will step down in February.",
+    "why": "Slower price rises help households, but higher interest rates can still make borrowing dearer."
    },
    {
-    "headline": "The US wants to charge new taxes on goods from the EU",
-    "body": "The US and the EU made a trade deal in 2025. Now the US has said it wants to put new taxes, called tariffs, on goods from 14 trading partners, including the EU. Euronews says this was proposed on 25 November. For the EU the tax would be 15%, and it could rise to 20% if talks go badly.\nThe US says the EU has too many factories making more than it needs, gives firms too much money and makes it hard for foreign goods to get in. The EU says the deal already limits the tax to 15%. So far it has not hit back. It has kept ready a €93 billion list of its own measures.\nThe US also still charges up to 50% on some steel and aluminium.",
-    "why": "Taxes on trade can make goods dearer for shoppers and hurt firms that sell abroad."
+    "headline": "Prices in the eurozone are rising more slowly",
+    "body": "Prices in the euro countries rose 3.7% in the year to November. That is down from 4.0% in October, and it is the first fall since June, according to an early estimate from Eurostat. Cheaper energy was the main reason, after oil fell early in November on hopes of an end to the Middle East conflict.\nCore inflation, which leaves out energy, food, alcohol and tobacco, eased to 2.4% from 2.6%. Germany's rate fell to 2.7%, while Italy's stayed at 5.6%.\nThe European Central Bank has raised interest rates twice this year, to 2.50%. It decides again on 17 December, and traders expect another quarter-point rise. Some economists think that could be the last for now. Christine Lagarde, the bank's president, will step down in February.",
+    "why": "Slower price rises help households, though interest rates may still go up."
    },
    {
-    "headline": "The US says it may tax goods from Europe more",
-    "body": "The US and the EU, a group of countries in Europe, agreed a trade deal in 2025. Now the US says it wants to put taxes on goods coming from Europe. These taxes are called tariffs. The US trade office proposed them on 25 November, Euronews says. The tax would be 15% for the EU. It could go up to 20% if the talks go badly.\nThe US says the EU has too many factories, gives firms too much money and makes it hard for foreign goods to come in. The EU says the deal it agreed already stops the tax going above 15%. It has not hit back yet. It has a €93 billion list of its own measures, but they are on hold.\nThe US also charges up to 50% on some steel and aluminium.",
-    "why": "Taxes on trade can make things dearer in shops and hurt firms that sell abroad."
+    "headline": "Prices in the eurozone are rising more slowly",
+    "body": "In the countries that use the euro, prices were 3.7% higher in November than a year before. In October the figure was 4.0%. This is the first fall since June, according to an early estimate. Energy got cheaper, because oil prices fell early in November. People hoped the war in the Middle East might end.\nCore inflation, which leaves out energy and food, also fell, to 2.4%. In Germany, prices rose by 2.7%. In Italy, they rose by 5.6%, and that did not change.\nThe European Central Bank sets interest rates for the euro countries. It has raised them twice this year, to 2.50%. It decides again on 17 December, and people expect another small rise. Its boss, Christine Lagarde, will leave in February.",
+    "why": "When prices rise more slowly, families find it easier to afford things."
    },
    {
-    "headline": "The US may put taxes on goods from Europe",
-    "body": "The US and a group of countries in Europe, called the EU, made a trade deal in 2025. Trade means buying and selling things between countries. Now the US says it wants to add new taxes on goods from Europe. These taxes are called tariffs. Euronews says the US proposed them on 25 November.\nThe tax would be 15%, so something that costs £100 would be charged an extra £15. It could go up to 20% if talks go badly. The US says the EU has too many factories and makes it hard for American goods to get in. The EU says the deal already stops the tax going above 15%.\nThe EU has not hit back yet. It has a list of its own taxes ready, but they are on hold.",
-    "why": "Taxes on trade can make things dearer and cost jobs at firms that sell abroad."
+    "headline": "Prices in euro countries are going up more slowly",
+    "body": "Many countries in Europe use the euro as their money. In those countries, prices were 3.7% higher in November than a year before. In October, they were 4.0% higher. This is the first time the number has fallen since June. Energy got cheaper, because oil prices dropped. People hoped the war in the Middle East might end.\nPrices in Germany rose 2.7%. Italy's rose 5.6%, the same as before.\nThere is a bank for the euro countries, called the European Central Bank. It sets interest rates. That is the price of borrowing money. It has raised the rate twice this year, to 2.50%. It decides again on 17 December, and many people expect a small rise. The bank's boss, Christine Lagarde, will leave in February.",
+    "why": "When prices rise more slowly, it is easier for families to pay for things."
    },
    {
-    "headline": "The US wants to tax things that come from Europe",
-    "body": "Countries buy and sell things to each other. This is called trade. The US and a group of countries in Europe, called the EU, made a trade deal last year. Now the US says it wants to add new taxes on things that come from Europe. Euronews says this was suggested on 25 November.\nThe tax would be 15%. That means if a box of chocolates costs £100, the tax would add £15. It could grow to 20% if the talks go badly. The US says the EU has too many factories and makes it hard for American things to be sold in Europe. The EU says the deal already says the tax cannot be above 15%.\nThe EU has not hit back yet.",
-    "why": "Taxes on trade can make things dearer and put jobs at risk."
+    "headline": "Prices in Europe go up more slowly",
+    "body": "Some countries in Europe use the euro as their money. Prices there were 3.7% higher in November than a year before. In October, they were 4.0% higher. So prices are still going up, but not as fast. This is the first time that has happened since June. Energy got cheaper, because oil cost less.\nIn Germany, prices went up by 2.7%. In Italy they went up by 5.6%.\nThe euro countries share a bank, called the European Central Bank. It sets interest rates. That is the price of borrowing money. It has put them up twice this year. It will decide again on 17 December. Many people think it will raise them a little more.",
+    "why": "When prices rise more slowly, families can afford more things."
    },
    {
-    "headline": "Two big partners are arguing about taxes on trade",
-    "body": "Countries sell things to each other. The US and a group of countries in Europe, called the EU, agreed a deal on how much tax to charge on those things. Now the US says it wants to charge more. It suggested this on 25 November.\nImagine two children who swap stickers. They agree that each sticker costs one extra sticker as a fee. Then one child says, \"I want to charge more.\" The other child says, \"We already agreed.\" That is what is happening here.\nThe US wants to tax things from Europe at 15%, and maybe 20%. The EU says that it has already agreed the limit is 15%. The EU has not hit back yet.",
-    "why": "It matters because taxes on trade can make things dearer and put jobs at risk."
+    "headline": "Prices in Europe are still going up, but more slowly",
+    "body": "Imagine a packet of sweets used to cost 100 pennies. A year later, it costs 103.7 pennies. The price has gone up. That is what is happening to many things in the countries that use the euro. In November, prices were 3.7% higher than a year before. In October, they were 4.0% higher. So they are going up, just a bit more slowly.\nOil got cheaper, which helped. People hoped the war in the Middle East might end.\nThe euro countries share a bank, called the European Central Bank. It decides the price of borrowing money. It will decide again on 17 December. Many people think it will raise that price a little.",
+    "why": "Slower price rises make it easier for families to buy what they need."
    },
    {
-    "headline": "Two big friends are arguing about taxes on things they swap",
-    "body": "The US and Europe swap lots of things. They sell cars, food and machines to each other. A year ago they agreed how much tax to charge on those things. Now the US says it wants to charge more, so they are arguing.\nThink of two friends who swap stickers. They agree each sticker has a small fee. Then one friend says, \"I want a bigger fee.\" The other says, \"No, we agreed already.\" That is what is going on here, but with very big amounts of money.\nSo far, the European side has not hit back. It is waiting to see what happens. When these taxes go up, things in the shops can cost more.",
-    "why": "It matters because when taxes on trade go up, things in the shops can cost more."
+    "headline": "Prices go up a bit more slowly in Europe",
+    "body": "Imagine a sweet that costs 100 pennies. Next year, it costs a few pennies more. That is how prices go up. In Europe, in countries that use the euro, prices were 3.7% higher than a year before. A month earlier, they were 4.0% higher. So prices are still rising, but more slowly. That is good news.\nOil got cheaper, which helped. People hoped a war in the Middle East might end.\nThere is a big bank for these countries. It decides how much extra you pay when you borrow money. It will decide again on 17 December. Many people think it will charge a little more.",
+    "why": "When prices rise more slowly, it is easier for families to buy things."
    }
   ]
  },
  {
-  "id": "nationwide-house-prices-flat-november-0-percent",
+  "id": "us-jobs-report-november-preview-86000-expected",
   "order": 10,
   "topic": "Economy",
-  "region": "United Kingdom",
-  "source": "Trading Economics",
-  "url": "https://tradingeconomics.com/united-kingdom/nationwide-housing-prices-yoy",
-  "headline": "Nationwide: UK house price growth stalls at 0% in the year to November, down from 0.5% in October, with prices 0.2% lower on the month",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "headline": "US jobs report due Friday: economists expect 86,000 jobs added in November and unemployment steady at 4.1%",
   "terms": [
    {
-    "term": "Annual house price growth",
-    "meaning": "How much average house prices have changed compared with the same month a year earlier."
+    "term": "Nonfarm payrolls",
+    "meaning": "The monthly count of new jobs added in the US outside farming."
    },
    {
-    "term": "Mortgage rate",
-    "meaning": "The interest rate charged on a loan used to buy a home."
+    "term": "Unemployment rate",
+    "meaning": "The share of people looking for work who cannot find a job."
    }
   ],
   "levels": [
    {
-    "headline": "Nationwide: UK house price growth stalls at 0% in the year to November, down from 0.5% in October, with prices 0.2% lower on the month",
-    "body": "UK house prices were unchanged compared with a year earlier in November, according to Trading Economics' report of Nationwide data. Annual growth slowed to 0% from 0.5% in October. On the month, prices fell 0.2%, when forecasters had expected no change. The site's data is internally inconsistent in places, so the figures are worth checking against Nationwide's own release.\nNationwide's chief economist attributed the slowdown partly to an uncertain backdrop. Middle East tensions have pushed up energy prices, feeding inflation worries and lifting expectations that the Bank of England will raise Bank Rate, which keeps upward pressure on mortgage rates.\nSeparately, the ONS reported that average UK house prices rose 1.2% to £273,000 in the 12 months to September 2026, on a provisional estimate. That series covers a different period.",
-    "why": "Flat house prices affect homeowners' wealth and show how higher borrowing costs are biting."
+    "headline": "US jobs report due Friday: economists expect 86,000 jobs added in November and unemployment steady at 4.1%",
+    "body": "The US jobs report for November is due on Friday 4 December. Economists polled by Dow Jones expect about 86,000 jobs to have been added, down from 165,000 in October, with the unemployment rate holding at 4.1%. A FactSet poll earlier in the month pointed to 90,000, while Evercore ISI projects a stronger 105,000, also with unemployment unchanged.\nAverage hourly earnings are forecast to rise 0.3% on the month and 3% from a year ago. Separate data from the payroll firm ADP showed 76,000 private sector jobs were added in November.\nThe report matters because it shapes expectations for the Federal Reserve's interest rate decisions. A stronger result can push up bond yields and lower hopes of rate cuts, while a weak one can have the opposite effect. Treasury yields were steady on Thursday as traders waited for the figures, and the result was not yet known in the sources checked.",
+    "why": "Jobs data guides US interest rates and market moves that spread around the world."
    },
    {
-    "headline": "Nationwide data show house price growth falling to zero in November",
-    "body": "UK house prices were no higher than a year earlier in November, according to Trading Economics' report of Nationwide figures. Annual growth fell to 0% from 0.5% in October. Prices dropped 0.2% on the month, against forecasts of no change. The site's data is inconsistent in places, so check Nationwide's own release.\nNationwide's chief economist linked the slowdown partly to uncertainty. Middle East tensions have pushed up energy prices, fuelling inflation worries and lifting expectations of Bank Rate rises. That keeps upward pressure on mortgage rates.\nThe ONS, using a different series, said average UK house prices rose 1.2% to £273,000 in the 12 months to September 2026, on a provisional estimate.",
-    "why": "House prices matter to homeowners, first-time buyers and the wider economy."
+    "headline": "Wall Street awaits US jobs report on Friday, with 86,000 new jobs forecast for November",
+    "body": "The US November jobs report is due on Friday 4 December. Dow Jones economists expect about 86,000 jobs added, compared with 165,000 in October, and an unemployment rate steady at 4.1%. A FactSet survey earlier in the month suggested 90,000, and Evercore ISI forecast 105,000.\nWages are expected to rise 0.3% on the month and 3% over the year. ADP's separate private sector figure showed 76,000 jobs added in November.\nThe figures matter because they influence what investors expect the Federal Reserve to do with interest rates. Strong jobs numbers can lift bond yields and reduce hopes of rate cuts, while weak numbers can do the reverse. Treasury yields were steady on Thursday while traders waited. The actual result was not yet available in the sources checked.",
+    "why": "The jobs figures can move markets and shape expectations for US interest rates."
    },
    {
-    "headline": "UK house price growth stops in November, says Nationwide",
-    "body": "House prices in the UK were no higher in November than a year before, according to Nationwide figures reported by Trading Economics. Annual growth dropped to 0% from 0.5% in October. Prices also fell 0.2% in the month. Forecasters had expected no change. The site's data has some inconsistencies, so check Nationwide's own release.\nNationwide's chief economist said part of the slowdown was down to uncertainty. Tension in the Middle East has pushed up energy prices. That has made people worry about inflation, and made them expect the Bank of England to raise interest rates. This keeps mortgage rates high.\nThe ONS uses a different measure. It said average prices were up 1.2% to £273,000 in the year to September 2026.",
-    "why": "It matters for people who own a home or want to buy one."
+    "headline": "US jobs figures for November are due on Friday: economists expect 86,000 new jobs",
+    "body": "The US government will publish its jobs report for November on Friday 4 December. Economists surveyed by Dow Jones expect about 86,000 new jobs, well down on October's 165,000. They expect the unemployment rate to stay at 4.1%. Other forecasts range from 90,000 to 105,000.\nPay is expected to grow by 0.3% over the month and 3% over the year. A separate report from the payroll firm ADP found 76,000 private sector jobs were added in November.\nInvestors care because the numbers help decide what the Federal Reserve, the US central bank, will do with interest rates. Strong figures can push borrowing costs up, while weak ones can bring them down. Government bond yields were steady on Thursday as traders waited. The actual result was not known when I checked.",
+    "why": "Jobs numbers help decide US interest rates, which affect markets worldwide."
    },
    {
-    "headline": "UK house prices stop growing, Nationwide says",
-    "body": "House prices in the UK were no higher in November than a year earlier, according to figures from Nationwide, reported by Trading Economics. The yearly growth rate fell to 0%, from 0.5% in October. Prices also fell by 0.2% in just one month. Experts had expected no change. Some of the site's numbers do not quite match, so Nationwide's own release should be checked.\nNationwide's chief economist said part of the reason is uncertainty. Tension in the Middle East has pushed up the price of energy. This has made people worry about inflation and expect interest rates to rise. That keeps mortgage rates high.\nThe ONS measures prices in a different way. It said average prices were up 1.2% to £273,000 in the year to September 2026.",
-    "why": "It matters to people who own a home or hope to buy one."
+    "headline": "US jobs report out on Friday: forecasters expect 86,000 new jobs in November",
+    "body": "The US will publish its jobs report for November on Friday 4 December. Experts expect about 86,000 new jobs. That is fewer than the 165,000 added in October. They think unemployment will stay at 4.1%. Other forecasts range from 90,000 to 105,000.\nWages are expected to be up 0.3% in the month and 3% over the year. A separate report from a payroll company, ADP, said 76,000 private sector jobs were added in November.\nInvestors care because the figures help decide what the Federal Reserve will do with interest rates. The Fed is the US central bank. Strong numbers can push borrowing costs up. Weak numbers can bring them down. The actual result was not known when I checked.",
+    "why": "The jobs report can change what investors expect from interest rates."
    },
    {
-    "headline": "House prices in the UK have stopped rising",
-    "body": "Nationwide is a building society that tracks house prices. Its figures show that in November prices were no higher than a year before. Yearly growth fell to 0%, from 0.5% the month before. Prices also dropped 0.2% in just one month. The numbers come from Trading Economics, which has some small mistakes, so people should check Nationwide's own release.\nNationwide's chief economist said part of the reason is uncertainty. Fighting in the Middle East has pushed up the price of energy. This makes people worry that prices will rise faster, and that the Bank of England will put up interest rates. That keeps mortgage rates, the cost of loans for homes, high.\nThe ONS has another measure, and says average prices rose 1.2% to £273,000 in the year to September.",
-    "why": "It matters to people who own a home or hope to buy one."
+    "headline": "The US will share its November jobs figures on Friday",
+    "body": "The US jobs report for November is due on Friday 4 December. Economists polled by Dow Jones expect about 86,000 new jobs, well down on October's 165,000. They think the unemployment rate, the share of people looking for work who cannot find it, will stay at 4.1%. Other forecasts range from 90,000 to 105,000.\nWages are expected to rise 0.3% in the month and 3% over the year. A separate report from the payroll firm ADP showed 76,000 private sector jobs were added in November.\nThe figures matter because they shape what investors expect from the Federal Reserve on interest rates. Strong numbers can push borrowing costs up, and weak ones can bring them down. Government bond yields were steady on Thursday as traders waited. The actual result was not known when I checked.",
+    "why": "Jobs data helps decide US interest rates, which can move markets worldwide."
    },
    {
-    "headline": "UK house prices have stopped going up",
-    "body": "Nationwide is a building society that keeps track of house prices. In November, it says, prices were no higher than a year ago. Growth had been 0.5% the month before. Prices also fell by 0.2% over one month. These numbers come from a website called Trading Economics, which sometimes has mistakes. It is best to check Nationwide's own release.\nNationwide's chief economist said part of the reason is that people are unsure about the future. Fighting in the Middle East has made energy cost more. People worry that prices will go up faster, and that interest rates will rise. That keeps the cost of home loans high.\nAnother group, the ONS, has its own numbers. It says prices rose 1.2% in the year to September.",
-    "why": "It matters to people who own a home or want to buy one."
+    "headline": "The US will share its November jobs figures on Friday",
+    "body": "On Friday 4 December, the United States will share how many new jobs there were in November. Experts think there were about 86,000. That is fewer than the 165,000 in October. They expect unemployment to stay at 4.1%. This means about four in every hundred people who want a job cannot find one.\nPay is expected to go up by 0.3% in the month. A separate report said companies in the private sector added 76,000 jobs.\nPeople care because the numbers help decide what the Federal Reserve will do. This is the US central bank. It sets interest rates, which is the price of borrowing money. Strong job numbers can push rates up. Weak numbers can bring them down.",
+    "why": "Jobs numbers help decide US interest rates, and these can affect people around the world."
    },
    {
-    "headline": "The price of homes in the UK has stopped going up",
-    "body": "Nationwide is a company that keeps a record of house prices. In November, it says, prices were the same as a year before. Last month they were up a little, by 0.5%. In one month prices went down by 0.2%.\nWhy has this happened? Nationwide's chief economist said it is partly because people feel unsure. Fighting in the Middle East has made energy cost more. People worry that prices in shops will keep going up and that interest rates will rise. Interest is the extra money you pay when you borrow. When it is high, loans for homes cost more, so fewer people can buy.\nAnother group, the ONS, says that prices are up 1.2% on a year ago, in the year to September.",
-    "why": "It matters to people who own a home or want to buy one."
+    "headline": "America will tell us how many new jobs there were last month",
+    "body": "On Friday, America will say how many new jobs there were in November. Experts think about 86,000 people started new jobs. That is fewer than in October, when it was 165,000. They expect the unemployment rate to stay at 4.1%. This means about four in every hundred people who want a job cannot find one.\nPay is expected to go up a little, by 0.3% in the month.\nPeople care about this because of interest rates. An interest rate is the price of borrowing money. America has a central bank, called the Federal Reserve, which sets them. If there are lots of new jobs, rates may stay high. If there are few, they may come down. The result was not known when I checked.",
+    "why": "Job numbers help decide interest rates, which affect people all over the world."
    },
    {
-    "headline": "House prices have stopped going up",
-    "body": "A house costs a lot of money. Most people borrow money to buy one. A company called Nationwide keeps a record of house prices. It says that in November prices were the same as a year before. They had been going up a little. Now they have stopped. In one month they even went down by a little bit.\nWhy? Many people feel unsure. There is fighting in the Middle East, and it has made energy cost more. People think the cost of borrowing money could go up too. When it costs more to borrow, fewer people can afford a house.\nThe price of a house matters because a home is the biggest thing many people own.",
-    "why": "It matters because for many families their home is the biggest thing they own."
+    "headline": "America shares its news about jobs",
+    "body": "America counts how many new jobs there are each month. On Friday, it will share the number for November. Experts think about 86,000 people started new jobs. In October it was 165,000. They expect that about four in every hundred people who want a job still cannot find one.\nPeople care about this number because of interest rates. An interest rate is the price of borrowing money. America has a bank for the whole country, called the Federal Reserve. It sets the rates. If lots of people have jobs, it may keep rates high. If fewer people have jobs, it may bring them down.\nThe result was not known when I checked.",
+    "why": "Job numbers help decide interest rates, which affect people all over the world."
    },
    {
-    "headline": "Houses are not costing more any more",
-    "body": "A house is where a family lives. It costs a lot of money. Many people borrow money from a bank to buy one. A company called Nationwide keeps a record of how much houses cost. It says that in November, houses cost the same as a year before. They used to cost a little more each month. Now that has stopped.\nWhy? It is like when you want a new bike but you are not sure if you can afford it, so you wait. Many people are unsure. There is fighting far away, and that has made energy cost more. Borrowing money from a bank might cost more soon too.\nSo fewer people are buying homes right now.",
-    "why": "It matters because a home is the biggest thing many families own."
+    "headline": "Counting how many people have new jobs",
+    "body": "Every month, America counts how many people started new jobs. On Friday, it will share the count for November. Experts think it will be about 86,000 people. That is fewer than last time. Last time it was 165,000.\nWhy does it matter? A country with lots of jobs is like a school where every club has plenty of members. It feels busy and healthy. A country with fewer new jobs is like quiet clubs.\nThe count also helps the country's main bank decide about interest rates. That is a fee for borrowing money. The result was not known when I checked.",
+    "why": "The count of new jobs helps show how healthy a country's money is."
    },
    {
-    "headline": "The price of houses has stopped going up",
-    "body": "A house is where a family lives. Buying a house costs a lot of money. Most people have to borrow some from a bank. A company called Nationwide counts how much houses cost. It says that houses now cost about the same as they did a year ago. Before, the cost was going up a little each month.\nThink of a bike you want to buy. If you are not sure you can afford it, you might wait. Many grown-ups feel like that about houses right now. There is fighting far away, which has made energy cost more. Borrowing money might cost more too.\nSo fewer people are buying houses, and the price has stopped going up.",
-    "why": "It matters because a home is the biggest thing many families own."
+    "headline": "How many people got a new job?",
+    "body": "Every month, America counts how many people got new jobs. On Friday, it will share the count for November. Experts think it will be about 86,000 people. That is fewer than last time. Last time it was 165,000.\nWhy does this matter? Think of your school having lots of clubs. If lots of children join, the school feels busy and full of life. If fewer join, it feels quieter. A country with lots of new jobs feels busy too.\nThe count also helps the country's main bank decide about interest rates. That is the fee you pay to borrow money. The result was not known when I checked.",
+    "why": "The count of new jobs helps show how healthy a country's money is."
    }
   ]
  }
