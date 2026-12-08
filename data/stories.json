@@ -1,6 +1,7 @@
 [
  {
   "id": "storm-shadow-ukraine-package",
+  "order": 1,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "GOV.UK",
@@ -71,86 +72,86 @@
     "body": "Imagine a new boy is being picked on at school by a much bigger boy. Other children decide to help him. Something like that is happening with a country called Ukraine. Another country, Russia, attacked it. Britain is one of the countries trying to help Ukraine stay safe.\nBritain has said it will send Ukraine more missiles, which are strong weapons that fly a long way. The leader of Britain, called the Prime Minister, said they will arrive next month. Britain is also giving lots of money, like a very big pot of pocket money, to help Ukraine.\nThe leader of Ukraine came to London to say thank you. He said Russia thinks Britain is an enemy and might try to cause trouble for British banks, using computers. A minister said Britain will keep helping for as long as it takes.",
     "why": "It is about one country helping another that is in trouble, and some grown-ups worry about it."
    }
-  ],
-  "order": 1
+  ]
  },
  {
-  "id": "wall-street-sp500-friday-close",
+  "id": "wall-street-sp500-monday-close",
+  "order": 2,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-  "headline": "Wall Street: S&P 500 closed down 1.47% at 7,297.07 on Friday as Nvidia and AI shares fell; Monday trading under way",
+  "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+  "headline": "Wall Street: S&P 500 closed down 1.02% at 7,222.54 on Monday as Tesla and Nvidia led a tech sell-off",
   "terms": [
    {
     "term": "S&P 500",
-    "meaning": "An index tracking the share prices of 500 large US companies, used as a measure of the American stock market."
+    "meaning": "An index that tracks the share prices of 500 of the biggest companies listed in the United States."
    },
    {
     "term": "Nasdaq Composite",
-    "meaning": "An index of shares on the Nasdaq exchange, heavy with technology companies."
+    "meaning": "An index dominated by technology companies."
    },
    {
-    "term": "10-Q",
-    "meaning": "A quarterly financial report that US listed companies must file with the regulator."
+    "term": "Dow Jones",
+    "meaning": "An index that follows 30 large, long-established US companies."
    }
   ],
   "levels": [
    {
-    "headline": "Wall Street: S&P 500 closed down 1.47% at 7,297.07 on Friday as Nvidia and AI shares fell; Monday trading under way",
-    "body": "The S&P 500 closed down 1.47% at 7,297.07 on Friday 4 December, the last completed session. The Nasdaq Composite lost 2.37% to 24,186.78, and the Dow Jones Industrial Average fell 396.08 points, or 0.77%, to 50,760.79. Monday's session is still in progress and futures were mixed to lower early on.\nTechnology shares led the fall. Nvidia dropped sharply after Semafor reported it would delay its 10-Q quarterly filing, and the company later cited \"material weaknesses\" in its internal controls. Reports of worries about OpenAI's growth also weighed on AI-linked shares. On Monday Nvidia fell a further 5%.\nThe sell-off came on the same day as a weak US jobs report. Employers cut 6,000 jobs in November against forecasts of a gain of 86,000, while the unemployment rate dipped to 4%, below the 4.1% economists had expected. Sources disagree slightly on some Friday figures, so the closing numbers are those given by CNBC.",
-    "why": "Falling AI shares and weak jobs data are shaking confidence in the stocks that have driven much of the market's gains."
+    "headline": "Wall Street: S&P 500 closed down 1.02% at 7,222.54 on Monday as Tesla and Nvidia led a tech sell-off",
+    "body": "US shares fell for a second day on Monday 7 December, the last completed session. The S&P 500 closed down 1.02% at 7,222.54, the Nasdaq Composite lost 1.49% to 23,826.04, and the Dow Jones Industrial Average fell 340 points, or 0.7%, to 50,420.61, its third straight losing day. Tuesday's session is still to come.\nTechnology led the decline. Tesla dropped about 10% after it and SpaceX ended merger talks because their special committees could not agree on terms, including valuation. Nvidia fell more than 5% after it delayed a regular filing and cited material weaknesses in its internal controls, though it said no earlier accounts were misstated.\nNot every big tech name fell: Meta rose almost 5% and Alphabet gained 1.6%. The S&P 500 is about 8% below its record high of 7,844.52, set on 6 October. Futures pointed to a slightly higher open on Tuesday.",
+    "why": "Falls in the biggest US shares move pension funds, savings and markets around the world."
    },
    {
-    "headline": "S&P 500 falls 1.47% to 7,297.07 as AI and chip shares slide; Monday session still under way",
-    "body": "The S&P 500 closed down 1.47% at 7,297.07 on Friday 4 December, the most recent completed session. The Nasdaq Composite dropped 2.37% to 24,186.78 and the Dow Jones Industrial Average lost 396.08 points, or 0.77%, to 50,760.79. Monday's session is still in progress, with futures mixed to lower early on.\nChip maker Nvidia led the declines after a report that it would delay its quarterly 10-Q filing. It later cited \"material weaknesses\" in its internal controls, and its shares fell another 5% on Monday. Concerns about OpenAI's growth also hit AI-linked companies.\nA weak jobs report added to the gloom. US employers cut 6,000 jobs in November, compared with a forecast rise of 86,000, although the unemployment rate fell to 4% from an expected 4.1%. Some Friday figures differ between sources, so the closing levels given here are CNBC's.",
-    "why": "The fall shows investors are nervous about AI shares, which hold up a big part of the US stock market."
+    "headline": "S&P 500 falls 1.02% to 7,222.54 as tech sell-off deepens; Dow loses 340 points",
+    "body": "Shares in the United States fell for a second straight day on Monday 7 December, the latest completed session. The S&P 500 closed 1.02% lower at 7,222.54. The Nasdaq Composite fell 1.49% to 23,826.04, and the Dow lost 340 points, or 0.7%, to 50,420.61, its third losing session in a row. Tuesday's session has not yet finished.\nTesla and Nvidia led the drop. Tesla fell around 10% after merger talks with SpaceX ended over valuation. Nvidia lost more than 5% after it said it would be late with a financial filing because of weaknesses in its internal reporting controls. It said earlier results were not misstated.\nMeta rose almost 5% and Alphabet added 1.6%, so the sell-off was not across the board. The S&P 500 sits roughly 8% under its October record, and futures edged up early on Tuesday.",
+    "why": "A sharp fall in a few giant firms can drag down the pension funds and savings that hold them."
    },
    {
-    "headline": "US shares fall again as AI worries hit Nvidia and tech stocks",
-    "body": "The S&P 500, a measure of 500 big American companies, closed down 1.47% at 7,297.07 on Friday 4 December. That was the last full day of trading. The tech-heavy Nasdaq fell 2.37% to 24,186.78 and the Dow Jones index lost 396.08 points, or 0.77%, to 50,760.79. Trading on Monday is still going on.\nNvidia, the chip maker, was a main reason. It was reported to be delaying a regular financial report, and it later pointed to \"material weaknesses\" in its internal controls. Its shares fell a further 5% on Monday. Investors were also uneasy about how fast OpenAI is growing.\nJobs figures added to the worry. US employers cut 6,000 jobs in November when 86,000 new jobs were forecast. The unemployment rate fell to 4%, which is lower than economists predicted.",
-    "why": "Share prices affect pensions and savings, and a run of falls in AI stocks can spread to the wider market."
+    "headline": "US shares fall again as Tesla and Nvidia drag down technology stocks",
+    "body": "US stock markets fell again on Monday 7 December, the most recent full day of trading. The S&P 500 index ended down 1.02% at 7,222.54. The Nasdaq, which is full of technology companies, dropped 1.49% to 23,826.04. The Dow Jones fell 340 points, or 0.7%, to 50,420.61. That is the Dow's third losing day in a row. Tuesday's trading has not finished yet.\nTwo famous firms led the way down. Tesla fell about 10% after talks to merge with SpaceX collapsed over how much each company was worth. Nvidia, the chip maker, fell more than 5% after saying it would file its accounts late because of problems with its own checks.\nOther big names did better. Meta rose almost 5% and Alphabet 1.6%. The S&P 500 is still about 8% below its record high from early October.",
+    "why": "Share prices affect the value of many people's pensions and savings."
    },
    {
-    "headline": "US stocks fall as investors grow nervous about AI companies",
-    "body": "Shares in the United States fell on Friday 4 December. The S&P 500, which tracks 500 large companies, closed down 1.47% at 7,297.07. The Nasdaq, which has many tech firms, fell 2.37% to 24,186.78. The Dow Jones, which tracks 30 big companies, lost 396.08 points, or 0.77%, to 50,760.79. Monday's trading is still under way.\nTech firms led the drop. Chip maker Nvidia said it would be late with a regular financial report and pointed to \"material weaknesses\", which means problems with its own checks on its accounts. Its shares fell another 5% on Monday. Some investors also worry that OpenAI is growing more slowly than hoped.\nThe jobs report was weak too. US employers cut 6,000 jobs in November, though more were expected. Unemployment fell to 4%, which is lower than economists predicted.",
-    "why": "When big tech shares fall, it can cut the value of pension funds and savings that hold them."
+    "headline": "US shares fall for a second day as technology firms Tesla and Nvidia slide",
+    "body": "US shares fell for a second day on Monday 7 December, which is the latest day that has finished trading. The S&P 500, an index of 500 big US companies, closed down 1.02% at 7,222.54. The Nasdaq, which leans towards technology firms, fell 1.49% to 23,826.04. The Dow, an index of 30 large companies, lost 340 points to 50,420.61 and has now fallen three days running. Tuesday's trading is still to come.\nTesla fell about 10% after it and SpaceX stopped merger talks because they could not agree a price. Nvidia dropped over 5% after it said it would be late with a report because of weaknesses in its internal checks.\nSome shares rose, including Meta, up almost 5%. The S&P 500 is around 8% below its October peak. Early signs on Tuesday were a little better.",
+    "why": "Big swings in US shares can affect pensions, savings and the mood of markets worldwide."
    },
    {
-    "headline": "US share prices fell because investors are worried about AI firms",
-    "body": "Share prices in the United States went down on Friday 4 December. The S&P 500, which follows 500 of the biggest American companies, fell 1.47% to 7,297.07. The Nasdaq, which has many tech firms, dropped 2.37% to 24,186.78. The Dow Jones, which follows 30 large companies, lost 396.08 points, or 0.77%, to 50,760.79. Monday's trading is still going on.\nNvidia, a company that makes chips for artificial intelligence, was a main reason. It was late with a regular report on its money and said its own checks had \"material weaknesses\", which means gaps. Its shares fell again on Monday. Investors are also unsure whether OpenAI is growing fast enough.\nThere was bad news on jobs as well. US employers cut 6,000 jobs in November, when experts had expected 86,000 new ones. The unemployment rate was 4%, which was lower than predicted.",
-    "why": "Falling share prices can reduce the value of pensions and savings that are invested in the market."
+    "headline": "US shares slide for a second day, with Tesla and Nvidia leading the fall",
+    "body": "US shares fell for a second day on Monday 7 December, the latest day of trading to have finished. The S&P 500, which tracks 500 big companies, closed down 1.02% at 7,222.54. The Nasdaq, packed with technology firms, lost 1.49% to 23,826.04. The Dow, which follows 30 large companies, dropped 340 points, or 0.7%, to 50,420.61, its third fall in a row. Tuesday's session has not ended.\nTesla fell about 10% after it and SpaceX gave up on merger talks because they could not agree on value. Nvidia, a chip maker, lost more than 5% after warning that its financial report would be late, because it found weaknesses in its own checks.\nMeta and Alphabet rose. The S&P 500 is still around 8% below its record, set in October.",
+    "why": "Share prices affect people's pensions and savings, so big falls get attention."
    },
    {
-    "headline": "US shares fell on Friday because people worry about AI companies",
-    "body": "On Friday 4 December, share prices in the United States fell. The S&P 500, which follows 500 big companies, dropped 1.47% to 7,297.07. The Nasdaq, which has lots of technology firms, fell 2.37% to 24,186.78. The Dow Jones, which follows 30 large firms, lost 396.08 points, or 0.77%, to 50,760.79. Trading on Monday has not finished yet.\nOne big reason was Nvidia, a company that makes computer chips for artificial intelligence. It was late with a regular report on its money, and it said its internal checks had \"material weaknesses\", meaning gaps. Its shares fell again on Monday. Some people also worry that OpenAI is not growing as fast as hoped.\nThere was also bad news about jobs. US employers cut 6,000 jobs in November. Experts had expected 86,000 more. The unemployment rate was 4%, which was better than expected.",
-    "why": "Many people's pensions are invested in shares, so big falls in the market can matter to ordinary families."
+    "headline": "US shares fall again, with tech firms Tesla and Nvidia hit hard",
+    "body": "Shares in the United States fell again on Monday 7 December. That is the last day of trading to have finished. The S&P 500, which follows 500 large companies, ended 1.02% lower at 7,222.54. The Nasdaq, which has lots of tech firms, was down 1.49% at 23,826.04. The Dow, which follows 30 big firms, lost 340 points and closed at 50,420.61. It has now gone down three days in a row. Trading on Tuesday has not finished.\nTesla, the electric car maker, fell about 10%. It had been talking to SpaceX about joining together, but they could not agree on a price. Nvidia, a chip maker, fell more than 5% after it said its report on its money would be late.\nA few firms rose, such as Meta. Markets were calmer early on Tuesday.",
+    "why": "When share prices fall, the value of savings and pensions can fall too."
    },
    {
-    "headline": "American share prices fell on Friday as people worried about AI firms",
-    "body": "Share prices in the United States went down on Friday 4 December. A share is a small piece of a company. The S&P 500 index, which follows 500 big firms, fell 1.47% to 7,297.07. The Nasdaq, full of tech firms, fell 2.37% to 24,186.78. The Dow Jones, which follows 30 firms, lost 396.08 points to 50,760.79. Monday's trading is still going on.\nOne reason was Nvidia, which makes chips used in artificial intelligence. It said it would be late with a report on its money. It also said its checks on its own accounts had weak spots. People were worried, so many sold its shares. Some also fear another AI firm, OpenAI, is growing too slowly.\nJobs news was poor too. US firms cut 6,000 jobs in November, but experts had expected 86,000 new ones. The share of people without a job fell to 4%.",
-    "why": "Share prices can swing people's savings and pensions up or down, so big moves are watched closely."
+    "headline": "US shares fall for a second day as two big tech firms slide",
+    "body": "Share prices in the United States went down again on Monday 7 December. This is the most recent day when trading has ended. A share is a small piece of a company. The S&P 500 is a list that tracks 500 big firms, and it fell 1.02% to 7,222.54. The Nasdaq, full of tech firms, fell 1.49%. The Dow, which tracks 30 big firms, fell 0.7%, its third fall in a row. Tuesday's trading is not over.\nTesla's shares dropped about 10%. The firm had talked about joining with SpaceX, but they could not agree on the price. Nvidia, which makes computer chips, fell over 5% because it will be late with a report on its accounts.\nSome firms, like Meta, did well. The S&P 500 is still about 8% below its best level, set in October.",
+    "why": "Many people's pensions are invested in shares, so big falls can matter to them."
    },
    {
-    "headline": "US share prices dropped because people are nervous about AI firms",
-    "body": "On Friday 4 December, share prices in the United States went down. Shares are small parts of companies that people can buy. The S&P 500, a score for 500 big companies, fell 1.47% to 7,297.07. The Nasdaq, a score for many tech firms, fell 2.37% to 24,186.78. The Dow Jones, a score for 30 firms, fell 0.77% to 50,760.79. Trading on Monday is not over yet.\nNvidia, which makes chips for artificial intelligence, was a big reason. It said it would be late with a report about its money. It also said its own checks on its accounts had weak spots. Many people sold its shares. Some also worry that OpenAI is growing too slowly.\nThere was bad jobs news as well. Firms in the US cut 6,000 jobs in November. Experts had expected 86,000 more.",
-    "why": "Lots of savings are linked to shares, so when prices fall many people feel it."
+    "headline": "Shares in the US went down again, led by Tesla and Nvidia",
+    "body": "Shares in the United States went down again on Monday 7 December. A share is a tiny piece of a company that people can buy and sell. When many shares go down together, we say the market has fallen. The S&P 500, which follows 500 big firms, fell 1.02%. The Nasdaq, which has many tech firms, fell 1.49%. The Dow, which follows 30 big firms, fell 0.7%. It was the Dow's third fall in a row.\nTesla makes electric cars. Its shares dropped about 10% after it stopped talking to SpaceX about joining together. They could not agree what each firm was worth. Nvidia makes computer chips. Its shares fell over 5% because its report will be late.\nA few firms did well. Meta rose almost 5%. The market was calmer early on Tuesday.",
+    "why": "Falling share prices can affect people's savings, so people watch them closely."
    },
    {
-    "headline": "American shares fell as people got nervous about computer companies",
-    "body": "On Friday, share prices in America went down. A share is a tiny piece of a company that you can buy. When lots of people want to sell, the price falls. The S&P 500 is a score for 500 big companies. It fell 1.47% to 7,297.07. The Nasdaq, which has many tech firms, fell 2.37% to 24,186.78. The Dow, a score for 30 firms, fell 0.77% to 50,760.79.\nOne big reason was Nvidia. It makes the special chips that help computers think, called AI. It said it would be late with a report on its money. It also said its own checks had weak spots. Many people sold its shares, and the price dropped.\nThere was also bad news about jobs. American firms cut 6,000 jobs in November. Experts thought there would be many more jobs.",
-    "why": "Many people save money in shares, so it matters when prices fall."
+    "headline": "Shares in the US fell again on Monday",
+    "body": "Shares fell in the United States on Monday. A share is a small piece of a company. People buy shares hoping the company does well. A stock market is a place where shares are bought and sold. Three lists of shares all went down. The S&P 500 went down about 1%. The Nasdaq went down about 1.5%. The Dow went down about 0.7%.\nTwo big firms had a bad day. Tesla, which makes electric cars, fell by about a tenth. It had been talking to SpaceX about joining together, but they did not agree. Nvidia makes computer chips. It said its report would be late, so its shares fell.\nA few firms did well, such as Meta. Prices were a little better on Tuesday morning. Share prices go up and down all the time.",
+    "why": "Share prices can change people's savings, so many people keep an eye on them."
    },
    {
-    "headline": "American shares got cheaper on Friday",
-    "body": "Think of a company as a big cake. A share is one tiny slice of it. People buy and sell slices all the time. When many people want to sell, the price of a slice goes down. That is what happened in America on Friday. The S&P 500, a score for 500 big companies, fell 1.47% to 7,297.07. The Nasdaq fell 2.37% and the Dow fell 0.77%.\nA company called Nvidia was one reason. It makes special chips for computers that can think, called AI. It said it would be late with a report on its money, and that its own checking had weak spots. Worried people sold their slices, so the price dropped.\nThere was sad news about jobs too. American firms cut 6,000 jobs in November, when people had hoped for more.",
-    "why": "Lots of families keep savings in shares, so when slices get cheaper, they feel it."
+    "headline": "Why some prices went down in the shop for shares",
+    "body": "Think of the stock market as a big shop where people buy tiny pieces of companies. On Monday, many of those pieces got cheaper. That is called a fall. It happened in the United States, and it was the second day in a row.\nSome big companies had a bad day. One makes electric cars. It had hoped to join with another company, but they could not agree on the price, a bit like two children who cannot agree on a swap. Another company makes computer chips. It said its report would be late, so people got worried.\nOther companies did fine, and a few did very well. Prices go up and down like a seesaw. Grown-ups watch them because their savings can go up or down too.",
+    "why": "Grown-ups save money in shares, so when prices fall, they notice."
    }
-  ],
-  "order": 2
+  ]
  },
  {
   "id": "boe-17-december-decision",
+  "order": 3,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "CNBC",
@@ -221,8 +222,7 @@
     "body": "Imagine you borrow £10 from a friend, and you have to give back a little extra as a thank-you. That extra bit is like interest. The Bank of England decides how big that extra bit should be for the whole country. In November it made it a bit bigger, going from 3.75% to 4%. It will decide again on 17 December.\nPrices in shops have been going up. A war far away has made oil and gas cost more, and that makes lots of things cost more. The Bank thinks prices could keep going up. Making borrowing cost more is one way to try to slow that down.\nSome people think the Bank will do it again. We will find out on 17 December.",
     "why": "It is about how much extra families pay when they borrow money, and how fast prices go up."
    }
-  ],
-  "order": 3
+  ]
  },
  {
   "id": "fake-burnham-macron-call",
@@ -300,7 +300,383 @@
   ]
  },
  {
+  "id": "fed-expected-to-raise-rates-dec-9",
+  "order": 5,
+  "topic": "Economy",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+  "headline": "Federal Reserve widely expected to raise interest rates on 9 December despite surprise fall in US jobs",
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States, which sets the main interest rate."
+   },
+   {
+    "term": "Payrolls",
+    "meaning": "The number of paid jobs in the economy, reported every month."
+   },
+   {
+    "term": "Core PCE",
+    "meaning": "A measure of price rises that leaves out food and energy."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Federal Reserve widely expected to raise interest rates on 9 December despite surprise fall in US jobs",
+    "body": "The US Federal Reserve is widely expected to raise interest rates at its meeting on 8 and 9 December. Markets put the chance of a quarter-point rise at about 96%, which would move its policy range to 4.00% to 4.25% from 3.75% to 4.00%.\nThe move looks likely even though the latest jobs report was weak. The US economy shed 6,000 jobs in November, against forecasts of a gain of about 86,000, though the unemployment rate edged down to 4% from 4.1%. The Fed is more concerned about prices: core PCE inflation, which leaves out food and energy, has accelerated at its fastest pace in three years.\nThe central expectation is for two more quarter-point rises by June 2027, though some strategists expect fewer. A US inflation report due the day after the decision is another test for markets.",
+    "why": "US interest rates affect borrowing costs and markets across the world."
+   },
+   {
+    "headline": "Fed set for quarter-point rate rise on 9 December even after November jobs fall",
+    "body": "The Federal Reserve is expected to raise interest rates by a quarter of a percentage point at the end of its meeting on 8 and 9 December. Traders see a chance of about 96%, which would lift the target range to 4.00% to 4.25%.\nThe weak jobs report has not changed that view. The US lost 6,000 jobs in November when economists had expected a gain of about 86,000, yet unemployment slipped to 4%. Meanwhile core PCE inflation, the Fed's preferred gauge once food and energy are removed, has risen at its fastest rate for three years.\nMost forecasters expect two further quarter-point rises by June 2027, although some think the Fed will pause sooner. Inflation figures the day after the decision could shift that outlook.",
+    "why": "Higher US rates can raise borrowing costs well beyond America."
+   },
+   {
+    "headline": "US central bank expected to raise interest rates this week despite weak jobs figures",
+    "body": "The Federal Reserve, the central bank of the United States, is expected to raise interest rates on 9 December. Markets think there is about a 96% chance of a quarter-point rise, which would take its main range to between 4.00% and 4.25%.\nThat is surprising given the latest jobs figures. The US economy lost 6,000 jobs in November, when about 86,000 more had been expected. But unemployment fell slightly to 4%. The Fed is mostly worried about prices, which are rising faster. A measure that ignores food and energy has climbed at its quickest pace in three years.\nMany experts expect two more small rises by June 2027, though others think fewer will be needed. New inflation figures are due the day after the decision.",
+    "why": "What the Fed does shapes mortgage and loan costs and influences interest rates in other countries."
+   },
+   {
+    "headline": "US central bank expected to raise rates this week even though jobs fell",
+    "body": "The Federal Reserve, America's central bank, is expected to raise interest rates on Wednesday 9 December. Traders think there is about a 96% chance of a rise of a quarter of a percentage point, taking its main range to 4.00% to 4.25%.\nThis comes after a weak jobs report. The US lost 6,000 jobs in November, although about 86,000 extra jobs had been expected. Unemployment still edged down to 4%. The Fed's main worry is rising prices. A measure of inflation that leaves out food and energy has grown at its fastest speed in three years.\nMost experts think there will be two more small rises by June 2027, but some think there will be fewer. A new inflation report comes out the day after the decision.",
+    "why": "Rates set in the US often influence borrowing costs around the world."
+   },
+   {
+    "headline": "America's central bank is expected to put up interest rates this week",
+    "body": "The Federal Reserve is America's central bank. It is expected to raise interest rates this week, on 9 December. People who trade money think there is about a 96% chance. The rise would be a quarter of a percentage point, bringing the rate to between 4.00% and 4.25%. Interest is the price of borrowing money.\nThis is odd because the latest jobs report was weak. The US lost 6,000 jobs in November, when it had been expected to gain about 86,000. Even so, the share of people without a job fell a little, to 4%. The Fed is more worried about prices. They have been rising faster than at any time in three years, once food and energy are left out.\nMany experts expect two more small rises by next June.",
+    "why": "Higher US rates can make borrowing more expensive for people in other countries too."
+   },
+   {
+    "headline": "America's central bank will probably raise interest rates this week",
+    "body": "The Federal Reserve is the bank that runs America's money system. It will probably put up interest rates this week, on 9 December. Interest is the extra money you pay when you borrow, or earn when you save. Experts think there is about a 96% chance the Fed will add a quarter of a percentage point.\nThe news on jobs was bad. America lost 6,000 jobs in November. Experts had thought it would gain about 86,000. But the Fed cares most about prices, and prices are rising quickly. That is called inflation. A key measure has gone up at its fastest speed for three years.\nMany experts think there will be two more small rises by June next year. More price figures come out the day after.",
+    "why": "US rates affect borrowing around the world, including in the UK."
+   },
+   {
+    "headline": "America's central bank will probably raise its main interest rate this week",
+    "body": "The Federal Reserve is America's central bank, and it sets the main interest rate for the country. It is expected to raise that rate on 9 December, by a quarter of a percentage point. Interest is the price of borrowing money, so a higher rate means loans cost a little more. People who trade money think there is about a 96% chance of this rise.\nThe Fed is worried about rising prices. A key measure has grown at its fastest rate in three years. That matters more to the Fed than the weak jobs report, which showed 6,000 jobs lost in November. Unemployment did fall slightly, to 4%.\nExperts think two more small rises could follow by June next year.",
+    "why": "US rates can change what loans cost in many other countries."
+   },
+   {
+    "headline": "The US bank that sets interest rates will probably raise them again",
+    "body": "The Federal Reserve is the bank in charge of money in the United States. It sets a rate called the interest rate. When the rate goes up, borrowing money costs more. Almost everyone expects the Fed to raise the rate a little on 9 December.\nThe Fed is doing this because prices are going up fast. When prices go up like this, we call it inflation. A higher interest rate can slow price rises down. But there was bad news too. America lost 6,000 jobs in November, when people had hoped for more jobs, not fewer. Still, fewer people said they were out of work, at 4%.\nExperts think there could be two more small rises by next summer. Some think there will be fewer.",
+    "why": "The Fed's choices can change what loans cost far beyond the United States."
+   },
+   {
+    "headline": "The US bank will probably make borrowing cost more",
+    "body": "America has a special bank called the Federal Reserve. It decides how much extra people pay when they borrow money. That extra money is called interest. This week, nearly everyone thinks the Fed will make it a little bit higher.\nWhy? Because prices in shops are going up quickly. A higher interest rate can slow that down. The Fed wants prices to stay steady, so that your pocket money buys about the same things from one month to the next.\nThere was some worry too. The number of jobs in America fell by 6,000 last month. Experts had thought jobs would grow. But the Fed is most worried about prices. Experts think there may be two more small rises by next summer.",
+    "why": "When the Fed changes its rate, loans can cost more or less in many countries."
+   },
+   {
+    "headline": "A big bank may make borrowing cost a bit more",
+    "body": "Imagine a very big bank that decides how much extra you must pay back when you borrow money. Say you borrow ten sweets and must give back eleven. The extra sweet is called interest. This bank is called the Federal Reserve, and it is in America.\nThis week, the bank will probably ask for a little more extra. It does this because prices in shops have been going up, like sweets costing more each week. A bigger extra can help to slow that down.\nThere was one worry, too. A few people lost their jobs last month, which is sad. But the bank is mostly watching prices. Grown-ups all over the world will be watching what it decides.",
+    "why": "What this bank decides can change what loans cost for grown-ups in many places."
+   }
+  ]
+ },
+ {
+  "id": "us-disables-tanker-hormuz-talks-stall",
+  "order": 6,
+  "topic": "Politics",
+  "region": "Middle East",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+  "headline": "US says it disabled a tanker trying to run its Iran blockade as Hormuz talks stall",
+  "terms": [
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A narrow sea route between Iran and Oman through which a large share of the world's oil ships pass."
+   },
+   {
+    "term": "Blockade",
+    "meaning": "Using ships or force to stop vessels entering or leaving a place."
+   },
+   {
+    "term": "CENTCOM",
+    "meaning": "The US military command that covers the Middle East."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "US says it disabled a tanker trying to run its Iran blockade as Hormuz talks stall",
+    "body": "US Central Command said on Sunday 6 December that a US aircraft used precision munitions to disable the Angola-flagged tanker Fogas in the Gulf of Oman. The ship had left an Iranian port and repeatedly ignored instructions from US forces. CENTCOM reported no crew injuries. It says American forces have redirected 166 commercial vessels and disabled seven that refused to comply since July.\nDiplomacy remains stuck. Gulf mediators are trying to revive talks, and Iran's foreign minister, Abbas Araghchi, said Tehran is awaiting a US reply and could reopen the Strait of Hormuz within two days if its demands are met. Earlier Qatari-mediated talks in Doha in early November ended without a breakthrough.\nIran's Revolutionary Guard also claimed five tankers caught fire after explosions in the strait. That claim has not been independently confirmed. Brent crude traded around $93 a barrel on Monday.",
+    "why": "The Strait of Hormuz carries a large share of the world's oil, so the stand-off affects fuel and energy prices everywhere."
+   },
+   {
+    "headline": "US disables tanker in Gulf of Oman as talks to reopen Hormuz stall",
+    "body": "The US military said on Sunday 6 December that it disabled the Angola-flagged tanker Fogas in the Gulf of Oman after it left an Iranian port and repeatedly ignored US instructions. Central Command said there were no crew injuries. Since July, it says, US forces have redirected 166 commercial vessels and disabled seven.\nMediators from the Gulf are trying to restart stalled talks. Iran's foreign minister, Abbas Araghchi, said Iran is waiting for a US response and could open the Strait of Hormuz within two days if its demands are met. Talks in Doha in early November produced no breakthrough.\nSeparately, Iran's Revolutionary Guard said five tankers burned after explosions in the eastern strait. That is unverified. Brent crude was around $93 a barrel on Monday.",
+    "why": "Disruption to Hormuz shipping pushes up oil prices, which feeds into fuel bills and inflation."
+   },
+   {
+    "headline": "US forces disable an oil tanker near Iran as talks to reopen a key shipping route stall",
+    "body": "The US military says it disabled an oil tanker called the Fogas on Sunday 6 December, in the Gulf of Oman. The ship had left an Iranian port and kept ignoring US orders to stop. Nobody on board was hurt, according to US Central Command. The US is blocking ships linked to Iran. It says it has turned back 166 vessels and disabled seven since July.\nTalks to end the stand-off are stuck. Mediators from Gulf states are trying to restart them. Iran's foreign minister said the country could reopen the Strait of Hormuz within two days if its demands are met. This narrow sea route is vital for world oil supplies.\nIran's Revolutionary Guard also said five tankers caught fire. That has not been confirmed. Brent oil was about $93 a barrel on Monday.",
+    "why": "A lot of the world's oil passes through Hormuz, so problems there can raise petrol and energy prices."
+   },
+   {
+    "headline": "US military disables a tanker near Iran as talks on a key sea route stall",
+    "body": "The US military says it stopped an oil tanker called the Fogas on Sunday 6 December in the Gulf of Oman. The ship had left an Iranian port and kept ignoring US orders. The US says nobody on board was hurt. The US is blocking ships linked to Iran. It says it has turned back 166 ships and disabled seven since July.\nPeace talks are stuck. Countries in the Gulf are trying to get them going again. Iran's foreign minister says Iran could reopen the Strait of Hormuz within two days if the US agrees to its demands. The strait is a narrow sea route that a lot of the world's oil passes through.\nIran's Revolutionary Guard also said five tankers caught fire. That has not been confirmed. Oil cost about $93 a barrel on Monday.",
+    "why": "If oil supplies are disrupted, petrol, heating and food can all cost more."
+   },
+   {
+    "headline": "US forces disable an oil tanker near Iran as talks on a vital sea route stall",
+    "body": "The US military says it disabled an oil tanker called the Fogas on Sunday 6 December in the Gulf of Oman, a stretch of sea near Iran. The ship had left an Iranian port and kept ignoring US orders. Nobody on board was hurt. The US is blocking ships linked to Iran, and says it has turned back 166 vessels and disabled seven since July.\nTalks to end the stand-off are stuck, though Gulf states are trying to restart them. Iran's foreign minister says Iran could reopen the Strait of Hormuz within two days if its demands are met. This narrow sea route carries a large share of the world's oil.\nOil was about $93 a barrel on Monday.",
+    "why": "Problems on this route can push up oil prices and the cost of fuel."
+   },
+   {
+    "headline": "US stops an oil ship near Iran as talks to open a key sea route stall",
+    "body": "The US military says it stopped an oil ship called the Fogas on Sunday 6 December. This happened in the Gulf of Oman, a stretch of sea near Iran. The ship had left an Iranian port and would not follow US orders. The US says no one on board was hurt. The US is trying to block ships linked to Iran. It says it has turned back 166 ships and stopped seven others since July.\nTalks to solve the problem are stuck. Gulf countries are trying to help. Iran says it could open the Strait of Hormuz within two days if the US gives it what it wants. The strait is a narrow sea route. A lot of the world's oil is carried through it.\nOil cost about $93 a barrel on Monday.",
+    "why": "Trouble on this sea route can make fuel and energy more expensive for everyone."
+   },
+   {
+    "headline": "The US stops an oil ship near Iran, and talks are stuck",
+    "body": "The US and Iran are in a dispute. On Sunday, the US military said it stopped an oil ship called the Fogas. It was in the sea near Iran. The ship had left an Iranian port and ignored US orders to stop. The US said no one on board was hurt. The US has been trying to block Iranian oil ships since July.\nIran has closed a narrow sea route called the Strait of Hormuz. A lot of the world's oil goes through it. Iran says it could open it again within two days if the US agrees to its demands. Other countries are trying to help the two sides talk, but the talks are stuck.\nWhen less oil can move, oil costs more. It was about $93 a barrel on Monday.",
+    "why": "When oil is hard to ship, it can cost more, and so can petrol and energy."
+   },
+   {
+    "headline": "A big argument over a sea road for oil ships",
+    "body": "Two countries, the United States and Iran, are having a big argument. It is about a narrow stretch of sea called the Strait of Hormuz. Lots of oil ships sail through it. Oil is used to make petrol and to heat buildings.\nOn Sunday, the US stopped an oil ship that had sailed from Iran. It did not follow orders. No one on board was hurt. The US says it has stopped many ships like this since July. Iran says it could open the sea road again soon if it gets what it asks for. Other countries are trying to help them talk, but nothing has been agreed.\nWhen oil ships cannot move, oil gets more expensive. That can make petrol cost more for families.",
+    "why": "If oil gets harder to move, it costs more, and that affects what families pay."
+   },
+   {
+    "headline": "The US stops an oil ship near Iran, and talks to open a sea route are stuck",
+    "body": "On Sunday, the US military stopped an oil ship called the Fogas. It had left Iran and would not follow US orders. The US says no one on board was hurt. The US has been trying to block Iranian oil ships since July and says it has turned back many of them.\nIran has shut a narrow sea route called the Strait of Hormuz. A great deal of the world's oil is carried through it. Iran says it could open the route again in two days if the US agrees to its demands. Other countries are trying to help the two sides talk, but nothing has been agreed.\nWhen less oil can move, oil costs more. It was about $93 a barrel on Monday.",
+    "why": "If oil gets harder to move, petrol and energy can cost more for families."
+   },
+   {
+    "headline": "Two countries argue about a busy sea road",
+    "body": "Imagine a narrow road that lots of big lorries have to use. If someone blocks it, the lorries cannot get through. Now imagine the lorries are ships full of oil. Oil is what makes petrol for cars.\nTwo countries, the US and Iran, are having a big argument about this sea road. On Sunday, one country stopped a ship from the other. Nobody on board was hurt. Other countries are trying to help, a bit like teachers helping two friends who have fallen out. They have not made up yet.\nWhen the sea road is blocked, oil gets harder to deliver. Then it costs more, a bit like sweets getting more expensive when the shop runs low. Grown-ups hope the argument ends soon.",
+    "why": "When friends or countries argue, other people can end up paying for it."
+   }
+  ]
+ },
+ {
+  "id": "spain-feijoo-election-win",
+  "order": 7,
+  "topic": "Politics",
+  "region": "Europe",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+  "headline": "Spain's Sánchez steps down as Socialist leader after right-wing parties win snap election majority",
+  "terms": [
+   {
+    "term": "Snap election",
+    "meaning": "An election called earlier than planned."
+   },
+   {
+    "term": "Coalition",
+    "meaning": "A government made up of more than one party."
+   },
+   {
+    "term": "Vox",
+    "meaning": "A far-right Spanish party."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Spain's Sánchez steps down as Socialist leader after right-wing parties win snap election majority",
+    "body": "Spanish Prime Minister Pedro Sánchez has stepped down as leader of the Socialist Workers' Party (PSOE) after the right won a snap election at the end of November. The centre-right People's Party won 132 seats and the far-right Vox 52, a combined 184 of 350 seats in Congress (Euronews gives 186). The Socialists took 116.\nSánchez called the vote in October after Congress rejected two housing decrees. Turnout reached 79.5%, the highest since 1982. People's Party leader Alberto Núñez Feijóo is expected to become prime minister and to seek a coalition with Vox.\nTrump said Sánchez \"deserves to lose\". Spain's main stock index rose after the result. It is not clear when power will pass to a new government.",
+    "why": "Spain's shift to the right could change how the EU handles migration, climate policy and relations with Washington."
+   },
+   {
+    "headline": "Sánchez quits as PSOE leader as People's Party and Vox win a majority in Spain",
+    "body": "Pedro Sánchez has resigned as leader of Spain's Socialist party after a snap election at the end of November gave right-wing parties a majority. The People's Party won 132 seats, Vox 52 and the Socialists 116 in the 350-seat Congress. Euronews puts the right's total at 186, CNBC at 184.\nThe election was triggered in October when Congress voted down two housing decrees. Turnout of 79.5% was the highest since 1982. Alberto Núñez Feijóo, the People's Party leader, is expected to form a coalition with Vox and become prime minister.\nDonald Trump said Sánchez \"did a terrible job\". Spain's benchmark share index rose after the result.",
+    "why": "A right-wing government in Madrid could shift the balance of power inside the European Union."
+   },
+   {
+    "headline": "Spain's right wins election and Pedro Sánchez steps down as Socialist leader",
+    "body": "Spain's Socialist prime minister, Pedro Sánchez, has stepped down as party leader after right-wing parties won a majority in a snap election at the end of November. The centre-right People's Party won 132 of the 350 seats in Congress and the far-right Vox won 52. The Socialists won 116. Some outlets give a slightly different total for the right.\nSánchez called the early election in October after Congress rejected two of his housing measures. Turnout was 79.5%, the highest in more than 40 years. The People's Party leader, Alberto Núñez Feijóo, is expected to become prime minister, probably with Vox in a coalition.\nSpain's main stock index rose after the result, and US President Donald Trump welcomed it.",
+    "why": "Spain is one of the EU's biggest countries, so a change of direction there matters across Europe."
+   },
+   {
+    "headline": "Spain's Pedro Sánchez quits as party leader after losing an early election",
+    "body": "Spain's prime minister, Pedro Sánchez, has stepped down as leader of his Socialist party. His side lost a snap election at the end of November. The centre-right People's Party won 132 seats out of 350 in Congress, and the far-right party Vox won 52. The Socialists won 116.\nSánchez called the election in October, after parliament voted down two of his plans on housing. Almost eight in ten people voted, the highest turnout since 1982. The People's Party leader, Alberto Núñez Feijóo, is expected to become prime minister. He is likely to need Vox to form a government together, which is called a coalition.\nSpain's main share index rose after the result.",
+    "why": "Spain is a major EU member, so its new direction could affect the whole continent."
+   },
+   {
+    "headline": "Spain's right-wing parties win an early election and Pedro Sánchez steps down as party leader",
+    "body": "Spain's prime minister, Pedro Sánchez, has stepped down as leader of his Socialist party after parties on the right won an election at the end of November. He had called the vote early, in October, after parliament rejected two of his housing plans.\nThe centre-right People's Party won 132 of the 350 seats and the far-right party Vox won 52. Together that is a majority. Sánchez's Socialists won 116 seats. Turnout was 79.5%, the highest since 1982.\nThe People's Party leader, Alberto Núñez Feijóo, is expected to become prime minister, probably by forming a coalition, a government of more than one party, with Vox. Spain's main stock market index rose after the result.",
+    "why": "Spain is a big EU country, so a change of government there matters across Europe."
+   },
+   {
+    "headline": "Spain's right-wing parties win an early election",
+    "body": "Spain held an election earlier than planned at the end of November, and parties on the right won. The prime minister, Pedro Sánchez, led a left-leaning party. He has now stepped down as its leader. Sánchez called the vote because parliament had said no to two of his housing plans.\nThe People's Party won 132 seats and Vox won 52. Vox is a far-right party. Together that is a majority in the 350-seat parliament. Sánchez's party won 116. Nearly eight in ten people voted, the most since 1982.\nThe People's Party leader, Alberto Núñez Feijóo, is expected to become the new prime minister. He will probably need to share power with Vox. That is called a coalition.",
+    "why": "Spain is a big country in the EU, so changes there can affect other countries."
+   },
+   {
+    "headline": "Spain's voters choose the right, and the prime minister steps down as party leader",
+    "body": "Spain held an election early, at the end of November. Parties on the right won. The prime minister, Pedro Sánchez, leads the Socialist party. He has now left that job. He called the election because parliament had turned down two of his plans about housing.\nHis party got 116 seats in parliament, which has 350. The People's Party got 132. Vox, a far-right party, got 52. Add those two together and they have more than half. Almost eight out of ten voters took part, which is the most since 1982.\nThe People's Party leader, Alberto Núñez Feijóo, will probably become prime minister. He may need Vox to help him run the country in a coalition, which means parties teaming up.",
+    "why": "Spain is part of the European Union, so its choices can matter in other countries."
+   },
+   {
+    "headline": "Spain's people voted early and chose a new direction",
+    "body": "Spain had an election earlier than planned. An election is when people vote to choose who runs the country. Spain's leader, Pedro Sánchez, had asked for the vote after parliament said no to some of his plans for homes. People voted for parties on the right instead of his party.\nThe parliament has 350 seats. The People's Party won 132. Vox won 52. Together they have more than half, so they can team up and run the country. Sánchez's party won 116 seats. Sánchez has now stopped being head of his party.\nA man called Alberto Núñez Feijóo, who leads the People's Party, will probably be the next prime minister. Nearly eight in ten people voted, which is a lot.",
+    "why": "Spain's new leaders can change rules that affect people's daily lives."
+   },
+   {
+    "headline": "Spain's voters picked new leaders",
+    "body": "Spain is a country in Europe. It had a vote to choose its leaders. This is called an election. Spain's leader was a man called Pedro Sánchez. He asked for the vote early. His side did not win enough votes, so he has stopped leading his party.\nOther parties won more seats in parliament. Parliament is the place where leaders make the rules for a country. Spain's parliament has 350 seats. One party won 132 seats, and another won 52. Together they have enough to lead. Sánchez's party won 116.\nThe leader of the winning party is called Alberto Núñez Feijóo. He will probably be the next prime minister. Lots of people voted. About eight out of every ten.",
+    "why": "Leaders chosen by voters decide the rules for everyone in the country."
+   },
+   {
+    "headline": "A class vote, but for a whole country",
+    "body": "Imagine your class votes for a class captain. Whoever gets the most votes wins. Spain held a vote like that for a whole country. The grown-ups voted for the people who would make the rules, and that vote is called an election.\nThe old leader was called Pedro Sánchez. He asked for the vote early. His team did not win, so he said he would stop being the leader of his team.\nOther teams got more votes. One team got 132 votes in the big group, and another got 52. Together they had enough to take charge. They will probably work together, like two teams joining forces in a game. A man called Alberto Núñez Feijóo will probably be the new leader.",
+    "why": "In a vote, the people who win get to help decide the rules for everyone."
+   }
+  ]
+ },
+ {
+  "id": "eurozone-inflation-3-7-ecb-hike",
+  "order": 8,
+  "topic": "Economy",
+  "region": "Europe",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+  "headline": "Eurozone inflation eases to 3.7% in November, but the European Central Bank is still expected to raise rates",
+  "terms": [
+   {
+    "term": "Eurozone",
+    "meaning": "The group of EU countries that use the euro."
+   },
+   {
+    "term": "Core inflation",
+    "meaning": "Price rises with food, alcohol, tobacco and energy left out."
+   },
+   {
+    "term": "Deposit rate",
+    "meaning": "The main interest rate the European Central Bank sets for banks."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Eurozone inflation eases to 3.7% in November, but the European Central Bank is still expected to raise rates",
+    "body": "Inflation in the eurozone slowed to 3.7% in November from 4% in October, according to Eurostat's flash estimate. That was below the 3.9% economists expected. Core inflation, which leaves out energy, food, alcohol and tobacco, eased to about 2.4% from 2.6%, though sources differ slightly on the exact figure.\nEnergy remains the main pressure, with energy prices 18.1% higher than a year earlier. The European Central Bank's deposit rate is 2.50% after two rises this year, and investors put the chance of a quarter-point rise to 2.75% at its December meeting above 95%.\nThe report calls the slowdown welcome but not decisive, because high energy costs could keep pressure on prices through the winter.",
+    "why": "Eurozone interest rates affect borrowing costs for millions and shape the euro's value against the pound."
+   },
+   {
+    "headline": "Euro area inflation slows to 3.7% but a December ECB rate rise still looks likely",
+    "body": "Eurostat's flash estimate shows euro area inflation fell to 3.7% in November from 4% in October. Economists had expected 3.9%. Core inflation, excluding energy, food, alcohol and tobacco, slipped to around 2.4% from 2.6%. Trading Economics puts it at 2.5%.\nEnergy is still the largest driver, with prices up 18.1% on a year earlier. The European Central Bank has raised its deposit rate twice this year to 2.50%, and markets price more than a 95% chance of a further quarter-point rise to 2.75% in December.\nAnalysts say energy costs could keep inflation elevated over the winter, so the fall may not stop the bank tightening.",
+    "why": "A rate rise in the eurozone would push up borrowing costs for firms and households that use the euro."
+   },
+   {
+    "headline": "Eurozone price rises ease to 3.7% in November, but another interest rate rise is expected",
+    "body": "Prices in the eurozone, the 21 or so countries that use the euro, rose 3.7% in the year to November. That is down from 4% in October and lower than the 3.9% economists had forecast. When food, energy, alcohol and tobacco are left out, the figure was about 2.4%.\nEnergy is still the problem, with energy costs 18.1% higher than a year ago. The European Central Bank has put up its main interest rate twice this year, to 2.50%. Investors think there is a better than 95% chance it will add another quarter of a point, to 2.75%, at its December meeting.\nEconomists warn that energy prices could keep inflation high through the winter.",
+    "why": "Higher eurozone rates make loans dearer there and can affect UK exports and the value of the euro."
+   },
+   {
+    "headline": "Price rises in the eurozone slow to 3.7%, but interest rates are still expected to go up",
+    "body": "Prices in the eurozone, the group of countries that use the euro, were 3.7% higher in November than a year earlier. That is a slowdown from 4% in October, and better than the 3.9% experts expected. Prices rose by less when food, energy, alcohol and tobacco were left out, at about 2.4%.\nEnergy is still a big problem. It costs 18.1% more than it did a year ago. The European Central Bank, which sets interest rates for those countries, has raised its main rate twice this year to 2.50%. Investors think it is very likely to go up another quarter of a point in December.\nExperts say high energy costs could keep prices rising quickly over the winter.",
+    "why": "Rates in the eurozone affect loans there and the value of the euro."
+   },
+   {
+    "headline": "Eurozone price rises slow to 3.7%, but the European Central Bank is still expected to raise interest rates",
+    "body": "Prices in the eurozone, the countries that use the euro, were 3.7% higher in November than a year earlier. That is down from 4% in October and better than the 3.9% experts forecast. Leaving out food, energy, alcohol and tobacco, prices rose about 2.4%.\nEnergy still costs 18.1% more than a year ago, which keeps pressure on prices. The European Central Bank, which sets interest rates for the euro, has raised its main rate twice this year to 2.50%. Investors think it will most likely raise it by another quarter of a point, to 2.75%, in December.\nExperts say energy costs could keep prices rising quickly through the winter, so the bank may not relax yet.",
+    "why": "Higher eurozone rates make loans cost more there and can affect the UK too."
+   },
+   {
+    "headline": "Prices in Europe's euro countries rise more slowly, but interest rates may still go up",
+    "body": "Some European countries use the euro as their money. Together they are called the eurozone. Prices there went up 3.7% in the year to November. That is slower than the 4% in October. It is also a bit better than experts had thought it would be. Prices went up by less, about 2.4%, if you ignore food, energy, alcohol and tobacco.\nEnergy, such as gas and petrol, still costs 18.1% more than a year ago. The bank that sets interest rates for the euro, the European Central Bank, has raised its rate twice this year to 2.50%. Investors think it will raise it again in December, by a quarter of a point.\nEnergy costs could keep prices high over the winter.",
+    "why": "Interest rates in the eurozone change what loans cost there and can affect the UK."
+   },
+   {
+    "headline": "Prices in the euro countries are rising more slowly, but not slowly enough",
+    "body": "A group of European countries use the euro as their money. Prices there are still going up, but more slowly than before. In November, prices were 3.7% higher than a year earlier. In October, they were 4% higher. Experts had expected 3.9%, so this was good news.\nBut energy, like gas and petrol, costs 18.1% more than a year ago. That keeps prices high. A bank called the European Central Bank sets interest rates for those countries. Interest is the extra you pay when you borrow. The bank has raised its rate twice this year, to 2.50%.\nPeople who trade money think the bank will raise it again in December, by a quarter of a point. Winter energy costs could keep prices high.",
+    "why": "If this bank raises its rate, loans cost more in the countries that use the euro."
+   },
+   {
+    "headline": "Prices in Europe's euro countries are still rising, but more slowly",
+    "body": "Many countries in Europe share the same money, the euro. Prices there are still going up. This is called inflation. In November, prices were 3.7% higher than the year before. That is better than October, when they were 4% higher.\nThe biggest cause is energy, like gas and petrol, which now costs about a fifth more than last year. A bank called the European Central Bank is in charge of interest rates for the euro. Interest is the extra money you pay back when you borrow. The bank has put its rate up twice this year, to 2.50%. People who watch money think it will put it up a little more in December.\nThis is one way to try to slow prices down.",
+    "why": "Higher interest rates make loans cost more, so they matter to families and firms."
+   },
+   {
+    "headline": "Prices in euro countries rise more slowly, but the bank is expected to raise rates",
+    "body": "Many countries in Europe use the euro as their money. Prices there went up 3.7% in the year to November. That is slower than October, when they went up 4%. It is a good sign, but prices are still rising faster than most people would like.\nEnergy, such as gas and petrol, costs about a fifth more than a year ago. A bank called the European Central Bank sets interest rates for the euro. Interest is the extra you pay when you borrow money. The bank has raised its rate twice this year, to 2.50%. Many experts think it will raise it a little more in December.\nThe aim is to slow price rises. Cold weather and high energy bills could make that harder.",
+    "why": "High prices make daily life more expensive, so people want them to slow down."
+   },
+   {
+    "headline": "Why some prices in Europe keep creeping up",
+    "body": "Think about the price of a bar of chocolate going up. If it goes up a little each year, that is called inflation. In Europe, many countries use the euro as their money. Prices there are still going up, but not as fast as before.\nOne big reason is energy, which is what we use for heating and for cars. It costs a lot more than last year. That makes lots of other things cost more too.\nA big bank for those countries sets something called an interest rate. It is the extra you pay if you borrow money, like borrowing ten sweets and giving back eleven. The bank has made that extra bigger twice this year. People think it will do it once more in December, to help slow prices down.",
+    "why": "Prices that go up quickly make it harder for families to afford things."
+   }
+  ]
+ },
+ {
+  "id": "china-november-trade-imports-surge",
+  "order": 9,
+  "topic": "Economy",
+  "region": "Asia",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+  "headline": "China's November imports grow at fastest pace in over five years, outpacing exports for a second month",
+  "terms": [
+   {
+    "term": "Trade surplus",
+    "meaning": "When a country sells more goods abroad than it buys from abroad."
+   },
+   {
+    "term": "Exports",
+    "meaning": "Goods a country sells to other countries."
+   },
+   {
+    "term": "Tariffs",
+    "meaning": "Taxes on goods brought in from other countries."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "China's November imports grow at fastest pace in over five years, outpacing exports for a second month",
+    "body": "China's imports rose 41.8% year on year in November, the fastest pace since May 2021. Exports grew 30.2%, just short of the 30.5% economists expected and down from 35.2% in October. Analysts link the strength to demand for AI-related hardware.\nChina's trade surplus, the gap between what it sells and buys abroad, was $117.5 billion in November, a little below the roughly $120.7 billion forecast. For January to November it stands at $1.16 trillion, putting it on course to beat last year's record.\nExports to the United States jumped 40.2% to $47.4 billion. A trade truce that has kept tariffs lower is set to expire on 10 January. One Citi analyst suggested export growth could slow to about 8% in 2027.",
+    "why": "China's trade shapes prices, jobs and tensions with the US and Europe, including the UK."
+   },
+   {
+    "headline": "China's imports surge 41.8% in November as exports remain strong",
+    "body": "Chinese imports grew 41.8% in the year to November, the fastest rate since May 2021, and again outpaced exports. Exports rose 30.2%, slightly under forecasts of 30.5% and well down on October's 35.2%. Demand for AI-related hardware helped drive the figures.\nThe monthly trade surplus was $117.5 billion, a touch below expectations of about $120.7 billion. Across January to November the surplus is $1.16 trillion, on course for another record year.\nShipments to the US rose 40.2% to $47.4 billion. A truce that has held US tariffs lower expires on 10 January. Citi has suggested export growth may slow to around 8% in 2027.",
+    "why": "Large trade gaps often lead to tariffs and disputes that affect prices around the world."
+   },
+   {
+    "headline": "China's imports jump by over 40% as its exports stay strong",
+    "body": "China bought 41.8% more from other countries in November than a year earlier. That is the fastest increase since May 2021. Its sales abroad, called exports, rose 30.2%. That was slightly less than forecast, and less than October's 35.2%. Experts say demand for hardware used in artificial intelligence is helping.\nChina still sells far more than it buys. The gap, called the trade surplus, was $117.5 billion in November. For January to November it is $1.16 trillion, on track to beat last year's record.\nExports to the US rose 40.2%. But a trade truce that has kept US taxes on goods lower ends on 10 January. One bank thinks export growth could slow to about 8% next year.",
+    "why": "China's trade affects prices and jobs in many countries, and can lead to disputes over tariffs."
+   },
+   {
+    "headline": "China buys much more from abroad in November, as sales abroad stay strong",
+    "body": "China bought 41.8% more from other countries in November than a year earlier. This is the fastest rise since May 2021. China's sales to other countries, called exports, rose 30.2%. That was a little lower than experts expected, and lower than October. Experts say demand for computer equipment used in artificial intelligence is helping.\nChina still sells far more than it buys. The difference is called the trade surplus. It was $117.5 billion in November. Over January to November it is $1.16 trillion, which is on track to be a record.\nSales to the US went up 40.2%. But a truce that has kept US taxes on imports lower ends on 10 January. One bank thinks export growth could slow to about 8% next year.",
+    "why": "Trade between big countries affects prices and jobs across the world."
+   },
+   {
+    "headline": "China's imports jump by over 40% in November while its exports stay strong",
+    "body": "China bought 41.8% more from other countries in November than a year earlier. That is the fastest rise since May 2021. China's sales abroad, called exports, rose 30.2%. That was slightly less than experts expected and less than in October. Experts say demand for equipment used in artificial intelligence is helping.\nChina still sells much more than it buys. The gap is called the trade surplus, and it was $117.5 billion in November. For January to November it is $1.16 trillion, on course to be a record year.\nSales to the US rose 40.2%. A truce that keeps US taxes on imports lower ends on 10 January. One bank thinks China's export growth could slow to about 8% next year.",
+    "why": "Trade between big countries affects prices and jobs everywhere."
+   },
+   {
+    "headline": "China buys much more from other countries and sells a lot too",
+    "body": "China buys goods from other countries, and these are called imports. In November, China bought 41.8% more than a year earlier. That is the biggest jump since May 2021. China also sells goods to other countries, and these are called exports. Those rose 30.2%. Experts say computers and chips for artificial intelligence are a big reason.\nChina still sells much more than it buys. The gap is called the trade surplus. In November it was $117.5 billion. From January to November it was $1.16 trillion, which is likely to be a record for a year.\nChina sold 40.2% more to the US. A deal that keeps US taxes on imports lower ends on 10 January. One bank thinks China's sales abroad could grow much more slowly next year.",
+    "why": "What China buys and sells affects prices and jobs in many countries."
+   },
+   {
+    "headline": "China is buying and selling more with the rest of the world",
+    "body": "China trades a lot with other countries. Goods it sells to them are called exports. Goods it buys from them are called imports. In November, China's imports rose 41.8% compared with a year earlier. That is the fastest rise since 2021. Its exports rose 30.2%.\nOne reason is artificial intelligence, or AI. Computers and chips used for AI are in high demand. China still sells much more than it buys. The gap is called a trade surplus. From January to November it was $1.16 trillion, which is a huge amount and likely a record.\nChina sold 40.2% more to the United States. But a deal between the two countries that keeps taxes on goods lower is due to end on 10 January. Those taxes are called tariffs.",
+    "why": "Trade shapes what things cost and how many jobs there are in different countries."
+   },
+   {
+    "headline": "China is buying and selling a lot more from other countries",
+    "body": "Countries buy and sell things from each other, a bit like swapping at school. When a country sells things to others, that is called exporting. When it buys things, that is called importing. China is a very big trader.\nIn November, China bought far more from other countries than a year before, about two fifths more. It sold more too, about three tenths more. Many of the things were computers and chips for AI, which is clever computer technology.\nChina still sells much more than it buys. Some countries do not like that. The US puts extra taxes on goods from other countries, called tariffs. A deal that keeps them lower ends on 10 January. People are watching to see what happens next.",
+    "why": "Trade can affect what things cost and who has a job."
+   },
+   {
+    "headline": "China is buying and selling much more with other countries",
+    "body": "China trades a lot with other countries. Goods it sells abroad are called exports, and goods it buys are called imports. In November, China's imports grew by 41.8% compared with a year earlier. That is the fastest rise since 2021. Exports grew 30.2%.\nOne reason is artificial intelligence, or AI. Computers and chips that run AI are in high demand. China still sells far more than it buys. The gap is called a trade surplus, and it is on track to be a record this year.\nChina sold 40.2% more to the United States. A deal that keeps US taxes on imports lower ends on 10 January. Those taxes are called tariffs.",
+    "why": "Trade between big countries changes what things cost and how many jobs there are."
+   },
+   {
+    "headline": "A very big shop that sells much more than it buys",
+    "body": "Imagine a very big shop. It sells lots of toys to other shops. That is called exporting. It also buys some things from them. That is called importing.\nChina is like that very big shop, but for a whole country. In November, it bought far more than before. It also sold more than before. Many of the things were computers and parts for clever machines called AI.\nChina still sells more than it buys, and some countries find that unfair. The United States puts extra taxes on things it buys, called tariffs. A deal to keep those taxes lower ends on 10 January. Grown-ups are watching to see if it changes.",
+    "why": "Countries that trade a lot can affect each other's shops and jobs."
+   }
+  ]
+ },
+ {
   "id": "tesla-spacex-merger-talks-end",
+  "order": 10,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
@@ -371,11 +747,11 @@
     "body": "Imagine two friends who each have a huge toy shop. They talk about joining their shops into one giant shop. But they cannot agree on how much each shop is worth, a bit like swapping cards and arguing over which is worth more. So they stop talking. That is what happened with Tesla, which makes electric cars, and SpaceX, which makes rockets.\nOn 7 December, Tesla said the talks were over. The joined company would have been worth about $3.4 trillion, which is a gigantic amount. After the news, the price of a Tesla share, a tiny piece of the company, fell by more than 10%.\nIt was a wobbly day for tech companies. A chip maker called Nvidia fell by 5%. An expert said the two might talk again one day.",
     "why": "It shows that even enormous companies can fall out over a price, and people who own pieces of them feel it."
    }
-  ],
-  "order": 5
+  ]
  },
  {
   "id": "project-athena-digital-finance",
+  "order": 11,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "GOV.UK",
@@ -446,11 +822,11 @@
     "body": "Imagine a school sets up a special test room for a new kind of game. Children can try it out there, and teachers watch to keep everyone safe. If it works well, the game can move to the main playground. The government has done something like this for money. It is called Project Athena, and a minister called Lucy Rigby told people about it on 7 December.\nThe test room is for new digital kinds of shares and bonds. It will stay open until 2032. Next year the Bank of England will let firms move out of the test room sooner. A stablecoin, a digital coin that keeps a steady value, can be tried from 2027.\nSixteen firms are already trying things out.",
     "why": "It is a careful way to try new ideas about money before everyone uses them."
    }
-  ],
-  "order": 6
+  ]
  },
  {
   "id": "lagarde-world-economic-forum-chair",
+  "order": 12,
   "topic": "Economy",
   "region": "Europe",
   "source": "Euronews",
@@ -521,11 +897,11 @@
     "body": "Imagine a head teacher who is about to leave one school. Another group has just asked her to lead a new club instead. That is a bit like what has happened to Christine Lagarde. She is in charge of a very important bank in Europe. It helps decide how much it costs to borrow money in countries that use the euro. She is leaving in February.\nOn 4 December, news came out that she has been picked to lead a group called the World Economic Forum. It holds big meetings where leaders talk about the world. Everyone on the group's board voted for her. She will start in March 2027 at the earliest.\nThe job has been empty since April 2025.",
     "why": "It tells us who will lead a group where important people meet to talk."
    }
-  ],
-  "order": 7
+  ]
  },
  {
   "id": "le-pen-meloni-rome",
+  "order": 13,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
@@ -596,11 +972,11 @@
     "body": "Marine Le Pen comes from France. On Sunday 6 December, she travelled to Italy to meet its leader, Giorgia Meloni. In 2027, the people of France will pick a new president. Le Pen would like to win. A report says more people say they will vote for her than for anyone else.\nBefore a big contest, it helps to have friends on your team. Le Pen said that four big countries in Europe could work together. If they all said no to an idea, it could not go ahead. That is called a blocking minority. The report did not say which four countries she meant.",
     "why": "It shows that people who want to be in charge like to have friends on their side."
    }
-  ],
-  "order": 8
+  ]
  },
  {
   "id": "norway-barents-sea-drilling-ban",
+  "order": 14,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
@@ -671,11 +1047,11 @@
     "body": "Norway is a country far in the north, where it is very cold. Under its seas there are oil and gas, which people dig for. Digging for them is called drilling. Norway has said it will keep the drillers out of an even bigger part of the icy Barents Sea. The news came out on Monday 7 December.\nIt is a bit like when children in a team have to agree on the rules before a game can start. The government wanted its plan for spending money to pass. To get other parties to say yes, it agreed to the bigger ban. The deal lasts until 2029.\nThe reports did not say how big the new area is.",
     "why": "It shows that agreeing a deal sometimes means giving something up."
    }
-  ],
-  "order": 9
+  ]
  },
  {
   "id": "bitcoin-near-three-year-low",
+  "order": 15,
   "topic": "Economy",
   "region": "Global",
   "source": "CNBC",
@@ -746,7 +1122,6 @@
     "body": "Think of a rare sticker that lots of children want to swap. When many children want it, its value goes up. When fewer want it, its value drops. Bitcoin is a bit like that, except it is digital money that only lives on computers. On Saturday 5 December, its price fell to about $40,900, the lowest in almost three years.\nThen on Sunday the price bounced back up a little. On Monday it was around $46,000. Bitcoin's price goes up and down a lot, which is why it can feel like a roller coaster.\nAt the same time, tech companies were having a wobbly few days too. A chip maker called Nvidia fell by 5%. Nobody says one caused the other.",
     "why": "It shows that prices can swing wildly when people feel nervous, like swapping stickers in the playground."
    }
-  ],
-  "order": 10
+  ]
  }
 ]
