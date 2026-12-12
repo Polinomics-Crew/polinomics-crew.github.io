@@ -1,711 +1,640 @@
 [
  {
-  "id": "boe-bank-rate-4-percent",
+  "id": "boe-expected-to-raise-rates-again",
   "order": 1,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/11/05/interest-rates-inflation-uk.html",
-  "headline": "Bank Rate stands at 4% as the Bank of England prepares for its 17 December decision",
+  "headline": "Bank of England expected to raise interest rates again on 17 December",
   "terms": [
    {
     "term": "Bank Rate",
-    "meaning": "The main interest rate set by the Bank of England, which influences what banks charge for loans and pay on savings."
+    "meaning": "The interest rate set by the Bank of England, which influences what banks charge and pay."
    },
    {
-    "term": "MPC",
-    "meaning": "The Monetary Policy Committee, the nine-member group at the Bank of England that votes on interest rates."
+    "term": "Monetary Policy Committee",
+    "meaning": "The group of nine experts at the Bank of England who vote on interest rates."
    }
   ],
   "levels": [
    {
-    "headline": "Bank Rate stands at 4% as the Bank of England prepares for its 17 December decision",
-    "body": "The Bank of England's Bank Rate stands at 4%, after the Monetary Policy Committee raised it by a quarter of a percentage point from 3.75% on 5 November. The vote was 8 to 1, with the single dissenter wanting a larger rise to 4.25%.\nGovernor Andrew Bailey said that, without news softening the risks to inflation, he could see the argument for a further increase, with a more conditional approach after that, depending on energy prices and inflation. The Bank expects inflation to reach about 5% by the middle of 2027. Trading Economics puts CPI inflation at 3.6% for October.\nThe committee's next decision is scheduled for 17 December at midday. The November rise was the first since the Iran war began, a conflict that has pushed up energy costs and kept pressure on prices across the economy.",
-    "why": "Interest rates shape mortgage costs, savings returns and business borrowing, so the 17 December decision affects millions of households."
+    "headline": "Bank of England expected to raise interest rates again on 17 December",
+    "body": "Markets are pricing in a probability of nearly 90 per cent that the Bank of England will raise interest rates again on 17 December. In November the Monetary Policy Committee lifted Bank Rate by 0.25 percentage points to 4 per cent, its first rise since 2023, by eight votes to one. The dissenter wanted a bigger rise to 4.25 per cent.\nPolicymakers now expect UK inflation to reach about 5 per cent by the middle of 2027, up from 3.6 per cent in October. They blame the war in the Middle East for pushing up energy prices, and warned that without real progress towards settling it, the risks to energy prices and inflation are to the upside.\nGovernor Andrew Bailey has said further rises are possible, but that the Bank could later take a more conditional approach, depending on evidence about energy prices and how inflation is spreading through the economy.\nOfficial inflation figures for November are due on 16 December, the day before the decision.",
+    "why": "Bank Rate affects mortgage costs, savings returns and the wider price of borrowing across the UK."
    },
    {
-    "headline": "Bank Rate is 4% with another Bank of England decision due on 17 December",
-    "body": "The Bank of England raised its main interest rate, Bank Rate, to 4% on 5 November, up a quarter of a point from 3.75%. Eight members of the Monetary Policy Committee backed the rise and one wanted a bigger move, to 4.25%.\nGovernor Andrew Bailey said he could see the case for a further increase unless there is news that eases the risks to inflation. After that, he said, decisions would depend on energy prices and inflation figures. The Bank expects inflation to approach 5% by the middle of next year. Trading Economics lists October's CPI rate at 3.6%.\nThe committee meets again on 17 December. It was the first increase since the Iran war began, and the war has raised energy costs.",
-    "why": "Bank Rate feeds through to mortgages, loans and savings, so the next decision matters to many households."
+    "headline": "Bank of England set for another interest rate rise next week",
+    "body": "Traders think there is nearly a 90 per cent chance that the Bank of England will raise interest rates again on 17 December. In November it increased Bank Rate by 0.25 percentage points to 4 per cent, the first rise since 2023. The vote was eight to one, with one member wanting a larger rise to 4.25 per cent.\nThe Bank now expects inflation to rise to about 5 per cent by the middle of 2027, compared with 3.6 per cent in October. It says the war in the Middle East is the main cause, because it has raised energy prices. It warned that the risks are to the upside unless the conflict is settled.\nGovernor Andrew Bailey has said more rises are possible, though the Bank may later wait for more evidence on energy prices and inflation before acting.\nNovember's inflation figures are published on 16 December, a day before the decision.",
+    "why": "The decision will shape borrowing costs for homeowners, businesses and the government."
    },
    {
-    "headline": "Bank of England rate at 4%: what to expect on 17 December",
-    "body": "The Bank of England lifted Bank Rate by a quarter of a percentage point to 4% on 5 November. Eight of nine rate-setters voted for the rise, while one argued for a bigger increase to 4.25%.\nGovernor Andrew Bailey said that unless there is news that softens inflation risks, he could see an argument for raising rates again. He added that later decisions would be more conditional, depending on energy prices and inflation. The Bank expects inflation to come close to 5% by the middle of 2027, and the latest figure Trading Economics shows is 3.6% for October.\nThe next decision is due on 17 December. The November move was the first rise since the Iran war began, which has pushed up energy prices.",
-    "why": "Higher rates make borrowing dearer for homeowners and firms but can help savers, so each decision has real effects."
+    "headline": "Bank of England likely to lift interest rates again",
+    "body": "The Bank of England is very likely to raise interest rates again on 17 December, according to financial markets, which put the chance at nearly 90 per cent. Last month it raised its main rate, called Bank Rate, to 4 per cent from 3.75 per cent. That was its first rise since 2023, and eight of the nine committee members voted for it.\nThe Bank expects prices to rise faster, with inflation reaching about 5 per cent by the middle of next year. In October it stood at 3.6 per cent. Officials say the war in the Middle East has pushed up energy costs, and unless it is settled, prices could rise even more.\nGovernor Andrew Bailey says further increases are possible, but the Bank may become more cautious and look at the evidence first.\nThe latest inflation numbers come out on 16 December.",
+    "why": "Higher rates make loans dearer but are meant to bring price rises under control."
    },
    {
-    "headline": "The Bank of England has raised interest rates to 4%, and may do so again",
-    "body": "The Bank of England has put its main interest rate up to 4%. The rise, of a quarter of a percentage point, was agreed on 5 November by eight votes to one. The one member who disagreed wanted a bigger rise, to 4.25%.\nThe Bank's governor, Andrew Bailey, said he could see a reason for raising rates again unless there is good news on prices. He said later choices would depend on energy prices and inflation. The Bank thinks inflation could reach nearly 5% by the middle of 2027. The latest figure we have is 3.6% for October.\nThe Bank will decide again on 17 December. This was its first rise since the Iran war began, which has made energy more expensive.",
-    "why": "Interest rates affect what people pay on loans and mortgages and what they earn on savings."
+    "headline": "Bank of England expected to raise interest rates again next week",
+    "body": "The Bank of England is expected to raise interest rates again on 17 December. Financial markets think this is nearly 90 per cent likely. In November the Bank increased its main interest rate, known as Bank Rate, from 3.75 to 4 per cent. It was the first rise since 2023, and eight of nine decision-makers backed it.\nThe Bank thinks inflation, the speed at which prices rise, could reach about 5 per cent by the middle of 2027. It was 3.6 per cent in October. The Bank says the war in the Middle East is pushing up energy prices, which feeds into the cost of many things.\nGovernor Andrew Bailey says more rises are possible, but the Bank may later decide after looking at the data. New inflation figures are published on 16 December.",
+    "why": "Interest rate changes touch mortgages, savings and the cost of running a business."
    },
    {
-    "headline": "Interest rates are now 4%, and the Bank of England is watching prices closely",
-    "body": "The Bank of England sets the main interest rate for the UK, called Bank Rate. On 5 November it raised the rate to 4%, up from 3.75%. This is the rate that influences what banks charge people who borrow and pay people who save.\nEight members of the committee voted for the rise. One wanted a bigger rise. The governor, Andrew Bailey, said he could see a reason to raise rates again if prices keep climbing, but that future choices would depend on energy costs and inflation, which means how fast prices rise. The Bank expects inflation to be close to 5% by the middle of 2027.\nThe next decision is on 17 December. This was the first rise since the Iran war began, which pushed up the cost of energy.",
-    "why": "A higher rate can make mortgages and loans cost more, while giving savers a little extra."
+    "headline": "Bank of England may raise interest rates again next week",
+    "body": "The Bank of England will announce its next interest rate decision on 17 December, and most investors expect another rise. The Bank sets a rate that guides how much it costs to borrow money. In November it raised that rate to 4 per cent, the first rise since 2023. One member of its committee wanted it to go even higher.\nThe Bank is worried because prices are rising faster. Inflation was 3.6 per cent in October and the Bank thinks it could hit about 5 per cent by the middle of next year. It says the war in the Middle East has made energy more expensive, and that affects prices everywhere.\nThe Bank's governor, Andrew Bailey, says more rises could come, but that the Bank will look at the evidence first. The latest inflation figures arrive on 16 December.",
+    "why": "When borrowing costs rise, families with mortgages and loans can pay more each month."
    },
    {
-    "headline": "Interest rates in the UK are 4% and may rise again",
-    "body": "The Bank of England controls the main interest rate in the UK. On 5 November it raised the rate from 3.75% to 4%. When this rate goes up, banks usually charge more for loans and mortgages, and they often pay a bit more to people with savings.\nThe Bank did this because it is worried about inflation, which is the speed at which prices rise. It thinks inflation could reach nearly 5% by the middle of next year. The Bank's governor, Andrew Bailey, said another rise is possible if the news on prices does not get better. The latest price figure we found is 3.6% for October.\nThe Bank will decide again on 17 December. The Iran war has pushed up energy costs, which is one reason prices are rising.",
-    "why": "Interest rates touch many families' bills, from mortgages to savings accounts."
+    "headline": "The Bank of England may put up interest rates again",
+    "body": "The Bank of England will decide on 17 December whether to raise interest rates again. Most people who trade in financial markets think it will. The interest rate is the price of borrowing money. When it goes up, loans and mortgages usually cost more, and savers can earn more.\nIn November the Bank raised the rate to 4 per cent. That was the first rise since 2023. The Bank is doing this because prices are going up faster. This is called inflation. It was 3.6 per cent in October, and the Bank thinks it may reach about 5 per cent by the middle of next year.\nThe Bank says the war in the Middle East is a big reason, because it has pushed up the cost of energy. Its governor, Andrew Bailey, says more rises are possible. New price figures come out on 16 December.",
+    "why": "It affects how much families pay on mortgages and loans, and what savers earn."
    },
    {
-    "headline": "Interest rates went up to 4% and could rise again",
-    "body": "The Bank of England sets the main interest rate in the UK. On 5 November it raised that rate to 4%. Before, it was 3.75%. Banks use this rate to decide what to charge on loans and mortgages. They also use it to decide what to pay on savings.\nThe Bank did this because prices are rising. Rising prices are called inflation. The Bank thinks inflation could reach nearly 5% by the middle of next year. Its boss, Andrew Bailey, said another rise could happen.\nThe Bank will decide again on 17 December. The Iran war has made energy cost more. That is one reason prices are going up. Families with mortgages may pay more each month.",
-    "why": "Interest rates change what families pay on loans and what they earn on savings."
+    "headline": "The Bank of England may raise the cost of borrowing again",
+    "body": "The Bank of England is the UK's central bank. On 17 December it will decide whether to put up its main interest rate again. Most people who watch the markets think it will.\nAn interest rate is the price you pay for borrowing money, such as a mortgage. Last month the Bank raised its rate to 4 per cent, the first rise since 2023. It did this because prices are going up quickly. In October they were 3.6 per cent higher than a year before, and the Bank thinks they could be about 5 per cent higher by the middle of next year.\nThe Bank blames the war in the Middle East, which has made energy more expensive. Its governor, Andrew Bailey, says more rises are possible. New price figures are out on 16 December.",
+    "why": "It changes what many families pay on loans and what savers earn."
    },
    {
-    "headline": "The Bank of England put interest rates up to 4%",
-    "body": "The Bank of England is the bank for the whole country. It decides the main interest rate. This rate affects what people pay when they borrow money and what they earn when they save it.\nOn 5 November the Bank raised the rate to 4%. It was 3.75% before. The Bank did this because prices are rising too fast. When prices rise, the same money buys less. This is called inflation. The Bank thinks prices could be rising by nearly 5% a year by the middle of 2027.\nThe head of the Bank, Andrew Bailey, said it might raise the rate again. The Bank will decide on 17 December. The war with Iran has made energy more expensive, and that is one reason prices are going up.",
-    "why": "If the rate goes up, loans and mortgages can cost families more."
+    "headline": "The Bank of England might raise interest rates again",
+    "body": "The Bank of England is a special bank that helps look after the UK's money. Next Thursday, 17 December, it will decide whether to raise interest rates again. Most experts think it will.\nAn interest rate is the extra money you pay when you borrow, such as for a house. Last month the Bank raised the rate to 4 per cent. It does this when prices are rising too quickly. Rising prices are called inflation. In October prices were 3.6 per cent higher than a year before, and the Bank thinks this could reach about 5 per cent by the middle of next year.\nThe Bank says the war in the Middle East has made energy cost more, and that pushes up many prices. Its boss, Andrew Bailey, says more rises could happen. New price figures arrive on 16 December.",
+    "why": "Higher rates can make mortgages cost more, but they aim to stop prices rising too fast."
    },
    {
-    "headline": "Interest rates have gone up, and they might go up again",
-    "body": "The Bank of England is in charge of a big number called the interest rate. It is now 4%. It was 3.75% before. On 5 November the Bank made it go up a little.\nThe rate is like the price of borrowing money. If you borrow, you pay a bit extra back. If you save money in a bank, the bank pays you a bit extra. A higher rate makes borrowing cost more.\nThe Bank did this because prices are going up fast. When prices go up, your pocket money buys less. The Bank thinks prices will keep rising until next summer. The head of the Bank said it might raise the rate again. The Bank will decide on 17 December. The war has made energy cost more, so many things cost more too.",
-    "why": "It can change how much families pay each month on loans."
+    "headline": "The Bank of England may make borrowing cost more",
+    "body": "The Bank of England looks after money in the UK. It sets an interest rate. This is the extra you pay when you borrow money. It is also the extra a bank pays you when you save.\nLast month the Bank put the rate up to 4 per cent. Next week, on 17 December, it will decide again. Many experts think it will put the rate up once more.\nWhy would it do this? Prices are going up fast. This is called inflation. Last year's price of a basket of shopping has risen by 3.6 per cent. The Bank thinks it could reach about 5 per cent by the middle of next year. A war in the Middle East has made energy cost more, and that makes many things cost more.\nThe boss of the Bank, Andrew Bailey, says more rises could come.",
+    "why": "People with mortgages may pay more, while people who save may earn a little more."
    },
    {
-    "headline": "Why the Bank is making borrowing cost more",
-    "body": "Imagine you lend a friend some of your pocket money. You might ask for a little extra back as a thank you. That extra is called interest. The Bank of England is like the boss of interest for the whole country.\nOn 5 November the Bank made the extra a bit bigger. Now it is 4 out of every 100 pounds a year. The Bank did it because prices in shops are going up. When prices go up, your pocket money buys less sweets than before.\nThe Bank hopes that a bigger extra will slow the price rises. It said it might do it again. It will decide on 17 December. The war far away has made energy cost more, and that makes many things cost more.",
-    "why": "Grown-ups use this rate to decide how much to borrow, which can change what families can spend."
+    "headline": "Why the Bank might make borrowing cost more",
+    "body": "Imagine you borrow some pocket money from a friend. You promise to give back a little extra. That little extra is like interest. The Bank of England is the bank for the whole country, and it sets the main interest rate.\nLast month it made the rate 4 out of every 100. Next week it will choose again, and many grown-ups think it will make it a bit bigger.\nWhy? Things in the shops are costing more. Grown-ups call this inflation. A war far away has made energy, like petrol and gas, cost more, and that makes lots of things cost more too.\nThe Bank hopes that making borrowing cost more will slow the price rises down, a bit like a gentle brake on a bike. Its boss is called Andrew Bailey.",
+    "why": "It may change how much families pay back on loans, so grown-ups pay close attention."
    }
   ]
  },
  {
-  "id": "wall-street-sell-off-dec-10",
+  "id": "us-stocks-friday-sp500-up-weekly-loss",
   "order": 2,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-  "headline": "Wall Street sells off: S&P 500 closes down 2.91% at 7,046.57 as Dow drops almost 1,600 points",
+  "headline": "S&P 500 closes up 0.28% on Friday but still ends a second losing week",
   "terms": [
    {
     "term": "S&P 500",
-    "meaning": "An index tracking the share prices of 500 large US companies, used as a measure of the whole market."
+    "meaning": "An index tracking the share prices of 500 large US companies."
    },
    {
     "term": "Nasdaq Composite",
-    "meaning": "A US stock index weighted towards technology firms."
+    "meaning": "An index dominated by technology companies listed in New York."
    }
   ],
   "levels": [
    {
-    "headline": "Wall Street sells off: S&P 500 closes down 2.91% at 7,046.57 as Dow drops almost 1,600 points",
-    "body": "US stocks fell sharply on Thursday 10 December, in a completed trading session. The S&P 500 slid 2.91% to close at 7,046.57. The Dow Jones Industrial Average lost 1,586.58 points, or 3.13%, to close at 49,148.59, its worst day since 5 November. The Nasdaq Composite fell 3.03% to 23,334.34.\nCNBC tied the fall partly to a blow to the artificial intelligence trade after Nvidia-backed Nscale paused construction on a data centre campus in West Virginia. Nvidia shares fell about 5% and approached a new 2026 low, while Advanced Micro Devices and Intel each dropped around 7%.\nAnalysts also pointed to a hawkish Federal Reserve meeting on Wednesday, persistent inflation and the unwinding of speculative trades. Stock futures dipped again afterwards.",
-    "why": "Share prices influence pension pots, savings and business confidence well beyond the United States."
+    "headline": "S&P 500 closes up 0.28% on Friday but still ends a second losing week",
+    "body": "The S&P 500 closed up on Friday 11 December, the last completed trading session, rising 0.28 per cent to 7,066.17. The Nasdaq Composite gained 1.09 per cent to 23,587.96 as technology shares rallied. The Dow Jones Industrial Average fell 154.71 points, or 0.31 per cent, to 48,993.88.\nDespite the gains, the S&P 500 and the Dow each lost more than 3 per cent over the week, their second weekly loss in a row. The Nasdaq also had a losing week, down more than 2 per cent.\nThe week was dominated by the Federal Reserve, which on Thursday raised interest rates by a quarter of a percentage point and signalled two more quarter-point rises in 2027. Thursday's sell-off was also driven by worries about artificial intelligence, after Nvidia-backed Nscale paused construction of a data centre linked to Anthropic.",
+    "why": "US share prices influence pensions, savings and investment funds held by people around the world."
    },
    {
-    "headline": "S&P 500 falls 2.91% to 7,046.57 as the Dow sheds almost 1,600 points",
-    "body": "US shares dropped sharply on Thursday 10 December, with trading finished for the day. The S&P 500 fell 2.91% to end at 7,046.57. The Dow lost 1,586.58 points, or 3.13%, closing at 49,148.59, its worst day since 5 November. The Nasdaq Composite lost 3.03% to finish at 23,334.34.\nCNBC linked the slide partly to worries about artificial intelligence spending, after Nvidia-backed Nscale paused work on a data centre site in West Virginia. Nvidia fell about 5% and Advanced Micro Devices and Intel fell about 7% each.\nOther causes cited were a hawkish Federal Reserve meeting on Wednesday, stubborn inflation and traders unwinding risky bets. Futures pointed to a further dip.",
-    "why": "Big market falls can hit pension funds and savers, and can make companies cautious about investing."
+    "headline": "US stocks rise on Friday but main indexes still lose ground over the week",
+    "body": "US shares ended Friday 11 December higher in two of three main indexes. The S&P 500 rose 0.28 per cent to close at 7,066.17, and the Nasdaq Composite climbed 1.09 per cent to 23,587.96 as technology stocks rallied. The Dow Jones Industrial Average slipped 0.31 per cent, or 154.71 points, to 48,993.88.\nOver the whole week the S&P 500 and the Dow each fell by more than 3 per cent, their second straight weekly decline. The Nasdaq lost more than 2 per cent.\nInvestors had been rattled on Thursday after the Federal Reserve raised interest rates by a quarter of a percentage point and indicated two more rises in 2027. Concerns about artificial intelligence also weighed, after Nscale paused building a data centre linked to Anthropic.",
+    "why": "Falls in US shares can affect pension funds and investor confidence worldwide."
    },
    {
-    "headline": "Wall Street suffers its worst day in over a month: S&P 500 down 2.91%",
-    "body": "US stocks had a sharp fall on Thursday 10 December, and the trading day is complete. The S&P 500 closed down 2.91% at 7,046.57. The Dow dropped 1,586.58 points, or 3.13%, to 49,148.59, its worst day since 5 November. The tech-heavy Nasdaq Composite lost 3.03% to close at 23,334.34.\nCNBC said the sell-off was partly caused by a blow to the artificial intelligence boom. Nscale, a company backed by Nvidia, paused building a data centre in West Virginia. Nvidia shares fell about 5%, and chip makers AMD and Intel each lost around 7%.\nAnalysts also blamed a hawkish Federal Reserve meeting, ongoing inflation and traders closing speculative positions.",
-    "why": "Falling markets can reduce the value of pensions and make firms more cautious."
+    "headline": "S&P 500 edges up on Friday after a rough week for US shares",
+    "body": "The S&P 500 closed higher on Friday 11 December, the latest full trading day. It rose 0.28 per cent to 7,066.17. The Nasdaq, which has many technology firms, jumped 1.09 per cent to 23,587.96. The Dow Jones index dipped 0.31 per cent to 48,993.88.\nEven so, it was a poor week overall. The S&P 500 and the Dow both lost more than 3 per cent, and the Nasdaq fell by more than 2 per cent. It was the second week in a row of losses for the S&P 500 and the Dow.\nThe Federal Reserve, the US central bank, raised interest rates by a quarter of a percentage point on Thursday and said it expects two more rises next year. Worries about the future of artificial intelligence also hit shares.",
+    "why": "Share prices reflect how confident investors feel about the world's biggest economy."
    },
    {
-    "headline": "US stocks fall sharply: the S&P 500 is down 2.91%",
-    "body": "US share prices fell a lot on Thursday 10 December. The stock market has closed for the day. The S&P 500, which follows 500 big US companies, closed down 2.91% at 7,046.57. The Dow, another well-known index, lost 1,586.58 points, or 3.13%, ending at 49,148.59. That was its worst day since 5 November. The Nasdaq, full of technology firms, fell 3.03% to 23,334.34.\nPart of the reason was a setback for artificial intelligence companies. Nscale, which is backed by chip maker Nvidia, stopped building a data centre in West Virginia. Nvidia shares dropped about 5%.\nInvestors were also nervous about the Federal Reserve's hawkish meeting, which means it signalled more interest rate rises, and about stubborn inflation.",
-    "why": "Share price falls can affect pensions and savings, even for people who never buy shares directly."
+    "headline": "US shares rise on Friday, but it was still a bad week",
+    "body": "The S&P 500, which tracks 500 large US companies, closed up on Friday 11 December. It rose 0.28 per cent to 7,066.17. The Nasdaq, packed with technology firms, rose 1.09 per cent to 23,587.96. The Dow, which follows 30 big companies, fell 0.31 per cent to 48,993.88.\nThe week as a whole was poor. The S&P 500 and the Dow each lost more than 3 per cent, and the Nasdaq lost more than 2 per cent. For the S&P 500 and the Dow it was the second losing week in a row.\nOn Thursday the US central bank, the Federal Reserve, put up interest rates by a quarter of a percentage point and said two more rises could follow in 2027. Investors also worried about artificial intelligence companies.",
+    "why": "When shares fall, the value of many people's pensions and savings can fall too."
    },
    {
-    "headline": "Big US share prices dropped by about 3% in one day",
-    "body": "On Thursday 10 December, the American stock market had a very bad day. The market has now closed. An index is a score that follows many companies together. The S&P 500 index fell 2.91% and ended at 7,046.57. The Dow index fell 3.13% to 49,148.59, and the Nasdaq index fell 3.03% to 23,334.34.\nOne cause was a problem for artificial intelligence companies. Nscale, a firm backed by chip maker Nvidia, paused work on a big building that holds computers for AI. Nvidia's share price fell about 5%.\nInvestors were also worried because the Federal Reserve, the US central bank, said on Wednesday that it may raise interest rates more, and because prices are still rising.",
-    "why": "Many people's pensions and savings are linked to share prices."
+    "headline": "US shares end the week lower, even though Friday was a good day",
+    "body": "On Friday 11 December, the S&P 500 index closed 0.28 per cent higher, at 7,066.17. An index is a measure of how a group of company shares is doing. The Nasdaq index, which has lots of technology companies, rose 1.09 per cent to 23,587.96. The Dow index fell slightly, by 0.31 per cent, to 48,993.88.\nBut over the whole week, shares lost value. The S&P 500 and the Dow each fell by more than 3 per cent, and the Nasdaq fell by more than 2 per cent.\nOne reason was the Federal Reserve, the central bank of the United States. On Thursday it raised interest rates, which makes borrowing dearer, and said it expects two more rises next year. People also worried about companies working on artificial intelligence.",
+    "why": "Many people's pensions hold US shares, so big moves in prices matter."
    },
    {
-    "headline": "US share prices fell sharply on Thursday",
-    "body": "A share is a tiny piece of a company. People buy and sell shares every day. On Thursday 10 December, many share prices in the United States went down at the same time. The market has closed, so these are the final numbers for the day.\nThe S&P 500 is a score that follows 500 big companies. It fell by 2.91%. The Dow and the Nasdaq, two other scores, each fell by about 3%.\nOne reason was that a company called Nscale stopped building a big computer centre for artificial intelligence, or AI. Another reason was that the US central bank said it may raise interest rates again. Interest rates are the price of borrowing money. When borrowing costs more, companies and investors get worried and sell shares.",
-    "why": "Share prices can change how safe people feel about their pensions and savings."
+    "headline": "Friday was a good day for US shares, but the week was not",
+    "body": "Shares are small pieces of companies that people can buy and sell. Experts use lists called indexes to see how shares are doing. On Friday 11 December, the S&P 500 list went up a little, by 0.28 per cent, to 7,066.17. The Nasdaq list, full of technology firms, went up by 1.09 per cent. The Dow list went down by 0.31 per cent.\nBut over the whole week, shares went down. The S&P 500 and the Dow each lost more than 3 per cent. That was the second week in a row of falls for them.\nThe US central bank, the Federal Reserve, raised interest rates on Thursday. That means borrowing costs more. It also said it may do the same twice more next year. Shares also fell because people worry about artificial intelligence.",
+    "why": "Share prices show how worried or hopeful investors feel about the future."
    },
    {
-    "headline": "American shares fell by about 3% on Thursday",
-    "body": "On Thursday 10 December, share prices in the US fell fast. The day is over, so these are final numbers. A share is a small piece of a company. Three scores follow lots of shares. They are the S&P 500, the Dow and the Nasdaq. Each fell by about 3%.\nThe S&P 500 ended at 7,046.57. It was down 2.91%. The Dow ended at 49,148.59. The Nasdaq ended at 23,334.34.\nOne reason was a problem for AI firms. A company called Nscale stopped building a big computer centre. The US central bank also said it may raise interest rates more. Investors felt nervous and sold shares.",
-    "why": "Many people's pensions and savings are linked to share prices."
+    "headline": "US shares rose on Friday but fell over the week",
+    "body": "On Friday 11 December, the S&P 500, a list that follows 500 big US companies, went up by 0.28 per cent. The Nasdaq, which has many technology firms, went up by 1.09 per cent. The Dow, which follows 30 large companies, went down by 0.31 per cent.\nThe whole week was bad, though. The S&P 500 and the Dow each lost more than 3 per cent, and the Nasdaq lost more than 2 per cent.\nOn Thursday the US central bank, the Federal Reserve, raised interest rates by a quarter of a percentage point. It said it may do so twice more in 2027. Higher rates make borrowing dearer, and that can make company shares less attractive. People also worried about artificial intelligence firms.",
+    "why": "Share prices affect people's pensions and savings."
    },
    {
-    "headline": "Lots of share prices in America went down",
-    "body": "People can buy a small piece of a company. It is called a share. When many people want to sell their shares, the price goes down. That happened in America on Thursday 10 December. The day is over now, so we know the final numbers.\nThree big scores follow groups of companies. They are the S&P 500, the Dow and the Nasdaq. Each went down by about 3 out of every 100 parts.\nOne reason was that a company called Nscale stopped building a big building full of computers for AI. AI means computers that can do clever jobs. The other reason was that the people in charge of America's money said borrowing might get more expensive. Investors felt nervous, so they sold shares.",
-    "why": "The ups and downs of shares can affect the money that grown-ups save."
+    "headline": "US shares went up on Friday but fell over the week",
+    "body": "A share is a tiny slice of a company. People buy shares hoping the company will do well. A list called the S&P 500 follows 500 big US companies. On Friday it went up a little, by 0.28 per cent. Another list, the Nasdaq, went up by more, 1.09 per cent. A third list, the Dow, went down by 0.31 per cent.\nBut look at the whole week. The S&P 500 and the Dow both lost more than 3 per cent. That is the second week in a row they have gone down.\nThe United States has a central bank called the Federal Reserve. On Thursday it raised interest rates. That makes borrowing money cost more. It said it may do this twice more next year. People also feel worried about companies that make artificial intelligence.",
+    "why": "Falling share prices can make people feel less sure about money."
    },
    {
-    "headline": "Share prices fell and people felt worried",
-    "body": "Some companies share their ownership with other people. A small piece is called a share. Shares go up and down in price, like toys that people trade at school. On Thursday 10 December many shares in America went down all at once. The day is finished, so those are the final numbers.\nThree scores tell us how groups of companies are doing. They are called the S&P 500, the Dow and the Nasdaq. Each score fell by about 3 out of 100.\nOne reason was that a company stopped building a huge computer centre for AI. The other reason was news that borrowing money might cost more. People got nervous and sold their shares quickly, so prices dropped.",
-    "why": "Many families save for the future by owning shares, so big falls can matter to them."
+    "headline": "Shares in America had a bumpy week",
+    "body": "Think of a share as a tiny piece of a company. Lots of people buy and sell them. Their prices go up and down every day. A list called the S&P 500 follows 500 big American companies. On Friday it went up a little. So did a list called the Nasdaq. A list called the Dow went down a little.\nBut over the whole week, the lists went down. The S&P 500 and the Dow each lost more than 3 out of every 100. That is the second week in a row.\nThe American bank for banks, called the Federal Reserve, made it cost more to borrow money on Thursday. It said it might do it twice more next year. People also feel unsure about computers that can think, called artificial intelligence. So they sold some shares.",
+    "why": "Share prices going up and down can change what grown-ups' savings are worth."
    },
    {
-    "headline": "Why the price of shares went down",
-    "body": "Imagine your class has a toy swap. Everyone wants a rare toy, so its price goes up. Then someone says the toy might break. Suddenly everyone wants to swap theirs away, and the price drops. Something like that happened in America on Thursday 10 December.\nPeople buy tiny pieces of companies, called shares. Three big scores follow lots of companies. All three went down by about 3 out of 100. The day is over, so these are the final numbers.\nOne reason was that a company stopped building a big computer building. Another was news that borrowing money may cost more. Grown-ups got nervous and sold shares. Prices can bounce back, just like a toy that people like again.",
-    "why": "Some grown-ups keep money in shares, so these changes can matter to their families."
+    "headline": "Why share prices wobbled in America",
+    "body": "Imagine your class has a toy swap, and the value of each toy goes up and down depending on how much everyone wants it. Shares are a bit like that. They are tiny pieces of companies, and their prices change every day.\nOn Friday, some prices went up a little and some went down a little. The big list of 500 American companies, called the S&P 500, went up by a small amount. But over the whole week, it went down by more than 3 out of every 100.\nA big bank in America, called the Federal Reserve, made borrowing money cost more this week. It said it may do that twice more next year. Some grown-ups also worry about clever computers, called artificial intelligence, so they sold some shares.",
+    "why": "Share prices can change what people's savings are worth, so grown-ups keep a close eye on them."
    }
   ]
  },
  {
-  "id": "eisenkot-becomes-israel-pm",
+  "id": "uk-inflation-fuel-prices",
   "order": 3,
-  "topic": "Politics",
-  "region": "Middle East",
+  "topic": "Economy",
+  "region": "United Kingdom",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-  "headline": "Gadi Eisenkot wins Knesset vote to become Israel's prime minister, ending Benjamin Netanyahu's tenure",
+  "url": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
+  "headline": "UK inflation at one-year high of 3.6% as fuel prices surge, with new figures due on 16 December",
   "terms": [
    {
-    "term": "Knesset",
-    "meaning": "Israel's parliament, which has 120 seats."
+    "term": "CPI",
+    "meaning": "Consumer Prices Index, the main official measure of inflation."
    },
    {
-    "term": "Minority government",
-    "meaning": "A government that does not hold a majority of seats and needs outside support to pass laws."
+    "term": "Inflation",
+    "meaning": "The rate at which prices rise over time."
    }
   ],
   "levels": [
    {
-    "headline": "Gadi Eisenkot wins Knesset vote to become Israel's prime minister, ending Benjamin Netanyahu's tenure",
-    "body": "Israel's parliament, the Knesset, approved Gadi Eisenkot's minority government on Thursday 10 December by 58 votes to 50, ending Benjamin Netanyahu's time as prime minister.\nEisenkot won with support from Arab members outside his coalition and from ultra-Orthodox lawmakers who had previously backed Netanyahu. Netanyahu lost his majority in the 27 October election, when his alliance won just 53 of the 120 seats. Eisenkot widened his bloc with a last-minute deal with the ultra-Orthodox party United Torah Judaism, which postponed decisions on the de facto exemption from military service for most ultra-Orthodox men.\nEisenkot promised to repeal the outgoing government's judicial overhaul laws. Netanyahu said he was confident of leading the next government. Because the government holds fewer than 61 seats, its collapse would bring new elections.",
-    "why": "Israel's leadership affects the Iran war, the wider region and oil prices."
+    "headline": "UK inflation at one-year high of 3.6% as fuel prices surge, with new figures due on 16 December",
+    "body": "UK consumer price inflation rose to 3.6 per cent in October, a one-year high, driven largely by fuel. Motor fuel prices were 33.2 per cent higher than a year earlier, and CNBC reported record diesel prices. The figure is the Consumer Prices Index, the main official measure of inflation.\nThe rise follows higher energy costs linked to the war in the Middle East. The Bank of England said last month that it expects inflation to reach about 5 per cent by the middle of 2027, and it raised interest rates in response.\nThe Office for National Statistics will publish the November figure on 16 December, with the previous reading of 3.6 per cent the baseline. Economists will watch whether falling oil prices this month begin to ease the pressure.\nHigher fuel costs also feed into the price of food and goods that have to be transported.",
+    "why": "Rising prices reduce what wages and benefits can buy, and they guide the Bank of England's decisions."
    },
    {
-    "headline": "Eisenkot becomes Israel's prime minister, unseating Netanyahu in a 58 to 50 vote",
-    "body": "The Knesset approved Gadi Eisenkot's minority government on Thursday 10 December by 58 votes to 50, which ends Benjamin Netanyahu's period as prime minister.\nEisenkot gained support from Arab lawmakers outside his coalition and from ultra-Orthodox members who had earlier backed Netanyahu. Netanyahu's alliance won only 53 of 120 seats in the 27 October election. Eisenkot enlarged his bloc through a late deal with United Torah Judaism, which delayed decisions on the exemption from military service for most ultra-Orthodox men.\nEisenkot said he would repeal the judicial overhaul legislation passed by the previous government. Netanyahu said he expected to lead the next government. A minority government with fewer than 61 seats is fragile, and if it fell, new elections would follow.",
-    "why": "The change could alter Israel's approach to the Iran conflict and the region."
+    "headline": "UK inflation reaches one-year high of 3.6% on fuel costs",
+    "body": "Inflation in the UK climbed to 3.6 per cent in October, the highest in a year. Fuel was the main reason: motor fuel prices were 33.2 per cent higher than twelve months earlier, and diesel hit record levels. The measure is the Consumer Prices Index.\nHigher energy prices linked to the war in the Middle East lie behind the rise. The Bank of England has said it expects inflation to approach 5 per cent by the middle of 2027 and has raised interest rates to 4 per cent.\nNovember's figure is due on 16 December from the Office for National Statistics. Oil prices have fallen this month, which could help, though effects on shop prices usually take time.\nTransport costs also pass into prices for food and other goods.",
+    "why": "Inflation shapes household budgets and interest rate decisions."
    },
    {
-    "headline": "Netanyahu is out: Gadi Eisenkot wins vote to lead Israel",
-    "body": "Israel's parliament, the Knesset, voted 58 to 50 on Thursday 10 December to approve a minority government led by Gadi Eisenkot. That ends Benjamin Netanyahu's time as prime minister.\nEisenkot won thanks to Arab members who are not part of his coalition and ultra-Orthodox members who used to back Netanyahu. Netanyahu lost his majority in the 27 October election, when his alliance won 53 of the 120 seats. Eisenkot then struck a late deal with the ultra-Orthodox party United Torah Judaism. It put off decisions on the exemption from military service that most ultra-Orthodox men enjoy.\nEisenkot has vowed to repeal the previous government's changes to the justice system. Netanyahu says he will lead the next government. With under 61 seats, the new government could collapse and force an election.",
-    "why": "The new government may take a different line on the Iran war, which matters for oil and security."
+    "headline": "UK inflation hits a one-year high as petrol and diesel costs jump",
+    "body": "Prices in the UK were 3.6 per cent higher in October than a year earlier. That is the fastest rise in a year. The main cause was fuel. Petrol and diesel cost 33.2 per cent more than in October last year, and diesel reached record prices.\nThe higher costs are linked to the war in the Middle East, which has pushed up the price of energy. The Bank of England expects price rises to speed up to about 5 per cent by the middle of next year, and it has already raised interest rates to 4 per cent.\nThe next official figure, for November, will be published on 16 December. Oil prices have dropped lately, but it can take weeks before shops pass on any savings.",
+    "why": "It means everyday items can cost more, and wages may not stretch as far."
    },
    {
-    "headline": "Israel gets a new prime minister: Gadi Eisenkot replaces Benjamin Netanyahu",
-    "body": "Israel's parliament, called the Knesset, voted on Thursday 10 December to approve a new government led by Gadi Eisenkot. The vote was 58 to 50. This means Benjamin Netanyahu is no longer prime minister.\nNetanyahu lost his majority in an election on 27 October, when his group won only 53 of the 120 seats. Eisenkot won over some Arab members of parliament and some ultra-Orthodox members who had supported Netanyahu before. He also made a deal that delays a decision on whether most ultra-Orthodox men must do military service.\nEisenkot says he will undo changes to the courts made by the last government. It is a minority government, which means it does not control more than half the seats. That makes it fragile. If it falls, Israel would have to hold another election.",
-    "why": "A new leader in Israel could change how the country handles the Iran war."
+    "headline": "UK prices are rising faster, mostly because of fuel",
+    "body": "Prices in the UK were 3.6 per cent higher in October than a year before. This rate of price rises is called inflation, and it was the highest for a year. The biggest reason was fuel. Petrol and diesel cost 33.2 per cent more than a year earlier, and diesel hit a record price.\nThe higher costs are linked to the war in the Middle East, which has made energy more expensive. Because lorries and vans use fuel, the cost of moving food and goods goes up too.\nThe Bank of England expects inflation to reach about 5 per cent by the middle of next year. New figures for November come out on 16 December. Oil prices have fallen recently, which may help over time.",
+    "why": "Higher prices mean the same money buys less in the shops."
    },
    {
-    "headline": "Israel's new leader is Gadi Eisenkot, not Benjamin Netanyahu",
-    "body": "Israel has a new prime minister. On Thursday 10 December, the country's parliament, the Knesset, voted for Gadi Eisenkot to lead the government. The vote was 58 to 50. Benjamin Netanyahu, who led Israel before, is out.\nAn election on 27 October left Netanyahu's group with only 53 of the 120 seats. That is not enough to rule. Eisenkot got help from Arab members of parliament and from ultra-Orthodox members who used to back Netanyahu. He also made a deal that puts off a hard question about whether ultra-Orthodox men should serve in the army.\nEisenkot's government is a minority one. It holds fewer than 61 seats, so it needs outside help. If it loses that help, there could be a new election. Netanyahu says he will be back.",
-    "why": "The new government may change how Israel acts in the Iran war."
+    "headline": "UK prices are rising faster because fuel costs more",
+    "body": "Inflation means how fast prices go up. In October, UK prices were 3.6 per cent higher than a year earlier. That was the biggest rise for a year. Fuel was the main reason. Petrol and diesel cost 33.2 per cent more, and diesel reached its highest ever price.\nThe cost of fuel is rising because of a war in the Middle East, which has made energy dearer. Lorries and vans need fuel, so food and other goods cost more to deliver, and shops may put their prices up.\nThe Bank of England thinks inflation could reach about 5 per cent next year. The next figures come out on 16 December. Oil has become cheaper this month, which could help later.",
+    "why": "If prices rise faster than pay, families can feel poorer."
    },
    {
-    "headline": "Israel has voted in a new government",
-    "body": "Israel's parliament is called the Knesset. It has 120 seats. On Thursday 10 December, its members voted to pick a new leader, Gadi Eisenkot. He replaces Benjamin Netanyahu, who had led the country for a long time. The vote was 58 for and 50 against.\nA leader needs more than half the seats to be strong. Netanyahu's group won only 53 seats in the election on 27 October. Eisenkot's group is also short of half, so some other members agreed to help him. This is called a minority government. It can be shaky.\nEisenkot says he will undo some changes that were made to Israel's courts. Netanyahu says he is not finished and wants to lead again. If Eisenkot loses his helpers, Israel might have another election.",
-    "why": "Israel is in a war with Iran, so who leads it matters far beyond its borders."
+    "headline": "Prices are going up faster, mainly because of fuel",
+    "body": "Inflation is how quickly prices go up. In October, prices in the UK were 3.6 per cent higher than a year before. That is the highest for a year. The main cause was fuel. Petrol and diesel cost a third more than they did a year ago, and diesel hit a record price.\nFuel costs more because of a war in the Middle East. When fuel costs more, it costs more to drive lorries that bring food to shops. So the shops may charge more too.\nThe Bank of England thinks prices may rise even faster next year. New price figures will be shared on 16 December. Oil has become cheaper this month, so things might get better.",
+    "why": "When prices rise, your pocket money or wages buy less."
    },
    {
-    "headline": "Gadi Eisenkot is Israel's new prime minister",
-    "body": "Israel has a new leader. On Thursday 10 December, Israel's parliament voted for Gadi Eisenkot. The vote was 58 to 50. He replaces Benjamin Netanyahu. The parliament is called the Knesset. It has 120 seats.\nAn election on 27 October left Netanyahu with only 53 seats. That was not enough to stay in charge. Eisenkot got help from Arab members and from some ultra-Orthodox members. He does not hold more than half of the seats himself. That makes his government shaky.\nEisenkot says he will undo changes to the courts. Netanyahu says he wants to lead again. If Eisenkot loses his helpers, Israel could vote again.",
-    "why": "Israel's leader affects the Iran war and the whole region."
+    "headline": "Things cost more because petrol and diesel cost more",
+    "body": "Inflation means prices going up over time. In October, things in the UK cost 3.6 per cent more than a year before. That is the biggest rise in a year. Petrol and diesel cost about a third more, and diesel reached its highest ever price.\nFuel costs more because of a war in the Middle East. Lorries use fuel to bring food and goods to shops. When fuel costs more, delivery costs more, so shops often put up their prices.\nThe Bank of England thinks prices could keep rising faster until next year. People will learn the next figures on 16 December. Oil has got cheaper this month, which may help.",
+    "why": "Rising prices make it harder for families to pay for what they need."
    },
    {
-    "headline": "Israel picks a new leader",
-    "body": "Israel has a new leader. His name is Gadi Eisenkot. The people in Israel's parliament voted for him on Thursday 10 December. The parliament is called the Knesset. Fifty-eight members voted yes and fifty voted no.\nThe leader before him was Benjamin Netanyahu. In an election on 27 October, not enough people voted for his group. So he could not stay in charge.\nEisenkot does not have a big group either. He has fewer than half of the 120 seats. Some other members have agreed to help him. If they change their minds, he could lose his job and Israel might vote again. Eisenkot says he wants to change the rules about judges and courts back to how they were.",
-    "why": "A country's leader makes big choices, including about war and peace."
+    "headline": "Why petrol and shopping cost more",
+    "body": "Inflation means that things cost more than they did before. A year ago, a pack of sweets cost less than it does now. In October, prices in the UK were 3.6 per cent higher than a year before. That is the fastest rise for a year.\nThe biggest reason was petrol and diesel. They cost about a third more than before. A war far away in the Middle East made oil, which becomes fuel, more costly.\nLorries need fuel to bring food to shops. So the shops may charge more. The Bank of England thinks prices may rise even faster next year. New numbers come out on 16 December. Oil has been getting cheaper lately, which may help.",
+    "why": "When things cost more, families have to be careful about what they buy."
    },
    {
-    "headline": "A new boss for Israel",
-    "body": "Think of a school council that must pick a new head. In Israel the group that picks is called the Knesset. On Thursday 10 December, it chose a man called Gadi Eisenkot. Fifty-eight said yes. Fifty said no. The old head, Benjamin Netanyahu, lost his place.\nEisenkot did not get most of the seats for his own team. So other people had to say they would help him. That makes his job wobbly, like a tower of blocks. If helpers walk away, the tower could fall and there might be a new vote.\nEisenkot says he wants to change back some rules about judges that the last team made. Netanyahu says he wants his job back one day.",
-    "why": "The person in charge of a country helps decide if it is at peace or in a fight."
+    "headline": "Why things in the shops cost more",
+    "body": "Have you noticed that sweets or a game cost more than they used to? That is called inflation. It means prices going up over time.\nIn October, things in the UK cost a bit more than a year before, about 3.6 pence more for every pound. The biggest reason was petrol and diesel, the fuel that cars and lorries use. They cost about a third more, because of a war in a faraway place that made oil cost more.\nLorries bring food to shops. When fuel costs more, getting the food to the shop costs more, and the shop may charge more.\nNew numbers will come out on 16 December. Oil has become cheaper lately, so prices may stop climbing.",
+    "why": "If everything costs more, pocket money and wages do not go as far."
    },
    {
-    "headline": "Choosing a new leader, like picking a class captain",
-    "body": "Imagine your class needs a new captain. Each child gets a vote. A boy called Gadi gets 58 votes and the old captain, Benjamin, gets fewer. Gadi becomes captain. That is what happened in Israel on Thursday 10 December, but with grown-ups in parliament.\nGadi Eisenkot did not have enough friends to win on his own. Some other children promised to help him, so he got just enough votes. It is a bit wobbly, like a seat on a tilted chair. If his helpers change their minds, the class might have to vote again.\nGadi says he wants to put back some rules about how judges work. The old captain says he will try again one day.",
-    "why": "Choosing leaders fairly is how many countries keep things calm."
+    "headline": "When things cost more: how fuel affects the shops",
+    "body": "Imagine a shop that sells apples. A lorry brings the apples, and the lorry needs fuel. If the fuel costs more, the shop pays more to get its apples. So the shop might charge you more too. That is what has been happening across the UK.\nGrown-ups call it inflation. It means prices going up. In October, prices were 3.6 pence higher in every pound than a year before. Petrol and diesel went up by about a third because of a war far away.\nThe boss of the money system, the Bank of England, is watching closely. New numbers will come on 16 December. Oil has become cheaper lately, so there is some hope.",
+    "why": "Rising prices mean pocket money and wages buy a little less than before."
    }
   ]
  },
  {
-  "id": "essex-councils-reorganisation-reinstated",
+  "id": "uk-under-16-social-media-ban-26-may-2027",
   "order": 4,
   "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Essex County Council",
-  "url": "https://essex.gov.uk/news/2026/council-reacts-shock-and-disappointment-latest-government-reorganisation-announcement",
-  "headline": "Government reinstates plan to replace all Greater Essex councils with five unitary authorities",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
+  "headline": "UK social media ban for under-16s will start on 26 May 2027",
   "terms": [
    {
-    "term": "Unitary authority",
-    "meaning": "A single council responsible for all local services in an area, replacing the two-tier system of county and district councils."
+    "term": "Ofcom",
+    "meaning": "The UK regulator for communications and online safety."
    },
    {
-    "term": "Local government reorganisation",
-    "meaning": "Government plans to merge or replace councils to change how local services are run."
+    "term": "Age checks",
+    "meaning": "Systems that confirm how old a user really is."
    }
   ],
   "levels": [
    {
-    "headline": "Government reinstates plan to replace all Greater Essex councils with five unitary authorities",
-    "body": "The government has reinstated its earlier plan to replace all existing councils across Greater Essex with five new unitary authorities. Jim McMahon, the Minister for Local Government, announced the decision on Thursday 10 December, reversing a withdrawal of the proposal made in September.\nEssex County Council leader Peter Harris called the decision a shock and a major setback. The council is still weighing its options and awaiting more detail from government. Thurrock Council leader Richard Bingley said the government is minded to go ahead with merging Thurrock with Basildon. He argued the merger would weaken a council he described as on the up.\nLocal government reorganisation is intended to replace the two-tier system of county and district councils with single unitary authorities responsible for all local services.",
-    "why": "Councils run services such as social care, bin collections and planning, so changes to their structure affect residents directly."
+    "headline": "UK social media ban for under-16s will start on 26 May 2027",
+    "body": "The government announced on Monday 7 December that the ban on social media for under-16s will start on 26 May 2027. Ofcom, the regulator, will publish the definitive list of platforms covered on 7 May.\nThe ban is aimed at services where people view content from others and that use engagement features. Euronews lists YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Messaging, email, voice and video calling, online games and audio streaming are exempt.\nPlatforms must use highly effective age checks, and companies that break the rules could be fined up to 10 per cent of their worldwide turnover. The ban was first announced in June, under Keir Starmer, and has been carried forward by Andy Burnham's government. A consultation drew about 116,000 responses.",
+    "why": "It will change how millions of children use the internet and what technology firms must do."
    },
    {
-    "headline": "Ministers revive plan for five new unitary councils across Greater Essex",
-    "body": "The government has brought back its earlier proposal to replace every council in Greater Essex with five new unitary authorities. Local Government Minister Jim McMahon announced it on Thursday 10 December, undoing the September decision to withdraw the plan.\nPeter Harris, leader of Essex County Council, called the move a shock and a major setback and said the council is considering its options while it waits for more detail. Richard Bingley, leader of Thurrock Council, said the government is minded to merge Thurrock with Basildon, which he said would weaken a council that is doing well.\nThe aim of reorganisation is to replace the county and district system with single unitary authorities running all local services.",
-    "why": "Local services such as social care and planning could be organised very differently if the plan goes ahead."
+    "headline": "Under-16s to be banned from social media from 26 May 2027",
+    "body": "The government has confirmed that the ban on social media for under-16s will begin on 26 May 2027. Ofcom will publish the final list of platforms in scope on 7 May.\nThe rules target services where users watch content from others and where engagement features keep them scrolling. Euronews names YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Messaging, email, calls, online games and audio streaming are exempt.\nCompanies must run highly effective age checks, and breaches could bring fines of up to 10 per cent of worldwide turnover. The policy was first announced in June under Keir Starmer, and the current government is going ahead with it. A public consultation received around 116,000 responses.",
+    "why": "Technology firms face heavy fines, and families face a major change to everyday online life."
    },
    {
-    "headline": "Plan to replace Essex's councils with five new ones is back on",
-    "body": "The government has revived its plan to replace all the councils in Greater Essex with five new unitary authorities. Jim McMahon, the Minister for Local Government, announced the change on Thursday 10 December. In September the government had withdrawn the proposal.\nEssex County Council's leader, Peter Harris, described the decision as a shock and a major setback. The council is looking at its options and waiting for more information. Thurrock's leader, Richard Bingley, said the government is minded to merge Thurrock with Basildon, and he argued that would weaken a council that is improving.\nUnitary authorities are single councils that handle all local services, instead of a county council and district councils sharing the work.",
-    "why": "It affects who delivers local services such as care, roads and bins to residents."
+    "headline": "Social media ban for under-16s will start on 26 May 2027",
+    "body": "The UK government has said that children under 16 will be banned from social media from 26 May 2027. Ofcom, which regulates online services, will publish the list of apps covered on 7 May.\nThe ban covers services where people look at other people's content, and Euronews lists YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Messaging, email, calls, online games and audio streaming will not be covered.\nCompanies will have to use strong age checks. If they fail, they could be fined up to 10 per cent of their worldwide income. The plan was first announced in June by Keir Starmer, and the new government under Andy Burnham is carrying it out.",
+    "why": "Millions of young people and the firms behind their favourite apps will be affected."
    },
    {
-    "headline": "The government wants to replace all the councils in Essex with five new ones",
-    "body": "The government has said it will go back to an earlier plan to replace all the councils in Greater Essex with five new ones, called unitary authorities. A minister, Jim McMahon, announced this on Thursday 10 December. In September the government had dropped the plan, so this is a U-turn.\nThe leader of Essex County Council, Peter Harris, said he was shocked and called the decision a major setback. The council is still thinking about what to do. The leader of Thurrock Council, Richard Bingley, said the government wants to join Thurrock with Basildon. He thinks that would weaken his council, which he says is doing well.\nA unitary authority does all the local jobs in one place, rather than having a county council and smaller district councils.",
-    "why": "Councils run services people use every day, so changes can affect many families."
+    "headline": "Under-16s will not be allowed on social media from 26 May 2027",
+    "body": "Children under 16 will be banned from using social media in the UK from 26 May 2027, the government has announced. Ofcom, the online regulator, will publish the full list of apps covered on 7 May.\nApps named by Euronews include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Messaging, email, phone and video calls, online games and music or podcast streaming are not included.\nThe companies must check ages carefully. If they do not, they can be fined up to 10 per cent of the money they make around the world. The idea was first announced in June, and the government led by Andy Burnham is now setting the start date.",
+    "why": "It is one of the biggest changes to children's online lives in the UK."
    },
    {
-    "headline": "Essex councils may be merged into five new ones",
-    "body": "Councils look after local things like rubbish collection, care for older people and the roads. In parts of England, two layers of councils share these jobs. The government wants to simplify this by creating councils called unitary authorities, which do all the jobs in one place.\nOn Thursday 10 December, a minister named Jim McMahon said the government would go back to its plan for Greater Essex. The plan is to replace all the existing councils with five new ones. The government had dropped the idea in September, so this is a change of mind.\nThe leader of Essex County Council, Peter Harris, said he was shocked. The leader of Thurrock Council, Richard Bingley, does not want Thurrock to be joined with Basildon.",
-    "why": "These councils decide on services that people rely on every day."
+    "headline": "Social media will be off limits for under-16s from 26 May 2027",
+    "body": "The government has set a start date for its social media ban for children under 16. It will begin on 26 May 2027. Social media means apps where people share and watch posts and videos.\nA regulator called Ofcom will publish the full list of apps on 7 May. The ban is expected to cover big names such as YouTube, Instagram, Snapchat, TikTok and Facebook. It will not cover messaging, email, phone calls, online games or music streaming.\nThe companies have to check the age of their users properly. If they do not, they could be fined up to 10 per cent of the money they earn around the world. The plan was first announced in June.",
+    "why": "It could change how children talk to friends and spend time online."
    },
    {
-    "headline": "The government is bringing back a plan to change Essex's councils",
-    "body": "A council is a local group that looks after things near where you live. It collects rubbish, helps older people and looks after roads. In Essex, there are lots of separate councils doing this work.\nThe government wants to replace all of them with five new, bigger councils. This plan was stopped in September, but on Thursday 10 December a minister called Jim McMahon said it is back on.\nSome local leaders are not happy. Peter Harris, who leads Essex County Council, said he was shocked. Richard Bingley, who leads Thurrock Council, said the plan would join his area with Basildon, and he thinks that would make his council weaker. The councils are still working out what to do next.",
-    "why": "Local councils affect daily life, from bins to care for older people."
+    "headline": "Children under 16 will not be able to use social media from 26 May 2027",
+    "body": "The UK government has chosen a date for its new social media rule. From 26 May 2027, children under 16 will not be allowed to use social media. These are apps where people share and watch posts, photos and videos.\nOn 7 May, a regulator called Ofcom will say exactly which apps are covered. Apps like YouTube, Instagram, Snapchat and TikTok are expected to be on the list. Messaging, email, calls and games will not be.\nThe companies must check how old people are. If they do not, they could face a big fine of up to 10 per cent of what they earn around the world. The idea was first announced in June.",
+    "why": "It will change online life for young people and their parents."
    },
    {
-    "headline": "The plan for five new Essex councils is back on",
-    "body": "A minister has brought back a plan for Essex. The plan is to swap all the councils in Greater Essex for five new ones. They are called unitary authorities. Each one would do all the local jobs, like bins, roads and care.\nThe government stopped the plan in September. On Thursday 10 December the minister, Jim McMahon, said it was back on. Some local leaders are unhappy.\nPeter Harris leads Essex County Council. He called the news a shock. Richard Bingley leads Thurrock Council. He said Thurrock might be joined with Basildon. He thinks that would make his council weaker. The councils are waiting for more details.",
-    "why": "Councils run services people use every day."
+    "headline": "Social media ban for under-16s will begin in May 2027",
+    "body": "The government has said that from 26 May 2027, children under 16 in the UK will not be allowed to use social media. Social media means apps where people share and watch posts, photos and videos.\nA regulator called Ofcom will publish a full list of the apps on 7 May. Apps for messaging, email, calls and online games will not be on it. The companies that run the apps will have to check people's ages carefully, and they could be fined up to 10 per cent of what they earn around the world if they do not.\nThe plan was first announced in June by the former prime minister, Keir Starmer. The government led by Andy Burnham is now going ahead with it.",
+    "why": "It will change online life for young people and the firms that run the apps."
    },
    {
-    "headline": "Essex may get five new councils",
-    "body": "A council is a group of people who look after a town or county. They sort out rubbish, roads and help for people who need it. Essex has many councils.\nThe government wants to swap them for five new ones. It stopped the idea in September. This week it said it is back. A minister called Jim McMahon told people on Thursday 10 December.\nSome leaders are upset. They say it is a shock. One leader, Richard Bingley, says his area, Thurrock, would be joined with another place called Basildon. He thinks that would make his council weaker. The councils are now thinking about what to do. They are waiting to hear more from the government.",
-    "why": "Councils help with things people need every day."
+    "headline": "No social media for children under 16 from 26 May 2027",
+    "body": "The UK government has said that from 26 May 2027, children under 16 will not be allowed on social media. Social media means apps like Instagram, TikTok and Snapchat, where people share pictures and videos.\nA group called Ofcom, which keeps an eye on the internet, will publish the full list of apps on 7 May. Apps for messaging, email, calls and online games will not be on it.\nThe companies that run the apps must check how old their users are. If they do not, they could be made to pay a very big fine. The idea was first announced in June. Many parents have said they support a minimum age of 16.",
+    "why": "It aims to protect children, and it will change how young people use their phones."
    },
    {
-    "headline": "Changing who looks after the town",
-    "body": "Imagine your school has many small clubs that each look after a different job. One looks after the playground. One looks after the library. Someone says it would be simpler to have five big clubs instead.\nThat is a bit like what is happening in Essex. Councils are the groups who look after things like bins and roads. The government wants to swap many councils for five new ones. It stopped the plan in September, but now it has brought it back.\nSome leaders are surprised and upset. They worry that joining places together might make things worse. They are waiting to find out more before they decide what to do.",
-    "why": "People use council services every day, so how councils are set up matters to them."
+    "headline": "A new rule for phones from May 2027",
+    "body": "The government has chosen a day for a new rule. From 26 May 2027, children under 16 will not be allowed to use social media. Social media are apps like TikTok and Instagram, where people share pictures and videos.\nA group called Ofcom will say exactly which apps are covered. Apps for chatting with friends and family, making calls, and playing games will not be covered.\nThe companies that make the apps must check how old people are. If they do not, they will have to pay a very big fine. Many parents said they liked the idea of a minimum age of 16. The government wants children to be safer online.",
+    "why": "It is meant to keep children safe, but it will change how young people use their phones."
    },
    {
-    "headline": "Mixing up the school clubs",
-    "body": "Think of a school with lots of little groups. One group tidies the yard. Another group helps in the library. Another group looks after the sports kit.\nNow imagine the head teacher says, let us have only five big groups instead. Some children might like that. Others might worry their group would be forgotten.\nThat is a bit like Essex. Councils look after the places where people live. The government wants to swap many councils for five new ones. It put the idea away in September, then took it out again on Thursday 10 December. The leaders of some councils are cross and surprised. They want to know more before they say yes.",
-    "why": "The groups that look after a place can change how well it is cared for."
+    "headline": "No social media apps until you are 16",
+    "body": "Some apps let people share pictures and videos with lots of other people. Grown-ups call them social media. The government has decided that children under 16 will not be allowed to use them from 26 May 2027.\nA group called Ofcom will make the list of apps. Apps for chatting with family, making calls and playing games will not be on it.\nThe companies that make the apps must check how old you are. If they do not, they will have to pay a very big fine, like a huge penalty for breaking the rules.\nGrown-ups want to keep children safe online, a bit like making a rule that you cannot go to a busy road alone until you are older.",
+    "why": "Grown-ups want children to be safer online, so new rules are on the way."
    }
   ]
  },
  {
-  "id": "uk-unemployment-4-6-percent",
+  "id": "uk-suspends-eritrean-visit-visas",
   "order": 5,
-  "topic": "Economy",
+  "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Office for National Statistics",
-  "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/employmentintheuk/november2026",
-  "headline": "UK unemployment rate falls to 4.6% as new labour market figures are due on 15 December",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns",
+  "headline": "UK suspends visit visas for Eritreans after Eritrea refuses to take back its nationals",
   "terms": [
    {
-    "term": "Unemployment rate",
-    "meaning": "The share of people actively looking for work who do not have a job."
+    "term": "Visit visa",
+    "meaning": "Permission to enter the UK for a short stay, such as a holiday or family visit."
    },
    {
-    "term": "Economic inactivity",
-    "meaning": "People who are not working and not looking for work, such as students or those with long-term illness."
+    "term": "Enforced return",
+    "meaning": "Sending someone back to their home country when they have no right to stay."
    }
   ],
   "levels": [
    {
-    "headline": "UK unemployment rate falls to 4.6% as new labour market figures are due on 15 December",
-    "body": "The UK unemployment rate fell by 0.3 percentage points both on the quarter and on the year to 4.6%, according to the Office for National Statistics figures released on 17 November. That is roughly 1.68 million unemployed people.\nThe economic inactivity rate, covering people who are neither working nor looking for work, eased by 0.1 percentage points on the year and on the quarter to 20.8%. Employment rose by about 155,000 over the quarter. The vacancy rate was 2.1% in August to October 2026, down 0.1 percentage points from May to July.\nThe next labour market release is scheduled for 15 December. Strong jobs data can influence Bank of England decisions on interest rates, which it will next set on 17 December.",
-    "why": "Jobs figures show how healthy the economy is and feed into interest rate decisions that affect household finances."
+    "headline": "UK suspends visit visas for Eritreans after Eritrea refuses to take back its nationals",
+    "body": "The UK suspended visit visas for Eritrean nationals from 10 December 2026, in what the Home Office called a first-of-its-kind action. The Home Secretary has blocked Eritreans from getting visas for holidays, family visits and business trips, covering stays of up to six months.\nThe government says Eritrea has refused to facilitate enforced and escorted returns, including of foreign national offenders, since March 2026. The suspension will stay until Eritrea shows sustained improvement in accepting returns of people with no right to remain. A limited number of exemptions meet the UK's international obligations.\nThe Home Office says Eritreans are the most common small boat nationality, nearly one in six arrivals. Eritrea says it does not accept forced returns. The Refugee Council criticised the move, citing repression in Eritrea.",
+    "why": "It shows the government using visas as leverage to secure returns, and it is criticised by refugee groups."
    },
    {
-    "headline": "UK unemployment falls to 4.6%, ONS figures show, with an update due on 15 December",
-    "body": "The Office for National Statistics said on 17 November that the UK unemployment rate fell to 4.6%, down 0.3 percentage points on both the previous quarter and the previous year. That equates to about 1.68 million people.\nEconomic inactivity, which counts people not working and not looking for work, eased by 0.1 percentage points to 20.8%. Employment rose by around 155,000 in the quarter. The vacancy rate stood at 2.1% for August to October, a drop of 0.1 points on May to July.\nThe next release is due on 15 December. Labour market strength is one factor the Bank of England considers when it sets interest rates, with its next decision on 17 December.",
-    "why": "A stronger jobs market can mean better pay prospects, but it can also affect interest rate choices."
+    "headline": "Britain suspends Eritrean visit visas over refused returns",
+    "body": "Britain suspended visit visas for Eritrean nationals from 10 December 2026. The Home Secretary has stopped Eritreans obtaining visas for holidays, family visits and business trips of up to six months. The Home Office called it a first-of-its-kind action.\nThe government says Eritrea has refused to help with enforced and escorted returns, including of foreign national offenders, since March 2026. The suspension remains until Eritrea demonstrates sustained improvements in returns co-operation. A limited number of exemptions apply to meet international obligations.\nThe Home Office says Eritreans are the most common small boat nationality, nearly one in six arrivals. Eritrea says it does not accept forced returns, and the Refugee Council has criticised the ban.",
+    "why": "It is a new way of putting pressure on countries that will not take people back."
    },
    {
-    "headline": "UK unemployment drops to 4.6%, with new figures on 15 December",
-    "body": "UK unemployment fell to 4.6%, the Office for National Statistics reported on 17 November. That is 0.3 percentage points lower than both the previous quarter and a year earlier, and it covers about 1.68 million people.\nThe share of people who are economically inactive, meaning they are neither working nor looking for work, edged down by 0.1 points to 20.8%. About 155,000 more people were in work over the quarter. The vacancy rate, the share of jobs that are unfilled, was 2.1% for August to October, down 0.1 points.\nThe next figures come out on 15 December. The Bank of England watches jobs data when deciding interest rates, and it decides next on 17 December.",
-    "why": "Jobs numbers help the Bank of England decide on interest rates, which affect mortgages and savings."
+    "headline": "UK stops visit visas for people from Eritrea",
+    "body": "From 10 December 2026, the UK has stopped giving visit visas to people from Eritrea. That means Eritreans cannot get a visa to come for a holiday, to see family or to travel for business for up to six months. The Home Office said this had not been done before.\nThe government says Eritrea has refused since March to take back people the UK wants to return, including people convicted of crimes. The stop will remain until Eritrea shows it will co-operate. A small number of exceptions will let the UK meet its international duties.\nEritrean people are the most common nationality among people arriving by small boat, nearly one in six. Eritrea says it does not accept forced returns. The Refugee Council has criticised the decision.",
+    "why": "It shows how the government links visas to cooperation on sending people back."
    },
    {
-    "headline": "Fewer people in the UK are out of work, official figures show",
-    "body": "The number of people in the UK who are out of work and looking for a job has fallen. The Office for National Statistics said on 17 November that the unemployment rate is now 4.6%. That is 0.3 points lower than three months before and a year before. About 1.68 million people are unemployed.\nThe share of people who are not working and not looking for work also dropped a little, to 20.8%. About 155,000 more people had jobs than before. The share of jobs that were empty and waiting to be filled was 2.1%.\nNew figures will come out on 15 December. The Bank of England looks at job numbers when it sets interest rates, and it will decide next on 17 December.",
-    "why": "Whether people can find work affects household incomes and the whole economy."
+    "headline": "The UK stops giving visit visas to people from Eritrea",
+    "body": "The UK has stopped giving visit visas to people from Eritrea. The ban started on 10 December 2026. It covers visits for a holiday, to see family or for work, for up to six months.\nThe government says Eritrea has refused since March to take back people the UK wants to send home, including some who have committed crimes. The UK says the ban will stay until Eritrea agrees to help. There are a few exceptions so that the UK keeps its promises under international rules.\nThe Home Office says Eritreans are the biggest group arriving in small boats, nearly one in six. Eritrea says it will not accept forced returns. The Refugee Council, a charity, says the ban is wrong.",
+    "why": "It is a new tactic in the long argument over small boats and returns."
    },
    {
-    "headline": "The number of people without a job in the UK has gone down",
-    "body": "Every few weeks, a government office called the Office for National Statistics counts how many people in the UK have jobs. On 17 November it said 4.6 out of every 100 people looking for work could not find it. That is lower than three months ago and lower than a year ago.\nIt also found that about 155,000 more people had jobs than three months earlier. The share of people who are not working and are not looking for work, perhaps because they are studying or ill, fell a little, to 20.8%. Fewer jobs were waiting to be filled than before.\nNew figures come out on 15 December. The Bank of England uses job figures to help decide interest rates. It decides next on 17 December.",
-    "why": "A healthy jobs market helps families pay bills."
+    "headline": "The UK stops visit visas for Eritreans",
+    "body": "The UK has stopped giving visit visas to people from Eritrea. A visit visa is permission to come to the UK for a short stay. The stop began on 10 December 2026.\nThe government says Eritrea has not helped the UK send people home since March. This includes people who were found guilty of crimes. The UK says the ban will last until Eritrea starts to help. A few people will be allowed in so the UK follows international rules.\nThe government also says Eritreans are the biggest group coming across the Channel in small boats, nearly one in six. Eritrea says it does not accept people being sent back by force. A charity called the Refugee Council has said the ban is wrong.",
+    "why": "It affects families and shows how countries use rules to put pressure on each other."
    },
    {
-    "headline": "Fewer people in the UK are looking for work and cannot find it",
-    "body": "A job is how most grown-ups earn money. A government office called the Office for National Statistics counts how many people want a job but do not have one. On 17 November it said this was 4.6 out of every 100 people looking for work. That is better than three months ago and better than a year ago.\nIt also said about 155,000 more people had jobs than three months before. About 1.68 million people were still looking for work.\nThe office will share new numbers on 15 December. The Bank of England looks at these numbers when it decides the price of borrowing money. It makes its next choice on 17 December.",
-    "why": "When more people have jobs, more families can pay for what they need."
+    "headline": "No visit visas for people from Eritrea",
+    "body": "The UK has stopped giving visit visas to people from Eritrea. A visit visa is a permit to visit a country for a short time. This began on 10 December 2026.\nThe UK government says Eritrea has not helped it send people home since March. Some of these people have done crimes. The UK says it will keep the ban until Eritrea starts to help. A few people will still be allowed to come.\nThe government also says that Eritreans are the biggest group coming across the sea in small boats, nearly one in six. Eritrea says it will not take people back by force. A charity called the Refugee Council says the ban is unfair to people who fear their government.",
+    "why": "It shows how a disagreement between two countries can affect ordinary people."
    },
    {
-    "headline": "UK unemployment has fallen to 4.6%",
-    "body": "A government office counts jobs in the UK. It is called the Office for National Statistics. On 17 November it shared new numbers. They showed that fewer people are out of work.\nThe unemployment rate is now 4.6%. That means about 4.6 in every 100 people who want a job cannot find one. A year ago it was higher. About 1.68 million people are unemployed. About 155,000 more people had jobs than three months before.\nThe office will share new numbers on 15 December. The Bank of England looks at these numbers when it sets interest rates. It will decide on 17 December.",
-    "why": "More jobs can mean more money for families."
+    "headline": "UK stops visit visas for people from Eritrea",
+    "body": "The UK has stopped giving visit visas to people from Eritrea. A visit visa is permission to come to the UK for a short stay. The stop began on 10 December 2026 and covers holidays, family visits and work trips of up to six months.\nThe government says Eritrea has refused since March to take back people the UK wants to send home, including people who have broken the law. It says the stop will last until Eritrea starts to help. A few exceptions will remain so that the UK keeps to international rules.\nThe Home Office says Eritreans are the biggest group arriving in small boats. Eritrea says it does not accept forced returns, and the Refugee Council has criticised the ban.",
+    "why": "It shows the UK using travel rules to press another country over returns."
    },
    {
-    "headline": "More people in the UK have jobs",
-    "body": "Most grown-ups have jobs. They get paid for their work. Some grown-ups have no job but want one. A big office in the UK counts them. It told us on 17 November that fewer people are looking for a job and cannot find one.\nThe number is 4.6 out of every 100 people who want to work. Last year the number was higher. About 155,000 more people had jobs than three months before.\nThe office will count again and share the news on 15 December. The Bank of England, which looks after money for the country, will watch the numbers. It will decide about interest rates on 17 December.",
-    "why": "Jobs help families pay for food, homes and fun."
+    "headline": "The UK says no visit visas for Eritrea",
+    "body": "The UK has stopped giving visit visas to people from Eritrea. A visit visa lets you come to the UK for a short time. The rule began on 10 December 2026.\nThe UK government says Eritrea has not helped to take back people the UK wants to send home. Some of them did crimes. The UK says the rule will stay until Eritrea starts helping. A few people will still be let in.\nThe government says many people from Eritrea come to the UK in small boats. Eritrea says it does not agree to people being sent back by force. A charity says the new rule is unfair to people who are afraid of their government.",
+    "why": "It shows the UK is using travel rules to press another country."
    },
    {
-    "headline": "Fewer grown-ups without jobs",
-    "body": "Grown-ups go to work to earn money. That money pays for food, homes and holidays. Some grown-ups want a job but cannot find one yet. A big office counted them and told us the news on 17 November.\nThe news is good. Fewer grown-ups are looking for work and cannot find it. It is about 5 out of every 100. About 155,000 more people had a job than three months before. That is like a very big football crowd.\nThe office will count again on 15 December. The Bank of England will use the news to help choose what to do about interest rates on 17 December.",
-    "why": "When more people have jobs, families have more to spend."
+    "headline": "A country stops visits from another country",
+    "body": "The UK has made a new rule. People from a country called Eritrea can no longer get a visa to visit the UK. A visa is a paper that lets you visit for a while. The rule started on 10 December 2026.\nThe UK did this because Eritrea would not take back some of its people who had to leave the UK. The UK says the rule will stay until Eritrea agrees to help.\nSome people say the rule is fair. A charity says it is not fair, because many people from Eritrea are afraid of their government. A few people will still be allowed in.",
+    "why": "It shows that arguments between countries can change who can travel."
    },
    {
-    "headline": "More grown-ups have jobs",
-    "body": "Imagine a big school fair where lots of people sell cakes. Some people want to sell cakes but have no stall. A big office counted how many grown-ups in the UK want a job but do not have one. On 17 November it said the number has gone down.\nAbout 5 out of every 100 grown-ups who want work do not have it. That is fewer than last year. About 155,000 more people now have jobs than before, which is like filling a huge football stadium.\nThe office will count again on 15 December. The bank that helps look after the country's money will use the news to make a choice on 17 December.",
-    "why": "People with jobs can earn money to look after their families."
+    "headline": "When countries argue about who can visit",
+    "body": "Imagine two schools. One school asks the other to take back a pupil who has to move. The other school says no. So the first school says, then your pupils cannot visit us. Countries can sometimes act a bit like this.\nThe UK has stopped giving visit visas, which are special visit papers, to people from a country called Eritrea. The UK says Eritrea would not take back some of its people who had to leave.\nSome grown-ups think this is fair. A charity says it is not fair on families. The UK says the rule will stay until Eritrea agrees to help.",
+    "why": "It shows arguments between countries can change what ordinary families are allowed to do."
    }
   ]
  },
  {
-  "id": "overseas-donations-cap-crypto-ban",
+  "id": "eurozone-inflation-eases-ecb-hike-expected",
   "order": 6,
-  "topic": "Politics",
-  "region": "United Kingdom",
-  "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/cap-on-donations-from-overseas-electors-and-ban-on-crypto-donations-to-protect-democracy",
-  "headline": "Government plans £100,000 cap on overseas donations and ban on crypto gifts to UK politics",
-  "terms": [
-   {
-    "term": "Overseas electors",
-    "meaning": "UK citizens living abroad who are registered to vote in UK elections."
-   },
-   {
-    "term": "Representation of the People Bill",
-    "meaning": "A bill in Parliament that changes election and political finance rules."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Government plans £100,000 cap on overseas donations and ban on crypto gifts to UK politics",
-    "body": "The government is taking forward a £100,000 annual cap on donations from overseas electors and a ban on cryptocurrency donations to political parties. The measures are being added as amendments to the Representation of the People Bill, which also tightens company donation eligibility and strengthens \"Know Your Donor\" checks.\nThe proposals follow the Rycroft Review, led by Philip Rycroft, which Housing Secretary Steve Reed ordered after the case of former MEP Nathan Gill. It was published on 25 March 2026 and made 17 recommendations. It found that routing money through overseas electors risks foreign funds entering UK politics, and that cryptocurrency ownership is hard to verify.\nA government response published on 6 July set out how each recommendation would be taken forward.",
-    "why": "Rules on who can fund parties aim to stop hidden foreign influence over British elections."
-   },
-   {
-    "headline": "Rycroft Review leads to £100,000 cap on overseas donations and crypto ban",
-    "body": "The government is introducing a £100,000 yearly cap on donations from overseas electors and a ban on cryptocurrency donations. They are being added to the Representation of the People Bill, alongside tighter company donation rules and stronger \"Know Your Donor\" checks.\nHousing Secretary Steve Reed commissioned the Rycroft Review, led by Philip Rycroft, after the case of former MEP Nathan Gill. Published on 25 March 2026, it made 17 recommendations. It warned that donations routed through overseas electors could bring foreign money into UK politics, and that crypto is hard to trace to its true owner.\nThe government's response, published on 6 July, explained how it would act on each recommendation.",
-    "why": "The changes aim to protect elections from hidden foreign money."
-   },
-   {
-    "headline": "New limits on foreign money in UK politics: a £100,000 cap and a crypto ban",
-    "body": "The government will cap donations from overseas electors at £100,000 a year and ban cryptocurrency donations to parties. The measures are being added to the Representation of the People Bill. The bill also tightens which companies can donate and strengthens \"Know Your Donor\" checks.\nThe plans come from the Rycroft Review, led by Philip Rycroft and commissioned by Housing Secretary Steve Reed after the Nathan Gill case. Published on 25 March 2026, the review made 17 recommendations. It said money sent through overseas electors could allow foreign funds into UK politics, and that it is hard to confirm who owns cryptocurrency.\nOn 6 July the government set out how it would deal with every recommendation.",
-    "why": "The rules are meant to keep British politics free from secret foreign influence."
-   },
-   {
-    "headline": "The UK wants to limit foreign money in politics",
-    "body": "The government wants to make it harder for foreign money to reach British politics. It plans to limit gifts to political parties from British citizens living abroad to £100,000 a year each. It also wants to ban gifts made in cryptocurrency, a kind of digital money.\nThese ideas are being added to a bill in Parliament called the Representation of the People Bill. They came from a review led by Philip Rycroft. The Housing Secretary, Steve Reed, ordered the review after a case involving a former MEP, Nathan Gill. The review made 17 suggestions and was published on 25 March 2026.\nIt warned that foreign money could be hidden behind overseas voters, and that it is hard to know who really owns cryptocurrency.",
-    "why": "Voters should know who is paying for political parties."
-   },
-   {
-    "headline": "New rules to stop secret foreign money in UK politics",
-    "body": "Political parties get money from donors. The government is worried that some of this money might come from other countries, and that people might hide it. It wants new rules to stop that.\nOne rule would limit gifts from British people living abroad to £100,000 a year. Another would ban gifts made in cryptocurrency, which is digital money that is hard to trace. These rules are being added to a bill in Parliament, the Representation of the People Bill.\nThe ideas came from a review led by Philip Rycroft. A government minister, Steve Reed, ordered it after a case involving a former politician, Nathan Gill. It was published on 25 March 2026.",
-    "why": "Fair elections depend on knowing who pays for campaigns."
-   },
-   {
-    "headline": "The UK is setting new limits on money given to political parties",
-    "body": "Political parties need money to run their work. People and companies can give it to them. The government is worried that some money might come from other countries in secret.\nSo it plans two new rules. First, British people who live abroad could give no more than £100,000 a year. Second, nobody could give money in cryptocurrency, a kind of digital money that is hard to trace.\nThe rules are part of a bill in Parliament. Parliament is where laws are made. The ideas came from a review by a man called Philip Rycroft, which began after a case involving a former politician. The government says it wants to keep elections fair.",
-    "why": "People should be able to trust that elections are fair."
-   },
-   {
-    "headline": "New rules to limit foreign money in UK politics",
-    "body": "The government wants to stop secret foreign money from reaching UK politics. Parties get money from donors. Some donors are British people living abroad. The government plans to limit their gifts to £100,000 a year. It also plans to ban gifts in cryptocurrency. That is digital money that is hard to trace.\nThese rules are being added to a bill in Parliament. The idea came from a review led by Philip Rycroft. It was published on 25 March 2026. It was ordered after a case involving a former MEP, Nathan Gill.\nThe government says the rules will keep elections fair.",
-    "why": "Voters should know who pays for politics."
-   },
-   {
-    "headline": "New rules about gifts to political parties",
-    "body": "Political parties are groups of people who want to run the country. They need money to do their work. Some people give them money as gifts.\nThe government is worried that some gifts might come from other countries in secret. That would not be fair to voters. So it wants new rules.\nOne rule says British people who live in other countries can give only up to £100,000 each year. Another says no one can give money in cryptocurrency. That is a kind of computer money that is hard to follow.\nThe rules are being added to a new law that Parliament is working on. A review last March gave the government the idea.",
-    "why": "Voters should know who is helping to pay for politics."
-   },
-   {
-    "headline": "Keeping the game fair",
-    "body": "Imagine a class vote for a class pet. It would not be fair if a stranger from another school slipped in lots of secret votes. The people who run the country worry about something like that with money.\nParties need money to do their work. Some of it comes as gifts. The government fears that people from far away could give secret gifts to try to change what happens.\nSo it wants new rules. A person living abroad could give only a limited amount each year. And no one could give gifts in a kind of computer money that is hard to follow. The new rules are being added to a law now being worked on.",
-    "why": "Fair rules help everyone trust the result of a vote."
-   },
-   {
-    "headline": "Making sure everyone plays fair",
-    "body": "Imagine a class vote for a class pet. Everyone gets one vote. It would not be fair if someone sneaked in extra secret votes. People in charge of the country want elections to be fair in the same way.\nPolitical parties need money, and people can give them gifts. The government worries that someone from far away might give secret gifts to get their way. That would be like sneaking in votes.\nSo there are new ideas. There will be a limit on how much people living in other countries can give. And no one can give gifts in a type of computer money that is hard to follow.",
-    "why": "Fair rules help people trust the result."
-   }
-  ]
- },
- {
-  "id": "house-votes-iran-war-shutdown-looms",
-  "order": 7,
-  "topic": "Politics",
-  "region": "United States",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-  "headline": "US House passes resolution to withdraw forces from Iran war 213 to 208 as partial government shutdown looms",
-  "terms": [
-   {
-    "term": "War powers resolution",
-    "meaning": "A vote in Congress aiming to limit a president's power to keep US forces in conflict without congressional approval."
-   },
-   {
-    "term": "Concurrent resolution",
-    "meaning": "A measure passed by both chambers of Congress that does not go to the president and does not have the force of law."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "US House passes resolution to withdraw forces from Iran war 213 to 208 as partial government shutdown looms",
-    "body": "The US House of Representatives passed a resolution on Thursday 10 December, 213 votes to 208, directing the removal of US forces from hostilities against Iran unless Congress authorises them. All 209 Democrats and four Republicans supported the measure, sponsored by Thomas Massie. It is a concurrent resolution, so it is not binding and does not have the force of law. The White House opposes it, and Trump has said US troops cannot come home while the US is in the process of winning the war.\nSeparately, the government faces a partial shutdown from Saturday. The Senate failed to clear a procedural hurdle on its own funding bill on Wednesday. The House version would extend funding to 19 March, and the two chambers' measures differ greatly.",
-    "why": "The vote shows growing congressional pressure over the Iran war, while a shutdown could disrupt federal services."
-   },
-   {
-    "headline": "House votes 213 to 208 to curb Iran war; partial shutdown could begin on Saturday",
-    "body": "The House voted 213 to 208 on Thursday 10 December for a resolution by Thomas Massie requiring US forces to leave hostilities against Iran unless Congress approves them. All 209 Democrats and four Republicans voted yes. The measure is a concurrent resolution, which is not binding and cannot become law. The White House opposes it, and Trump says troops cannot return while the US is winning the war.\nMeanwhile Congress faces a funding deadline, with a partial shutdown due to start on Saturday. The Senate failed to pass a procedural vote on Wednesday. The House's bill would fund the government until 19 March, but the two chambers' versions differ widely, raising the chance of at least a short shutdown.",
-    "why": "The votes affect both US war policy and whether government services keep running."
-   },
-   {
-    "headline": "US House votes to curb Iran war as government shutdown deadline nears",
-    "body": "The US House of Representatives voted 213 to 208 on Thursday 10 December in favour of a resolution that would require American forces to be removed from fighting with Iran unless Congress authorises it. All 209 Democrats and four Republicans backed it. It was put forward by Thomas Massie. It is not binding, because it is a concurrent resolution without the force of law, and the White House is against it.\nAt the same time, the US government may partly shut down from Saturday. The Senate failed a key vote on its funding bill on Wednesday. The House version would keep funding going until 19 March, but the two bills are very different.",
-    "why": "The vote shows how divided Washington is over the war, and a shutdown would affect public services."
-   },
-   {
-    "headline": "The US House votes to bring troops home from the Iran war",
-    "body": "The House of Representatives, one half of the US Congress, voted on Thursday 10 December to tell the President to withdraw US forces from fighting against Iran unless Congress agrees to it. The vote was 213 to 208. All the Democrats and four Republicans voted yes.\nThe vote does not have the force of law. It is a statement of opinion, and the White House opposes it. President Trump has said US troops cannot come home while the US is winning the war.\nAt the same time, parts of the US government may close from Saturday. This is called a shutdown. It happens when Congress cannot agree on a spending plan. The Senate failed to pass its plan on Wednesday, and the House has a different one.",
-    "why": "Congress is pushing back on the war, and a shutdown could stop some public services."
-   },
-   {
-    "headline": "US lawmakers vote to end the Iran war, but it is only a signal",
-    "body": "Congress is the part of the US government that makes laws. It has two halves. On Thursday 10 December one half, the House, voted to ask the President to bring troops home from the war with Iran. The vote was 213 to 208, so it was very close.\nThis vote will not change anything by itself. It is not a law. The President, Donald Trump, and his team are against it. Mr Trump says US troops cannot leave while America is winning.\nAt the same time, Congress has another problem. It must agree on how the government spends money. If it does not, some government work could stop from Saturday. This is called a shutdown. The two halves of Congress have different plans.",
-    "why": "Both problems could affect everyday life in the US."
-   },
-   {
-    "headline": "American lawmakers voted about the war with Iran",
-    "body": "In the United States, a group of people called the House of Representatives votes on important choices. On Thursday 10 December it voted about the war with Iran. Most members said US soldiers should stop fighting there unless a bigger group called Congress says yes. The count was 213 for and 208 against.\nThis vote cannot force anything to happen. It is more like a strong message. The President, Donald Trump, does not agree. He says soldiers cannot come home while America is winning.\nThere is another worry. Congress must also agree how the government spends money. If it cannot, some parts of the government may close from Saturday.",
-    "why": "It shows people in America do not all agree about the war."
-   },
-   {
-    "headline": "US lawmakers vote to bring troops home from Iran war",
-    "body": "On Thursday 10 December, the US House of Representatives held a vote. It was about the war with Iran. The House said US troops should come home unless Congress agrees to them staying. The vote was 213 to 208.\nThis vote is not a law. It is more like a strong message. The White House does not agree. President Trump says the US is winning and cannot bring troops home yet.\nThere is another problem. Congress must agree how the government spends money. If it does not, some government work may stop from Saturday. That is called a shutdown. The Senate failed to pass its plan on Wednesday.",
-    "why": "The vote shows Americans disagree about the war."
-   },
-   {
-    "headline": "American leaders disagree about a war",
-    "body": "America is in a war with a country called Iran. Some leaders in America think the war should stop. On Thursday 10 December a group of them voted to say that American soldiers should come home. It was a close vote. Two hundred and thirteen said yes. Two hundred and eight said no.\nBut the vote is only a message. It cannot make soldiers come home. The President, Donald Trump, does not agree with it.\nAmerica also has a money problem. The leaders must agree on how to spend money. If they do not, some government jobs may stop from Saturday. People call that a shutdown.",
-    "why": "Leaders make big choices that can change many people's lives."
-   },
-   {
-    "headline": "When leaders do not agree",
-    "body": "Imagine your class is in a game that is going on for a long time. Some children want to stop. Others say they are winning and want to keep going. In America, the leaders feel a bit like that about a war with Iran.\nOn Thursday 10 December, a group of leaders voted. Slightly more than half said the soldiers should come home. But it was only a message. The head of the country, President Trump, says no.\nThere is another problem. The leaders have not agreed how to share out the country's money. If they cannot agree by Saturday, some government places may close for a while.",
-    "why": "Leaders sometimes disagree, and it can take time to sort it out."
-   },
-   {
-    "headline": "A big disagreement in America",
-    "body": "Imagine a game where the class cannot agree whether to carry on. Some children say stop. Others say keep going. That is a bit like what is happening in America with a war.\nOn Thursday 10 December, a group of leaders voted. A few more said stop than said keep going. But the vote is only a message, like a note to the teacher. The head of the country says he will not stop.\nThe leaders also need to agree how to share the country's money. If they cannot agree by Saturday, some government places may have to close for a while, like a school closing for a day.",
-    "why": "Grown-ups sometimes disagree, and they have rules to help them decide."
-   }
-  ]
- },
- {
-  "id": "oil-falls-hopes-iran-deescalation",
-  "order": 8,
   "topic": "Economy",
-  "region": "Global",
+  "region": "Europe",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
+  "headline": "Eurozone inflation eases to 3.7% as ECB expected to raise rates on 17 December",
+  "terms": [
+   {
+    "term": "Deposit rate",
+    "meaning": "The interest rate the ECB pays banks that park money with it."
+   },
+   {
+    "term": "Eurozone",
+    "meaning": "The group of EU countries that use the euro."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Eurozone inflation eases to 3.7% as ECB expected to raise rates on 17 December",
+    "body": "Inflation in the eurozone fell to 3.7 per cent in November from 4.0 per cent in October, with cheaper fuel driving most of the drop. Energy inflation nevertheless remained high at 18.1 per cent, and Italy was an outlier, with its rate still at 5.6 per cent.\nThe European Central Bank has raised rates twice this year, in June and September, lifting its deposit rate from 2 per cent to 2.5 per cent. Markets price in roughly a 96 per cent chance of another quarter-point rise at its meeting on 17 December.\nThe pressure on households is visible: Euronews reports that three in five people in the EU say rising energy prices have significantly reduced what they can afford. Falling oil prices this month could help later, but the ECB is expected to act first.",
+    "why": "Eurozone rates affect borrowing costs for about 350 million people and the strength of the euro."
+   },
+   {
+    "headline": "Eurozone inflation falls to 3.7%, but another ECB rate rise is expected",
+    "body": "Eurozone inflation slowed to 3.7 per cent in November, down from 4.0 per cent in October, mainly because fuel was cheaper. Energy prices were still 18.1 per cent higher than a year earlier, and Italy's inflation rate was still 5.6 per cent.\nThe European Central Bank raised rates in June and September, taking its deposit rate from 2 per cent to 2.5 per cent. Investors see a 96 per cent chance of a further quarter-point rise on 17 December.\nEuronews reports that three in five people in the EU say higher energy prices have significantly cut what they can afford. Lower oil prices this month could help later.",
+    "why": "The ECB's choice affects mortgages, businesses and the euro across the currency bloc."
+   },
+   {
+    "headline": "Euro area inflation drops to 3.7%, yet the ECB looks set to raise rates",
+    "body": "Prices in the euro area rose 3.7 per cent in November from a year earlier. That is down from 4.0 per cent in October. Cheaper fuel was the main reason. But energy still cost 18.1 per cent more than a year before, and in Italy prices rose 5.6 per cent.\nThe European Central Bank has put rates up twice this year, from 2 to 2.5 per cent. Markets think it is about 96 per cent likely to raise them again by a quarter of a point on 17 December.\nMany people feel squeezed. Three in five people in the EU say higher energy bills have made it much harder to afford things. Oil has got cheaper recently, which may help.",
+    "why": "Rates in the eurozone affect loans, savings and the economies close to the UK."
+   },
+   {
+    "headline": "Euro prices rise more slowly, but interest rates may still go up",
+    "body": "Prices in the countries that use the euro were 3.7 per cent higher in November than a year before. In October it was 4.0 per cent. Fuel being cheaper explains most of the fall. But energy still cost 18.1 per cent more than before, and Italy's prices rose 5.6 per cent.\nThe European Central Bank, which sets interest rates for these countries, has raised them twice this year. Its rate is now 2.5 per cent. Investors think there is a 96 per cent chance of another small rise on 17 December.\nThree in five people in the EU say rising energy prices have made it much harder to afford things.",
+    "why": "Higher rates could make loans dearer across Europe, while falling inflation brings some relief."
+   },
+   {
+    "headline": "Prices in the euro area are rising more slowly, but not slowly enough",
+    "body": "Prices in the euro area went up by 3.7 per cent in the year to November. That is slower than the 4.0 per cent in October. Cheaper fuel helped most. Energy is still 18.1 per cent dearer than a year ago. In Italy, prices rose 5.6 per cent.\nThe European Central Bank looks after money for the countries that use the euro. It has put interest rates up twice this year to 2.5 per cent. People who work in finance think it will do it again on 17 December, with about 96 per cent chance.\nMany people find life more costly. Three in five people in the EU say higher energy prices have hurt what they can afford.",
+    "why": "It helps explain why many Europeans feel short of money, and why borrowing may cost more."
+   },
+   {
+    "headline": "Prices rise more slowly in Europe, but the bank may still raise rates",
+    "body": "In countries that use the euro, prices were 3.7 per cent higher in November than a year before. In October it was 4.0 per cent. Fuel being cheaper is the main reason. But energy bills are still much higher than a year ago, and prices in Italy rose 5.6 per cent.\nThe bank that looks after the euro is the European Central Bank. It has already put interest rates up twice this year. Experts think it will do so again on 17 December. Higher interest rates make loans cost more, and they try to slow price rises.\nThree in five people in the EU say that rising energy prices have made it much harder for them to afford things.",
+    "why": "Many European families are paying more, and the bank is trying to bring prices under control."
+   },
+   {
+    "headline": "Prices rise more slowly in Europe, but there may be another rate rise",
+    "body": "Many countries in Europe use the same money, the euro. Prices there went up by 3.7 per cent in the year to November. Last month it was 4.0 per cent, so prices are rising a little more slowly. Cheaper fuel was the main reason. Energy bills are still much higher than before.\nA bank called the European Central Bank sets interest rates for these countries. An interest rate is the price of borrowing money. It has put the rate up twice this year, and experts think it will do it again on 17 December.\nThree in five people in the EU say that higher energy costs have made life harder.",
+    "why": "It affects how much people pay for loans and how far their money goes."
+   },
+   {
+    "headline": "Prices in Europe are still going up, but more slowly",
+    "body": "Many countries in Europe share the same money, called the euro. Prices there are still going up, but a bit more slowly than before. In the year to November, prices rose by 3.7 per cent. A month earlier it was 4.0 per cent. Fuel being cheaper helped.\nA bank for all these countries, the European Central Bank, sets interest rates. An interest rate is the price of borrowing money. It has put the rate up twice this year. Many experts think it will do it again on 17 December.\nThree in five people in the EU say that higher energy prices have made it harder to afford things.",
+    "why": "It matters because it shows how much more families are paying for everyday needs."
+   },
+   {
+    "headline": "Why prices in Europe are still going up",
+    "body": "Lots of countries in Europe use the same money. It is called the euro. Prices in these countries are still going up, but a little slower than before. Things cost 3.7 per cent more than a year ago. Last month it was 4.0 per cent. Fuel got cheaper, so that helped.\nA big bank for these countries sets the price of borrowing money. It is called the European Central Bank. It has made borrowing cost more twice this year. Grown-ups think it will do it again on 17 December, to try to slow the price rises.\nMany families find it hard because energy bills are higher.",
+    "why": "It affects how much families can buy, so grown-ups follow it closely."
+   },
+   {
+    "headline": "Why things still cost more in Europe",
+    "body": "Think about the tuck shop. If the price of a snack goes up every few months, your pocket money buys less. In Europe, prices have been going up like that. Last month they were rising a little slower.\nLots of countries share the same money, called the euro. A big bank looks after it. It has made borrowing cost more twice this year, and grown-ups think it will do it again on 17 December. The idea is to slow the price rises, a bit like a brake on a bike.\nMany families find it hard because energy for heating and lights costs more.",
+    "why": "It affects how far families' money goes, so grown-ups follow it closely."
+   }
+  ]
+ },
+ {
+  "id": "oil-falls-hopes-iran-de-escalation",
+  "order": 7,
+  "topic": "Economy",
+  "region": "Middle East",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
-  "headline": "Oil falls to about $89 a barrel on hopes of Iran war de-escalation after US House vote and Netanyahu's ouster",
+  "headline": "Oil falls more than 5% on hopes of de-escalation in the Iran conflict",
   "terms": [
    {
-    "term": "Brent crude",
-    "meaning": "The main international benchmark price for oil, quoted in US dollars per barrel."
+    "term": "Brent",
+    "meaning": "The main international benchmark price for crude oil."
    },
    {
-    "term": "Geopolitical risk premium",
-    "meaning": "Extra price added to oil when conflict makes supplies seem less certain."
+    "term": "Strait of Hormuz",
+    "meaning": "A narrow shipping route in the Gulf through which much of the world's oil passes."
    }
   ],
   "levels": [
    {
-    "headline": "Oil falls to about $89 a barrel on hopes of Iran war de-escalation after US House vote and Netanyahu's ouster",
-    "body": "Oil prices fell on Friday 11 December. Brent crude futures dropped $1.16, or 1.29%, to $89.02 a barrel at 0129 GMT, while US West Texas Intermediate fell $1.18, or 1.44%, to $80.73.\nAnalysts linked the fall to markets pricing in the possibility of peace, after the US House voted to curb the Iran war and Israel's parliament approved Gadi Eisenkot's government, ending Benjamin Netanyahu's tenure. They cautioned that the market is pricing in the possibility of peace, not peace itself. Other pressures included the Federal Reserve's rate outlook, a stronger dollar and concerns over global demand in 2027.\nOil had already settled $1 lower on Wednesday after a large rise in US crude stocks. A CNBC Fed survey expects oil to fall to $77 over six months.",
-    "why": "Oil prices feed into petrol, heating and transport costs, and so into inflation worldwide."
+    "headline": "Oil falls more than 5% on hopes of de-escalation in the Iran conflict",
+    "body": "Oil prices fell more than 5 per cent on Friday 11 December after political developments in the United States and Israel raised hopes of de-escalation in the Iran conflict. Brent crude dropped to around $85.61 a barrel in the morning, and US West Texas Intermediate fell to about $77.67.\nCNBC linked the fall to a narrow vote in the US House of Representatives for a resolution to stop the Iran war unless Congress authorises it, and to the ousting of Benjamin Netanyahu as Israeli prime minister. Analysts caution that markets are pricing in the possibility of peace, not peace itself, and talks over reopening the Strait of Hormuz remain stalled.\nForecasts differ: the International Energy Agency expects a surplus in the fourth quarter, while Goldman Sachs in November raised its December Brent forecast to $105.",
+    "why": "Oil prices feed directly into petrol, heating and inflation, so a lasting fall could ease pressure on households."
    },
    {
-    "headline": "Brent crude falls to $89 as markets price in possible Iran de-escalation",
-    "body": "Oil fell on Friday 11 December. At 0129 GMT, Brent futures were down $1.16, or 1.29%, at $89.02 a barrel, and US West Texas Intermediate was down $1.18, or 1.44%, at $80.73.\nTraders pointed to the US House vote to curb the Iran war and the ousting of Benjamin Netanyahu in Israel as reasons to expect less conflict. Analysts warned that markets are pricing the possibility of peace, not peace itself. A stronger dollar, the Fed's hawkish outlook and demand worries for 2027 also weighed on prices. A large US crude stock build had already pushed oil $1 lower on Wednesday.\nA CNBC Fed survey expects oil to reach $77 within six months.",
-    "why": "Cheaper oil would ease pressure on prices, but only if the fall lasts."
+    "headline": "Oil drops over 5% as hopes grow for easing of Iran conflict",
+    "body": "Oil fell by more than 5 per cent on Friday 11 December on hopes that the conflict involving Iran could ease. Brent crude traded around $85.61 a barrel and West Texas Intermediate around $77.67.\nCNBC said the fall followed a narrow House of Representatives vote for a resolution to curb the Iran war without congressional approval, and the removal of Benjamin Netanyahu as Israel's prime minister. Analysts warn that markets are pricing in the chance of peace rather than a deal. Talks about reopening the Strait of Hormuz have stalled and shipping attacks have increased.\nThe International Energy Agency expects an oil surplus in the fourth quarter, though Goldman Sachs had raised its December Brent forecast to $105.",
+    "why": "Cheaper oil could help bring down inflation and interest rate pressure."
    },
    {
-    "headline": "Oil prices slip as political changes raise hopes of Iran war de-escalation",
-    "body": "Oil prices fell on Friday 11 December. Brent crude futures were down 1.29% at $89.02 a barrel early in the day, and US West Texas Intermediate was down 1.44% at $80.73.\nAnalysts said traders were reacting to political changes in the US and Israel. The US House voted to curb the Iran war, and Israel's new government under Gadi Eisenkot replaced Benjamin Netanyahu. Analysts cautioned that this reflects the possibility of peace rather than peace itself. A stronger US dollar, the Federal Reserve's hawkish stance and worries about demand next year also pushed prices down.\nOil had also fallen $1 on Wednesday after a big rise in US crude stocks.",
-    "why": "Oil costs shape fuel bills and inflation for ordinary households."
+    "headline": "Oil prices fall sharply on hopes of calmer times in the Middle East",
+    "body": "The price of oil fell by more than 5 per cent on Friday 11 December. Traders hoped the conflict with Iran might calm down. Brent crude, the main global price, fell to about $85.61 a barrel, and the US price, WTI, fell to about $77.67.\nThe fall followed two events. US politicians narrowly voted for a resolution to stop the Iran war unless Congress agrees to it. And Benjamin Netanyahu was removed as Israel's prime minister. Experts say markets are betting on peace but there is no deal yet, and talks to reopen the Strait of Hormuz, a key shipping route, are stuck.\nThe International Energy Agency expects a surplus of oil late this year.",
+    "why": "Lower oil prices can reduce petrol costs and ease inflation."
    },
    {
-    "headline": "Oil prices fall because people hope the Iran war might ease",
-    "body": "The price of oil went down on Friday 11 December. A barrel of Brent crude, the main international kind, cost about $89, which is 1.29% less than before. US oil cost about $81.\nTraders think the Iran war might calm down. The US House voted to curb the war, and Israel has a new leader, Gadi Eisenkot, instead of Benjamin Netanyahu. Experts warn that this is hope of peace, not peace itself. Other things pushed prices down too. The US dollar got stronger, which makes oil dearer for people paying in other money, and some people worry about demand for oil next year.\nOn Wednesday, prices also fell $1 because the US had more oil stored than expected.",
-    "why": "Oil prices affect the cost of petrol and heating."
+    "headline": "Oil prices fall by more than 5% on hopes of peace",
+    "body": "Oil prices dropped by more than 5 per cent on Friday 11 December. Traders hoped that the fighting involving Iran might calm down. A barrel of Brent crude, the main world price, cost about $85.61. The American kind, called WTI, cost about $77.67.\nThe drop came after two events. US politicians narrowly voted to stop the war with Iran unless Congress agrees to it. And Israel's prime minister, Benjamin Netanyahu, was removed from his job. But experts say there is no peace deal yet. Talks about reopening the Strait of Hormuz, a narrow sea route that lots of oil ships use, are stuck.\nMany experts also expect more oil than the world needs by the end of the year.",
+    "why": "Cheaper oil can bring down petrol prices and the cost of living."
    },
    {
-    "headline": "Why the price of oil went down on Friday",
-    "body": "Oil is a liquid found underground. It is turned into fuel for cars, planes and heating. Its price changes all the time. On Friday 11 December, it fell. A barrel of Brent crude cost about $89, down about 1.3%.\nOne reason is that people are hoping the Iran war may ease. The US House voted to curb the war, and Israel now has a new leader. When a war seems less likely to cut off oil supplies, prices tend to drop. Experts warn that this is only hope, not a peace deal.\nA stronger US dollar and worries that people will use less oil next year also pushed the price down.",
-    "why": "Oil prices change what we pay for fuel and many everyday goods."
+    "headline": "Oil gets cheaper because people hope for peace",
+    "body": "The price of oil fell by more than 5 per cent on Friday 11 December. People who trade oil hoped the war involving Iran might calm down. Oil is sold by the barrel. A barrel of Brent, the main world price, cost about $85.61.\nThe price fell after the US House of Representatives narrowly voted to stop the war with Iran unless Congress agrees to it, and after Israel's prime minister, Benjamin Netanyahu, lost his job. But there is no peace deal yet. Talks about reopening the Strait of Hormuz, a narrow sea route used by many oil ships, have stopped moving.\nSome experts expect there will be more oil than the world needs, which also helps push prices down.",
+    "why": "Cheaper oil can mean cheaper petrol and slower price rises."
    },
    {
-    "headline": "The price of oil dropped a little",
-    "body": "Oil is used to make petrol for cars and fuel for lorries and planes. When it costs more, many things cost more. On Friday 11 December, the price of oil went down a little. A barrel of one main kind cost about $89.\nOne reason is hope. People hope the war with Iran might calm down. A war can stop oil from getting where it needs to go. So the price goes up when war seems worse and down when it seems better. Experts say it is only hope, not a peace deal.\nAnother reason is that the US dollar became stronger, which can push oil prices down.",
-    "why": "Cheaper oil can help bring down prices in shops."
+    "headline": "Oil is cheaper today because people hope for peace",
+    "body": "Oil is what we make petrol and diesel from. It is sold by the barrel. On Friday 11 December, the price of a barrel fell by more than 5 per cent. People who buy and sell oil hoped that the war involving Iran might calm down. A barrel cost about $85.61.\nThe price fell after politicians in the United States voted to try to stop the war, and after Israel's prime minister lost his job. But there is no peace deal yet. Ships still find it hard to use the Strait of Hormuz, a narrow sea route that lots of oil travels through.\nIf oil stays cheaper, petrol and shopping may get cheaper.",
+    "why": "It can change how much families pay for petrol, heating and food."
    },
    {
-    "headline": "Oil gets cheaper as people hope the war will calm",
-    "body": "The price of oil fell on Friday 11 December. Oil is used to make petrol and other fuels. A barrel of Brent oil cost about $89. That was about 1.3% lower than before.\nPeople hope the Iran war will calm down. The US House voted to curb the war. Israel also has a new leader. Experts say this is hope, not peace. A strong US dollar also pushed the price down. Some people also worry that the world will use less oil next year.\nOn Wednesday the price also fell by $1. The US had more oil stored than people expected.",
-    "why": "Cheaper oil can lower costs for families and shops."
+    "headline": "Oil gets cheaper as hopes rise that the Iran conflict will calm",
+    "body": "The price of oil dropped by more than 5 per cent on Friday 11 December. Oil is sold by the barrel, and Brent, the main world price, fell to about $85.61 a barrel. Traders hoped the conflict involving Iran might become calmer.\nTwo things happened. US politicians narrowly voted for a resolution to stop the Iran war unless Congress agrees to it. And Benjamin Netanyahu was removed as Israel's prime minister. But analysts say the market is betting on peace, not a real deal, and talks about reopening the Strait of Hormuz, a key oil shipping route, are stuck.\nIf oil stays cheaper, petrol and energy bills may eventually fall.",
+    "why": "Oil prices feed into petrol costs and price rises across the economy."
    },
    {
-    "headline": "Oil costs a bit less",
-    "body": "Oil is a thick liquid from deep under the ground. It makes petrol for cars. Lorries that carry food use it too. When oil costs more, many things in shops cost more.\nOn Friday 11 December, oil got a bit cheaper. A big barrel cost about $89, a little less than the day before.\nThe reason is hope. Some people hope the war with Iran might calm down. A war can stop oil from getting to where it is needed. When the war feels less scary, the price goes down. But nobody knows if peace will come.",
-    "why": "Cheaper oil can mean cheaper fuel and food for families."
+    "headline": "Oil gets cheaper as people hope the fighting will calm down",
+    "body": "Oil is a liquid that comes from under the ground. We make petrol and diesel from it. It is sold in barrels. On Friday 11 December, the price of a barrel fell by more than 5 out of every 100. People hoped that a war involving Iran might calm down.\nThere is no peace deal yet. But politicians in America voted to try to stop the war, and the leader of Israel lost his job. A narrow sea route called the Strait of Hormuz is very important, because many oil ships use it. Talks about it have not moved on.\nIf oil stays cheaper, petrol may cost less.",
+    "why": "It can change how much families pay for petrol and bills."
    },
    {
-    "headline": "Why oil became cheaper",
-    "body": "Imagine your school sells apples. If the apple truck might not arrive, everyone worries and the price goes up. If the truck seems likely to arrive, the price goes down. Oil works a bit like that. It is used to make petrol.\nOn Friday 11 December, oil became a bit cheaper. People hope a war with Iran will calm down, so they feel less worried about supply. It is like hearing the apple truck is on its way.\nBut nobody is certain. The war has not ended. Prices might go up again if the news turns bad.",
-    "why": "When oil costs less, many things can cost less."
+    "headline": "Why oil became cheaper this week",
+    "body": "Oil comes from deep under the ground. Cars and lorries use petrol and diesel that is made from it. Oil is sold by the barrel, which is a big drum. On Friday 11 December, the price of a barrel dropped by more than 5 out of every 100.\nWhy? People hoped that a faraway war, involving a country called Iran, might calm down. When there is a war, oil is harder to move around, and it costs more. If the war calms down, oil can get cheaper.\nThere is no peace deal yet, so the price could rise again. If oil stays cheaper, petrol may cost a little less.",
+    "why": "It can change how much families pay for petrol and bills."
    },
    {
-    "headline": "The price of oil went down",
-    "body": "Think of your favourite sweets at the school shop. If the sweet supplier is stuck, the price goes up. If the supplier might be free, the price goes down. Oil is like that.\nOil makes petrol for cars. On Friday 11 December, oil cost a little less. People hope a war far away will calm down, so they feel less worried that oil will run out. Many grown-ups think about this hope when they decide what to charge.\nNobody knows yet if the war will stop. If the hope fades, the price may jump again.",
-    "why": "Cheaper fuel can help families spend less on trips and bills."
+    "headline": "Why oil got cheaper, a little like a sweet shop",
+    "body": "Imagine a sweet shop that gets its sweets in a lorry. If the road is blocked, the sweets are hard to get, so the shop puts the price up. If the road opens, the price can come down. Oil is a bit like that.\nOil is what petrol is made from. Because of a war far away, it has been harder to move, so it costs more. On Friday, grown-ups hoped the war might calm down, and the price of oil dropped by more than 5 out of every 100.\nThere is no peace yet, so the price could go back up. If oil stays cheaper, petrol and bills may cost less.",
+    "why": "It can change how much families pay for petrol and bills."
    }
   ]
  },
  {
-  "id": "putin-press-conference-no-timeline",
+  "id": "trump-says-putin-agreed-holiday-ceasefire",
+  "order": 8,
+  "topic": "Politics",
+  "region": "Europe",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+  "headline": "Trump says Putin agreed to 'holiday ceasefire' in war on Ukraine",
+  "terms": [
+   {
+    "term": "Ceasefire",
+    "meaning": "An agreement to stop fighting for a period."
+   },
+   {
+    "term": "Prisoner exchange",
+    "meaning": "When two sides in a war swap prisoners they hold."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Trump says Putin agreed to 'holiday ceasefire' in war on Ukraine",
+    "body": "US President Donald Trump says Russia's Vladimir Putin has agreed to a two-part holiday ceasefire in the war on Ukraine. It would cover 31 December to 2 January, and again from 6 January to 8 January.\nTrump also said the two sides had finalised a prisoner exchange agreed during negotiations in Abu Dhabi, under which 3,404 prisoners will be allowed to return home.\nThe announcement is a pause rather than a peace deal. Euronews reports that peace talks over Ukraine are still failing to produce a full ceasefire, and Ukraine has said it is pushing for one. The claims come from Trump, and we have not seen independent confirmation of the terms from Moscow or Kyiv.\nThe news comes as the UK and France press other allies to increase pressure on Russia.",
+    "why": "A pause in fighting could bring relief for civilians, but it would not end the war."
+   },
+   {
+    "headline": "Trump says Putin has agreed a holiday ceasefire in Ukraine",
+    "body": "President Donald Trump says Vladimir Putin has agreed to a holiday ceasefire in the war in Ukraine, in two parts: 31 December to 2 January, and 6 to 8 January.\nTrump said a prisoner exchange agreed during talks in Abu Dhabi had been finalised, and that 3,404 prisoners will be allowed to return home.\nThis is a short pause, not a peace agreement. Euronews reports that peace talks are still failing to yield a ceasefire, and Ukraine says it wants a full one. The terms were announced by Trump, and we have not seen confirmation from Moscow or Kyiv.\nMeanwhile Britain and France are urging allies to keep up pressure on Russia.",
+    "why": "Even a short pause matters to people living under attack, but a lasting peace is still far off."
+   },
+   {
+    "headline": "Trump says Russia agreed to short holiday ceasefire in Ukraine",
+    "body": "Donald Trump, the US president, says Russia's president Vladimir Putin has agreed to stop fighting in Ukraine for two short periods over the holidays. The first runs from 31 December to 2 January, and the second from 6 to 8 January.\nTrump also said a prisoner swap agreed at talks in Abu Dhabi was now final. He said 3,404 prisoners would be allowed to go home.\nThis is only a pause, and not a peace deal. Peace talks have so far failed to bring a full ceasefire, and Ukraine says it wants one. We have not seen Russia or Ukraine confirm the details.",
+    "why": "A break in fighting could save lives for a few days, but the war would continue."
+   },
+   {
+    "headline": "Trump says Putin agreed to pause the war in Ukraine over the holidays",
+    "body": "The US president, Donald Trump, says Russia's president, Vladimir Putin, has agreed to pause the fighting in Ukraine for two short periods. One is from 31 December to 2 January. The other is from 6 to 8 January.\nTrump also said both sides have agreed a swap of prisoners. A total of 3,404 prisoners will be allowed to go home. This was discussed in talks in Abu Dhabi.\nThis is not a peace deal. It is a short pause. Talks have not yet led to a full ceasefire, which is a complete stop to the fighting. Ukraine says it wants one. We have not seen Russia or Ukraine confirm the details.",
+    "why": "Short pauses can help people in danger, but they do not end a war."
+   },
+   {
+    "headline": "Trump says the fighting in Ukraine will stop for a few days over the holidays",
+    "body": "The US president, Donald Trump, says Russia's leader, Vladimir Putin, has agreed to stop fighting in Ukraine for a few days over the holidays. The pauses would be from 31 December to 2 January, and then from 6 to 8 January.\nTrump also said that a swap of prisoners has been agreed. It means that 3,404 prisoners can go home. The two sides talked about this in a city called Abu Dhabi.\nThis is not the end of the war. It is only a short pause, and peace talks have not yet led to a full stop to the fighting. Ukraine says it wants a full ceasefire. We have not seen Russia or Ukraine confirm the details.",
+    "why": "A pause could bring a few safer days, but it does not mean the war is over."
+   },
+   {
+    "headline": "Fighting in Ukraine may stop for a few days at New Year",
+    "body": "The war in Ukraine began when Russia sent its army into its neighbour. The US president, Donald Trump, now says Russia's leader, Vladimir Putin, has agreed to stop fighting for a few days over the holidays. The stops would be from 31 December to 2 January, and from 6 to 8 January.\nTrump also said both sides will swap prisoners. A total of 3,404 prisoners will be allowed to go home.\nThis is not peace. It is a short stop. Talks have not yet led to a full end to the fighting, which Ukraine says it wants. We have not seen Russia or Ukraine confirm what Trump said.",
+    "why": "A short pause could help people stay safe for a few days, but the war is not over."
+   },
+   {
+    "headline": "Trump says fighting in Ukraine will pause over the holidays",
+    "body": "The US president, Donald Trump, says Russia's president, Vladimir Putin, has agreed to stop the fighting in Ukraine for two short periods. The first is from 31 December to 2 January and the second is from 6 to 8 January. A ceasefire means both sides agree to stop fighting.\nTrump also said a swap of prisoners had been agreed in talks in Abu Dhabi. It would let 3,404 prisoners go home.\nThis is a short pause, not a peace deal. Peace talks have not yet led to a full ceasefire, and Ukraine says it wants one. We have not seen Russia or Ukraine confirm the details, which came from Trump.",
+    "why": "A short pause could help people stay safe, but it does not end the war."
+   },
+   {
+    "headline": "A short break in the war in Ukraine?",
+    "body": "There has been a war in Ukraine for a long time. The president of the United States, Donald Trump, says that Russia's leader, Vladimir Putin, has agreed to a short break over the holidays. The break would be from 31 December to 2 January, and again from 6 to 8 January.\nTrump also says the two sides will swap prisoners. This means 3,404 people who are being held will be allowed to go home.\nThis is not the end of the war. It is only a short stop. Ukraine says it wants the fighting to stop for good. We have not heard Russia or Ukraine say that Trump's words are right.",
+    "why": "A short break could keep people safer for a few days, but the war has not ended."
+   },
+   {
+    "headline": "A short stop to the fighting in Ukraine",
+    "body": "There is a war in a country called Ukraine. A very important person, the president of America, says the leader of Russia has agreed to a short stop to the fighting. It would be over the holidays, for a few days at New Year and a few days after.\nHe also says that people who are being held prisoner will be allowed to go home. There are 3,404 of them. Imagine how happy their families would be.\nBut this is not the end of the war. It is just a short break. Ukraine wants the fighting to stop for good. We have not heard Russia or Ukraine say that it is true.",
+    "why": "A short break could help people be safe and see their families, but the war has not ended."
+   },
+   {
+    "headline": "A short pause in a long war",
+    "body": "In a playground fight, a teacher might say, stop for a few minutes. That does not end the argument, but it gives everyone a rest. Something like this has been suggested for the war in Ukraine.\nThe leader of America says the leader of Russia agreed to stop fighting for a few days at New Year. He also says that 3,404 prisoners will be let go, so they can go home to their families.\nBut a pause is not the same as peace. Ukraine wants the fighting to stop for good. We have not heard Russia or Ukraine say that it is true.",
+    "why": "A short rest from fighting could help people, but it is not the same as peace."
+   }
+  ]
+ },
+ {
+  "id": "paris-conference-russia-shadow-fleet",
   "order": 9,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
-  "headline": "Putin gives no timeline to end war on Ukraine at four-hour year-end news conference, as Brussels prepares security talks",
+  "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
+  "headline": "France and Britain rally 40 countries to tighten pressure on Russia's shadow fleet",
   "terms": [
    {
-    "term": "Kaliningrad",
-    "meaning": "A Russian exclave on the Baltic coast, between Poland and Lithuania, separated from the rest of Russia."
+    "term": "Shadow fleet",
+    "meaning": "Ageing tankers that carry Russian oil while avoiding sanctions."
    },
    {
-    "term": "Donbas",
-    "meaning": "The eastern Ukrainian region made up of Donetsk and Luhansk."
+    "term": "Flag state",
+    "meaning": "The country where a ship is registered and whose laws it follows."
    }
   ],
   "levels": [
    {
-    "headline": "Putin gives no timeline to end war on Ukraine at four-hour year-end news conference, as Brussels prepares security talks",
-    "body": "Vladimir Putin gave no timeline for ending the war on Ukraine at his year-end news conference on Thursday 10 December, which lasted about four hours. He predicted Russia would soon take all of Donbas and said the key question was when, not whether, the war ends.\nPutin also said Moscow would strengthen its military posture in the Kaliningrad exclave. Volodymyr Zelenskyy later claimed Russian documents call for raising the garrison there from about 3,000 to more than 40,000 personnel, a claim Euronews reports as unconfirmed.\nSeparately, military officials from Ukraine, the US and five European countries are due to meet in Brussels on post-war security guarantees, according to Jared Kushner. NATO is also hosting technical talks involving the US, Ukraine, the EU and European countries.",
-    "why": "The war and any security guarantees for Ukraine shape European defence and energy costs."
+    "headline": "France and Britain rally 40 countries to tighten pressure on Russia's shadow fleet",
+    "body": "Representatives of 40 countries met in Paris on 4 December, co-chaired by France and the UK, and agreed to pursue tougher sanctions and more boardings and inspections at sea against Russia's shadow fleet. Any action is to stay within international law.\nThe fleet is made up of tankers that move Russian oil while avoiding sanctions. Participants also pledged better information sharing, more responsibility for flag states that register the vessels, and work to limit Russian imports of petroleum products from third countries.\nMore than 600 vessels are under EU sanctions and 18 boardings have taken place, six by France. Boarding does not necessarily stop a ship carrying oil. Russia has used military escorts for some tankers, and Moscow calls interceptions piracy. The final statement set no timetable and did not specify naval resources.",
+    "why": "The effort aims to cut the money Russia earns from oil to fund its war in Ukraine."
    },
    {
-    "headline": "Putin offers no end date for Ukraine war and plans stronger military in Kaliningrad",
-    "body": "At his year-end news conference on Thursday 10 December, which ran for about four hours, Vladimir Putin gave no timeline for ending the war in Ukraine. He predicted Russia would soon capture all of Donbas and said the question was when, not whether, the war ends.\nHe said Russia would increase its military presence in Kaliningrad. Volodymyr Zelenskyy later claimed that Russian documents plan to raise troops there from around 3,000 to over 40,000. Euronews reports that claim as unconfirmed.\nIn Brussels, military officials from the US, Ukraine and five European countries are due to discuss post-war security guarantees, according to Jared Kushner, and NATO is hosting technical talks.",
-    "why": "What Russia does next affects European security and the chance of peace in Ukraine."
+    "headline": "Forty countries pledge tougher action on Russia's shadow fleet",
+    "body": "At a conference in Paris on 4 December co-chaired by France and the UK, 40 countries agreed to seek tougher sanctions and more boardings and inspections of vessels in Russia's shadow fleet, while respecting international law.\nThe shadow fleet is a group of tankers used to carry Russian oil around sanctions. Attendees also promised to share more information and to hold flag states more responsible for ships they register, and to work on limiting Russian imports of petroleum products from third countries.\nOver 600 vessels face EU sanctions, and there have been 18 boardings, six by France. A boarding does not always stop a tanker. Russia has escorted some ships with warships and calls the interceptions piracy. No timetable or naval resources were set out.",
+    "why": "Pressure on Russian oil income is one way allies are trying to weaken its war effort."
    },
    {
-    "headline": "Putin says no end date for the war in Ukraine in a marathon news conference",
-    "body": "Vladimir Putin held his annual year-end news conference on Thursday 10 December and gave no timeline for ending the war in Ukraine. The event lasted around four hours. He predicted Russia would soon take the whole of Donbas, and said what mattered was when the war would end, not whether.\nPutin added that Russia would build up its military in Kaliningrad, a Russian territory on the Baltic coast. Ukraine's leader, Volodymyr Zelenskyy, said Russian documents show plans to raise the number of troops there from about 3,000 to more than 40,000, though Euronews says this is not confirmed.\nMeanwhile, military officials from Ukraine, the US and European countries are due to meet in Brussels on security guarantees.",
-    "why": "The war affects European security, energy prices and refugees."
+    "headline": "Countries meet in Paris to try to stop Russia's secret oil tankers",
+    "body": "Forty countries met in Paris on 4 December to discuss Russia's shadow fleet. The meeting was led by France and the UK. The countries agreed to push for tougher sanctions and more boarding and checking of ships at sea, within international law.\nThe shadow fleet is a group of tankers that carry Russian oil while avoiding sanctions. The countries also promised to share more information and to make the countries where ships are registered take more responsibility.\nMore than 600 vessels face EU sanctions and 18 have been boarded, six by France. But boarding does not always stop a ship. Russia sometimes uses military escorts and calls the boardings piracy. No timetable was set.",
+    "why": "Stopping Russia's oil sales could reduce the money it has to fight the war in Ukraine."
    },
    {
-    "headline": "Putin gives no date for ending the war in Ukraine",
-    "body": "Russian President Vladimir Putin spoke to journalists on Thursday 10 December for about four hours. This is an event he holds every year. He did not say when the war in Ukraine might end. He said that Russia would soon take all of Donbas, a region in eastern Ukraine.\nHe also said Russia would put more soldiers in Kaliningrad. This is a part of Russia between Poland and Lithuania. Ukraine's president, Volodymyr Zelenskyy, said Russian papers talk of growing the force there from about 3,000 to over 40,000 soldiers. This has not been confirmed.\nIn Brussels, military officers from Ukraine, the US and some European countries will soon meet. They will talk about how to keep Ukraine safe after the war ends.",
-    "why": "The war is the biggest security crisis in Europe for decades."
+    "headline": "Forty countries agree to get tougher on Russia's shadow fleet",
+    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They agreed to try for tougher sanctions, and more stopping and checking of ships at sea, as long as it follows international law.\nThe shadow fleet is a group of oil tankers that Russia uses to sell oil even though there are sanctions, which are penalties that limit trade. The countries also said they would share more information and make the countries where ships are registered more responsible.\nMore than 600 ships face European Union sanctions. 18 have been boarded, six of them by France. Russia calls this piracy and sometimes sends warships to protect its tankers. No dates were set for new action.",
+    "why": "It is one way countries try to reduce the money Russia can spend on war."
    },
    {
-    "headline": "Putin says nothing about when the war will end",
-    "body": "Vladimir Putin leads Russia. Each year he answers questions from journalists for many hours. He did this on Thursday 10 December. He talked for about four hours. He did not say when the war in Ukraine would end. He said Russia would soon take a region called Donbas, which is in eastern Ukraine.\nHe also said Russia would send more soldiers to a Russian area called Kaliningrad. It sits between Poland and Lithuania. Ukraine's leader said Russian papers talk about making the force there more than ten times bigger, but this has not been proved.\nSoon, soldiers and officers from Ukraine, the US and European countries will meet in Brussels. They will talk about how to keep Ukraine safe after the war.",
-    "why": "People across Europe are affected by the war, through safety and prices."
+    "headline": "Countries meet to try to stop Russia's hidden oil ships",
+    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They talked about a group of ships called the shadow fleet. These are old oil tankers that carry Russian oil, even though other countries have put sanctions on Russia. Sanctions are penalties meant to limit trade.\nThe countries agreed to try for tougher sanctions. They also want to stop and check more ships at sea, but only in ways that follow international law. They said they would share more information.\nMore than 600 ships face sanctions in the EU. 18 have been boarded. Russia calls this piracy. No dates were set for new action.",
+    "why": "It aims to cut the money Russia gets from oil, which helps pay for the war."
    },
    {
-    "headline": "Russia's leader gives no date for the end of the war",
-    "body": "Russia is in a war with Ukraine. The leader of Russia is Vladimir Putin. On Thursday 10 December he talked to journalists for about four hours. People wanted to know when the war would end. He did not give a date.\nHe said Russia would soon take a region in Ukraine called Donbas. He also said that Russia would put more soldiers in a place called Kaliningrad. Ukraine's leader, Volodymyr Zelenskyy, said Russia may be planning to put in many more. Nobody has proved that yet.\nSoon, officers from Ukraine, the US and European countries will meet in Brussels. They will talk about how to keep Ukraine safe once the fighting stops.",
-    "why": "The war makes life hard for many people and affects prices in Europe."
+    "headline": "Countries try to stop Russia selling oil on secret ships",
+    "body": "Russia sells a lot of oil. Because of the war in Ukraine, many countries have put sanctions on it. Sanctions are rules that make it harder to trade. But Russia uses a group of old tankers, called the shadow fleet, to keep selling oil.\nOn 4 December, 40 countries met in Paris. France and the UK led the meeting. They agreed to try for tougher sanctions, and to stop and check more ships at sea, within the law.\nMore than 600 ships have sanctions on them. 18 have been boarded. Russia says this is piracy and sometimes sends warships to guard its tankers.",
+    "why": "It aims to reduce the money Russia has for its war."
    },
    {
-    "headline": "Putin does not say when the Ukraine war will end",
-    "body": "On Thursday 10 December, Russia's leader Vladimir Putin spoke to reporters. He talked for about four hours. He does this every year. People asked him when the war in Ukraine would end. He gave no date.\nHe said Russia would soon take a region called Donbas. He also said more soldiers would go to Kaliningrad. That is a Russian area between Poland and Lithuania. Ukraine's leader says Russia may plan a very big rise. That is not proved.\nSoon, officers from Ukraine, the US and European countries will meet in Brussels. They will talk about keeping Ukraine safe after the war.",
-    "why": "The war affects safety and prices all over Europe."
+    "headline": "Forty countries plan to stop Russia's hidden oil ships",
+    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They talked about Russia's shadow fleet, which is a group of old oil tankers that carry Russian oil around sanctions. Sanctions are rules that limit trade with a country.\nThe countries agreed to try for tougher sanctions and to stop and check more ships at sea, as long as they follow international law. They also promised to share more information and to make the countries where ships are registered take more responsibility.\nMore than 600 ships face European Union sanctions and 18 have been boarded. Russia calls this piracy and sometimes sends warships to guard its tankers.",
+    "why": "It aims to cut the money Russia earns from oil, which helps pay for the war."
    },
    {
-    "headline": "No end date for the war",
-    "body": "Two countries, Russia and Ukraine, are fighting a war. Russia's leader is called Vladimir Putin. On Thursday 10 December, he spoke to reporters for about four hours. They wanted to know when the war would end. He did not say.\nHe said his army would soon take a part of Ukraine called Donbas. He also said Russia would send more soldiers to a place called Kaliningrad. Ukraine's leader says Russia may be planning a big increase. That has not been shown to be true.\nSoon, officers from other countries will meet in Brussels. They will talk about how to keep Ukraine safe after the war.",
-    "why": "A long war hurts many families, and other countries want to help keep the peace."
+    "headline": "Countries want to stop Russia's secret oil ships",
+    "body": "Russia sells oil to earn money. Many countries have made rules to stop this, because of the war in Ukraine. These rules are called sanctions. But Russia uses a group of old ships, the shadow fleet, to carry its oil anyway.\nOn 4 December, 40 countries met in Paris. France and the UK led the meeting. They agreed to try to make the rules tougher. They also want to stop and check more ships at sea, in a way that follows the law.\nRussia says this is wrong and calls it piracy. Sometimes it sends warships to guard its oil ships.",
+    "why": "The aim is to cut the money Russia earns, to put pressure on it to end the war."
    },
    {
-    "headline": "A long argument that has not ended",
-    "body": "Imagine two classes arguing over a playground for a very long time. One class leader says they will keep playing there until they win. That is a bit like what happened on Thursday 10 December.\nRussia's leader, Vladimir Putin, spoke to reporters for about four hours. People asked when the war with Ukraine would end. He did not give a date. He said his side would soon take a big area of Ukraine called Donbas, and that Russia would send more soldiers to another place, called Kaliningrad.\nMeanwhile, other leaders are making plans. Officers from many countries will meet in Brussels. They want to keep Ukraine safe when the fighting stops.",
-    "why": "People all over Europe want the fighting to stop so families can feel safe again."
+    "headline": "Stopping secret ships",
+    "body": "Russia sells oil to other countries and gets money. Many countries are cross with Russia because of the war in Ukraine. They have made rules that say people must not buy Russia's oil. But some ships carry the oil in secret anyway. These ships are called the shadow fleet.\nOn 4 December, 40 countries met in a city called Paris. They agreed to try to stop more of these ships. They want to stop and check them at sea, as long as they follow the law.\nRussia is cross about this. It says it is wrong, and sometimes it sends warships to guard its ships.",
+    "why": "Countries hope that stopping Russia's oil money will help bring the war to an end."
    },
    {
-    "headline": "Grown-ups who cannot agree",
-    "body": "Imagine two classes who keep arguing over a game. One class leader says they will not stop until they win. That is a bit like a war between Russia and Ukraine.\nOn Thursday 10 December, Russia's leader, Vladimir Putin, spoke to reporters for a very long time. They asked when the war would stop. He did not say. He said his side would take more land.\nOther leaders want the fighting to end. Some will meet in a city called Brussels. They want to plan how to keep people safe after the war is over. Many families hope that happens soon.",
-    "why": "Everyone hopes that the fighting will stop and children can feel safe."
-   }
-  ]
- },
- {
-  "id": "nscale-pauses-west-virginia-data-centre",
-  "order": 10,
-  "topic": "Economy",
-  "region": "United States",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-  "headline": "Nscale pauses West Virginia data centre campus tied to $45 billion Anthropic contract, rattling the AI trade",
-  "terms": [
-   {
-    "term": "Neocloud",
-    "meaning": "A company that rents out computing power for artificial intelligence, usually using chips from firms such as Nvidia."
-   },
-   {
-    "term": "Data centre",
-    "meaning": "A large building full of computers that store data and run online services."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Nscale pauses West Virginia data centre campus tied to $45 billion Anthropic contract, rattling the AI trade",
-    "body": "Nscale, a Nvidia-backed neocloud company, has paused construction on its West Virginia campus, which is central to its $45 billion contract with Anthropic. Nscale said it stopped work because it still needed to secure financing, and that current market conditions were taking more time to close the funding.\nThe news hit the artificial intelligence trade on Thursday 10 December. Nvidia shares fell about 5% and approached a new 2026 low, while Advanced Micro Devices and Intel each fell around 7%. Caterpillar, which was due to supply natural gas power to the campus, dropped sharply too, though CNBC reports differing sizes of decline. Neocloud firms CoreWeave and Nebius also fell.\nThe wider market slid, with the S&P 500 closing down 2.91%.",
-    "why": "The pause raises questions about whether the huge spending planned for AI computing can be financed."
-   },
-   {
-    "headline": "AI trade rattled as Nscale halts work on West Virginia campus",
-    "body": "Nscale, a neocloud firm backed by Nvidia, paused construction at its West Virginia campus, which is at the centre of a $45 billion contract with Anthropic. The company said it had stopped because it still needed to secure financing, and that market conditions were making it slower to close the funding.\nShares in AI-linked companies fell on Thursday 10 December. Nvidia dropped about 5% and neared a new 2026 low. AMD and Intel each lost around 7%. Caterpillar, due to provide natural gas power for the campus, fell sharply, and CoreWeave and Nebius also declined. CNBC reports different sizes for the Caterpillar fall.\nThe S&P 500 ended the day down 2.91%.",
-    "why": "Investors are asking whether AI projects can still raise the money they need."
-   },
-   {
-    "headline": "Nscale pauses a major data centre, hitting AI-linked shares",
-    "body": "Nscale, a company backed by Nvidia that rents out computing power for AI, has paused construction of a data centre campus in West Virginia. The site is central to a $45 billion contract with Anthropic. Nscale said it needed to secure financing and that market conditions were slowing the process.\nOn Thursday 10 December, shares in many AI-related firms fell. Nvidia lost about 5% and came near its lowest point of 2026. AMD and Intel fell around 7% each. Caterpillar, which was going to provide gas power to the campus, also fell, as did the neocloud firms CoreWeave and Nebius.\nThe wider S&P 500 index closed down 2.91%.",
-    "why": "The news adds to doubts about how AI building work will be paid for."
-   },
-   {
-    "headline": "A big AI building project has been paused",
-    "body": "A company called Nscale is building a very large data centre in West Virginia. A data centre is a building full of computers. These computers are used for artificial intelligence, or AI. Nscale is backed by the chip maker Nvidia, and the project is part of a $45 billion deal with Anthropic.\nThis week, Nscale stopped building. It said it had not yet found all the money it needs, and that the market made it slower to get that money.\nShare prices of AI-related companies fell on Thursday 10 December. Nvidia dropped about 5%. Two other chip makers, AMD and Intel, each fell about 7%. The whole US market also slid.",
-    "why": "Building AI computers is very costly, and investors worry about paying for it."
-   },
-   {
-    "headline": "AI company stops building because it needs more money",
-    "body": "AI stands for artificial intelligence. It is a kind of computer program that can do clever jobs. To run AI, companies need huge buildings filled with powerful computers. These are called data centres. They cost a great deal of money to build.\nA company called Nscale was building one in West Virginia. The project is linked to a $45 billion deal with Anthropic. But Nscale said it needed more money to carry on, and that the market made that harder. So it paused the work.\nOn Thursday 10 December, shares in AI-linked companies went down. Nvidia fell about 5%. Many investors now wonder if AI companies can afford their plans.",
-    "why": "If building stops, plans for new AI services might be delayed."
-   },
-   {
-    "headline": "A company paused building a huge computer centre",
-    "body": "Some computers are very powerful. Companies use them for AI, which is a kind of clever computer helper. To keep these computers working, you need a very big building. A company called Nscale was building one in West Virginia in the US.\nBuilding it costs billions of dollars. The company said it did not yet have all of the money it needed. So it paused the work. This was a surprise, and people who own shares in AI companies felt nervous.\nOn Thursday 10 December, the prices of shares in several of these companies dropped. Nvidia fell by about 5%. Investors are now asking whether there is enough money for all the plans.",
-    "why": "Big projects need a lot of money, and paying for them can be hard."
-   },
-   {
-    "headline": "A company has paused a huge computer building for AI",
-    "body": "A company called Nscale was building a giant data centre in West Virginia. A data centre is a building full of computers. These computers run AI, which is a kind of clever computer program. The project is part of a $45 billion deal with Anthropic.\nNscale has now paused the building. It said it needs to find more money first. It said the market made this slower.\nOn Thursday 10 December, the news worried investors. Share prices of AI firms went down. Nvidia fell about 5%. AMD and Intel each fell about 7%. Many people now ask whether AI plans can be paid for.",
-    "why": "Building for AI costs a lot, and investors want to know it can be paid for."
-   },
-   {
-    "headline": "A big computer building is on hold",
-    "body": "Some computers are so big and powerful that they need a whole building. They help with AI, which is a kind of clever computer helper. A company called Nscale was building such a building in a place called West Virginia.\nBuilding it costs a very large amount of money. Nscale said it still needed to find some of that money. So it stopped building for now.\nWhen people heard, many felt worried. They sold shares in companies linked to AI, so the prices dropped on Thursday 10 December. One of them, Nvidia, fell about 5%. Now people are asking if there is enough money for every plan.",
-    "why": "Paying for big projects takes careful planning."
-   },
-   {
-    "headline": "Waiting for the money",
-    "body": "Imagine you are building a giant tower out of blocks for the school fair. You need lots of blocks. If you run out, you must stop and wait for more.\nSomething a bit like that happened to a company called Nscale. It was building a huge building full of computers for AI, which is a clever kind of computer helper. But it had not yet found all the money it needed. So it stopped building for a while.\nWhen other people heard, they got nervous about companies that work with AI. Their share prices went down on Thursday 10 December. Now everyone is waiting to see if the money will be found.",
-    "why": "Big plans need enough money to finish."
-   },
-   {
-    "headline": "The tower that needs more blocks",
-    "body": "Imagine you are building a very tall tower with blocks. You are halfway up and you run out of blocks. You have to stop and wait for more.\nA company called Nscale is a bit like that. It was building a huge building filled with computers. These computers help AI, a kind of clever computer helper. But Nscale had not found all the money for the building. So it stopped for now.\nOther people who put money into AI companies felt worried. They sold some of their shares, and prices went down on Thursday 10 December. Now they are waiting to see if the money comes.",
-    "why": "Big projects need enough money, or they have to wait."
+    "headline": "A game of cat and mouse at sea",
+    "body": "Imagine a rule in the playground that nobody may sell sweets to one child. That child finds a secret way to get sweets anyway. Something like that is happening with oil and Russia.\nBecause of the war in Ukraine, many countries made rules to stop people buying Russia's oil. But Russia uses a group of old ships to carry its oil in a hidden way. They are called the shadow fleet.\nOn 4 December, 40 countries met in Paris and agreed to try harder to stop this. They want to check more ships at sea, as long as they follow the law. Russia says this is wrong.",
+    "why": "Countries hope that stopping Russia's oil money will help end the war."
    }
   ]
  }
