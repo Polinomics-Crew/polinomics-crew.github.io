@@ -24,7 +24,7 @@
     "why": "Bank Rate affects mortgage costs, savings returns and the wider price of borrowing across the UK."
    },
    {
-    "headline": "Bank of England set for another interest rate rise next week",
+    "headline": "Bank of England set for another interest rate rise this week",
     "body": "Traders think there is nearly a 90 per cent chance that the Bank of England will raise interest rates again on 17 December. In November it increased Bank Rate by 0.25 percentage points to 4 per cent, the first rise since 2023. The vote was eight to one, with one member wanting a larger rise to 4.25 per cent.\nThe Bank now expects inflation to rise to about 5 per cent by the middle of 2027, compared with 3.6 per cent in October. It says the war in the Middle East is the main cause, because it has raised energy prices. It warned that the risks are to the upside unless the conflict is settled.\nGovernor Andrew Bailey has said more rises are possible, though the Bank may later wait for more evidence on energy prices and inflation before acting.\nNovember's inflation figures are published on 16 December, a day before the decision.",
     "why": "The decision will shape borrowing costs for homeowners, businesses and the government."
    },
@@ -34,12 +34,12 @@
     "why": "Higher rates make loans dearer but are meant to bring price rises under control."
    },
    {
-    "headline": "Bank of England expected to raise interest rates again next week",
+    "headline": "Bank of England expected to raise interest rates again this week",
     "body": "The Bank of England is expected to raise interest rates again on 17 December. Financial markets think this is nearly 90 per cent likely. In November the Bank increased its main interest rate, known as Bank Rate, from 3.75 to 4 per cent. It was the first rise since 2023, and eight of nine decision-makers backed it.\nThe Bank thinks inflation, the speed at which prices rise, could reach about 5 per cent by the middle of 2027. It was 3.6 per cent in October. The Bank says the war in the Middle East is pushing up energy prices, which feeds into the cost of many things.\nGovernor Andrew Bailey says more rises are possible, but the Bank may later decide after looking at the data. New inflation figures are published on 16 December.",
     "why": "Interest rate changes touch mortgages, savings and the cost of running a business."
    },
    {
-    "headline": "Bank of England may raise interest rates again next week",
+    "headline": "Bank of England may raise interest rates again this week",
     "body": "The Bank of England will announce its next interest rate decision on 17 December, and most investors expect another rise. The Bank sets a rate that guides how much it costs to borrow money. In November it raised that rate to 4 per cent, the first rise since 2023. One member of its committee wanted it to go even higher.\nThe Bank is worried because prices are rising faster. Inflation was 3.6 per cent in October and the Bank thinks it could hit about 5 per cent by the middle of next year. It says the war in the Middle East has made energy more expensive, and that affects prices everywhere.\nThe Bank's governor, Andrew Bailey, says more rises could come, but that the Bank will look at the evidence first. The latest inflation figures arrive on 16 December.",
     "why": "When borrowing costs rise, families with mortgages and loans can pay more each month."
    },
@@ -60,12 +60,12 @@
    },
    {
     "headline": "The Bank of England may make borrowing cost more",
-    "body": "The Bank of England looks after money in the UK. It sets an interest rate. This is the extra you pay when you borrow money. It is also the extra a bank pays you when you save.\nLast month the Bank put the rate up to 4 per cent. Next week, on 17 December, it will decide again. Many experts think it will put the rate up once more.\nWhy would it do this? Prices are going up fast. This is called inflation. Last year's price of a basket of shopping has risen by 3.6 per cent. The Bank thinks it could reach about 5 per cent by the middle of next year. A war in the Middle East has made energy cost more, and that makes many things cost more.\nThe boss of the Bank, Andrew Bailey, says more rises could come.",
+    "body": "The Bank of England looks after money in the UK. It sets an interest rate. This is the extra you pay when you borrow money. It is also the extra a bank pays you when you save.\nLast month the Bank put the rate up to 4 per cent. On 17 December, on 17 December, it will decide again. Many experts think it will put the rate up once more.\nWhy would it do this? Prices are going up fast. This is called inflation. Last year's price of a basket of shopping has risen by 3.6 per cent. The Bank thinks it could reach about 5 per cent by the middle of next year. A war in the Middle East has made energy cost more, and that makes many things cost more.\nThe boss of the Bank, Andrew Bailey, says more rises could come.",
     "why": "People with mortgages may pay more, while people who save may earn a little more."
    },
    {
     "headline": "Why the Bank might make borrowing cost more",
-    "body": "Imagine you borrow some pocket money from a friend. You promise to give back a little extra. That little extra is like interest. The Bank of England is the bank for the whole country, and it sets the main interest rate.\nLast month it made the rate 4 out of every 100. Next week it will choose again, and many grown-ups think it will make it a bit bigger.\nWhy? Things in the shops are costing more. Grown-ups call this inflation. A war far away has made energy, like petrol and gas, cost more, and that makes lots of things cost more too.\nThe Bank hopes that making borrowing cost more will slow the price rises down, a bit like a gentle brake on a bike. Its boss is called Andrew Bailey.",
+    "body": "Imagine you borrow some pocket money from a friend. You promise to give back a little extra. That little extra is like interest. The Bank of England is the bank for the whole country, and it sets the main interest rate.\nLast month it made the rate 4 out of every 100. On 17 December it will choose again, and many grown-ups think it will make it a bit bigger.\nWhy? Things in the shops are costing more. Grown-ups call this inflation. A war far away has made energy, like petrol and gas, cost more, and that makes lots of things cost more too.\nThe Bank hopes that making borrowing cost more will slow the price rises down, a bit like a gentle brake on a bike. Its boss is called Andrew Bailey.",
     "why": "It may change how much families pay back on loans, so grown-ups pay close attention."
    }
   ]
@@ -142,79 +142,8 @@
   ]
  },
  {
-  "id": "uk-inflation-fuel-prices",
-  "order": 3,
-  "topic": "Economy",
-  "region": "United Kingdom",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-  "headline": "UK inflation at one-year high of 3.6% as fuel prices surge, with new figures due on 16 December",
-  "terms": [
-   {
-    "term": "CPI",
-    "meaning": "Consumer Prices Index, the main official measure of inflation."
-   },
-   {
-    "term": "Inflation",
-    "meaning": "The rate at which prices rise over time."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "UK inflation at one-year high of 3.6% as fuel prices surge, with new figures due on 16 December",
-    "body": "UK consumer price inflation rose to 3.6 per cent in October, a one-year high, driven largely by fuel. Motor fuel prices were 33.2 per cent higher than a year earlier, and CNBC reported record diesel prices. The figure is the Consumer Prices Index, the main official measure of inflation.\nThe rise follows higher energy costs linked to the war in the Middle East. The Bank of England said last month that it expects inflation to reach about 5 per cent by the middle of 2027, and it raised interest rates in response.\nThe Office for National Statistics will publish the November figure on 16 December, with the previous reading of 3.6 per cent the baseline. Economists will watch whether falling oil prices this month begin to ease the pressure.\nHigher fuel costs also feed into the price of food and goods that have to be transported.",
-    "why": "Rising prices reduce what wages and benefits can buy, and they guide the Bank of England's decisions."
-   },
-   {
-    "headline": "UK inflation reaches one-year high of 3.6% on fuel costs",
-    "body": "Inflation in the UK climbed to 3.6 per cent in October, the highest in a year. Fuel was the main reason: motor fuel prices were 33.2 per cent higher than twelve months earlier, and diesel hit record levels. The measure is the Consumer Prices Index.\nHigher energy prices linked to the war in the Middle East lie behind the rise. The Bank of England has said it expects inflation to approach 5 per cent by the middle of 2027 and has raised interest rates to 4 per cent.\nNovember's figure is due on 16 December from the Office for National Statistics. Oil prices have fallen this month, which could help, though effects on shop prices usually take time.\nTransport costs also pass into prices for food and other goods.",
-    "why": "Inflation shapes household budgets and interest rate decisions."
-   },
-   {
-    "headline": "UK inflation hits a one-year high as petrol and diesel costs jump",
-    "body": "Prices in the UK were 3.6 per cent higher in October than a year earlier. That is the fastest rise in a year. The main cause was fuel. Petrol and diesel cost 33.2 per cent more than in October last year, and diesel reached record prices.\nThe higher costs are linked to the war in the Middle East, which has pushed up the price of energy. The Bank of England expects price rises to speed up to about 5 per cent by the middle of next year, and it has already raised interest rates to 4 per cent.\nThe next official figure, for November, will be published on 16 December. Oil prices have dropped lately, but it can take weeks before shops pass on any savings.",
-    "why": "It means everyday items can cost more, and wages may not stretch as far."
-   },
-   {
-    "headline": "UK prices are rising faster, mostly because of fuel",
-    "body": "Prices in the UK were 3.6 per cent higher in October than a year before. This rate of price rises is called inflation, and it was the highest for a year. The biggest reason was fuel. Petrol and diesel cost 33.2 per cent more than a year earlier, and diesel hit a record price.\nThe higher costs are linked to the war in the Middle East, which has made energy more expensive. Because lorries and vans use fuel, the cost of moving food and goods goes up too.\nThe Bank of England expects inflation to reach about 5 per cent by the middle of next year. New figures for November come out on 16 December. Oil prices have fallen recently, which may help over time.",
-    "why": "Higher prices mean the same money buys less in the shops."
-   },
-   {
-    "headline": "UK prices are rising faster because fuel costs more",
-    "body": "Inflation means how fast prices go up. In October, UK prices were 3.6 per cent higher than a year earlier. That was the biggest rise for a year. Fuel was the main reason. Petrol and diesel cost 33.2 per cent more, and diesel reached its highest ever price.\nThe cost of fuel is rising because of a war in the Middle East, which has made energy dearer. Lorries and vans need fuel, so food and other goods cost more to deliver, and shops may put their prices up.\nThe Bank of England thinks inflation could reach about 5 per cent next year. The next figures come out on 16 December. Oil has become cheaper this month, which could help later.",
-    "why": "If prices rise faster than pay, families can feel poorer."
-   },
-   {
-    "headline": "Prices are going up faster, mainly because of fuel",
-    "body": "Inflation is how quickly prices go up. In October, prices in the UK were 3.6 per cent higher than a year before. That is the highest for a year. The main cause was fuel. Petrol and diesel cost a third more than they did a year ago, and diesel hit a record price.\nFuel costs more because of a war in the Middle East. When fuel costs more, it costs more to drive lorries that bring food to shops. So the shops may charge more too.\nThe Bank of England thinks prices may rise even faster next year. New price figures will be shared on 16 December. Oil has become cheaper this month, so things might get better.",
-    "why": "When prices rise, your pocket money or wages buy less."
-   },
-   {
-    "headline": "Things cost more because petrol and diesel cost more",
-    "body": "Inflation means prices going up over time. In October, things in the UK cost 3.6 per cent more than a year before. That is the biggest rise in a year. Petrol and diesel cost about a third more, and diesel reached its highest ever price.\nFuel costs more because of a war in the Middle East. Lorries use fuel to bring food and goods to shops. When fuel costs more, delivery costs more, so shops often put up their prices.\nThe Bank of England thinks prices could keep rising faster until next year. People will learn the next figures on 16 December. Oil has got cheaper this month, which may help.",
-    "why": "Rising prices make it harder for families to pay for what they need."
-   },
-   {
-    "headline": "Why petrol and shopping cost more",
-    "body": "Inflation means that things cost more than they did before. A year ago, a pack of sweets cost less than it does now. In October, prices in the UK were 3.6 per cent higher than a year before. That is the fastest rise for a year.\nThe biggest reason was petrol and diesel. They cost about a third more than before. A war far away in the Middle East made oil, which becomes fuel, more costly.\nLorries need fuel to bring food to shops. So the shops may charge more. The Bank of England thinks prices may rise even faster next year. New numbers come out on 16 December. Oil has been getting cheaper lately, which may help.",
-    "why": "When things cost more, families have to be careful about what they buy."
-   },
-   {
-    "headline": "Why things in the shops cost more",
-    "body": "Have you noticed that sweets or a game cost more than they used to? That is called inflation. It means prices going up over time.\nIn October, things in the UK cost a bit more than a year before, about 3.6 pence more for every pound. The biggest reason was petrol and diesel, the fuel that cars and lorries use. They cost about a third more, because of a war in a faraway place that made oil cost more.\nLorries bring food to shops. When fuel costs more, getting the food to the shop costs more, and the shop may charge more.\nNew numbers will come out on 16 December. Oil has become cheaper lately, so prices may stop climbing.",
-    "why": "If everything costs more, pocket money and wages do not go as far."
-   },
-   {
-    "headline": "When things cost more: how fuel affects the shops",
-    "body": "Imagine a shop that sells apples. A lorry brings the apples, and the lorry needs fuel. If the fuel costs more, the shop pays more to get its apples. So the shop might charge you more too. That is what has been happening across the UK.\nGrown-ups call it inflation. It means prices going up. In October, prices were 3.6 pence higher in every pound than a year before. Petrol and diesel went up by about a third because of a war far away.\nThe boss of the money system, the Bank of England, is watching closely. New numbers will come on 16 December. Oil has become cheaper lately, so there is some hope.",
-    "why": "Rising prices mean pocket money and wages buy a little less than before."
-   }
-  ]
- },
- {
   "id": "uk-economy-flat-october-gdp",
-  "order": 4,
+  "order": 3,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "ONS",
@@ -284,83 +213,79 @@
   ]
  },
  {
-  "id": "russia-summons-envoys-fake-burnham-macron-call",
-  "order": 5,
+  "id": "burnham-g20-miami-uk-presidency",
+  "order": 4,
   "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
-  "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call, which both deny",
+  "source": "GOV.UK",
+  "url": "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami",
+  "headline": "Burnham heads to G20 summit in Miami as UK prepares to take over the presidency",
   "terms": [
    {
-    "term": "Disinformation",
-    "meaning": "False information spread on purpose to mislead people."
+    "term": "G20",
+    "meaning": "A group of the world's 20 largest economies whose leaders meet to discuss shared problems."
    },
    {
-    "term": "Kaliningrad",
-    "meaning": "A Russian region on the Baltic coast, separated from the rest of Russia by other countries."
-   },
-   {
-    "term": "Chargé d'affaires",
-    "meaning": "A diplomat who leads an embassy when there is no ambassador."
+    "term": "Presidency",
+    "meaning": "The role of chairing the group for a year and setting its agenda."
    }
   ],
   "levels": [
    {
-    "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call, which both deny",
-    "body": "Russia has summoned the British and French ambassadors in Moscow over a purported transcript of a phone call between Prime Minister Andy Burnham and French President Emmanuel Macron. London and Paris say no such call took place and that the document is a fake. In a joint statement on 4 December, Downing Street and the Élysée Palace denied the call existed and called the episode a crude disinformation attempt.\nThe text reportedly has Macron saying the war in Ukraine should run until at least 2029 and Burnham hoping Russia loses Crimea and Kaliningrad, the Russian exclave on the Baltic coast. France answered by calling in Russia's chargé d'affaires, because Russia no longer has an ambassador in Paris.\nThe Kremlin says it does not believe the denials. It is unclear who produced the document. On 6 December French Foreign Minister Jean-Noël Barrot said Europe has no intention of blockading Kaliningrad.",
-    "why": "It shows how fake documents can be used to stir up tension between countries during the war in Ukraine."
+    "headline": "Burnham heads to G20 summit in Miami as UK prepares to take over the presidency",
+    "body": "Prime Minister Andy Burnham travelled to Miami on 13 December for the G20 Leaders' Summit, which runs on 14 and 15 December. Downing Street says he will make the case for countries to work together on growth, security and the challenges that affect people's everyday lives.\nThe trip comes ahead of the launch of the government's Plan for Britain later this week. At the close of the summit the United Kingdom takes over the G20 presidency from the United States, which means it will set the agenda and host the group's work for the coming year.\nThe G20 brings together the world's largest economies. It has no power to pass laws, but its leaders' decisions on trade, finance and security can shape what individual governments do next.",
+    "why": "Leading the G20 gives the UK a bigger voice on trade, growth and security for the next year."
    },
    {
-    "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call, which both deny",
-    "body": "Russia has called in the British and French ambassadors after a supposed record of a call between Andy Burnham and Emmanuel Macron appeared. The two governments say the call never happened and that the document is a crude forgery, designed to mislead.\nThe text reportedly has Macron saying the war in Ukraine should last until at least 2029, and Burnham hoping Russia loses Crimea and Kaliningrad, the Russian exclave on the Baltic. Paris responded by summoning Russia's chargé d'affaires, as there is no Russian ambassador in France.\nThe Kremlin says it does not believe the British and French denials. Nobody has said who made the document. The French foreign minister, Jean-Noël Barrot, has said Europe has no intention of blockading Kaliningrad, a claim that had been raised in the row.",
-    "why": "It shows how fake documents can be used to stir up tension between countries during the war in Ukraine."
+    "headline": "Burnham goes to G20 summit in Miami as UK prepares to lead the group",
+    "body": "Andy Burnham flew to Miami on 13 December for the G20 Leaders' Summit, held on 14 and 15 December. The government says he will argue that countries should work together on growth, security and problems that affect people's daily lives.\nHis visit comes shortly before the launch of the Plan for Britain, which the government is due to publish this week. When the summit ends, the UK takes over the G20 presidency from the United States. The presidency sets the agenda for meetings and decides which issues get most attention during the year.\nThe G20 is a group of the world's biggest economies. It cannot make binding laws, but agreements between leaders often influence national policy on trade, finance and security.",
+    "why": "The presidency lets the UK help decide which global economic issues get attention."
    },
    {
-    "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call, which both deny",
-    "body": "Russia has summoned the British and French ambassadors over what it says is a record of a phone call between the UK prime minister, Andy Burnham, and the French president, Emmanuel Macron. The two governments say the call never took place and the document is a fake.\nIn a joint statement, Downing Street and the Élysée Palace called it a crude attempt at disinformation, meaning false information spread on purpose. The text reportedly has Macron saying the war in Ukraine should continue until at least 2029, and Burnham hoping Russia loses Crimea and the territory of Kaliningrad.\nFrance has called in Russia's top diplomat in Paris in response. The Kremlin says it does not believe the denials. It is not known who created the document. France's foreign minister has said Europe does not plan to blockade Kaliningrad.",
-    "why": "It shows how fake documents can be used to stir up tension between countries during the war in Ukraine."
+    "headline": "Prime Minister travels to G20 in Miami as the UK is set to take the chair",
+    "body": "Prime Minister Andy Burnham has travelled to Miami for the G20 Leaders' Summit, which takes place on 14 and 15 December. Downing Street says he wants countries to cooperate on economic growth, security and the challenges that touch ordinary people's lives.\nThe visit comes just before the government launches its Plan for Britain later this week. The UK is also due to take over the G20 presidency from the United States when the summit ends, which gives it the job of setting the agenda for the group over the next year.\nThe G20 is made up of the world's largest economies. It cannot pass laws, but its leaders can agree shared goals that governments then follow at home.",
+    "why": "Chairing the G20 gives the UK influence over how big economies cooperate."
    },
    {
-    "headline": "Russia summons UK and French ambassadors over alleged Burnham-Macron call, which both deny",
-    "body": "Russia has summoned the British and French ambassadors in Moscow over a document it says records a phone call between Prime Minister Andy Burnham and President Emmanuel Macron of France. Both governments say there was no such call and describe the document as a crude forgery.\nA joint statement from Downing Street and the Élysée Palace called it disinformation. The text reportedly quotes Macron saying the war in Ukraine should go on until at least 2029, and Burnham hoping Russia loses Crimea and Kaliningrad. In reply, Paris summoned Russia's chargé d'affaires.\nThe Kremlin says it does not believe the denials, and nobody has said who made the document. French foreign minister Jean-Noël Barrot said on 6 December that Europe has no intention of blockading Kaliningrad, a Russian region between Poland and Lithuania.",
-    "why": "It shows how fake documents can be used to stir up tension between countries during the war in Ukraine."
+    "headline": "Burnham is in Miami for the G20 summit, and the UK will soon lead the group",
+    "body": "Prime Minister Andy Burnham is in Miami for the G20 summit on 14 and 15 December. The government says he will ask countries to work together on growth, on security, and on problems that affect people in their daily lives.\nThe trip comes just before the Plan for Britain is launched this week. At the end of the summit, the UK takes over the G20 presidency from the United States. That means it will lead the group's meetings and help choose what they talk about next year.\nThe G20 is a club of the biggest economies in the world. It cannot make laws, but when its leaders agree on something, governments often follow it.",
+    "why": "The UK will help steer talks between the world's biggest economies."
    },
    {
-    "headline": "Row with Russia over a fake phone call between Burnham and Macron",
-    "body": "Russia has summoned the British and French ambassadors in Moscow because of a document it says records a phone call between UK prime minister Andy Burnham and French president Emmanuel Macron. The UK and France say the call never took place and that the document is a fake.\nA joint statement called it a crude attempt at disinformation, which is false information spread on purpose. The text reportedly has Macron saying the war in Ukraine should last until at least 2029, and Burnham hoping Russia loses Crimea and Kaliningrad, a Russian region on the Baltic coast. France answered by calling in Russia's top diplomat in Paris.\nThe Kremlin says it does not believe the denials. No one has said who made the document. France's foreign minister says Europe has no plan to blockade Kaliningrad.",
-    "why": "Fake stories can make countries argue, so governments take them seriously."
+    "headline": "Burnham is at a big world summit, and the UK is about to take charge of it",
+    "body": "Prime Minister Andy Burnham has gone to Miami, in the United States, for a meeting of world leaders called the G20. It is on 14 and 15 December. He wants countries to work together on money, safety and problems that touch everyday life.\nThe UK government will also launch its Plan for Britain this week. When the Miami meeting ends, the UK takes over as leader of the G20 from the United States. The leader chooses what the group talks about for the year.\nThe G20 is a group of the twenty biggest economies. It cannot make laws, but when its leaders agree on something, countries often try to follow it.",
+    "why": "The UK will have a bigger say in how big countries work together."
    },
    {
-    "headline": "Row with Russia over a fake phone call between Burnham and Macron",
-    "body": "Russia has called in the ambassadors of the UK and France after a paper appeared that it says shows a phone call between the UK prime minister, Andy Burnham, and the French president, Emmanuel Macron. Both countries say the call never happened and that the paper is a fake.\nThey call it disinformation, which means false information spread on purpose to cause trouble. The paper reportedly has Macron saying the war in Ukraine should go on until at least 2029. It also says Burnham hopes Russia loses Crimea and Kaliningrad, a Russian region by the Baltic Sea. France replied by calling in Russia's top diplomat in Paris.\nThe Kremlin says it does not believe the denials. No one knows who made the document. France's foreign minister says Europe does not plan to block off Kaliningrad.",
-    "why": "Fake stories can make countries argue, so governments take them seriously."
+    "headline": "The Prime Minister is at a G20 summit, and the UK will soon lead the group",
+    "body": "Andy Burnham, the Prime Minister, is in Miami for a meeting of world leaders called the G20. The meeting is on 14 and 15 December. He wants countries to work together on jobs and money, on keeping people safe, and on other problems that affect daily life.\nThe government will also launch its Plan for Britain this week. When the meeting ends, the UK takes over as head of the G20 from the United States. Being head means choosing what the group talks about over the next year.\nThe G20 is a group of the biggest economies in the world. It cannot make laws. But when its leaders agree on something, countries often follow it.",
+    "why": "The UK will help decide what the world's big economies discuss."
    },
    {
-    "headline": "Row with Russia over a fake phone call between Burnham and Macron",
-    "body": "Russia has told the UK and France that it is angry about a phone call. The problem is that the two countries say the call never happened. Russia showed a paper that it says is a record of a chat between the UK prime minister, Andy Burnham, and the French president, Emmanuel Macron.\nBoth leaders' offices say the paper is a fake. They say it was made to mislead people and to cause trouble between countries. The paper says Macron wants the war in Ukraine to last until at least 2029. It also says Burnham wants Russia to lose Crimea and Kaliningrad.\nFrance called in a Russian diplomat to answer back. Russia says it does not believe the UK and France. Nobody knows who made the paper. France says Europe does not plan to block Kaliningrad.",
-    "why": "Fake stories can make countries argue, so governments take them seriously."
+    "headline": "The Prime Minister is at a big meeting of world leaders",
+    "body": "Andy Burnham is the Prime Minister, the person who leads the UK government. This weekend he went to Miami in America. He is there for a meeting of leaders from the biggest countries, called the G20. The meeting is on 14 and 15 December.\nHe wants the countries to work together. They can help each other with money, with staying safe, and with problems that affect everyone. A country's economy is all the buying, selling and making of things there.\nWhen the meeting ends, the UK becomes the leader of the G20 for a year. The leader picks what everyone will talk about. The group cannot make rules, but its decisions can still be important.",
+    "why": "The UK will lead talks between big countries for a year."
    },
    {
-    "headline": "Russia says two leaders had a secret call, but they say it never happened",
-    "body": "Russia is angry about a phone call that, the UK and France say, never happened. Russia says the UK prime minister, Andy Burnham, and the French president, Emmanuel Macron, spoke on the phone. It shared a paper that it says shows what they said.\nThe UK and France say the paper is fake. They say someone made it up to trick people and cause trouble. That kind of false story is called disinformation. The paper says Macron wants the war in Ukraine to go on until at least 2029. It also says Burnham hopes Russia loses land it holds, such as Crimea and Kaliningrad.\nRussia called in the UK and French ambassadors to complain. France called in a Russian diplomat too. Russia says it does not believe the denials. Nobody knows who wrote the paper.",
-    "why": "It reminds us to check whether something is true before believing it."
+    "headline": "The Prime Minister is at a meeting of world leaders, and the UK will lead it next",
+    "body": "Andy Burnham is the Prime Minister. He is the person in charge of the UK government. He has gone to a city called Miami, in America, to meet leaders from other big countries. The meeting is called the G20. It lasts two days, 14 and 15 December.\nHe wants the countries to work as a team. They can help each other with jobs, with money and with staying safe. All the buying and selling in a country is called its economy.\nWhen the meeting ends, the UK becomes the leader of the group for a year. The leader chooses what to talk about. The group cannot make laws, but it can agree on good plans.",
+    "why": "The UK gets to lead a group of very big countries."
    },
    {
-    "headline": "Russia says two leaders had a secret call, but they say it never happened",
-    "body": "Russia says two leaders had a secret phone call. The two leaders say it never happened. They are the UK prime minister, Andy Burnham, and the French president, Emmanuel Macron.\nRussia showed a paper that it says tells what they said. The paper has angry things in it about the war in Ukraine. The UK and France say the paper is fake. They say someone made it up to trick people. A made-up story like this is called disinformation.\nRussia asked the UK and French ambassadors to come and explain. An ambassador is a person who speaks for their country in another country. France asked a Russian diplomat to come and explain too. Russia still does not believe the UK and France. Nobody knows who made the paper.",
-    "why": "It reminds us to check whether something is true before believing it."
+    "headline": "The leader of the UK is at a meeting with other world leaders",
+    "body": "The Prime Minister of the UK is called Andy Burnham. He is the person in charge of the country. This weekend he went to Miami in America. Leaders from many big countries are meeting there. The meeting is called the G20. It is on 14 and 15 December.\nHe wants the countries to work together as a team. They can help each other with money, with staying safe, and with other big problems. Money and jobs in a country are called its economy.\nAt the end, the UK will be the leader of the group for one year. The leader chooses what everyone talks about. The group cannot make rules, but leaders can agree to be kind and fair to each other.",
+    "why": "The UK will lead a group of very big countries for a year."
    },
    {
-    "headline": "Russia says two leaders had a secret call, but they say it never happened",
-    "body": "Imagine someone writes a note and says your teacher wrote it. Your teacher says, I never wrote that. The note is fake. But someone still gets cross about it.\nSomething like that has happened between countries. Russia says two leaders, from the UK and France, had a secret phone call. It showed a paper that says what they said. The two leaders say there was no call. They say the paper is a fake, made up to cause trouble.\nSo Russia asked the two countries' ambassadors to come and explain. Ambassadors are people who speak for their country when they live in another one. France did the same to a Russian diplomat. Nobody knows who wrote the fake paper. Grown-ups are trying to work it out.",
-    "why": "It reminds us to check whether something is true before believing it."
+    "headline": "The UK's leader is at a big meeting, a bit like a team captain",
+    "body": "Think of a class where each team sends one captain to a meeting. This weekend, the leaders of many big countries are meeting in a city called Miami. The meeting is called the G20. The leader of the UK, Andy Burnham, is one of them.\nThey want to work together, like a team. They talk about how to keep money and jobs steady, how to stay safe, and how to help people everywhere.\nWhen the meeting ends, the UK gets a turn to be the group's captain for a year. The captain chooses what to talk about. The group cannot make rules, but if everyone agrees on a plan, they will often try to follow it.",
+    "why": "The UK gets a turn as captain of a group of big countries."
    }
   ]
  },
  {
   "id": "uk-under-16-social-media-ban-26-may-2027",
-  "order": 6,
+  "order": 5,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "Euronews",
@@ -431,7 +356,7 @@
  },
  {
   "id": "uk-suspends-eritrean-visit-visas",
-  "order": 7,
+  "order": 6,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "Euronews",
@@ -502,7 +427,7 @@
  },
  {
   "id": "fed-raises-rates-second-time-2026",
-  "order": 8,
+  "order": 7,
   "topic": "Economy",
   "region": "United States",
   "source": "Trading Economics",
@@ -572,79 +497,8 @@
   ]
  },
  {
-  "id": "eurozone-inflation-eases-ecb-hike-expected",
-  "order": 9,
-  "topic": "Economy",
-  "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
-  "headline": "Eurozone inflation eases to 3.7% as ECB expected to raise rates on 17 December",
-  "terms": [
-   {
-    "term": "Deposit rate",
-    "meaning": "The interest rate the ECB pays banks that park money with it."
-   },
-   {
-    "term": "Eurozone",
-    "meaning": "The group of EU countries that use the euro."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Eurozone inflation eases to 3.7% as ECB expected to raise rates on 17 December",
-    "body": "Inflation in the eurozone fell to 3.7 per cent in November from 4.0 per cent in October, with cheaper fuel driving most of the drop. Energy inflation nevertheless remained high at 18.1 per cent, and Italy was an outlier, with its rate still at 5.6 per cent.\nThe European Central Bank has raised rates twice this year, in June and September, lifting its deposit rate from 2 per cent to 2.5 per cent. Markets price in roughly a 96 per cent chance of another quarter-point rise at its meeting on 17 December.\nThe pressure on households is visible: Euronews reports that three in five people in the EU say rising energy prices have significantly reduced what they can afford. Falling oil prices this month could help later, but the ECB is expected to act first.",
-    "why": "Eurozone rates affect borrowing costs for about 350 million people and the strength of the euro."
-   },
-   {
-    "headline": "Eurozone inflation falls to 3.7%, but another ECB rate rise is expected",
-    "body": "Eurozone inflation slowed to 3.7 per cent in November, down from 4.0 per cent in October, mainly because fuel was cheaper. Energy prices were still 18.1 per cent higher than a year earlier, and Italy's inflation rate was still 5.6 per cent.\nThe European Central Bank raised rates in June and September, taking its deposit rate from 2 per cent to 2.5 per cent. Investors see a 96 per cent chance of a further quarter-point rise on 17 December.\nEuronews reports that three in five people in the EU say higher energy prices have significantly cut what they can afford. Lower oil prices this month could help later.",
-    "why": "The ECB's choice affects mortgages, businesses and the euro across the currency bloc."
-   },
-   {
-    "headline": "Euro area inflation drops to 3.7%, yet the ECB looks set to raise rates",
-    "body": "Prices in the euro area rose 3.7 per cent in November from a year earlier. That is down from 4.0 per cent in October. Cheaper fuel was the main reason. But energy still cost 18.1 per cent more than a year before, and in Italy prices rose 5.6 per cent.\nThe European Central Bank has put rates up twice this year, from 2 to 2.5 per cent. Markets think it is about 96 per cent likely to raise them again by a quarter of a point on 17 December.\nMany people feel squeezed. Three in five people in the EU say higher energy bills have made it much harder to afford things. Oil has got cheaper recently, which may help.",
-    "why": "Rates in the eurozone affect loans, savings and the economies close to the UK."
-   },
-   {
-    "headline": "Euro prices rise more slowly, but interest rates may still go up",
-    "body": "Prices in the countries that use the euro were 3.7 per cent higher in November than a year before. In October it was 4.0 per cent. Fuel being cheaper explains most of the fall. But energy still cost 18.1 per cent more than before, and Italy's prices rose 5.6 per cent.\nThe European Central Bank, which sets interest rates for these countries, has raised them twice this year. Its rate is now 2.5 per cent. Investors think there is a 96 per cent chance of another small rise on 17 December.\nThree in five people in the EU say rising energy prices have made it much harder to afford things.",
-    "why": "Higher rates could make loans dearer across Europe, while falling inflation brings some relief."
-   },
-   {
-    "headline": "Prices in the euro area are rising more slowly, but not slowly enough",
-    "body": "Prices in the euro area went up by 3.7 per cent in the year to November. That is slower than the 4.0 per cent in October. Cheaper fuel helped most. Energy is still 18.1 per cent dearer than a year ago. In Italy, prices rose 5.6 per cent.\nThe European Central Bank looks after money for the countries that use the euro. It has put interest rates up twice this year to 2.5 per cent. People who work in finance think it will do it again on 17 December, with about 96 per cent chance.\nMany people find life more costly. Three in five people in the EU say higher energy prices have hurt what they can afford.",
-    "why": "It helps explain why many Europeans feel short of money, and why borrowing may cost more."
-   },
-   {
-    "headline": "Prices rise more slowly in Europe, but the bank may still raise rates",
-    "body": "In countries that use the euro, prices were 3.7 per cent higher in November than a year before. In October it was 4.0 per cent. Fuel being cheaper is the main reason. But energy bills are still much higher than a year ago, and prices in Italy rose 5.6 per cent.\nThe bank that looks after the euro is the European Central Bank. It has already put interest rates up twice this year. Experts think it will do so again on 17 December. Higher interest rates make loans cost more, and they try to slow price rises.\nThree in five people in the EU say that rising energy prices have made it much harder for them to afford things.",
-    "why": "Many European families are paying more, and the bank is trying to bring prices under control."
-   },
-   {
-    "headline": "Prices rise more slowly in Europe, but there may be another rate rise",
-    "body": "Many countries in Europe use the same money, the euro. Prices there went up by 3.7 per cent in the year to November. Last month it was 4.0 per cent, so prices are rising a little more slowly. Cheaper fuel was the main reason. Energy bills are still much higher than before.\nA bank called the European Central Bank sets interest rates for these countries. An interest rate is the price of borrowing money. It has put the rate up twice this year, and experts think it will do it again on 17 December.\nThree in five people in the EU say that higher energy costs have made life harder.",
-    "why": "It affects how much people pay for loans and how far their money goes."
-   },
-   {
-    "headline": "Prices in Europe are still going up, but more slowly",
-    "body": "Many countries in Europe share the same money, called the euro. Prices there are still going up, but a bit more slowly than before. In the year to November, prices rose by 3.7 per cent. A month earlier it was 4.0 per cent. Fuel being cheaper helped.\nA bank for all these countries, the European Central Bank, sets interest rates. An interest rate is the price of borrowing money. It has put the rate up twice this year. Many experts think it will do it again on 17 December.\nThree in five people in the EU say that higher energy prices have made it harder to afford things.",
-    "why": "It matters because it shows how much more families are paying for everyday needs."
-   },
-   {
-    "headline": "Why prices in Europe are still going up",
-    "body": "Lots of countries in Europe use the same money. It is called the euro. Prices in these countries are still going up, but a little slower than before. Things cost 3.7 per cent more than a year ago. Last month it was 4.0 per cent. Fuel got cheaper, so that helped.\nA big bank for these countries sets the price of borrowing money. It is called the European Central Bank. It has made borrowing cost more twice this year. Grown-ups think it will do it again on 17 December, to try to slow the price rises.\nMany families find it hard because energy bills are higher.",
-    "why": "It affects how much families can buy, so grown-ups follow it closely."
-   },
-   {
-    "headline": "Why things still cost more in Europe",
-    "body": "Think about the tuck shop. If the price of a snack goes up every few months, your pocket money buys less. In Europe, prices have been going up like that. Last month they were rising a little slower.\nLots of countries share the same money, called the euro. A big bank looks after it. It has made borrowing cost more twice this year, and grown-ups think it will do it again on 17 December. The idea is to slow the price rises, a bit like a brake on a bike.\nMany families find it hard because energy for heating and lights costs more.",
-    "why": "It affects how far families' money goes, so grown-ups follow it closely."
-   }
-  ]
- },
- {
   "id": "oil-falls-hopes-iran-de-escalation",
-  "order": 10,
+  "order": 8,
   "topic": "Economy",
   "region": "Middle East",
   "source": "CNBC",
@@ -714,8 +568,79 @@
   ]
  },
  {
+  "id": "white-house-panel-hearing-fed-governor-cook",
+  "order": 9,
+  "topic": "Politics",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+  "headline": "White House panel to hear case against Fed governor Lisa Cook on 14 December",
+  "terms": [
+   {
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States, which sets its main interest rate."
+   },
+   {
+    "term": "Due process",
+    "meaning": "The fair procedures the law requires before someone is punished or removed from a job."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "White House panel to hear case against Fed governor Lisa Cook on 14 December",
+    "body": "A three-member White House panel is due to hold a hearing on Monday 14 December on allegations against Federal Reserve governor Lisa Cook. The panel will hear a Justice Department presentation on claims that she designated two homes as primary residences on mortgage applications. Its members are Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook denies any intent to defraud, and more than 15 months after the allegations surfaced she has not been charged with any crime. Her lawyer, Abbe Lowell, has said she has no legal obligation to take part in what he calls an unfair hearing and a pretext.\nIn June the Supreme Court declined to pause a ruling that stopped Donald Trump firing her, because she had not been given due process. If the panel recommends dismissal, Fed chair Kevin Warsh may have to decide whether to enforce it.",
+    "why": "The case tests how far a president can go in removing officials at the independent Federal Reserve."
+   },
+   {
+    "headline": "White House panel to hold hearing on Fed governor Lisa Cook",
+    "body": "A three-member White House panel is set to hold a hearing on 14 December about Federal Reserve governor Lisa Cook. It will hear from the Justice Department, which alleges she described two homes as her primary residence on mortgage applications. The panel is made up of Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook denies wanting to defraud anyone. She has not been charged with a crime more than 15 months after the allegations emerged. Her lawyer, Abbe Lowell, says she has no legal duty to attend an unfair hearing and calls the committee a pretext.\nThe Supreme Court refused in June to pause a lower-court ruling that blocked her dismissal, saying she had not received the due process the law requires. If the panel recommends firing her, the Fed's chair, Kevin Warsh, may have to choose whether to enforce it.",
+    "why": "It could decide whether the Fed remains independent of the White House."
+   },
+   {
+    "headline": "White House panel to hear mortgage claims against Fed governor Lisa Cook",
+    "body": "A three-person White House panel will hold a hearing on 14 December into claims against Federal Reserve governor Lisa Cook. The Justice Department will present allegations that she named two homes as her main residence on mortgage forms. The panel members are Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook says she did not intend to defraud anyone. She has not been charged with any crime, more than 15 months after the claims first came out. Her lawyer, Abbe Lowell, says she does not have to take part in a hearing he calls unfair.\nIn June the Supreme Court would not pause a court ruling that stopped President Trump from firing her, because she had not had the process the law requires. If the panel recommends dismissal, Fed chair Kevin Warsh may have to decide what to do.",
+    "why": "The outcome could affect how independent the US central bank really is."
+   },
+   {
+    "headline": "Hearing set for Fed governor Lisa Cook over mortgage claims",
+    "body": "A White House panel of three people will meet on 14 December to hear claims against Lisa Cook, a governor of the US central bank, the Federal Reserve. The Justice Department says she named two homes as her main home on mortgage forms. The panel is Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook says she did not mean to cheat anyone, and she has not been charged with a crime in over 15 months. Her lawyer, Abbe Lowell, says she does not have to go to a hearing he thinks is unfair.\nIn June, the Supreme Court left in place a ruling that stopped President Trump from firing her, because the law says she must get a fair process first. If the panel says she should go, Fed chair Kevin Warsh may have to decide what happens.",
+    "why": "Many people want the central bank to make decisions free from political pressure."
+   },
+   {
+    "headline": "A hearing is set for a top US bank official accused over her mortgage",
+    "body": "A group of three people at the White House will meet on 14 December to look at claims about Lisa Cook. She is one of the leaders of the Federal Reserve, the central bank of the United States. The Justice Department says she named two homes as her main home when she asked for mortgage loans. The three are Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook says she did not mean to cheat anyone. Over 15 months have passed and she has not been charged with a crime. Her lawyer says she does not have to go to a hearing he thinks is unfair.\nIn June the Supreme Court said President Trump could not fire her yet, because she had not been treated fairly under the law. If the group says she should go, the Fed's chair, Kevin Warsh, will have to decide what to do.",
+    "why": "The central bank is meant to make its choices without political pressure."
+   },
+   {
+    "headline": "A US bank leader faces a hearing about her home loans",
+    "body": "A group of three people at the White House will meet on 14 December to look at claims about Lisa Cook. She is one of the leaders of the Federal Reserve, which is the central bank of the United States. The Justice Department says she told lenders that two homes were her main home when she took out loans. The three people are Kevin Hassett, Andrea Lucas and Keith Sonderling.\nMs Cook says she did not mean to cheat anyone. More than 15 months have passed and she has not been charged with a crime. Her lawyer says she does not need to go to a hearing that he thinks is unfair.\nIn June the Supreme Court said President Trump could not fire her for now, because she had not been treated fairly. If the group says she should go, the Fed's chair, Kevin Warsh, will have to decide what to do.",
+    "why": "A central bank should be able to make its choices without pressure from politicians."
+   },
+   {
+    "headline": "A top US bank official faces a meeting about her home loans",
+    "body": "The Federal Reserve is the bank for the United States. It sets interest rates, which affect what people pay when they borrow money. Lisa Cook is one of its leaders. This week, three people at the White House will meet to look at claims about her.\nThe government says she told lenders that two homes were her main home when she took out loans. Ms Cook says she did not mean to cheat anyone. She has not been charged with a crime. Her lawyer says the meeting is not fair, and she does not have to go.\nIn June the Supreme Court said the president could not fire her for now, because she had not been treated fairly. If the three people say she should go, the Fed's chief, Kevin Warsh, will have to decide what to do.",
+    "why": "The Fed is meant to make its choices without pressure from politicians."
+   },
+   {
+    "headline": "A leader of America's main bank faces a meeting about her home loans",
+    "body": "The Federal Reserve is the main bank of the United States. It decides how much it costs to borrow money. Lisa Cook is one of the people who help to lead it. On 14 December, three people at the White House will meet to look at claims about her.\nThe government says she told lenders that two homes were her main home when she borrowed money. Ms Cook says she did not mean to cheat anyone. She has not been charged with a crime. Her lawyer says the meeting is not fair, so she does not have to go.\nIn June, a very important court said the president could not fire her for now. It said she had not been treated fairly. If the three people say she should go, the Fed's boss, Kevin Warsh, will have to choose what to do.",
+    "why": "The bank should make choices for the country, not just for one politician."
+   },
+   {
+    "headline": "A bank leader in America has to face a hearing about her home loans",
+    "body": "America has a big bank that looks after the country's money and decides how much it costs to borrow. It is called the Federal Reserve. Lisa Cook is one of its leaders. On 14 December, three people at the White House will meet to look at claims about her.\nThe government says she told lenders that two homes were her main home when she borrowed money. Ms Cook says she did not mean to cheat anyone. She has not been charged with a crime. Her lawyer says the meeting is not fair, so she does not have to go.\nIn June, a very important court said the president could not fire her for now. It said she had to be treated fairly first. The bank's boss, Kevin Warsh, may have to choose what to do next.",
+    "why": "The bank should be fair to everyone and not follow just one person's wishes."
+   },
+   {
+    "headline": "A bank leader is in trouble, and people are arguing about whether it is fair",
+    "body": "Imagine the person who looks after the school's pocket money box is told she might lose her job. Something like that is happening in America. The country has a big bank called the Federal Reserve. It decides how much it costs to borrow money. Lisa Cook is one of its leaders.\nOn 14 December, three people at the White House will meet to look at claims about her. They say she told lenders that two homes were her main home when she borrowed money. She says she did not mean to cheat anyone. She has not been told she did a crime. Her lawyer says the meeting is not fair.\nA very important court said she must be treated fairly first. The bank's boss, Kevin Warsh, may have to choose what to do.",
+    "why": "The bank should be fair to everyone and not just do what one person wants."
+   }
+  ]
+ },
+ {
   "id": "us-house-votes-iran-war-netanyahu-ousted",
-  "order": 11,
+  "order": 10,
   "topic": "Politics",
   "region": "Middle East",
   "source": "CNBC",
@@ -786,7 +711,7 @@
  },
  {
   "id": "trump-says-putin-agreed-holiday-ceasefire",
-  "order": 12,
+  "order": 11,
   "topic": "Politics",
   "region": "Europe",
   "source": "CNBC",
@@ -856,84 +781,84 @@
   ]
  },
  {
-  "id": "paris-conference-russia-shadow-fleet",
-  "order": 13,
+  "id": "belgian-government-collapses-de-wever",
+  "order": 12,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
-  "headline": "France and Britain rally 40 countries to tighten pressure on Russia's shadow fleet",
+  "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+  "headline": "Belgian government collapses as king accepts Prime Minister Bart De Wever's resignation",
   "terms": [
    {
-    "term": "Shadow fleet",
-    "meaning": "Ageing tankers that carry Russian oil while avoiding sanctions."
+    "term": "Caretaker government",
+    "meaning": "A government that stays in office only to handle day-to-day business until a new one is formed."
    },
    {
-    "term": "Flag state",
-    "meaning": "The country where a ship is registered and whose laws it follows."
+    "term": "Deficit",
+    "meaning": "The gap when a government spends more than it receives in taxes."
    }
   ],
   "levels": [
    {
-    "headline": "France and Britain rally 40 countries to tighten pressure on Russia's shadow fleet",
-    "body": "Representatives of 40 countries met in Paris on 4 December, co-chaired by France and the UK, and agreed to pursue tougher sanctions and more boardings and inspections at sea against Russia's shadow fleet. Any action is to stay within international law.\nThe fleet is made up of tankers that move Russian oil while avoiding sanctions. Participants also pledged better information sharing, more responsibility for flag states that register the vessels, and work to limit Russian imports of petroleum products from third countries.\nMore than 600 vessels are under EU sanctions and 18 boardings have taken place, six by France. Boarding does not necessarily stop a ship carrying oil. Russia has used military escorts for some tankers, and Moscow calls interceptions piracy. The final statement set no timetable and did not specify naval resources.",
-    "why": "The effort aims to cut the money Russia earns from oil to fund its war in Ukraine."
+    "headline": "Belgian government collapses as king accepts Prime Minister Bart De Wever's resignation",
+    "body": "Belgian Prime Minister Bart De Wever resigned on Saturday 12 December and King Philippe accepted, bringing down the government after it failed to break a budget deadlock. The palace said the king asked the government to stay on in a caretaker capacity.\nMr De Wever had first offered his resignation on 2 November, when the king refused it and asked him to restart budget talks. The king later gave him more time, but no deal came. The government is trying to cut the deficit by 10 billion euros by 2029, and one proposal, a VAT rise, is opposed by the francophone liberal Reformist Movement (MR).\nIt is not yet clear what happens next, or whether elections will be needed. The crisis has come amid student protests and several union-led strikes.",
+    "why": "Belgium has no fully working government while it must still agree a budget."
    },
    {
-    "headline": "Forty countries pledge tougher action on Russia's shadow fleet",
-    "body": "At a conference in Paris on 4 December co-chaired by France and the UK, 40 countries agreed to seek tougher sanctions and more boardings and inspections of vessels in Russia's shadow fleet, while respecting international law.\nThe shadow fleet is a group of tankers used to carry Russian oil around sanctions. Attendees also promised to share more information and to hold flag states more responsible for ships they register, and to work on limiting Russian imports of petroleum products from third countries.\nOver 600 vessels face EU sanctions, and there have been 18 boardings, six by France. A boarding does not always stop a tanker. Russia has escorted some ships with warships and calls the interceptions piracy. No timetable or naval resources were set out.",
-    "why": "Pressure on Russian oil income is one way allies are trying to weaken its war effort."
+    "headline": "Belgian government falls after Prime Minister De Wever resigns over budget row",
+    "body": "Belgium's Prime Minister, Bart De Wever, resigned on 12 December and King Philippe accepted. The government collapsed after failing to resolve a budget dispute. The king has asked ministers to carry on as a caretaker government.\nMr De Wever first offered to resign on 2 November, but the king refused and told him to restart talks. The deadline was extended, yet no agreement was reached. The coalition wants to reduce the deficit by 10 billion euros by 2029. A proposed VAT increase was opposed by the francophone liberal Reformist Movement (MR).\nIt is unclear whether a new government can be formed or whether elections will be called. The crisis comes during student protests and strikes organised by unions.",
+    "why": "A caretaker government limits what Belgium can decide as budget problems remain."
    },
    {
-    "headline": "Countries meet in Paris to try to stop Russia's secret oil tankers",
-    "body": "Forty countries met in Paris on 4 December to discuss Russia's shadow fleet. The meeting was led by France and the UK. The countries agreed to push for tougher sanctions and more boarding and checking of ships at sea, within international law.\nThe shadow fleet is a group of tankers that carry Russian oil while avoiding sanctions. The countries also promised to share more information and to make the countries where ships are registered take more responsibility.\nMore than 600 vessels face EU sanctions and 18 have been boarded, six by France. But boarding does not always stop a ship. Russia sometimes uses military escorts and calls the boardings piracy. No timetable was set.",
-    "why": "Stopping Russia's oil sales could reduce the money it has to fight the war in Ukraine."
+    "headline": "Belgium's government collapses after the prime minister resigns",
+    "body": "Belgian Prime Minister Bart De Wever resigned on 12 December, and King Philippe accepted his resignation. The government fell after it failed to agree on how to fix the country's budget. The king asked ministers to stay on as a caretaker government for now.\nThe prime minister had tried to resign on 2 November, but the king asked him to try again. He was given more time, but the parties still could not agree. The government wants to cut its deficit, the gap between spending and income, by 10 billion euros by 2029. A rise in VAT, a sales tax, was opposed by one coalition party.\nNobody yet knows whether there will be a new election. There have also been student protests and strikes.",
+    "why": "Belgium's political crisis could slow decisions on taxes and spending."
    },
    {
-    "headline": "Forty countries agree to get tougher on Russia's shadow fleet",
-    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They agreed to try for tougher sanctions, and more stopping and checking of ships at sea, as long as it follows international law.\nThe shadow fleet is a group of oil tankers that Russia uses to sell oil even though there are sanctions, which are penalties that limit trade. The countries also said they would share more information and make the countries where ships are registered more responsible.\nMore than 600 ships face European Union sanctions. 18 have been boarded, six of them by France. Russia calls this piracy and sometimes sends warships to protect its tankers. No dates were set for new action.",
-    "why": "It is one way countries try to reduce the money Russia can spend on war."
+    "headline": "Belgian government falls after prime minister quits over the budget",
+    "body": "Belgium's prime minister, Bart De Wever, resigned on 12 December and the king accepted. The government collapsed because the parties in it could not agree a budget. The king has asked the ministers to carry on for now as a caretaker government, which handles only day-to-day business.\nMr De Wever first offered to quit on 2 November, but the king refused and asked him to try again. More time was given, yet there was still no deal. The government wants to cut its deficit, which is the gap between what it spends and what it earns, by 10 billion euros by 2029. A VAT rise was opposed by one party.\nIt is not clear whether Belgium will now hold an election. Students and unions have also been protesting.",
+    "why": "Belgium may struggle to make big decisions on taxes and spending."
    },
    {
-    "headline": "Countries meet to try to stop Russia's hidden oil ships",
-    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They talked about a group of ships called the shadow fleet. These are old oil tankers that carry Russian oil, even though other countries have put sanctions on Russia. Sanctions are penalties meant to limit trade.\nThe countries agreed to try for tougher sanctions. They also want to stop and check more ships at sea, but only in ways that follow international law. They said they would share more information.\nMore than 600 ships face sanctions in the EU. 18 have been boarded. Russia calls this piracy. No dates were set for new action.",
-    "why": "It aims to cut the money Russia gets from oil, which helps pay for the war."
+    "headline": "Belgium's government falls after the prime minister resigns",
+    "body": "The prime minister of Belgium, Bart De Wever, has resigned. The king accepted this on 12 December. The government has fallen because its parties could not agree on a budget. A budget is a plan for how much money the government will spend and collect. The king has asked the ministers to keep working for now, but only on everyday jobs.\nMr De Wever tried to resign once before, on 2 November. The king said no and asked him to try again. He was given more time, but the parties still could not agree. The government wants to cut 10 billion euros from its yearly gap between spending and income by 2029. One party did not like a plan to raise VAT, a tax on things we buy.\nNobody knows yet if there will be an election.",
+    "why": "It is harder for a country to decide on taxes and spending without a full government."
    },
    {
-    "headline": "Countries try to stop Russia selling oil on secret ships",
-    "body": "Russia sells a lot of oil. Because of the war in Ukraine, many countries have put sanctions on it. Sanctions are rules that make it harder to trade. But Russia uses a group of old tankers, called the shadow fleet, to keep selling oil.\nOn 4 December, 40 countries met in Paris. France and the UK led the meeting. They agreed to try for tougher sanctions, and to stop and check more ships at sea, within the law.\nMore than 600 ships have sanctions on them. 18 have been boarded. Russia says this is piracy and sometimes sends warships to guard its tankers.",
-    "why": "It aims to reduce the money Russia has for its war."
+    "headline": "Belgium's government has fallen because leaders could not agree on a money plan",
+    "body": "The prime minister of Belgium, Bart De Wever, has quit. The king said yes to this on 12 December. This means the government has fallen. The leaders of the parties could not agree on a budget. A budget is a plan for how much money a country will spend and how much it will collect.\nMr De Wever tried to quit once before, on 2 November. The king said no and asked him to try again. He was given more time, but there was still no deal. The government wants to spend 10 billion euros less by 2029. One party did not like a plan to put up VAT, a tax that we pay when we buy things.\nFor now, the ministers keep doing everyday jobs. It is not clear if there will be a new election.",
+    "why": "Without a full government, big decisions about taxes and spending are harder."
    },
    {
-    "headline": "Forty countries plan to stop Russia's hidden oil ships",
-    "body": "Forty countries met in Paris on 4 December. France and the UK led the meeting. They talked about Russia's shadow fleet, which is a group of old oil tankers that carry Russian oil around sanctions. Sanctions are rules that limit trade with a country.\nThe countries agreed to try for tougher sanctions and to stop and check more ships at sea, as long as they follow international law. They also promised to share more information and to make the countries where ships are registered take more responsibility.\nMore than 600 ships face European Union sanctions and 18 have been boarded. Russia calls this piracy and sometimes sends warships to guard its tankers.",
-    "why": "It aims to cut the money Russia earns from oil, which helps pay for the war."
+    "headline": "Belgium's leader has quit because the parties could not agree about money",
+    "body": "Belgium is a country in Europe. Its prime minister is the leader of the government. His name is Bart De Wever. On 12 December he quit, and the king said yes. The government has fallen.\nThe reason was money. The government needs a plan for how much to spend and how much to collect. That plan is called a budget. The parties in the government could not agree on it. One party did not like a plan to raise VAT, which is a tax we pay when we buy things. The government wanted to spend 10 billion euros less by 2029.\nFor now, the ministers will keep doing everyday jobs. Nobody knows yet if the country will vote again.",
+    "why": "It is harder to make big choices about money without a full government."
    },
    {
-    "headline": "Countries want to stop Russia's secret oil ships",
-    "body": "Russia sells oil to earn money. Many countries have made rules to stop this, because of the war in Ukraine. These rules are called sanctions. But Russia uses a group of old ships, the shadow fleet, to carry its oil anyway.\nOn 4 December, 40 countries met in Paris. France and the UK led the meeting. They agreed to try to make the rules tougher. They also want to stop and check more ships at sea, in a way that follows the law.\nRussia says this is wrong and calls it piracy. Sometimes it sends warships to guard its oil ships.",
-    "why": "The aim is to cut the money Russia earns, to put pressure on it to end the war."
+    "headline": "Belgium's government has stopped working because its leaders could not agree",
+    "body": "Belgium is a country in Europe. A prime minister is the person who leads the government. In Belgium, his name is Bart De Wever. On 12 December he quit his job, and the king said yes.\nThe leaders of the parties in the government could not agree about money. A government needs a plan for how much money it will spend and how much it will collect. That plan is called a budget. It wanted to spend 10 billion euros less by 2029. One party did not like a plan to raise VAT, which is a tax that people pay when they buy things.\nFor now, the ministers will only do everyday jobs. Nobody knows if people will vote again soon.",
+    "why": "Without a full government, it is harder to decide how to spend money."
    },
    {
-    "headline": "Stopping secret ships",
-    "body": "Russia sells oil to other countries and gets money. Many countries are cross with Russia because of the war in Ukraine. They have made rules that say people must not buy Russia's oil. But some ships carry the oil in secret anyway. These ships are called the shadow fleet.\nOn 4 December, 40 countries met in a city called Paris. They agreed to try to stop more of these ships. They want to stop and check them at sea, as long as they follow the law.\nRussia is cross about this. It says it is wrong, and sometimes it sends warships to guard its ships.",
-    "why": "Countries hope that stopping Russia's oil money will help bring the war to an end."
+    "headline": "The leader of Belgium has quit after an argument about money",
+    "body": "Belgium is a country in Europe. It has a leader called a prime minister. His name is Bart De Wever. On 12 December, he quit his job. The king said yes.\nThe government is made of different groups, called parties. They could not agree about money. Every government needs a plan for how much to spend and how much to collect. This is called a budget. The groups wanted to spend less money. But one group did not want people to pay more tax when they buy things.\nFor now, the ministers will only do small, everyday jobs. Nobody knows yet if people will vote again.",
+    "why": "A country finds it harder to make big choices without a full government."
    },
    {
-    "headline": "A game of cat and mouse at sea",
-    "body": "Imagine a rule in the playground that nobody may sell sweets to one child. That child finds a secret way to get sweets anyway. Something like that is happening with oil and Russia.\nBecause of the war in Ukraine, many countries made rules to stop people buying Russia's oil. But Russia uses a group of old ships to carry its oil in a hidden way. They are called the shadow fleet.\nOn 4 December, 40 countries met in Paris and agreed to try harder to stop this. They want to check more ships at sea, as long as they follow the law. Russia says this is wrong.",
-    "why": "Countries hope that stopping Russia's oil money will help end the war."
+    "headline": "Belgium's leader has quit, a bit like a team that cannot agree",
+    "body": "Belgium is a country in Europe. Its leader is called a prime minister. His name is Bart De Wever. On 12 December he quit, and the king said yes.\nImagine a class trying to plan how to spend its pocket money. Some children want to save, and some want to buy treats. They argued for so long that the plan never got finished. That is what happened to the government. The groups in it, called parties, could not agree on how to spend money and how much tax to collect.\nFor now, the ministers will only do small, everyday jobs. Nobody knows yet if the country will have a new vote.",
+    "why": "A government that cannot agree finds it hard to decide things for everyone."
    }
   ]
  },
  {
   "id": "serbia-explosives-factory-blast",
-  "order": 14,
+  "order": 13,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-  "headline": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
+  "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+  "headline": "Serbian explosives factory blast kills 13 and injures about 1,800 as country mourns",
   "terms": [
    {
     "term": "Explosives plant",
@@ -946,54 +871,54 @@
   ],
   "levels": [
    {
-    "headline": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
-    "body": "A series of explosions at the Prva Iskra explosives factory in Barič, near Belgrade, killed at least 11 people and injured more than 1,700 on 12 December, Serbian officials said. Early reports gave lower figures of seven dead and about 1,300 injured. The Interior Ministry said 1,642 people had sought medical help, while the prime minister, Đuro Macut, later gave 1,772.\nThe first blast reportedly came from an explosives drying unit and set off a chain reaction in other buildings in the complex. The cause is not established. Investigators are looking at human error, technical failure and possible sabotage. The dead include a firefighter. Barič was evacuated.\nThe government declared three days of mourning, and the EU and several countries offered help. Officials warned that the toll could still rise as rescuers search damaged buildings. A blast at the plant in 2006 killed three workers.",
-    "why": "It is one of the deadliest industrial accidents in recent years in the region, and the cause could affect how factories are checked."
+    "headline": "Serbian explosives factory blast kills 13 and injures about 1,800 as country mourns",
+    "body": "The death toll from the explosions at the Prva Iskra explosives factory in Barič, near Belgrade, has risen to 13, Euronews and CNBC report, after two more bodies were found on Sunday 13 December. Reports put the number of injured at around 1,800. A firefighter and a policewoman are among the dead.\nThe government has declared national mourning for 13, 14 and 15 December. Barič was evacuated, and Euronews says about 6,000 residents remain displaced. Reports of how many people remain in hospital differ.\nThe cause is not confirmed. Defence Minister Bratislav Gašić said sabotage has not been ruled out, while military security chief Nenad Nešović said it was not yet possible to say whether it was sabotage, a technical accident or human error. Rescuers are still searching damaged buildings, so the toll could change.",
+    "why": "The investigation will decide whether the blast was an accident or deliberate."
    },
    {
-    "headline": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
-    "body": "Explosions at the Prva Iskra explosives factory in Barič, near Belgrade, have killed at least 11 people and injured more than 1,700, Serbian authorities say. Early reports put the toll lower, at seven dead and about 1,300 hurt. The figures could still rise as rescuers search damaged buildings.\nThe first blast reportedly came from an explosives drying unit and triggered a chain of further explosions across the site. The government has not established the cause, and investigators are examining human error, technical failure and possible sabotage. A firefighter was among the dead. The village of Barič was evacuated.\nThe prime minister, Đuro Macut, declared three days of national mourning. The EU and several countries have offered help. The plant also suffered a deadly blast in 2006, when three workers died.",
-    "why": "It is one of the deadliest industrial accidents in recent years in the region, and the cause could affect how factories are checked."
+    "headline": "Death toll from Serbian explosives factory blast rises to 13 as Serbia mourns",
+    "body": "Two more bodies were found on 13 December, raising the death toll from the blasts at the Prva Iskra explosives factory in Barič, near Belgrade, to 13. Around 1,800 people were injured. The dead include a firefighter and a policewoman.\nSerbia has declared three days of national mourning, from 13 to 15 December. The town of Barič was evacuated, and Euronews says about 6,000 residents are still displaced. Accounts of the number in hospital differ.\nThe cause is still unknown. Defence Minister Bratislav Gašić said sabotage cannot be ruled out. Military security chief Nenad Nešović said it was too early to say whether it was sabotage, a technical fault or human error. Search teams are still checking damaged buildings, so the figures may change.",
+    "why": "Thousands of people are still without homes while investigators look for the cause."
    },
    {
-    "headline": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
-    "body": "A series of explosions at an explosives factory near Belgrade in Serbia has killed at least 11 people and injured more than 1,700. The factory, Prva Iskra, is in the village of Barič. The first reports gave lower numbers, and officials say the death toll may still rise as rescuers search damaged buildings.\nThe first blast is thought to have started in a unit used to dry explosives, which then set off other explosions in the complex. Nobody knows the cause yet. Investigators are looking at human error, technical failure and sabotage. A firefighter is among the dead, and the village was evacuated.\nThe government has announced three days of mourning. The EU and other countries have offered help. A blast at the same plant in 2006 killed three workers.",
-    "why": "It is one of the deadliest industrial accidents in recent years in the region, and the cause could affect how factories are checked."
+    "headline": "Serbia mourns as factory blast death toll reaches 13",
+    "body": "The number of people killed in the explosions at the Prva Iskra explosives factory in Barič, near Belgrade, has risen to 13. Two more bodies were found on 13 December. About 1,800 people were hurt. A firefighter and a policewoman are among those who died.\nSerbia has declared national mourning for 13, 14 and 15 December. The whole town of Barič was evacuated, and about 6,000 people are still unable to go home. Reports differ on how many are in hospital.\nThe cause has not been confirmed. The defence minister, Bratislav Gašić, said sabotage has not been ruled out. A military security chief said it is not yet possible to say if it was sabotage, a technical accident or human error. Rescuers are still searching, so the numbers could change.",
+    "why": "Many families have lost loved ones or been forced from their homes."
    },
    {
-    "headline": "Blasts at Serbian explosives factory kill at least 11 and injure more than 1,700",
-    "body": "At least 11 people have died and more than 1,700 have been injured in explosions at an explosives factory near Belgrade, the capital of Serbia. The blasts hit the Prva Iskra plant in the village of Barič on 12 December. Early reports gave lower figures, and officials say the toll may rise.\nThe first explosion reportedly came in a unit where explosives are dried, and set off a chain of others. The cause is not yet known. Investigators are looking at human error, a technical fault and possible sabotage. A firefighter was among those killed, and people were moved out of the village.\nThe prime minister, Đuro Macut, declared three days of mourning. The EU and several countries offered help. There was also a deadly blast at the plant in 2006, which killed three workers.",
-    "why": "It is one of the deadliest industrial accidents in recent years in the region, and the cause could affect how factories are checked."
+    "headline": "Serbian factory blast kills 13, and the country begins three days of mourning",
+    "body": "The explosions at the Prva Iskra factory in Barič, near Belgrade, have now killed 13 people. Two more bodies were found on 13 December. About 1,800 people were hurt. A firefighter and a policewoman are among the dead.\nThe government has called three days of national mourning, from 13 to 15 December. The whole town was emptied of people, and about 6,000 residents still cannot go home. Reports differ about how many people are still in hospital.\nNobody knows yet what caused it. The defence minister said sabotage has not been ruled out, which means it may have been done on purpose. A military security chief said it could also have been a technical fault or a human mistake. Rescue teams are still searching.",
+    "why": "Families are grieving, and many people cannot return to their homes."
    },
    {
-    "headline": "Explosions at a Serbian factory kill at least 11 people",
-    "body": "At least 11 people have died and more than 1,700 have been injured after a series of explosions at a factory in Serbia. The factory, called Prva Iskra, makes explosives. It is in the village of Barič, near the capital, Belgrade. The blasts happened on 12 December.\nThe first explosion seems to have been in a unit where explosives are dried, and it set off more in other buildings. Nobody yet knows why. Investigators are looking at human error, a technical fault and possible sabotage. A firefighter was among the dead, and people were told to leave the village.\nThe government has announced three days of mourning, when the country remembers the dead. The EU and other countries have offered help. The toll could still rise as rescuers search damaged buildings.",
-    "why": "Many families are affected, and people want to know how to stop this happening again."
+    "headline": "A factory explosion in Serbia has killed 13 people",
+    "body": "A factory in Barič, near Belgrade in Serbia, exploded on 12 December. It made materials used in weapons and ammunition. Now 13 people are known to have died. Two more bodies were found on 13 December. About 1,800 people were hurt. A firefighter and a policewoman died.\nThe country has called three days of mourning, from 13 to 15 December. That is a time when people stop to remember those who died. The whole town was emptied, and about 6,000 people cannot go home yet.\nNobody knows for sure what caused it. The defence minister said it may have been done on purpose, but he is not sure. Others say it could have been a broken machine or a human mistake. Rescue teams are still searching, so the numbers could change.",
+    "why": "People are grieving, and thousands cannot go home."
    },
    {
-    "headline": "Explosions at a Serbian factory kill at least 11 people",
-    "body": "At least 11 people have died and more than 1,700 have been hurt after explosions at a factory in Serbia. The factory makes explosives, which are materials that can blow up. It is called Prva Iskra and is near Belgrade, the capital, in a village called Barič. The blasts happened on 12 December.\nThe first blast seems to have happened in a place where explosives are dried. It then set off more blasts in other buildings. No one knows the cause yet. Experts are checking if it was a mistake, a broken machine or someone doing it on purpose. A firefighter died. People were told to leave the village.\nThe government has announced three days of mourning, when the country remembers those who died. Other countries have offered help. The numbers could still rise.",
-    "why": "Many families are affected, and people want to know how to stop this happening again."
+    "headline": "A big factory explosion in Serbia has killed 13 people",
+    "body": "A factory in Serbia exploded on 12 December. It was in a place called Barič, near the capital, Belgrade. The factory made materials that go bang, used in weapons and mining. So far 13 people have died. Two more were found on 13 December. About 1,800 people were hurt. A firefighter and a policewoman died.\nThe country has called three days of mourning, from 13 to 15 December. That is a time when everyone stops to remember the people who died. The whole town was emptied, and about 6,000 people cannot go home yet.\nNobody is sure what caused it. A minister said it might have been done on purpose. Others say it could have been a broken machine or a mistake. Rescuers are still looking.",
+    "why": "Many families are sad, and thousands cannot go home."
    },
    {
-    "headline": "Explosions at a Serbian factory kill at least 11 people",
-    "body": "There was a very big explosion at a factory in Serbia. At least 11 people have died and more than 1,700 have been hurt. The factory makes explosives, which are things that can blow up. It is near Belgrade, the capital city, in a village called Barič.\nThe blasts happened on 12 December. The first one seems to have started in a place where explosives are dried. It then set off more blasts in the buildings nearby. Nobody knows why it happened. Experts are looking at whether it was a mistake, a broken machine, or something done on purpose. People had to leave the village to stay safe.\nThe government said there will be three days of mourning. That is when a country is sad together and remembers those who died. Other countries offered to help. The numbers may still go up.",
-    "why": "Many families are affected, and people want to know how to stop this happening again."
+    "headline": "A very sad factory explosion in Serbia has killed 13 people",
+    "body": "Serbia is a country in Europe. On 12 December, a factory there exploded. The factory was in a place called Barič, near the capital city, Belgrade. It made things that go bang, which can be used in weapons. So far 13 people have died, and about 1,800 were hurt. A firefighter and a policewoman were among those who died.\nThe country has called three days of mourning. That means people stop to remember those who died and to show they care. The whole town was emptied, and about 6,000 people cannot go home yet.\nNobody knows for sure why it happened. A minister said it might have been done on purpose. Others think it could have been an accident. Helpers are still searching.",
+    "why": "Many families are very sad, and thousands cannot go home."
    },
    {
-    "headline": "A big explosion at a factory in Serbia hurts many people",
-    "body": "There was a huge explosion at a factory in Serbia, a country in Europe. At least 11 people have died. More than 1,700 have been hurt. It happened on 12 December.\nThe factory makes explosives. These are things that blow up with a big bang. Some are used in building and mining. The first blast set off more blasts in the buildings nearby. A firefighter died trying to help. Everyone in the nearby village had to leave to stay safe.\nNobody knows yet why it happened. Experts are looking at whether it was a mistake, a broken machine or someone doing it on purpose. Serbia will have three days of mourning. That means people remember those who died and are sad together. Other countries have said they will help. More people may be found hurt.",
-    "why": "It shows why factories that make dangerous things must be very carefully checked."
+    "headline": "A very sad explosion at a factory in Serbia has killed 13 people",
+    "body": "Serbia is a country in Europe. A factory there blew up on 12 December. It was near the big city of Belgrade, in a place called Barič. The factory made things that go bang. So far 13 people have died, and about 1,800 were hurt. A firefighter and a policewoman died too.\nThe country is having three days of mourning. That means people stop and think about those who died. They show they care. The whole town was emptied, and about 6,000 people cannot go home yet.\nNobody knows for sure why it happened. It could have been an accident, or someone might have done it on purpose. Helpers are still searching the broken buildings.",
+    "why": "Many families are very sad, and thousands of people cannot go home."
    },
    {
-    "headline": "A big explosion at a factory in Serbia hurts many people",
-    "body": "A huge bang happened at a factory in Serbia, a country in Europe. The factory makes explosives. Those are things that blow up. At least 11 people died. Many more were hurt, more than 1,700. It happened on 12 December.\nThe first bang made other bangs in the buildings nearby. People who live close by had to leave their homes. A firefighter died while helping.\nNobody knows why it happened. Experts are trying to find out. They will look at whether it was a mistake, a broken machine, or something else. Serbia will be sad for three days. This is called mourning. It means people remember those who died. Other countries said they will help. Doctors and rescue workers are working hard.",
-    "why": "It shows why factories that make dangerous things must be very carefully checked."
+    "headline": "A very sad accident at a factory far away has hurt many people",
+    "body": "Something very sad happened in Serbia, a country in Europe. A factory blew up on 12 December. It was a factory that made things that go bang. Thirteen people died. About 1,800 more were hurt. A firefighter and a policewoman were among those who died.\nThe whole country is having three days of mourning. That is when everyone stops to think about the people who died and to be kind to their families. Everyone in the nearby town had to leave their homes. About 6,000 of them cannot go back yet.\nNobody knows why it happened. It might have been an accident. Helpers are still searching, and grown-ups are working hard to find out.",
+    "why": "Many families are sad, and people need help to get home."
    },
    {
-    "headline": "A big explosion at a factory in Serbia hurts many people",
-    "body": "Something very sad happened in Serbia, a country far from here. A big factory exploded. Many people were hurt, and some people died.\nThe factory made things that go bang. These need to be looked after very carefully. This time, one thing went bang, and then more things nearby went bang too. People who lived close by had to leave their homes to be safe. Firefighters and doctors came to help. One firefighter died.\nNobody knows yet why it happened. Grown-ups are working hard to find out, so it can be stopped from happening again. The whole country will be quiet and sad for three days to remember the people who died. Other countries said they want to help.",
-    "why": "It shows why factories that make dangerous things must be very carefully checked."
+    "headline": "A very sad accident at a factory has hurt many people far away",
+    "body": "Imagine a big fireworks shop that has a terrible accident. That is a bit like what happened in Serbia, a country in Europe. A factory that made things that go bang blew up on 12 December. Thirteen people died. About 1,800 were hurt. A firefighter and a policewoman were among them.\nThe whole country is having three days of mourning. That means everyone stops to think about the people who died and to be kind to their families. Everyone in the nearby town had to leave. About 6,000 people cannot go back to their homes yet.\nNobody knows why it happened. Helpers are still looking in the broken buildings.",
+    "why": "Many families are very sad, and helpers are working hard."
    }
   ]
  }
