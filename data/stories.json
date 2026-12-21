@@ -1,87 +1,87 @@
 [
  {
-  "id": "burnham-hope-for-britain-ten-year-plan",
+  "id": "national-media-licence",
   "order": 1,
   "topic": "Politics",
   "region": "United Kingdom",
-  "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
-  "headline": "Burnham publishes 206-page ten-year plan: elected Senate, £60bn for council homes and four options on the EU",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/16/every-uk-household-to-pay-for-bbc-under-burnhams-licence-fee-overhaul",
+  "headline": "Burnham plans National Media Licence for every household, cutting the BBC charge from £180 to £150",
   "terms": [
    {
-    "term": "House of Lords",
-    "meaning": "The unelected upper chamber of Parliament, which checks and amends laws."
+    "term": "licence fee",
+    "meaning": "A yearly charge paid by households to fund the BBC."
    },
    {
-    "term": "Senate of the Nations and Regions",
-    "meaning": "The proposed elected chamber that would replace the House of Lords."
+    "term": "white paper",
+    "meaning": "A government document setting out detailed policy plans before a law is written."
    },
    {
-    "term": "Council housing",
-    "meaning": "Homes built and owned by local councils and rented at lower prices."
+    "term": "mandate",
+    "meaning": "The authority a government claims from winning an election."
    }
   ],
   "levels": [
    {
-    "headline": "Burnham publishes 206-page ten-year plan: elected Senate, £60bn for council homes and four options on the EU",
-    "body": "Prime Minister Andy Burnham has published Hope for Britain, a 206-page ten-year plan, and presented it to the House of Commons on 17 December 2026. Copies were laid before both Houses of Parliament.\nThe plan says the government will legislate during this Parliament to replace the House of Lords with an elected Senate of the Nations and Regions. It sets out a £60 billion Council Housing Delivery Fund over the next decade, and the government's announcement also promises an end to what it calls rip-off rail fares and free bus travel for 16 and 17-year-olds. Other measures include more public control over buses and energy.\nOn Europe, the document sets out four options for the UK's future relationship with the EU, ranging from closer cooperation up to full membership. Mr Burnham, who became Prime Minister in July 2026, has stopped short of endorsing membership.\nThe plan is a statement of intent: most of it will need new laws, funding decisions and votes in Parliament before anything changes.",
-    "why": "It is the government's main statement of what it wants to change over the next decade, from housing to the House of Lords."
+    "headline": "Burnham plans National Media Licence for every household, cutting the BBC charge from £180 to £150",
+    "body": "On 16 December 2026 Andy Burnham's government announced that the £180 television licence fee would be replaced by a National Media Licence, paid by every UK household at £150. Ministers say it is the first cut in the licence fee's history. For the 23 million households that already pay, the cost would fall from about £15 to £12.50 a month. A new basic tier at £100 would also be created.\nThe levy would start in 2028 and needs approval from MPs. Households that only stream programmes would lose their current exemption, although ministers have since ruled out a separate surcharge on streaming services. Culture Secretary Lisa Nandy said there would be no more political appointments to the BBC's board, and a hardship fund is planned. A consultation is expected in the new year.\nOpposition parties have attacked the plan. Conservative leader Kemi Badenoch called it a tax on every family and said a prime minister who has not won an election has no mandate to raise taxes. Reform UK leader Nigel Farage called the charge extortion and pledged to abolish the licence fee. The BBC's director general, Matt Brittin, said its board is reviewing the government's white paper.",
+    "why": "It decides how the BBC is paid for, and who must pay, for the next decade."
    },
    {
-    "headline": "Burnham's ten-year plan: elected Senate, £60bn for council homes, four EU options",
-    "body": "Andy Burnham, Prime Minister since July 2026, has published Hope for Britain, a 206-page ten-year plan, and presented it to MPs on 17 December.\nThe government says it will legislate in this Parliament to replace the House of Lords with an elected Senate of the Nations and Regions. The plan also includes a £60 billion Council Housing Delivery Fund over ten years, an end to what ministers call rip-off rail fares, free bus travel for 16 and 17-year-olds, and more public control over buses and energy.\nThe document lays out four possible futures for the UK's relationship with the EU, from closer cooperation to full membership. Mr Burnham has not endorsed joining.\nBecause the plan is a programme rather than a law, each promise still needs legislation, funding and votes. Critics and supporters will now look for detail on cost and timing, particularly for the Lords reform, which would be a major change to how laws are made.",
-    "why": "The plan shapes the political argument for the rest of this Parliament."
+    "headline": "Burnham proposes a £150 National Media Licence for all households to replace the £180 BBC licence fee",
+    "body": "The government announced on 16 December that the £180 licence fee will be replaced by a National Media Licence costing £150, payable by every UK household. Ministers describe it as the first cut in the fee's history. The 23 million households already paying would see their monthly cost fall from about £15 to £12.50, and a new £100 basic tier would be introduced.\nThe change would start in 2028 and requires MPs' approval. Homes that only stream would lose their exemption from the charge, though ministers have ruled out a surcharge on streaming services. Culture Secretary Lisa Nandy promised an end to political appointments to the BBC board, and a hardship fund is planned. A consultation is due in the new year.\nConservative leader Kemi Badenoch called it a tax on every family and argued the prime minister has no mandate to raise taxes without an election. Nigel Farage of Reform UK called it extortion and said he would abolish the fee. BBC director general Matt Brittin said the corporation's board is studying the government's white paper.",
+    "why": "It would change how the BBC is funded and who pays, and it is already a party political fight."
    },
    {
-    "headline": "The Prime Minister's ten-year plan: a new elected upper house, council homes and EU options",
-    "body": "Prime Minister Andy Burnham has launched a ten-year plan called Hope for Britain. It runs to 206 pages and was presented to the House of Commons on 17 December.\nAmong its biggest ideas is replacing the House of Lords, which is not elected, with an elected Senate of the Nations and Regions. The government says it will pass the necessary laws in this Parliament. The plan also promises a £60 billion fund for council housing over ten years, free bus travel for 16 and 17-year-olds and an end to what ministers call rip-off rail fares. It would give the public more control over buses and energy.\nThe plan also discusses the UK's relationship with the EU. It sets out four options, from working more closely together to full membership, but Mr Burnham has not said he wants to rejoin.\nNone of this is law yet. Parliament would have to approve each change, and the money would have to be found.",
-    "why": "It shows what the government wants to do on housing, transport and how Parliament works."
+    "headline": "Government plans one flat £150 media licence for every household, replacing the £180 TV licence",
+    "body": "The government has announced that the £180 TV licence will be replaced from 2028 by a National Media Licence. Every household in the UK would pay £150. Ministers say this is the first cut to the fee in its history. The 23 million homes that pay now would pay about £12.50 a month instead of around £15, and there would be a cheaper £100 basic option.\nBecause the new charge covers every household, people who only watch streaming services would no longer be exempt. Ministers have said they will not add a charge on streaming companies. MPs must approve the plan. Culture Secretary Lisa Nandy said there will be no more political appointments to the BBC board, and a fund is planned to help people in hardship.\nOpposition parties are against it. Conservative leader Kemi Badenoch called it a tax on every family and said the prime minister has no mandate to raise taxes. Reform UK's Nigel Farage called it extortion and wants to scrap the fee. The BBC says its board is reviewing the plans.",
+    "why": "Millions of households would pay a different amount for the BBC from 2028."
    },
    {
-    "headline": "Prime Minister sets out ten-year plan to change housing, transport and Parliament",
-    "body": "Prime Minister Andy Burnham has published a ten-year plan for the country, called Hope for Britain. He presented the 206-page document to MPs on 17 December.\nThe plan says the government will replace the House of Lords, the unelected second chamber of Parliament, with an elected body called the Senate of the Nations and Regions. It promises £60 billion over ten years for council housing, free bus travel for 16 and 17-year-olds, and an end to what the government calls rip-off rail fares. Ministers also want more public control over buses and energy.\nOn the EU, the plan describes four options for the future, from closer cooperation to full membership. Mr Burnham has not backed full membership.\nThe plan is a list of aims. To turn them into reality, the government needs new laws and enough money, and both depend on MPs and peers agreeing.",
-    "why": "It tells voters what to expect from the government over the next ten years."
+    "headline": "Every UK household would pay £150 a year for the BBC under new government plans",
+    "body": "The government wants to replace the £180 TV licence with a new National Media Licence in 2028. Under the plan, every household in the UK would pay £150 a year. Ministers say it is the first time the fee has been cut. For the 23 million homes that pay now, the bill would drop from about £15 to £12.50 a month. A cheaper £100 basic version is also planned.\nOne big change is that homes that only stream shows online would now have to pay, because the charge would apply to everyone. Ministers have said they will not charge streaming firms extra. MPs have to vote on the plan first. Culture Secretary Lisa Nandy said politicians will no longer choose people for the BBC's board, and money is set aside to help people who struggle to pay.\nOther parties are unhappy. Kemi Badenoch of the Conservatives said it is a tax on every family and that the prime minister was never elected by voters. Nigel Farage of Reform UK called it extortion and would end the fee altogether. The BBC is looking carefully at the plan.",
+    "why": "It could change what your family pays for the BBC, so it affects almost every home."
    },
    {
-    "headline": "The Prime Minister has published a ten-year plan to change housing, travel and Parliament",
-    "body": "Prime Minister Andy Burnham has published a long plan for the next ten years, called Hope for Britain. He presented it to MPs on 17 December. It has 206 pages.\nOne big idea is to replace the House of Lords. Its members are not elected at the moment. The plan says there will be a new elected chamber, called the Senate of the Nations and Regions. The government says it will pass the laws for this in the current Parliament. The plan also sets aside £60 billion over ten years for council housing, which means homes owned by local councils. It promises free bus travel for 16 and 17-year-olds and an end to what ministers call rip-off rail fares.\nThe plan also looks at Britain's links with the EU. It lists four options, from closer cooperation to full membership, but Mr Burnham has not said he wants to rejoin.\nThese are aims, not laws. Parliament must still agree each one.",
-    "why": "It sets out what the government wants to do on homes, travel and how laws are made."
+    "headline": "A new £150 charge for every home would replace the TV licence and fund the BBC",
+    "body": "The government has a new plan for paying for the BBC. Today, people who watch live TV or BBC iPlayer pay a TV licence of £180 a year. From 2028, that would be replaced by a National Media Licence. Every home in the UK would pay £150 a year. For people who pay now, that is a saving of about £2.50 a month. There would also be a cheaper £100 option.\nThis means homes that only use streaming apps would have to pay too. The government says it will not add extra charges for streaming companies. Parliament must agree to the plan first. The Culture Secretary, Lisa Nandy, said politicians will not pick the BBC's board any more. A fund would help people who find it hard to pay.\nNot everyone agrees. Kemi Badenoch, who leads the Conservatives, said it is a tax on every family. She said the prime minister was not chosen at an election. Nigel Farage of Reform UK called it extortion and said he would get rid of the fee. The BBC says it is still thinking about the plan.",
+    "why": "It affects what homes pay for the BBC and who has to pay."
    },
    {
-    "headline": "The Prime Minister has set out a ten-year plan for the country",
-    "body": "Prime Minister Andy Burnham has published a big plan for the next ten years. It is called Hope for Britain and is 206 pages long. He showed it to MPs in the House of Commons on 17 December.\nOne idea is to change the House of Lords. At the moment its members are not elected by voters. The plan would replace it with a new, elected group called the Senate of the Nations and Regions. The plan also promises £60 billion over ten years to build council homes, which are rented out by local councils. It offers free bus travel for 16 and 17-year-olds and says it wants to end what it calls rip-off rail fares.\nThe plan also looks at Britain's links with the EU and gives four options, from working closer together to joining again. Mr Burnham has not said he wants to join.\nThese are plans, not laws yet. Parliament must agree first.",
-    "why": "It shows what the Prime Minister wants to change and what could affect everyday life."
+    "headline": "The TV licence could be replaced by a cheaper £150 charge that every home must pay",
+    "body": "The government wants to change how the BBC gets its money. At the moment you pay a TV licence of £180 a year if you watch live TV or use iPlayer. The government wants to swap it for a new charge called the National Media Licence. It would start in 2028 and cost £150 a year. Every home would pay it, so it is cheaper for most people who pay now.\nHomes that only watch streaming services, like online video apps, would have to pay as well. The government says streaming companies will not be charged extra. Members of Parliament must vote to agree first. The Culture Secretary, Lisa Nandy, said government ministers will no longer pick people to sit on the BBC's board. Some money would be kept to help people who cannot afford the charge.\nOther politicians are angry. The Conservative leader, Kemi Badenoch, called it a tax on every family. She said the prime minister never won an election. Nigel Farage, who leads Reform UK, wants to end the fee. The BBC is looking at the plans.",
+    "why": "It could change the bill many families pay each year."
    },
    {
-    "headline": "The Prime Minister has a ten-year plan to change Britain",
-    "body": "The Prime Minister, Andy Burnham, has shared a long plan for the next ten years. It is called Hope for Britain. He showed it to MPs on 17 December.\nThe plan has some big ideas. First, it wants to change the House of Lords. The Lords is a group of people who check new laws, and voters do not choose them. The plan says there should be a new group that people can vote for. Second, it says £60 billion should be spent over ten years on council homes. These are homes that councils own and rent out at fair prices. Third, it promises free bus travel for 16 and 17-year-olds.\nThe plan also lists four choices for how Britain could work with the EU in future, from closer friendship to full membership. Mr Burnham has not chosen to rejoin.\nNothing is final yet. New laws are needed, and Parliament has to vote.",
-    "why": "It could change housing, travel and who makes the country's laws."
+    "headline": "The government wants every home to pay £150 a year for the BBC instead of the TV licence",
+    "body": "The BBC is paid for by a TV licence. That is a yearly fee for homes that watch live TV. It costs £180. The government now wants to change this. From 2028, every home in the UK would pay a new charge of £150 a year. That is less than the TV licence costs now. It is the first time the price has gone down.\nThis would include homes that only watch shows on the internet. They do not pay now. Streaming companies would not be charged extra. Parliament, where MPs make laws, has to say yes first. The minister in charge of culture, Lisa Nandy, said ministers will not choose who runs the BBC board. Some people who cannot afford it would get help.\nSome politicians do not like the plan. Kemi Badenoch said it is a tax on every family. Nigel Farage said it is extortion, which means forcing people to pay. He wants to scrap it. The BBC says it is thinking about the plan.",
+    "why": "It could change how much your family pays for the BBC."
    },
    {
-    "headline": "The Prime Minister wants to make big changes over ten years",
-    "body": "The Prime Minister is called Andy Burnham. He has written a plan for what he wants to do in the next ten years. It is a very long document, with 206 pages. He showed it to MPs on 17 December. MPs are the people we vote for to run the country.\nOne idea is about the House of Lords. This is a group that helps check new laws, but nobody votes for its members. The plan says to swap it for a new group that people can vote for. Another idea is to spend £60 billion on council homes. Councils are local groups that look after a town or city. The plan also says teenagers aged 16 and 17 could travel free on buses.\nThe plan also talks about the EU, a group of countries in Europe that Britain left. It gives four choices. They go from working closely together to joining again. The Prime Minister has not picked joining.\nThese are only plans for now.",
-    "why": "It could change how we are governed and how people get homes and travel."
+    "headline": "The BBC could get its money in a new way, and every home would pay less than before",
+    "body": "The BBC makes TV and radio shows. To pay for them, homes now pay a TV licence. It costs £180 a year. The government wants to change this. In 2028, every home in the country would pay a new fee of £150 a year instead. That is cheaper. The government says it has never made the fee smaller before.\nRight now, homes that only watch things online do not pay. Under the new plan, they would pay too. The people who make laws, called MPs, must agree first. Lisa Nandy is a government minister. She said ministers will not pick the people who help run the BBC. People who have little money could get some help.\nSome leaders are cross. Kemi Badenoch said it is a tax on families. She said the prime minister did not win an election. Nigel Farage said it is unfair and he wants to end the fee. The BBC is still looking at the plan.",
+    "why": "It is about who pays for the BBC and how much."
    },
    {
-    "headline": "The Prime Minister has a big plan for ten years",
-    "body": "The Prime Minister is the leader of the government. His name is Andy Burnham. He has made a plan for the next ten years. It is a very big book. It has 206 pages.\nThe plan has some ideas. One is about a group called the House of Lords. These people help to check new laws. But nobody votes for them. The plan says there should be a new group that people can vote for. Another idea is more homes. The plan says £60 billion should be spent on council homes. A council is the group that looks after your local area. It also says free bus rides for children aged 16 and 17.\nThe plan also talks about the EU. That is a club of countries in Europe. Britain used to be in it. The plan gives four ideas for how Britain and the EU could work together. The Prime Minister has not said Britain should rejoin.\nThese ideas are not rules yet. The grown-ups in Parliament must agree first.",
-    "why": "It tells us what the Prime Minister wants to do next."
+    "headline": "The government wants a new way to pay for the BBC. Every home would pay the same amount",
+    "body": "The BBC is a company that makes TV and radio. People pay money each year so it can do this. The fee is called a licence and it costs £180. The government wants to change it. It would be a new fee of £150 for every home. This is cheaper than now. The change would not start until 2028.\nSome homes do not pay at the moment, such as homes that only watch things on the internet. They would have to pay in the new plan. First, the people who make our laws must say yes. A government minister, Lisa Nandy, said no politician will pick who runs the BBC. People with very little money could get help.\nSome people do not like it. Kemi Badenoch said it is like a new tax. She said the prime minister was not picked by voters. Nigel Farage said he would get rid of the fee. The BBC is thinking hard about it.",
+    "why": "It might change how much your family pays."
    },
    {
-    "headline": "The Prime Minister has made a plan",
-    "body": "Imagine your class has a new teacher who wants to make some changes. The teacher writes down a plan for the next ten years. That is what the Prime Minister has done for the whole country. His name is Andy Burnham. He is the leader of the government.\nHis plan is very long. It has some big ideas. He wants to build more homes that are owned by the council, which looks after your town. He wants older children aged 16 and 17 to ride buses for free. And he wants to change the House of Lords. This is a group of grown-ups who check new rules. Right now, nobody votes for them. He wants people to be able to vote.\nThe plan also asks how friendly Britain should be with the countries in Europe. It gives four ideas.\nBut a plan is not a promise yet. Lots of grown-ups must agree first.",
-    "why": "It shows how the leader wants to change things for families like yours."
+    "headline": "Imagine everyone in a school club paying the same amount, and the price going down a bit",
+    "body": "The BBC is like a big club that makes TV and radio shows for everyone. To run the club, families pay money each year. It costs £180 now. The people in charge of the country want to change this. They want every family to pay £150 instead. That is a little cheaper, like a snack costing less at the tuck shop.\nToday, some families do not pay because they only watch shows on the internet. In the new plan, they would pay too, so it is the same for everyone. It would not start until 2028. First the grown-ups who make the rules must say yes. Families who have very little money could get some help.\nSome grown-ups do not like the idea. They think it is unfair to ask everyone to pay. One of them wants to stop the fee completely. Others think it could be a good change. The BBC is still thinking about it.",
+    "why": "It is about how everyone pays for something we share."
    }
   ]
  },
  {
-  "id": "sp500-closes-up-1-46-percent-7301",
+  "id": "sp500-friday-rally",
   "order": 2,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
-  "url": "https://tradingeconomics.com/united-states/stock-market",
-  "headline": "S&P 500 closes up 1.46% at 7,301.34 as Dow and Nasdaq also rise on tech-led rebound",
+  "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+  "headline": "S&P 500 closes up 1.46% at 7,301.34 as Dow and Nasdaq also rise in tech-led rally",
   "terms": [
    {
     "term": "S&P 500",
@@ -92,660 +92,510 @@
     "meaning": "An index dominated by technology companies."
    },
    {
-    "term": "Dow Jones Industrial Average",
-    "meaning": "An index of 30 large US companies."
+    "term": "correction",
+    "meaning": "A fall of 10% or more from a recent peak."
    }
   ],
   "levels": [
    {
-    "headline": "S&P 500 closes up 1.46% at 7,301.34 as Dow and Nasdaq also rise on tech-led rebound",
-    "body": "The S&P 500 closed up 1.46% at 7,301.34 on Friday 18 December 2026, the last completed trading session. The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63, and the Nasdaq Composite gained 1.92% to 24,888.18, according to CNBC.\nTechnology shares led the rebound. For the week, the S&P 500 gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%. Trading Economics reports a slightly different Dow close of about 49,595, up 1.27%, so figures vary a little between sources.\nThe rally follows a sharp sell-off earlier in December, when the Dow fell nearly 800 points on 14 December and briefly wiped out its gains for 2026. All three indexes remain well below their highs.\nInvestors are weighing higher interest rates in the US, where the Federal Reserve has raised rates twice this year, against strong demand for technology companies.",
-    "why": "US share prices affect pensions and savings, and often set the mood for markets in the UK and Europe."
+    "headline": "S&P 500 closes up 1.46% at 7,301.34 as Dow and Nasdaq also rise in tech-led rally",
+    "body": "The S&P 500 closed up 1.46% at 7,301.34 on Friday 18 December, the last completed session. The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63, and the Nasdaq Composite gained 1.92% to 24,888.18. Technology shares led the rally, with cybersecurity firms among the strongest: CrowdStrike rose 7.4%, Palo Alto Networks 6% and Zscaler 7.4%.\nFor the week, the S&P 500 gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%. The advance followed a sharp fall earlier in the week, when the Dow dropped nearly 800 points on Monday as Nvidia shares fell. The Nasdaq remains in correction territory, roughly 10% below its record high.\nThe Monday 21 December session had not finished when this edition was prepared, so these are Friday's figures. Trading Economics gives slightly different Dow levels from CNBC, so small differences between sources are possible.",
+    "why": "US share prices influence pensions, savings and markets worldwide."
    },
    {
-    "headline": "Wall Street rises: S&P 500 up 1.46% to 7,301.34, Dow up 1.23%, Nasdaq up 1.92%",
-    "body": "US shares ended Friday 18 December, the latest completed session, firmly higher. The S&P 500 rose 1.46% to close at 7,301.34. The Dow Jones Industrial Average added 600.84 points, or 1.23%, to 49,574.63, and the Nasdaq Composite climbed 1.92% to 24,888.18, per CNBC.\nTechnology companies drove the gains. Over the week the S&P 500 rose 3.3%, the Dow 1.2% and the Nasdaq 5.5%. Another data provider shows the Dow slightly higher, so small differences exist between sources.\nEarlier in December markets had fallen sharply. On 14 December the Dow dropped nearly 800 points as Nvidia shares slid, briefly erasing its 2026 gain. Since then there has been a three-day-plus rebound.\nThe indexes are still well below their record highs, and investors are watching interest rates, which the Fed has raised twice this year.",
-    "why": "Moves on Wall Street can change the value of pensions and investments around the world."
+    "headline": "Wall Street ends the week higher: S&P 500 up 1.46% to 7,301.34 on Friday",
+    "body": "US shares rose strongly on Friday 18 December, the latest completed session. The S&P 500 closed up 1.46% at 7,301.34. The Dow gained 600.84 points, or 1.23%, to 49,574.63, and the Nasdaq climbed 1.92% to 24,888.18. Technology stocks led, including cybersecurity companies such as CrowdStrike, Palo Alto Networks and Zscaler, which each rose by 6% or more.\nOver the week the S&P 500 gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%. That followed a steep drop earlier in the week, when the Dow fell nearly 800 points as Nvidia shares slid. The Nasdaq is still about 10% below its record, a level known as correction territory.\nMonday's trading session was still in progress or yet to start when this was written, so Friday's figures remain the latest full day. Figures differ slightly between data providers.",
+    "why": "A big swing in US shares can move prices and pension values around the world."
    },
    {
-    "headline": "US stocks bounce back: S&P 500 closes 1.46% higher at 7,301.34",
-    "body": "The S&P 500 index of big US companies closed 1.46% higher at 7,301.34 on Friday 18 December, the latest finished trading day. The Dow, made up of 30 large companies, rose 1.23% to 49,574.63, and the Nasdaq, which is heavy with technology firms, gained 1.92% to 24,888.18.\nTech shares led the way. Across the week, the S&P 500 gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%. Different data providers give slightly different Dow figures.\nThe rise follows a rough start to the month. The Dow fell almost 800 points on 14 December when shares in chip maker Nvidia dropped, briefly wiping out its gains for the year.\nAll three indexes are still well below their highs. Investors are also keeping an eye on interest rates, because the Federal Reserve has put them up twice this year.",
-    "why": "Share prices show how confident investors are, which can affect pensions and savings."
+    "headline": "US shares rise sharply on Friday, with the S&P 500 up 1.46% at 7,301.34",
+    "body": "US stock markets had a strong day on Friday 18 December, the last full day of trading. The S&P 500, which tracks 500 big American companies, rose 1.46% to close at 7,301.34. The Dow Jones, which follows 30 large firms, rose 1.23% to 49,574.63. The Nasdaq, which has many technology firms, rose 1.92% to 24,888.18.\nTechnology companies led the way, especially cybersecurity firms such as CrowdStrike and Palo Alto Networks. Over the whole week the S&P 500 gained 3.3%, and the Nasdaq gained 5.5%. This followed a bad start to the week, when the Dow fell almost 800 points after shares in the chip maker Nvidia dropped.\nThe Nasdaq is still around 10% below its all-time high, which is what analysts call a correction. Monday's trading had not finished when we wrote this, so Friday is the latest complete day. Different sources give slightly different numbers.",
+    "why": "It shows how confident investors feel, which affects savings and jobs."
    },
    {
-    "headline": "Wall Street ends the week higher, with the S&P 500 up 1.46%",
-    "body": "US shares rose on Friday 18 December, the most recent full day of trading. The S&P 500, which tracks 500 big American companies, closed up 1.46% at 7,301.34. The Dow Jones index rose 1.23% to 49,574.63, and the Nasdaq, which has many technology firms, rose 1.92% to 24,888.18.\nTechnology companies led the gains. Over the whole week, the S&P 500 rose 3.3%, the Dow 1.2% and the Nasdaq 5.5%.\nThis follows a bad patch earlier in December. On 14 December the Dow fell by nearly 800 points after shares in the chip maker Nvidia dropped. That briefly cancelled out the Dow's rise for the year. The indexes are still well below their highest levels.\nInvestors are watching interest rates. Borrowing costs have gone up in the US this year, which can make shares less attractive.",
-    "why": "Share prices can change the value of pensions and savings for ordinary people."
+    "headline": "The US stock market went up on Friday, with the S&P 500 rising 1.46%",
+    "body": "On Friday 18 December, the main US share indexes all went up. The S&P 500, which follows 500 big American companies, rose 1.46% to 7,301.34. The Dow, which follows 30 large firms, rose 1.23% to 49,574.63. The Nasdaq, which is full of technology companies, rose 1.92% to 24,888.18. Friday is the last full day of trading we have.\nTechnology firms led the rise. Companies that protect computers from hackers did especially well, with some rising by more than 6%. Across the whole week, the S&P 500 rose 3.3% and the Nasdaq rose 5.5%. Earlier in the week prices had dropped hard, when the share price of the chip maker Nvidia fell.\nThe Nasdaq is still about 10% below its highest ever level. Traders call a fall that big a correction. Monday's trading had not ended when this was written. Different websites give slightly different numbers.",
+    "why": "Share prices affect pension funds and show how worried or hopeful investors are."
    },
    {
-    "headline": "US share prices went up on Friday",
-    "body": "Share prices in the United States went up on Friday 18 December. That was the last full day of trading. A share is a small piece of a company. An index is a list of many companies, used to show if prices are going up or down overall.\nThe S&P 500 index, which covers 500 big companies, rose 1.46% to 7,301.34. The Dow, which covers 30 big companies, rose 1.23% to 49,574.63. The Nasdaq, which has many technology firms, rose 1.92% to 24,888.18.\nTech companies led the rise. Over the week the S&P 500 went up 3.3%.\nEarlier in December prices had dropped a lot. On 14 December the Dow fell by nearly 800 points. So this week's rise was a rebound. Prices are still lower than their highest ever levels. Many people care because pensions and savings are often invested in shares.",
-    "why": "It can affect the value of people's savings and pensions."
+    "headline": "US shares rose on Friday: the S&P 500 went up 1.46%",
+    "body": "US share prices went up on Friday 18 December. A share is a small piece of a company. The S&P 500, a list of 500 big American companies, rose 1.46% to 7,301.34. The Dow, a list of 30 large firms, rose 1.23% to 49,574.63. The Nasdaq, a list full of technology firms, rose 1.92% to 24,888.18. This is the latest full day of trading.\nTechnology firms led the way. Over the week, the S&P 500 went up 3.3% and the Nasdaq went up 5.5%. Early in the week, prices had fallen a lot, partly because shares in the chip company Nvidia dropped. Friday's rise won back some of that loss.\nThe Nasdaq is still about 10% lower than its best level ever. Money experts call that a correction. Monday's trading was not finished when this was written. Different sources give slightly different numbers.",
+    "why": "Share prices can affect pensions and the wider economy."
    },
    {
-    "headline": "American share prices rose on Friday",
-    "body": "On Friday 18 December, share prices in America went up. This was the last full day of trading. A share is a small part of a company that people can buy. When many shares go up, it usually means investors feel hopeful.\nThree main lists, called indexes, show how shares are doing. The S&P 500 covers 500 big companies. It rose 1.46% to 7,301.34. The Dow covers 30 big companies. It rose 1.23% to 49,574.63. The Nasdaq has lots of technology firms. It rose 1.92% to 24,888.18.\nOver the whole week, the S&P 500 rose 3.3%.\nThe week before had been bumpy. On 14 December the Dow fell by nearly 800 points. This week prices bounced back, but they are still below their highest levels. Many pensions are invested in shares, so the price changes matter to ordinary people.",
-    "why": "Share prices can change how much people's savings and pensions are worth."
+    "headline": "US share prices went up on Friday after a shaky week",
+    "body": "US shares went up on Friday 18 December. A share is a small part of a company. The main score, the S&P 500, which follows 500 big American firms, rose 1.46% to 7,301.34. The Dow rose 1.23% and the Nasdaq rose 1.92%. Friday is the last full day of trading we have, because Monday's trading had not finished when this was written.\nTechnology companies helped the most. Early in the week, prices had fallen a lot, partly because the chip company Nvidia lost value. Friday won back some of that. Over the whole week, the S&P 500 rose 3.3% and the Nasdaq rose 5.5%.\nThe Nasdaq is still about one tenth below its highest level ever. People who follow money call that a correction. Different websites show slightly different numbers.",
+    "why": "Share prices affect pensions and how confident people feel about money."
    },
    {
-    "headline": "US share prices rose on Friday, and it was a good week",
-    "body": "Share prices in the US went up on Friday 18 December. That was the last full day of trading. A share is a small part of a company, and an index is a list of companies that shows if prices are going up or down overall.\nThe S&P 500, a list of 500 big companies, rose 1.46% to 7,301.34. The Dow, a list of 30 big companies, rose 1.23% to 49,574.63. The Nasdaq, which has many technology firms, rose 1.92% to 24,888.18.\nOver the week the S&P 500 went up 3.3%. That is a rebound, because prices had dropped earlier in December. They are still lower than their highest levels.\nWhy care? Many pensions and savings plans are invested in shares, so when prices move, the value of that money moves too.",
-    "why": "It affects the value of savings and pensions."
+    "headline": "American share prices went up on Friday, with the main index gaining 1.46%",
+    "body": "On Friday 18 December, share prices in the United States went up. A share is a small part of a company that people can buy. The S&P 500 is a score of how 500 big firms are doing. It rose 1.46% to 7,301.34. The Dow, which follows 30 firms, rose 1.23%. The Nasdaq, which has many tech firms, rose 1.92%.\nTech companies helped most. Over the week, the S&P 500 rose 3.3%. That came after a bad few days when prices fell, partly because the chip company Nvidia lost value. Friday's rise helped win some of that back.\nThe Nasdaq is still about one tenth lower than its top level. People who watch money call this a correction. Monday's trading was not finished when this was written, so Friday is the latest full day. Different websites show slightly different numbers.",
+    "why": "Many pensions and savings are linked to share prices."
    },
    {
-    "headline": "Share prices in the USA went up",
-    "body": "Share prices in the United States went up on Friday 18 December. That was the last day of trading before the weekend. A share is a tiny piece of a company. If you own one, you own a tiny bit of that company.\nPeople follow three big lists of companies. The S&P 500 has 500 big companies. It went up by 1.46%. The Dow has 30 big companies. It went up by 1.23%. The Nasdaq has many technology companies. It went up by 1.92%.\nOver the week, the S&P 500 went up by 3.3%. That is good news for people who own shares.\nEarlier this month, prices dropped a lot. This week they came back up. But they are still lower than they once were. Some people save for old age by buying shares. So the prices matter to them.",
-    "why": "It matters to people who save money in shares."
+    "headline": "US share prices rose on Friday after a bad start to the week",
+    "body": "Shares are small pieces of companies. People buy and sell them every day. On Friday 18 December, share prices in the US went up. A score called the S&P 500, which follows 500 big firms, rose 1.46%. Two other scores, the Dow and the Nasdaq, rose too. The Dow rose 1.23% and the Nasdaq rose 1.92%. Friday is the last full day we know about.\nCompanies that make technology did best. Earlier in the week, prices had dropped a lot because the chip maker Nvidia lost value. By Friday, much of that fall had been won back. Over the whole week the S&P 500 went up 3.3%.\nThe Nasdaq is still about one tenth below its highest level. Monday's trading was not finished when this was written. Different websites show slightly different numbers.",
+    "why": "Share prices go up and down, and this changes how safe people feel about money."
    },
    {
-    "headline": "Prices in the American stock market went up",
-    "body": "On Friday 18 December, the American stock market had a good day. A stock market is a place where people buy and sell small parts of companies. These small parts are called shares.\nWhen lots of shares cost more, we say the market went up. The S&P 500 is a list of 500 big companies. It went up by 1.46%. The Dow is a list of 30 big companies. It went up by 1.23%. The Nasdaq is a list of many technology companies. It went up by 1.92%.\nIt was also a good week. The S&P 500 went up 3.3% over five days.\nThe week before, prices had fallen. Now they are climbing again. But they are not as high as they once were. Grown-ups save money in shares for the future, so they watch these numbers closely.",
-    "why": "It matters to grown-ups who save money for the future."
+    "headline": "American company share prices went up on Friday, which is good news for investors",
+    "body": "Shares are small parts of a company. People buy them hoping the company does well. On Friday 18 December, shares in America went up. We use scores to show how shares are doing. The S&P 500 score covers 500 big companies. It went up 1.46%. The Dow score went up 1.23%. The Nasdaq score went up 1.92%.\nTechnology companies did best. Earlier in the week, share prices had gone down. Friday won back some of the loss. Over the whole week, the S&P 500 score went up 3.3%. That is a good week for people who own shares.\nShare prices are still lower than their very best level. The Nasdaq is about one tenth lower. We do not yet know what happened on Monday, so Friday is the latest full day.",
+    "why": "Many families save money in shares through pensions."
    },
    {
-    "headline": "The stock market had a good day",
-    "body": "Imagine a big toy swap in the playground. Children trade small pieces of their favourite toys, and the price changes depending on how much everyone wants them. A stock market is a bit like that, but for tiny pieces of companies called shares.\nOn Friday 18 December, the prices of many shares in America went up. That means more people wanted to buy them. Experts follow three lists of companies to see this. The S&P 500 went up by 1.46%. The Dow went up by 1.23%. The Nasdaq went up by 1.92%.\nThe week before had been bumpy, and prices had gone down. This week they climbed back up, which is why it was called a rebound. They are still not as high as they have been before.\nGrown-ups care because many of them save money in shares for when they are older.",
-    "why": "It matters to grown-ups who put their savings into shares."
+    "headline": "Share prices are like scores in a game, and on Friday the scores went up",
+    "body": "A share is a tiny piece of a company, a bit like owning one slice of a big pizza. People who own shares hope the company does well. Every day, scores show how shares are doing. On Friday 18 December, the scores in America went up. The main one, the S&P 500, went up by about one and a half in every hundred.\nCompanies that make computers and technology did best. At the start of the week, the scores had dropped. By Friday, they had climbed back up a lot. Over the week, the S&P 500 score went up by about three in every hundred.\nThe scores are still a bit lower than their best ever. We do not know yet what happened on Monday, so Friday is the latest full day. Scores go up and down all the time, like in a playground game.",
+    "why": "Share scores show whether people feel hopeful about companies."
    }
   ]
  },
  {
-  "id": "bank-of-england-holds-4-percent-5-4-vote",
+  "id": "uk-pmi-december-slowdown",
   "order": 3,
   "topic": "Economy",
   "region": "United Kingdom",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-  "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote, surprising markets that expected a rise",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/united-kingdom/composite-pmi",
+  "headline": "UK business activity slows sharply in December as flash composite PMI falls to 50.5",
   "terms": [
    {
-    "term": "Bank Rate",
-    "meaning": "The interest rate set by the Bank of England, which influences mortgage and savings rates."
+    "term": "PMI",
+    "meaning": "Purchasing Managers' Index: a survey of firms where above 50 means growing and below 50 means shrinking."
    },
    {
-    "term": "Monetary Policy Committee",
-    "meaning": "The nine-member group at the Bank that votes on interest rates."
+    "term": "composite",
+    "meaning": "Combining services and manufacturing into one measure."
    },
    {
-    "term": "Inflation target",
-    "meaning": "The 2% annual price rise the Bank is asked to aim for."
+    "term": "flash estimate",
+    "meaning": "An early reading based on most, but not all, survey replies."
    }
   ],
   "levels": [
    {
-    "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote, surprising markets that expected a rise",
-    "body": "The Bank of England left Bank Rate unchanged at 4% on Thursday 17 December 2026. The nine-member Monetary Policy Committee voted five to four to hold, with four members wanting a quarter-point rise to 4.25%.\nMost traders had expected an increase, so the decision surprised markets. The Bank said falling energy prices had eased some of its worries about inflation. Governor Andrew Bailey said the evidence did not make a strong enough case for another rise at this meeting, and that the path ahead depends on energy prices and how far they feed through to other costs.\nUK inflation was 3.6% in November, well above the 2% target. The Bank now expects it to peak lower than it feared, at around 4% in mid-2027.\nThe minutes left open the possibility of a rise in February, particularly if violence in the Iran war does not ease. The next decision, with new forecasts, is due on 4 February 2027.",
-    "why": "Bank Rate affects mortgages, savings and loans, so a surprise hold changes what households and businesses can expect."
+    "headline": "UK business activity slows sharply in December as flash composite PMI falls to 50.5",
+    "body": "The S&P Global flash composite PMI for the UK fell to 50.5 in December from 53.4 in November. A reading above 50 means activity is still growing, so the economy is expanding, but only just. The services index dropped to 50.5 from 53.3, while the manufacturing PMI fell to 51.5 from 53.0, below economists' expectation of 52.9.\nCNBC described the slowdown in output growth as worryingly sharp, and an economist it quoted said the figures point to growth slowing to around 0.2% in December. Flash estimates are early readings and can be revised when the final data is published.\nThe weaker figures come as the Bank of England held Bank Rate at 4% last week in a 5-4 vote, with four members wanting a rise. Inflation was 3.6% in November, so the central bank is weighing weak growth against stubborn price rises.",
+    "why": "Slower growth can affect jobs, pay and how much the government can spend."
    },
    {
-    "headline": "Bank of England surprises markets by holding rates at 4%",
-    "body": "The Bank of England kept Bank Rate at 4% on 17 December 2026. The Monetary Policy Committee split five to four, with four members voting for a rise to 4.25%.\nThe result surprised markets, which had priced in a rise. Falling energy prices eased some of the Bank's concerns about inflation. Governor Andrew Bailey said the evidence did not add up to a strong enough case for a further increase now, and that the outlook hinges on energy prices and how far they feed into other prices.\nCPI inflation was 3.6% in November, against a 2% target. The Bank expects it to peak lower than previously forecast, at around 4% in mid-2027.\nMinutes suggest a rate rise in early 2027 remains possible, especially if the Iran war escalates. The next meeting, with fresh forecasts, is on 4 February 2027.",
-    "why": "Higher or lower interest rates change what people pay on mortgages and earn on savings."
+    "headline": "UK private sector growth slows to near stagnation in December, flash PMI shows",
+    "body": "A closely watched survey shows UK business growth slowing sharply in December. The S&P Global flash composite PMI fell to 50.5 from 53.4 in November. Anything above 50 indicates growth, so the economy is still expanding, but barely. Services slipped to 50.5 from 53.3, and manufacturing to 51.5 from 53.0, below the 52.9 forecast.\nCNBC called the slowdown in output growth worryingly sharp. An economist quoted by the broadcaster said the readings suggest growth has slowed to around 0.2%. As a flash estimate, it is based on early replies and could change when final figures arrive.\nThe data lands just after the Bank of England kept Bank Rate at 4% by five votes to four. Inflation was 3.6% in November. Weak growth alongside high prices leaves policymakers in a difficult position.",
+    "why": "It hints at how the economy may feel for firms and workers in the new year."
    },
    {
-    "headline": "Bank of England leaves interest rates at 4% after a close vote",
-    "body": "The Bank of England has kept its main interest rate at 4%. The decision, announced on 17 December, was close. Five of the nine members of the Monetary Policy Committee voted to hold, and four wanted to raise it to 4.25%.\nMarkets had expected a rise, so the news was a surprise. The Bank said energy prices had been falling, which eased some of its worries about prices rising too fast. Governor Andrew Bailey said the evidence was not strong enough yet to justify another increase, and that what happens next depends on energy prices.\nInflation, the rate at which prices rise, was 3.6% in November. The Bank aims for 2%. It now thinks inflation will peak a little lower than feared, at around 4% in the middle of 2027.\nA rise in February is still possible. The next decision is on 4 February 2027.",
-    "why": "Interest rates decide the cost of borrowing for homeowners and businesses."
+    "headline": "UK business activity slowed sharply in December, a survey suggests",
+    "body": "A new survey says UK businesses grew much more slowly in December. The measure, called the flash composite PMI, fell to 50.5 from 53.4 in November. A score above 50 means firms are growing, so the economy is still growing, but only a little. Services firms scored 50.5, down from 53.3. Factories scored 51.5, down from 53.0, and below what experts had expected.\nCNBC said the slowdown was worryingly sharp. An economist it quoted said the figures suggest the economy is growing at only about 0.2%. The word flash means it is an early estimate, so numbers may change a little later.\nThis news came soon after the Bank of England decided to keep its main interest rate at 4%. Prices rose 3.6% in the year to November. Slow growth and rising prices together make life harder for policymakers.",
+    "why": "A weaker economy can mean fewer jobs and smaller pay rises."
    },
    {
-    "headline": "Bank of England keeps interest rates on hold at 4%",
-    "body": "The Bank of England has decided to keep its main interest rate at 4%. It announced this on 17 December. The vote was close. Five members of the committee wanted to leave the rate alone, and four wanted to put it up to 4.25%.\nMany investors had expected a rise, so this was a surprise. The Bank said energy prices have been falling, and that makes it less worried about prices going up too quickly. Governor Andrew Bailey said there was not enough evidence yet for another rise.\nInflation, which means how fast prices rise, was 3.6% in November. The Bank wants it to be 2%. It now expects inflation to peak at around 4% in the middle of next year, which is lower than it had feared.\nThe Bank has not ruled out a rise in February. Its next decision is due on 4 February 2027.",
-    "why": "The rate affects what people pay on mortgages and earn on savings."
+    "headline": "UK businesses are growing much more slowly, according to a new survey",
+    "body": "A survey of UK firms shows growth slowed a lot in December. It is called the PMI. A score above 50 means firms are growing, and below 50 means they are shrinking. The score fell to 50.5 from 53.4 in November, so firms are only just growing. Both service firms, such as shops and restaurants, and factories slowed down.\nCNBC said the slowdown was worryingly sharp. An economist said the economy is probably growing by only about 0.2%. This is an early estimate, so the final figures could be a little different.\nThe news came after the Bank of England kept its main interest rate at 4%. Prices rose 3.6% in the year to November. When the economy grows slowly and prices keep rising, it is harder for the bank to decide what to do.",
+    "why": "Slower growth can mean fewer new jobs and smaller pay rises."
    },
    {
-    "headline": "The Bank of England has kept interest rates the same",
-    "body": "The Bank of England has decided not to change its interest rate. It stays at 4%. This was announced on 17 December. The Bank's job is to keep prices steady, and the interest rate is its main tool.\nNine people on a committee voted on it. Five wanted to keep the rate the same. Four wanted to raise it a little, to 4.25%. A lot of experts had expected a rise, so many were surprised.\nThe Bank said the price of energy, like gas and petrol, has been falling. That makes it less worried that prices will rise too fast. Prices went up by 3.6% over the last year, but the Bank would like that to be 2%.\nThe Bank said it might still raise the rate in February. It will decide again on 4 February 2027.",
-    "why": "The interest rate changes how much people pay on mortgages and loans."
+    "headline": "A survey shows UK firms grew much more slowly in December",
+    "body": "Each month, a survey asks UK firms how busy they are. The answers make a score called the PMI. Above 50 means firms are growing. Below 50 means they are shrinking. In December the score fell to 50.5, down from 53.4 the month before. That means firms are still growing, but only just. Both services, like shops and cafes, and factories slowed down.\nCNBC said the slowdown was worryingly sharp. An expert said the economy may be growing at just 0.2%. This is an early estimate, so it might change a little later when the final numbers come out.\nThe Bank of England recently kept its main interest rate at 4%. Prices went up 3.6% in the year to November. Slow growth and rising prices at the same time make the bank's job harder.",
+    "why": "It affects how many jobs firms can offer and how much they can pay."
    },
    {
-    "headline": "The Bank of England has not changed the interest rate",
-    "body": "The Bank of England is the bank that looks after Britain's money. Each month or so it picks an interest rate. This is the price of borrowing money. If the rate is higher, loans cost more. Savings can earn more too.\nOn 17 December the Bank chose to keep the rate at 4%. Nine people voted. Five said keep it. Four said raise it to 4.25%. Many experts had thought it would go up, so this was a surprise.\nThe Bank looks at prices in shops. Prices went up by 3.6% over the last year. The Bank wants that to be 2%. It said that cheaper energy, like gas and electricity, made it feel a bit less worried.\nIt did not say no to a rise later. It will decide again on 4 February 2027. So families with mortgages are still waiting to see.",
-    "why": "It affects the cost of mortgages and loans for families."
+    "headline": "UK firms say business is growing, but much more slowly",
+    "body": "Each month, people ask UK businesses how things are going. The answers make a score called the PMI. A score above 50 means firms are growing. In December the score was 50.5, down from 53.4 in November. So firms are still growing, but only a little. Shops, offices and factories all slowed down.\nAn expert said the whole economy is growing by only about 0.2%. This is an early estimate, so the final number might be a little different. When firms grow slowly, they may hire fewer people and give smaller pay rises.\nPrices have also kept rising, by 3.6% in the year to November. The Bank of England, which sets interest rates, must think about slow growth and rising prices together.",
+    "why": "Slow growth can mean fewer jobs and smaller pay rises."
    },
    {
-    "headline": "The Bank of England kept its interest rate at 4%",
-    "body": "The Bank of England has kept its interest rate at 4%. This was decided on 17 December. The interest rate is the price of borrowing money. When it is higher, loans and mortgages cost more.\nNine people on a committee voted. Five wanted to leave the rate alone. Four wanted to raise it a little, to 4.25%. Many experts had expected a rise, so this was a surprise.\nThe Bank said energy prices have been falling, and that made it less worried about prices rising too fast. Over the last year, prices rose by 3.6%, but the Bank wants that to be 2%.\nA rise in February is still possible. The next decision is on 4 February 2027. For families with a mortgage, that is the date to watch.",
-    "why": "It affects what families pay on loans and mortgages."
+    "headline": "UK companies are busy, but a lot less busy than last month",
+    "body": "Every month, people ask UK firms if they are busier or quieter. The answers become a score. If the score is over 50, firms are growing. If it is under 50, they are shrinking. In December the score was 50.5. In November it was 53.4. So firms are still growing, but only just. Shops, cafes, offices and factories all slowed down.\nCNBC said the slowdown was worryingly sharp. One expert said the whole economy is growing by only about 0.2%. This is an early estimate, so the final number might change.\nThe Bank of England looks after interest rates, which is the price of borrowing money. It left the rate at 4% last week. Prices are also still going up. That means it has two worries at once: slow growth and high prices.",
+    "why": "If firms grow slowly, there may be fewer jobs and smaller pay rises."
    },
    {
-    "headline": "The Bank of England keeps its rate at 4%",
-    "body": "The Bank of England looks after the country's money. It sets something called the interest rate. This is the price you pay to borrow money. It is also what you earn for keeping money in a bank.\nOn 17 December the Bank said the rate would stay at 4%. Nine people voted on it. Five wanted no change. Four wanted a small rise. People had expected a rise, so it was a surprise.\nThe Bank also looks at how fast prices go up. This is called inflation. Over the last year prices went up by 3.6%. The Bank wants it to be 2%. The price of energy, which means things like gas for heating, has been falling. That helped the Bank decide.\nThe Bank may still raise the rate in February. It will decide again on 4 February 2027.",
-    "why": "It changes what families pay when they borrow money."
+    "headline": "A survey says UK firms are growing more slowly, which can affect jobs",
+    "body": "Every month, people ask businesses in the UK how things are going. The answers make a score. If it is over 50, businesses are doing more than before. If it is under 50, they are doing less. This month the score was 50.5. Last month it was 53.4. So businesses are still growing, but only a very little bit.\nAn expert said the whole country's economy is probably growing by only a tiny amount. This is a first guess, so it might change later. When firms grow slowly, they may hire fewer people and give smaller pay rises.\nThe Bank of England is in charge of interest rates. It left the rate at 4% last week. Prices are also still going up. So it has to think about slow growth and high prices at the same time.",
+    "why": "It could affect how many jobs there are."
    },
    {
-    "headline": "The Bank of England decided not to change its rate",
-    "body": "The Bank of England is a special bank for the whole country. It has a big job. It tries to stop prices in shops from going up too fast. One of its tools is the interest rate. This is the extra money you pay back when you borrow money.\nOn 17 December, nine people at the Bank voted. Five said the rate should stay at 4%. Four said it should go up a little. Most people had thought it would go up. So it was a surprise.\nPrices have been going up by 3.6% in a year. The Bank would like that to be 2%. That means things like a sweet or a bus ticket getting only a little dearer. Energy costs have been falling, which helped.\nThe Bank may still change its mind in February. It will vote again on 4 February.",
-    "why": "It affects how much grown-ups pay back when they borrow."
+    "headline": "Shops and factories in the UK are growing more slowly, a new survey shows",
+    "body": "People asked UK shops, offices and factories if they were busy in December. The answers made a score. A score over 50 means businesses are growing. The score was 50.5. In November it was 53.4. This means that businesses are still growing, but much more slowly than before. Not many are shrinking yet.\nAn expert said the whole country is only growing by a tiny amount. When businesses are less busy, they may not hire new workers. They may not give big pay rises, either. That can make it harder for families to pay for things.\nPrices in shops have also kept going up. They rose 3.6% in the year to November. The Bank of England looks after interest rates. It has to think about both slow growth and rising prices.",
+    "why": "It can affect jobs and wages."
    },
    {
-    "headline": "The Bank of England keeps its price for borrowing the same",
-    "body": "Imagine you lend a friend some pocket money. You ask for a little extra back, as a thank-you for lending it. That extra is like interest. The Bank of England sets the main interest rate for the whole country.\nOn 17 December, nine people at the Bank voted on the rate. It is now 4%, and five of them said to keep it the same. Four wanted to make it a bit bigger. Lots of people thought it would go up, so it was a surprise.\nThe Bank also watches the price of things in shops. If prices rise too fast, your pocket money buys less. The price of energy, like heating, has been going down, which helped the Bank feel calmer.\nThe Bank might still change the rate in February. It will decide again then.",
-    "why": "It affects how much grown-ups pay when they borrow money."
+    "headline": "Think of a school fair that was very busy last month but only a little busy this month",
+    "body": "Imagine a school fair that was very busy last month. This month it is still busy, but not as much. The UK is a bit like that. Each month, people ask businesses if they are busier or quieter. In December, they said they were still a little busier. But the growth was much smaller than before.\nWhen fewer people are buying things, shops and factories may not need as many workers. They may not be able to give grown-ups bigger pay. That can make things harder for families. Experts said the country is growing by only a tiny amount.\nPrices have been going up, too, which means things in shops cost more. The Bank of England looks after interest rates, which are the cost of borrowing money. It has to think about slow growth and rising prices together.",
+    "why": "It is about whether jobs and pay will be safe."
    }
   ]
  },
  {
-  "id": "uk-inflation-steady-3-6-percent-november",
+  "id": "boe-holds-rate-inflation-outlook",
   "order": 4,
   "topic": "Economy",
   "region": "United Kingdom",
-  "source": "Office for National Statistics",
-  "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
-  "headline": "UK inflation holds at 3.6% in November, below the 3.7% expected, as core rate stays at 2.8%",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/united-kingdom/news",
+  "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote and expects inflation to peak near 5% in 2027",
   "terms": [
    {
-    "term": "CPI",
-    "meaning": "The Consumer Prices Index, the main measure of how fast prices rise."
+    "term": "Bank Rate",
+    "meaning": "The Bank of England's main interest rate, which influences loan and savings rates."
    },
    {
-    "term": "Core inflation",
-    "meaning": "Inflation leaving out energy, food, alcohol and tobacco, which can swing a lot."
+    "term": "inflation",
+    "meaning": "The yearly rise in prices."
    },
    {
-    "term": "CPIH",
-    "meaning": "A version of inflation that also counts the cost of owning and living in a home."
+    "term": "Monetary Policy Committee",
+    "meaning": "The nine-member group that sets Bank Rate."
    }
   ],
   "levels": [
    {
-    "headline": "UK inflation holds at 3.6% in November, below the 3.7% expected, as core rate stays at 2.8%",
-    "body": "UK consumer price inflation was 3.6% in the 12 months to November 2026, unchanged from October, the Office for National Statistics said on 16 December. Markets had expected a rise to 3.7%.\nCore inflation, which leaves out energy, food, alcohol and tobacco, was 2.8%, also unchanged. CPIH, which includes housing costs for owner-occupiers, eased to 3.6% from 3.7%.\nTransport inflation slowed to 6.4% from 7.5%, driven mainly by motor fuels, according to Trading Economics. Food inflation rose to 1.5% from 0.9%, its first increase since March.\nInflation remains well above the Bank of England's 2% target. The Bank held interest rates at 4% the next day, saying falling energy prices had eased some of its concerns, and now expects inflation to peak at around 4% in mid-2027.",
-    "why": "Inflation sets how fast living costs rise and guides the Bank of England's interest rate decisions."
+    "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote and expects inflation to peak near 5% in 2027",
+    "body": "The Bank of England voted 5-4 to keep Bank Rate at 4%, surprising markets that had expected a 25 basis point rise. The four dissenters wanted to lift the rate to 4.25%. The split shows how closely balanced the Monetary Policy Committee is between worries about prices and worries about weak growth.\nUK inflation was 3.6% in the year to November, below the 3.7% economists had forecast. The Bank nevertheless expects inflation to peak close to 5% in the second quarter of 2027. Trading Economics also reports that regulated household energy tariffs are due to rise by 26% in January, one reason prices could climb again.\nBusiness surveys point the other way. The flash composite PMI fell to 50.5 in December from 53.4, suggesting growth is slowing. Holding rates steady leaves borrowers on variable deals facing no immediate rise, but savers see no improvement either.",
+    "why": "Interest rates decide the cost of mortgages and loans and the return on savings."
    },
    {
-    "headline": "UK inflation unchanged at 3.6%, lower than forecast",
-    "body": "The annual rate of UK consumer price inflation held at 3.6% in November 2026, the same as October, according to the Office for National Statistics on 16 December. Economists had expected 3.7%.\nCore inflation, which excludes volatile items such as energy and food, stayed at 2.8%. CPIH, which counts housing costs for homeowners, fell to 3.6% from 3.7%.\nMotor fuel prices pulled transport inflation down to 6.4% from 7.5%. Food inflation went the other way, rising to 1.5% from 0.9%, the first increase since March.\nInflation is still far above the 2% target set for the Bank of England. A day later the Bank kept interest rates at 4%, noting that falling energy prices had eased pressure. It expects inflation to peak at around 4% in mid-2027.",
-    "why": "It affects the cost of living and whether mortgage and savings rates change."
+    "headline": "Bank of England keeps Bank Rate at 4% by five votes to four, with a rise nearly delivered",
+    "body": "The Bank of England held Bank Rate at 4% after a 5-4 vote, defying forecasts of a 25 basis point increase. Four members of the Monetary Policy Committee voted for 4.25%. The narrow margin suggests the next move could go either way, depending on how prices and growth develop.\nInflation was 3.6% in November, lower than the 3.7% forecast. The Bank still expects it to peak close to 5% in the second quarter of 2027. Regulated household energy tariffs are set to rise 26% in January, according to Trading Economics, which would push up prices.\nAt the same time, activity is cooling: the flash composite PMI dropped to 50.5 in December. The Bank must balance rising prices against slowing growth. For households, borrowing costs stay where they are for now.",
+    "why": "It sets the cost of borrowing for households and firms."
    },
    {
-    "headline": "UK inflation stays at 3.6% as petrol prices ease",
-    "body": "Prices in the UK were 3.6% higher in November than a year earlier, the same rate as October, the Office for National Statistics said on 16 December. Experts had expected a small rise to 3.7%.\nCore inflation, which leaves out energy, food, alcohol and tobacco, also held steady at 2.8%. Another measure that includes housing costs, called CPIH, edged down to 3.6% from 3.7%.\nTransport prices were rising more slowly, at 6.4% against 7.5%, mainly because of cheaper fuel. Food prices went the other way. They rose 1.5% over the year, up from 0.9%, the first such rise since March.\nThe Bank of England wants inflation at 2%. It left interest rates at 4% the next day. It expects inflation to reach a peak of around 4% in the middle of 2027.",
-    "why": "It shows how quickly the cost of living is rising for households."
+    "headline": "Bank of England leaves interest rates at 4% after a close 5-4 vote",
+    "body": "The Bank of England has decided to keep its main interest rate, Bank Rate, at 4%. Markets had expected a rise of 0.25 percentage points. The vote was close: five members wanted no change and four wanted to raise the rate to 4.25%. Bank Rate affects what banks charge for loans and mortgages and what they pay savers.\nInflation, the yearly rise in prices, was 3.6% in November. That was slightly lower than the 3.7% experts expected. The Bank thinks inflation will rise again, peaking close to 5% in the spring of 2027. Household energy prices are also due to rise 26% in January, according to Trading Economics.\nMeanwhile, a business survey shows growth slowing sharply in December. The Bank has to weigh high prices against a weaker economy. For now, borrowers will not face a higher rate.",
+    "why": "It affects mortgages, loans and savings."
    },
    {
-    "headline": "UK inflation stays at 3.6% in November",
-    "body": "Prices in the UK were 3.6% higher in November than a year earlier. That is the same as in October. The Office for National Statistics, which counts these things, shared the figure on 16 December. Many experts had expected a small rise to 3.7%.\nA second measure, called core inflation, leaves out energy, food, alcohol and tobacco because their prices can jump around. It stayed at 2.8%.\nPrices for transport went up more slowly, mostly because fuel was cheaper. But food prices rose faster. Food was 1.5% dearer than a year before, compared with 0.9% the month before.\nThe Bank of England wants inflation to be 2%, so 3.6% is still high. The Bank kept interest rates at 4% the next day. It thinks inflation may reach about 4% in the middle of 2027 before it falls.",
-    "why": "Inflation affects how far people's wages and savings go."
+    "headline": "The Bank of England kept interest rates at 4% after a close vote",
+    "body": "The Bank of England decided to leave its main interest rate at 4%. Experts thought it would go up by a small amount. The vote was close. Five members voted to leave it. Four wanted to put it up to 4.25%. This rate matters because it affects what banks charge people who borrow, for example for a mortgage, and what they pay people who save.\nPrices rose 3.6% in the year to November, a little less than experts had guessed. But the Bank thinks prices will rise faster again. It expects the rise to reach almost 5% in spring 2027. Home energy prices are also due to go up by 26% in January.\nAt the same time, a survey shows businesses are growing more slowly. So the Bank has to think about two problems at once: rising prices and weaker growth.",
+    "why": "It affects how much people pay on loans and earn on savings."
    },
    {
-    "headline": "Prices are still rising at the same speed as last month",
-    "body": "Inflation is the rate at which prices rise. In November, UK prices were 3.6% higher than a year before. That is the same as in October. The Office for National Statistics, which collects the figures, reported this on 16 December. Experts had thought it might go up a little, to 3.7%, so this was slightly better than expected.\nIf something cost £100 a year ago, it would now cost about £103.60. That is what 3.6% means.\nPetrol and diesel prices went up less than before, which helped. But food prices rose faster than the month before.\nThe Bank of England wants inflation to be only 2%. It kept its interest rate at 4% the next day. It thinks inflation could peak at about 4% in the middle of 2027.",
-    "why": "It shows how much more everyday things cost compared with last year."
+    "headline": "The Bank of England said no to a rise in interest rates, but only just",
+    "body": "The Bank of England controls an important interest rate. An interest rate is the price of borrowing money. The bank left the rate at 4%. Many experts thought it would go up a little. The vote was very close. Five people voted to keep it the same. Four voted to raise it. This rate changes how much people pay on loans and mortgages.\nPrices went up 3.6% in the year to November. The Bank thinks they will go up even faster in spring 2027, by nearly 5%. Energy bills at home are also set to rise by 26% in January.\nA survey also shows firms are growing more slowly. So the Bank has two worries at once: prices rising and the economy slowing down.",
+    "why": "It changes what people pay for loans."
    },
    {
-    "headline": "Prices in the UK are still going up at 3.6% a year",
-    "body": "When prices go up over time, we call it inflation. In November, prices in the UK were 3.6% higher than a year before. That is the same speed as in October. The Office for National Statistics, a government team that counts things, shared the number on 16 December. Some experts thought it might be a bit higher, so this was a small relief.\nHere is what 3.6% means. Something that cost £10 a year ago now costs about £10.36.\nPetrol and diesel got cheaper, so travel costs rose more slowly. But food costs rose faster than the month before.\nThe Bank of England would like prices to rise by only 2% a year. So 3.6% is still too high. It kept interest rates at 4% the next day. It thinks prices could rise by about 4% by the middle of 2027.",
-    "why": "It tells us how much more shopping costs than last year."
+    "headline": "The Bank of England kept interest rates at 4%, but four of nine members wanted a rise",
+    "body": "The Bank of England has nine people who vote on an important interest rate. This is the price of borrowing money. They kept it at 4%. Five people voted for no change. Four wanted to raise it to 4.25%. Many experts had thought the rate would go up, so the result was a surprise.\nPrices rose 3.6% in the year to November. The Bank thinks they will rise faster next year and reach nearly 5% by spring 2027. Energy bills at home are also due to go up 26% in January, says Trading Economics.\nBusinesses are growing more slowly now too. So the Bank has two worries together: prices rising and the economy slowing.",
+    "why": "It affects what people pay on mortgages and loans."
    },
    {
-    "headline": "UK prices are still rising by 3.6% a year",
-    "body": "Inflation is how fast prices go up. In November, prices in the UK were 3.6% higher than a year before. That is the same as in October. The Office for National Statistics, which counts these things, said so on 16 December. Experts had expected a slightly higher 3.7%.\nSo something that cost £100 a year ago now costs about £103.60 on average.\nPetrol and diesel got cheaper, so travel costs rose more slowly. Food went the other way. It was 1.5% dearer than a year before, up from 0.9% the month before.\nThe Bank of England wants prices to rise by about 2% a year, so 3.6% is still high. It thinks inflation may reach about 4% in the middle of next year before it falls.",
-    "why": "It shows how much more everyday things cost than a year ago."
+    "headline": "Interest rates stay at 4% for now, but four of the nine people deciding wanted them higher",
+    "body": "The Bank of England has a group of nine people who decide on an important interest rate. An interest rate is the price you pay to borrow money. This time they voted to keep it at 4%. Five people wanted no change. Four wanted it higher. Experts thought it might go up, so many were surprised.\nThe Bank also looks at inflation. That is how fast prices rise. Prices rose 3.6% in the year to November. The Bank thinks the rise will speed up and reach nearly 5% by spring 2027. Home energy bills are also due to go up by 26% in January.\nBusiness surveys say firms are growing more slowly now. So the Bank must think about prices and growth at the same time.",
+    "why": "It affects mortgages and savings."
    },
    {
-    "headline": "Prices are going up, but not any faster",
-    "body": "Inflation means prices going up over time. In November, prices in the UK were 3.6% higher than a year before. That is the same as the month before. A team called the Office for National Statistics told us on 16 December. Some people thought it would be a bit more, so this was a little bit of good news.\nThink of a sweet that cost £1 last year. Now it costs about £1.04. That is a small rise, but lots of small rises add up when you buy many things.\nPetrol got cheaper, so travel costs rose more slowly. Food rose more quickly than before.\nThe Bank of England wants prices to rise by about 2% a year. We are above that, at 3.6%. The Bank thinks prices may rise by about 4% by the middle of next year.",
-    "why": "It shows how much more families must pay for everyday things."
+    "headline": "The Bank of England did not change interest rates, but the vote was close",
+    "body": "The Bank of England is in charge of an important interest rate. It is the price people pay when they borrow money, like for a house. Nine people vote on it. This time five voted to keep it at 4%. Four voted to make it go up. Many people thought it would go up, so this was a surprise.\nThe Bank also watches how fast prices go up. Last month they rose 3.6% over the year. The Bank thinks they could rise faster, by nearly 5%, by next spring. Energy bills for homes will also go up by 26% in January.\nFirms are not growing as fast as before either. That is a problem for the Bank because it must think about prices and jobs together.",
+    "why": "It changes how much money costs to borrow."
    },
    {
-    "headline": "Prices are rising, but not faster than last month",
-    "body": "Prices in shops usually go up a little each year. This is called inflation. In November, prices were 3.6% higher than a year before. That was the same as the month before. A group of number experts called the Office for National Statistics told us this on 16 December.\nThink of a toy that cost £10 last year. Now it costs about 36p more. That is not much for one toy. But it adds up if you buy lots of things, like food, clothes and bus tickets.\nPetrol was cheaper, so some travel costs went up less. But food costs rose a bit faster than before.\nThe Bank of England is in charge of keeping prices steady. It wants them to rise by only 2% a year. Right now it is higher than that, so the Bank is watching closely.",
-    "why": "It tells families how much more things cost than a year ago."
+    "headline": "The Bank of England chose to keep a key rate the same, though some members wanted a rise",
+    "body": "The Bank of England helps look after the country's money. It sets an interest rate, which is like a price for borrowing. If the rate goes up, loans cost more. The rate stays at 4%. Nine people vote. Five wanted to keep it. Four wanted to make it higher. People had thought it would go up.\nPrices have been going up. They went up 3.6% in the year to November. The Bank thinks they will go up faster next spring, by nearly 5%. Energy bills will also go up by 26% in January. That means things could cost more.\nFirms are also growing more slowly. So the Bank must think hard about what to do next.",
+    "why": "It is about how much people pay for loans and how much things cost."
    },
    {
-    "headline": "Things in shops cost a bit more than last year",
-    "body": "Imagine your favourite snack costs more than it did last year. That is called inflation. It means prices go up as time goes by. In November, prices in the UK were 3.6% higher than a year before. That is about 4p more on every £1. It is the same as the month before, so prices did not speed up.\nA team of number experts told us this on 16 December. Some people thought it would be a little bit more, so it was a bit of good news.\nPetrol was cheaper, so bus and car costs rose more slowly. But food prices rose faster than before.\nThe Bank of England is like a referee for money. It wants prices to go up by only 2p on every £1 each year. Right now it is more than that, so the Bank is watching carefully.",
-    "why": "It shows how much more families pay for everyday things."
+    "headline": "Think of it like a pocket money rule: the grown-ups kept the borrowing price the same",
+    "body": "The Bank of England is like the grown-up in charge of the country's money. When people borrow money, they must pay a bit extra back. This extra is called interest. The bank chose to keep the extra the same at 4 out of every 100. Some of the grown-ups wanted to make it bigger. It was a close vote, five to four.\nPrices in shops have gone up, like sweets costing more than before. The Bank thinks they may go up even more next spring. Energy bills at home will also cost more in January.\nShops and firms are also growing more slowly. So the grown-ups at the bank have to think hard about what is best.",
+    "why": "It is about how much things cost and how much borrowing costs."
    }
   ]
  },
  {
-  "id": "great-british-grid-energy-reforms",
+  "id": "antisocial-behaviour-crackdown",
   "order": 5,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
-  "headline": "Government sets out energy reforms to give the state a stake in the grid and reset the connections queue",
+  "url": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
+  "headline": "Government announces antisocial behaviour crackdown with extra police and new powers for mayors and councils",
   "terms": [
    {
-    "term": "National grid",
-    "meaning": "The network of cables and pylons that carries electricity around the country."
+    "term": "antisocial behaviour",
+    "meaning": "Behaviour that causes harm or distress to others, such as harassment, vandalism or intimidation."
    },
    {
-    "term": "Grid connection queue",
-    "meaning": "The waiting list of power projects that want to plug into the grid."
+    "term": "live facial recognition",
+    "meaning": "Cameras that scan faces and compare them with a list of wanted people."
    },
    {
-    "term": "Ofgem",
-    "meaning": "The regulator that oversees the energy industry."
+    "term": "surge response",
+    "meaning": "Sending extra resources quickly to a problem area."
    }
   ],
   "levels": [
    {
-    "headline": "Government sets out energy reforms to give the state a stake in the grid and reset the connections queue",
-    "body": "The government announced energy reforms on 18 December 2026 that it says will restore public control and bring down bills. It wants Great British Grid to become an owner of network infrastructure, working alongside private companies that will still help to build it.\nMinisters have also written to the National Energy System Operator and network companies about resetting the queue of projects waiting to connect to the grid. The reset applies only to the next round of connection offers for projects beyond 2030. Projects already prioritised in the first phase of reforms will not be affected.\nThe Energy Secretary also pointed to proposals from Ofgem for tougher penalties on National Grid and other network companies that miss connection deadlines.\nThe savings are the government's own claim, and no independent figure has been published. The queue reforms build on changes in 2025, when Ofgem moved away from first come, first served towards connecting the projects that are ready and needed first.",
-    "why": "Delays in connecting new power projects slow the shift to cleaner energy, and the cost of the grid ends up on household bills."
+    "headline": "Government announces antisocial behaviour crackdown with extra police and new powers for mayors and councils",
+    "body": "On 18 December 2026 the government announced a crackdown on antisocial behaviour. Extra police will be sent to areas hit hardest, and mayors, councils and police chiefs will receive new powers. A surge response will be triggered once antisocial behaviour reaches unacceptable levels in any community in England and Wales.\nMinisters also say live facial recognition could be rolled out on some public transport, with abusive passengers facing bans. The government points to Rochdale, where a joint police, council and business approach reportedly cut antisocial behaviour and neighbourhood crime in the town centre by more than 30%.\nThe announcement links to the government's Hope for Britain ten-year plan. The Local Government Association's briefing lists the surge response, stronger enforcement against persistent offenders and mayors coordinating action. Full details of the new mayoral powers have not been published in the sources checked.",
+    "why": "It affects how safe people feel in their own neighbourhoods and on public transport."
    },
    {
-    "headline": "Ministers announce plan for public ownership stake in the grid and a queue reset",
-    "body": "The government set out energy reforms on 18 December 2026 that it says will return public control and lower bills. Great British Grid is to become an owner of network infrastructure, working with private firms that will continue to build it.\nThe Energy Secretary has written to the National Energy System Operator and network companies about resetting the grid connection queue. The reset covers only the next round of offers for projects beyond 2030. Projects already prioritised under the first phase of reforms stay as they are.\nOfgem is also proposing tougher penalties for National Grid and other network companies that miss connection deadlines.\nThe government says the changes will help bring down bills, but independent estimates of any savings have not been published. The reforms follow 2025 changes that replaced a first come, first served queue with one favouring projects that are ready and needed first.",
-    "why": "It affects how fast new energy projects get built and how much households pay."
+    "headline": "Ministers promise surge of police and new local powers to tackle antisocial behaviour",
+    "body": "The government unveiled a crackdown on antisocial behaviour on 18 December. Extra police officers will be sent to areas suffering most, and mayors, councils and police chiefs will gain new powers. A surge response will start when antisocial behaviour reaches unacceptable levels in any community in England and Wales.\nLive facial recognition could be introduced on some public transport, and abusive passengers could be banned. Ministers cite Rochdale, where cooperation between police, council and businesses reportedly cut town centre antisocial behaviour and neighbourhood crime by over 30%.\nThe plan forms part of the Hope for Britain ten-year plan. The Local Government Association says it includes tougher enforcement against persistent offenders and a coordinating role for mayors. Exact details of the mayoral powers are not yet clear.",
+    "why": "It could change policing and everyday safety in towns and on trains and buses."
    },
    {
-    "headline": "Government plans a public stake in the energy grid and a shake-up of the connection queue",
-    "body": "The government has announced energy reforms that it says will give the public more control and help cut bills. The announcement, on 18 December, says a body called Great British Grid will become an owner of the grid's cables and equipment, working alongside private companies that will keep helping to build it.\nMinisters have asked the organisations that run the grid to reset the waiting list of power projects that want to connect. This will apply only to the next round of offers, for projects after 2030. Projects already given priority will stay as they are.\nThe energy regulator, Ofgem, is also proposing tougher fines for network companies that miss deadlines for connecting projects.\nThe government says bills will fall, but no independent figures have been published. Earlier changes, in 2025, had already moved to connecting ready and needed projects first.",
-    "why": "Faster connections could mean cheaper, cleaner energy, but the savings are not yet proven."
+    "headline": "The government says it will send extra police to areas with antisocial behaviour",
+    "body": "The government announced a crackdown on antisocial behaviour on 18 December. This means behaviour like harassment or vandalism that upsets people in their community. Extra police will go to the worst areas. Mayors, councils and police chiefs will get new powers to act. When a community reaches an unacceptable level, a surge response will begin in England and Wales.\nMinisters also said live facial recognition cameras could be used on some public transport, and abusive passengers could be banned. They pointed to Rochdale, where police, the council and businesses worked together. They say antisocial behaviour and neighbourhood crime there fell by more than 30% in the town centre.\nThe plan is part of the Hope for Britain ten-year plan. Full details of the new powers have not yet been published.",
+    "why": "It aims to make local areas and public transport feel safer."
    },
    {
-    "headline": "Government wants a public stake in Britain's energy grid",
-    "body": "The government announced new energy plans on 18 December. It says they will give the public more control and bring down bills. A body called Great British Grid is to become an owner of the cables and equipment that carry electricity around the country. Private companies will still help to build it.\nMany new wind, solar and other power projects are stuck on a waiting list to join the grid. Ministers have asked the grid's managers to reset this list. The change would apply only to the next round of offers, for projects after 2030. Projects already given priority will not be affected.\nThe energy regulator, Ofgem, also wants tougher penalties for network companies that are late to connect projects.\nThe government says this will lower bills. No independent figures have been published, so that is still a claim.",
-    "why": "Quicker grid connections could affect energy bills and how quickly clean power is built."
+    "headline": "The government plans to send more police to places with lots of antisocial behaviour",
+    "body": "The government has announced a new crackdown on antisocial behaviour. That means things like shouting at people, damaging property or making others feel afraid. More police will be sent to places with the biggest problems. Mayors, councils and police chiefs will get new powers. If a community has too much antisocial behaviour, extra help will be sent in quickly. This covers England and Wales.\nThe government also said cameras that recognise faces could be used on some buses and trains, and that rude or abusive passengers could be banned. It said that in Rochdale, police, the council and local firms worked together. Antisocial behaviour and crime in the town centre there fell by more than 30%.\nThis is part of the government's ten-year plan. More details are still to come.",
+    "why": "It is about how safe people feel where they live."
    },
    {
-    "headline": "The government wants the public to own part of the energy grid",
-    "body": "The government has made a plan about energy. It says it will help to bring down bills. The announcement was on 18 December.\nThe grid is the system of cables and wires that carries electricity to homes. At the moment private companies own most of it. The plan says a public body, called Great British Grid, should own part of it too. Private firms would still help to build it.\nMany new power projects, such as wind farms, have to wait in a long line to be joined to the grid. Ministers want to reset that line. This will apply only to projects after 2030. Projects that already have priority will keep it.\nThe regulator Ofgem wants tougher penalties for firms that are late. The government says bills will fall, but nobody outside government has checked that yet.",
-    "why": "It could change how quickly new power is built and what people pay for energy."
+    "headline": "More police and new powers planned to deal with antisocial behaviour",
+    "body": "The government has announced a crackdown on antisocial behaviour. This means things like harassment or damage that make people feel unsafe. Extra police will be sent to the worst areas. Mayors, councils and police chiefs will get new powers. This will cover England and Wales.\nIf a community reaches an unacceptable level, a surge response will begin. This means sending extra help quickly. The government also said that cameras that recognise faces could be used on some public transport, and that abusive passengers could be banned.\nMinisters say Rochdale shows it can work. Police, the council and businesses worked together, and the government says antisocial behaviour and crime in the town centre fell by more than 30%. More details are still to come.",
+    "why": "It aims to help people feel safe where they live."
    },
    {
-    "headline": "The government has new plans for the energy grid",
-    "body": "The government has some new plans for electricity. It announced them on 18 December. It says they will help to make energy bills lower.\nThe grid is a big network of wires and pylons. It carries electricity from where it is made to our homes. Right now most of it belongs to private companies. The plan says that a new group, called Great British Grid, will own part of it too. That means the public would have a say. Private companies will still help to build it.\nMany new wind and solar farms are waiting in a long line to join the grid. The government wants to reset that line. This is only for projects after 2030. Projects that are already near the front will keep their place.\nOfgem is a watchdog for energy. It wants tougher penalties for firms that are slow. The government says bills will fall, but that has not been proved yet.",
-    "why": "It might change how much people pay for electricity."
+    "headline": "The government wants more police in areas where people are being bothered or scared",
+    "body": "The government has a new plan to deal with antisocial behaviour. This is when people behave in ways that upset or scare others, like damaging things or being rude and threatening. More police will be sent to the places with the biggest problems. Mayors, councils and police chiefs will get new powers. The plan covers England and Wales.\nSome buses and trains might get cameras that can recognise faces. People who are rude or abusive on public transport could be banned. In Rochdale, the police, the council and shops worked together. The government says antisocial behaviour and crime in the town centre there dropped by more than 30%.\nThe plan is part of a bigger ten-year plan. The government has not shared every detail yet.",
+    "why": "It aims to help people feel safe in towns and on public transport."
    },
    {
-    "headline": "The government wants a public body to own part of the electricity grid",
-    "body": "The government announced new energy plans on 18 December. It says they will help to lower bills. The grid is the network of wires and pylons that carries electricity to our homes. Most of it belongs to private companies today.\nThe plan says a public body, called Great British Grid, should own part of it too. Private firms would still help to build it.\nMany new wind and solar farms are stuck in a long queue to join the grid. Ministers want to reset that queue for projects after 2030. Projects already at the front will keep their place.\nThe watchdog Ofgem wants tougher penalties for firms that are late. The government says bills will fall, but nobody outside government has checked that yet.",
-    "why": "It could affect what families pay for electricity."
+    "headline": "The government wants to stop people scaring or upsetting others in towns",
+    "body": "Sometimes people in towns break things or scare others. This is called antisocial behaviour. The government says it wants to do more to stop it. More police will go to the places that have the biggest problems. People who run towns, like mayors and councils, will get new powers. This is for England and Wales.\nSome buses and trains might get cameras that can spot faces. People who are very rude to others on them could be banned from travelling.\nIn a town called Rochdale, police, the council and shops worked as a team. The government says bad behaviour and crime in the town centre there fell by more than 30%. It wants other places to do the same. More details will come later.",
+    "why": "It could help people feel safer."
    },
    {
-    "headline": "The government wants to own part of the electricity grid",
-    "body": "The government has a plan about electricity. It told us about it on 18 December. It says the plan will help to lower energy bills.\nThe grid is all the wires and pylons that carry electricity to our homes. Most of it belongs to private companies. The government wants a new public group, called Great British Grid, to own part of it too. Private companies would still help build things.\nNew wind farms and solar farms must join the grid to share their power. But many are stuck in a long waiting line. The government wants to reset the line. This only counts for projects after the year 2030. Projects that are already at the front will not lose their place.\nOfgem is a group that watches over energy firms. It wants tougher fines for firms that are late.\nThe government says bills will drop. Nobody has checked yet.",
-    "why": "It could change how much families pay for electricity."
+    "headline": "The government wants to stop people upsetting others in their neighbourhoods",
+    "body": "Sometimes people behave badly in towns. They might damage things or shout at people or make others feel scared. This is called antisocial behaviour. The government says it will do more to stop it. More police will go to the places with the biggest problems. Local leaders, such as mayors and councils, will get more power to act. This is for England and Wales.\nSome buses and trains might get special cameras that can recognise faces. People who are rude or unkind to others on public transport could be stopped from travelling. In a town called Rochdale, police, the council and shops worked together. The government says crime and bad behaviour there fell by a lot.\nThis is part of a bigger plan for the next ten years.",
+    "why": "It is about making places safer for everyone."
    },
    {
-    "headline": "The government wants to own part of the grid that carries electricity",
-    "body": "The grid is a giant web of wires. It carries electricity from power stations and wind farms to our homes. The government made a plan about it on 18 December. It says the plan will help to make bills smaller.\nRight now, private companies own most of the grid. The government wants a new group called Great British Grid to own part of it. This group belongs to the public. Private companies would still help to build the grid.\nMany new wind farms and solar farms are waiting in a long line to join. It is a bit like a queue for the slide. The government wants to rearrange the queue. This is only for projects after 2030. Projects already at the front keep their place.\nA watchdog called Ofgem wants firms that are late to pay a bigger fine. The government says bills will go down. We will have to wait and see.",
-    "why": "It might change how much families pay to keep the lights on."
+    "headline": "The government wants to make towns safer by sending more police to trouble spots",
+    "body": "Sometimes people in towns do things that scare or upset others. They might break things or be nasty to people. This is called antisocial behaviour. The government says it wants to stop this. It will send more police to the places that need help most. Mayors and councils, who help run towns, will get new powers too. This is for England and Wales.\nSome trains and buses may get cameras that can spot faces. People who are very rude on them could be banned. In a town called Rochdale, police, the council and shops worked as a team. The government says things got much better there.\nThis idea is part of a plan that will last ten years. We do not know all the details yet.",
+    "why": "It could help people feel safer."
    },
    {
-    "headline": "The government wants to share the job of looking after the electricity wires",
-    "body": "Think of a school playground with one slide and a long queue. Everyone has to wait their turn. The electricity grid has a queue like that. The grid is the web of wires that brings power to our homes. New wind farms and solar farms are waiting in line to join it.\nOn 18 December the government said it has a plan. It wants a group called Great British Grid, which belongs to everyone, to own part of the wires. Private companies would still help to build them.\nThe government also wants to rearrange the queue. This will only be for projects after the year 2030. Projects that are already near the front will keep their place.\nA watchdog wants firms that make people wait to pay a bigger fine. The government says this could make bills go down. We will see.",
-    "why": "It might help to make the bills for keeping the lights on go down."
+    "headline": "The government wants towns to feel safe, like a playground where everyone is kind",
+    "body": "A playground works best when everyone is kind. If a few children break things or scare others, a teacher steps in. The government wants to do something like that for towns. Sometimes people scare others or break things. This is called antisocial behaviour. The government says it will send more police to places with the biggest problems.\nMayors and councils, who help look after towns, will get more power to step in. Some buses and trains may have cameras that can spot faces. People who are unkind on them could be told not to travel. In a town called Rochdale, police, the council and shops worked as a team, and things got better.\nThis is part of a plan for the next ten years. There is still more to find out.",
+    "why": "It is about helping people feel safe where they live."
    }
   ]
  },
  {
-  "id": "oil-near-90-dollars-iran-tanker-attacks",
+  "id": "brent-crude-iran-tanker-attacks",
   "order": 6,
   "topic": "Economy",
   "region": "Middle East",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-  "headline": "Brent crude settles around $90 and gains more than 5% on the week as Iran escalates tanker attacks",
+  "headline": "Brent crude settles at $90.02 and gains more than 5% on the week as tanker attacks add to supply fears",
   "terms": [
    {
     "term": "Brent crude",
-    "meaning": "The main international price benchmark for oil."
+    "meaning": "The international benchmark price for oil, quoted per barrel."
    },
    {
-    "term": "Strait of Hormuz",
-    "meaning": "A narrow sea passage through which a large share of the world's oil ships."
+    "term": "tanker",
+    "meaning": "A ship that carries oil."
    },
    {
-    "term": "Risk premium",
-    "meaning": "Extra money added to a price because of fears of what might happen."
+    "term": "oversupply",
+    "meaning": "More oil being produced than the world needs."
    }
   ],
   "levels": [
    {
-    "headline": "Brent crude settles around $90 and gains more than 5% on the week as Iran escalates tanker attacks",
-    "body": "Brent crude, the international oil benchmark, closed around $90 a barrel this week, with CNBC reporting a settlement of $90.02 and US benchmark WTI at $81.25. Prices notched weekly gains of more than 5%, rebounding from four-month lows reached earlier in the week.\nThe rise followed an escalation in Iranian attacks on tankers. Iran struck at least eight tankers in a single 24-hour span, the most in one day since the US-Israeli war with Tehran began on 28 February. According to Verisk Maplecroft, more than half of attacks on vessels since the start of December have taken place outside the Strait of Hormuz. The US disputes an Iranian claim that tankers were hit by mines.\nOne analyst said the attacks were adding to the geopolitical risk premium rather than causing material disruption to flows through Hormuz. Analysts also expect Iran may escalate further, because its oil revenue is squeezed by a US naval blockade.",
-    "why": "Oil prices feed into petrol, heating and transport costs, and so into inflation and interest rates."
+    "headline": "Brent crude settles at $90.02 and gains more than 5% on the week as tanker attacks add to supply fears",
+    "body": "Brent crude futures rose 36 cents to settle at $90.02 a barrel on Friday 18 December, a weekly gain of more than 5%. CNBC reports that Iran has hit at least eight oil tankers across the Middle East in a single day, adding to concern about supply. Trading Economics says Brent is almost 49% higher than a year ago.\nPrices have swung through December. Brent closed at $89.70 on 9 December, its lowest close in more than two weeks, and at $86.18 on 16 December before rebounding. Earlier, on 7 December, it traded near $93.73.\nWorries about oversupply are limiting the rise. The IEA expected the global oil market to return to a surplus in the fourth quarter. Morgan Stanley forecast Brent would average $95 a barrel in the first quarter of 2027. Higher oil prices feed into petrol, transport and energy costs worldwide.",
+    "why": "Oil prices feed into fuel bills, transport costs and inflation."
    },
    {
-    "headline": "Oil rises more than 5% on the week to around $90 as tanker attacks revive supply fears",
-    "body": "Brent crude, the global oil benchmark, settled around $90 a barrel, with CNBC citing $90.02, while US benchmark WTI closed at $81.25. Oil gained more than 5% over the week after a rebound from four-month lows.\nIran struck at least eight tankers in 24 hours, the largest number in a single day since the US-Israeli war with Tehran began on 28 February. Verisk Maplecroft says over half of vessel attacks since early December happened outside the Strait of Hormuz. The US disputes Iran's explanation that mines were responsible.\nAnalysts said the attacks appear to be raising the risk premium rather than materially disrupting flows through Hormuz. Some expect Iran to escalate further because the US naval blockade has cut its oil revenue.",
-    "why": "Oil costs feed through to fuel, bills and inflation worldwide."
+    "headline": "Oil ends the week higher as Iranian tanker attacks outweigh oversupply worries",
+    "body": "Brent crude settled at $90.02 a barrel on Friday 18 December, up 36 cents, and gained more than 5% over the week. CNBC reports Iran struck at least eight oil tankers across the Middle East in one day. Trading Economics notes the contract is still about 49% higher than a year ago.\nThe month has been volatile. Brent closed at $89.70 on 9 December and $86.18 on 16 December before climbing again, and had traded near $93.73 on 7 December.\nOversupply concerns have capped gains: the IEA expected a global surplus in the fourth quarter. Morgan Stanley forecast an average of $95 in the first quarter of 2027. Because oil underpins fuel and energy costs, the price matters well beyond producers.",
+    "why": "Higher oil prices can raise costs for drivers, airlines and households."
    },
    {
-    "headline": "Oil prices climb for the week as Iran steps up attacks on tankers",
-    "body": "Brent crude, the main international oil price, ended the week at around $90 a barrel. CNBC reported a settlement of $90.02, while the American benchmark, WTI, was $81.25. Prices rose by more than 5% over the week, bouncing back from four-month lows.\nIran hit at least eight tankers in one 24-hour period. That is the most in a single day since the war between Iran and the US and Israel started on 28 February. A research firm says more than half of the attacks on ships this month happened outside the Strait of Hormuz, a narrow sea route for oil. The US disputes Iran's claim that mines were involved.\nAn analyst said the attacks were adding fear to the price rather than stopping oil flows. Others think Iran could escalate further because a US naval blockade has cut its oil income.",
-    "why": "Higher oil prices can raise petrol prices and push up the cost of living."
+    "headline": "Oil prices rise again after Iran attacks tankers, with Brent at about $90 a barrel",
+    "body": "The price of Brent crude oil ended Friday 18 December at $90.02 a barrel, up 36 cents. Over the week, the price rose by more than 5%. CNBC reports that Iran hit at least eight oil tankers, which are ships that carry oil, across the Middle East in one day. That raises fears that less oil will reach buyers.\nPrices have been bouncing around this month. On 9 December Brent closed at $89.70. On 16 December it closed at $86.18. On 7 December it had been near $93.73. It is now about 49% higher than a year ago.\nSome experts think there may be too much oil in the world, which holds prices down. The IEA expected a surplus in the last three months of the year. Morgan Stanley forecasts an average of $95 in early 2027.",
+    "why": "Oil prices affect what people pay for petrol and heating."
    },
    {
-    "headline": "Oil price rises as Iran attacks more tankers",
-    "body": "The price of Brent crude oil, the main international benchmark, was around $90 a barrel at the end of the week. CNBC reported $90.02. The American benchmark, WTI, was $81.25. Oil rose more than 5% over the week after falling to a four-month low.\nThe price went up because Iran attacked more oil tankers. It hit at least eight in one day. That is the most in a single day since the war with the US and Israel began on 28 February. More than half of this month's attacks have been away from the Strait of Hormuz, the narrow sea route that much of the world's oil passes through. The US disputes Iran's claim about mines.\nAnalysts said the attacks mostly add worry to the price and have not yet stopped much oil from moving. Some expect more attacks.",
-    "why": "The price of oil affects petrol, heating and the cost of many goods."
+    "headline": "Oil prices went up this week because of attacks on ships carrying oil",
+    "body": "The price of Brent oil, a type of oil used to set world prices, finished Friday 18 December at $90.02 a barrel. This is up by more than 5% over the week. CNBC says Iran attacked at least eight oil ships in the Middle East in one day. This makes buyers worry that less oil will arrive.\nThe price has jumped around a lot this month. It was $89.70 on 9 December and $86.18 on 16 December. It was near $93.73 on 7 December. It is now almost 49% higher than a year ago.\nSome experts think the world might soon have more oil than it needs. That would pull prices down. A bank called Morgan Stanley thinks the price will average $95 early in 2027. When oil costs more, petrol and energy often cost more too.",
+    "why": "It can change the price of petrol and the cost of getting things from place to place."
    },
    {
-    "headline": "Oil costs more this week after Iran attacked ships",
-    "body": "The price of oil went up this week. A barrel of Brent crude, a main type of oil, cost about $90 at the end of the week. It had risen by more than 5% over the week, after falling to a four-month low earlier.\nThe reason is that Iran attacked more oil tankers, which are ships that carry oil. It hit at least eight in a single day. That is the most in one day since a war started on 28 February between Iran and the US and Israel. Many of these attacks were away from the Strait of Hormuz, a narrow sea passage that much of the world's oil goes through. The US disputes Iran's claim that mines caused some of the damage.\nExperts said the attacks mostly make traders worried. They have not yet stopped much oil from moving.",
-    "why": "Oil prices can change what people pay for petrol and heating."
+    "headline": "Oil costs more this week because ships carrying oil were attacked",
+    "body": "Oil is used to make petrol and many other things. The price of one kind, called Brent, ended Friday 18 December at $90.02 for a barrel. A barrel is a big container. The price went up by more than 5% over the week. CNBC says Iran attacked at least eight oil ships in one day. People worry that less oil will arrive.\nThe price has gone up and down this month. It was $86.18 on 16 December and $89.70 on 9 December. It is almost 49% more than a year ago.\nSome experts say the world may soon have more oil than it needs. That would make the price fall. One bank thinks the price will be about $95 early next year. When oil costs more, petrol and heating can cost more too.",
+    "why": "It can change what families pay for fuel and heating."
    },
    {
-    "headline": "Oil is getting dearer because ships are being attacked",
-    "body": "The price of oil went up this week. Oil is a liquid that is used to make petrol and diesel for cars, lorries and planes. A barrel of oil called Brent cost about $90 at the end of the week. That is more than 5% higher than at the start of the week.\nThe price went up because Iran attacked more ships that carry oil. These are called tankers. It hit at least eight in a single day. That is the most in one day since a war began in February between Iran and the US and Israel. Many attacks were away from the Strait of Hormuz, which is a narrow sea passage that lots of oil ships use.\nExperts said the attacks have mostly made traders nervous. Not much oil has been stopped yet. Some think more attacks could come.",
-    "why": "Dearer oil can make petrol and many other things cost more."
+    "headline": "Oil costs more because ships that carry it were attacked",
+    "body": "Oil is used to make petrol and fuel. Ships carry it around the world. This week, CNBC says Iran attacked at least eight oil ships in the Middle East in one day. People who buy oil worry that less of it will arrive. So the price went up by more than 5% over the week, to $90.02 a barrel on Friday.\nThe price has jumped about this month. It was $86.18 on 16 December and $89.70 on 9 December. A year ago it was about half as much.\nSome experts say the world may soon have more oil than it needs. That could pull the price down. One bank thinks it will average $95 in early 2027. When oil costs more, petrol and heating can cost more too.",
+    "why": "It can change what families pay for fuel and heating."
    },
    {
-    "headline": "Oil costs more after Iran attacked more ships",
-    "body": "The price of oil rose this week. Oil is used to make petrol and diesel. A barrel of Brent crude, a main type of oil, cost about $90 at the end of the week. That is more than 5% higher than at the start.\nThe reason is that Iran attacked more tankers, the ships that carry oil. It hit at least eight in one day. That is the most in a single day since a war began on 28 February between Iran and the US and Israel.\nWhen traders worry that less oil will arrive, they are ready to pay more for it. Experts said the attacks have so far added worry to the price rather than stopping much oil. Some think more attacks may come.",
-    "why": "It can make petrol and many other things cost more."
+    "headline": "Oil prices went up because ships that carry oil were attacked",
+    "body": "Oil is a liquid that we use to make petrol and other things. Ships carry it around the world. This week, there were attacks on those ships in the Middle East. CNBC says Iran attacked at least eight in one day. People worry that less oil will get to the countries that need it. Because of that, the price went up by more than 5% over the week.\nThe price of one barrel of Brent oil was $90.02 on Friday. This is almost half more than a year ago. It has gone up and down a lot this month.\nSome experts say the world might soon have more oil than it needs. That could bring the price down again. When oil costs more, petrol and heating can cost more.",
+    "why": "It affects the price of fuel."
    },
    {
-    "headline": "Oil costs more because ships have been attacked",
-    "body": "Oil is what is used to make petrol and diesel. Cars, lorries and planes need them to run. This week, the price of oil went up. A barrel of oil called Brent cost about $90. That is more than 5% higher than the week before.\nThe price went up because ships that carry oil, called tankers, were attacked. Iran hit at least eight of them in just one day. A war began in February between Iran and the US and Israel. This was the most ships hit in one day since it started.\nWhen people worry that less oil will arrive, they are ready to pay more for it. That pushes the price up. Some experts said that not much oil has actually been stopped. But they think there could be more attacks.\nWhen oil costs more, petrol and many other things can cost more.",
-    "why": "It can make petrol and other things cost more."
+    "headline": "Oil costs more because ships carrying it were attacked in the Middle East",
+    "body": "Oil is used to make petrol for cars and fuel for planes. Ships carry oil from one place to another. This week, some of these ships were attacked in the Middle East. A news group called CNBC says Iran attacked at least eight of them in one day. People who buy oil worry there will be less of it. So the price went up.\nA barrel of Brent oil cost $90.02 on Friday. A year ago, it cost about half as much. The price has gone up and down this month.\nSome experts think there might soon be more oil than people need. That could make the price go down. When oil costs more, petrol and heating can cost more as well.",
+    "why": "It can change how much you pay for fuel."
    },
    {
-    "headline": "Ships carrying oil have been attacked and oil costs more",
-    "body": "Oil is a thick liquid that comes from under the ground. It is used to make petrol for cars and fuel for lorries and planes. Big ships called tankers carry oil across the sea.\nThis week the price of oil went up by more than 5%. A barrel cost about $90. The price went up because Iran attacked more tankers. It hit at least eight in one day. Iran is in a war that began in February with the US and Israel. It was the most ships hit in a single day since that war began.\nWhen lots of people worry that less oil will arrive, sellers can ask for more money. This is a bit like when a shop has only a few ice lollies left on a hot day. The price goes up.\nExperts said that not much oil has been stopped so far. But more attacks could come.",
-    "why": "Dearer oil can make petrol and many other things cost more."
+    "headline": "When something gets harder to find, it costs more, and that is what happened to oil this week",
+    "body": "Oil is a liquid used to make petrol for cars. Ships carry it around the world. This week, some oil ships were attacked in the Middle East. When a ship cannot deliver its oil, there is less oil to go around. When there is less of something, people often pay more for it. That is what happened. The price went up.\nThink of the last few stickers at a school swap. Everyone wants them, so they are worth more. The oil price went up by more than 5% this week.\nSome experts think there may soon be plenty of oil again. Then the price could come down. When oil costs more, petrol and heating can cost more, too.",
+    "why": "It affects how much we pay for petrol and heating."
    },
    {
-    "headline": "Oil is getting more expensive because of trouble at sea",
-    "body": "Oil is a liquid that comes from under the ground. Grown-ups use it to make petrol for cars. Big ships called tankers carry it across the sea.\nThis week, some of these ships were attacked by Iran. There is a war going on that started in February. Iran hit at least eight tankers in one day. That is the most in a single day since the war began.\nThink about the playground. If the tuck shop only has a few ice lollies left, the price might go up because everyone wants one. Oil is like that. When people worry that fewer ships will arrive, they are ready to pay more. This week a barrel of oil cost about $90. That is more than 5% more than the week before.\nExperts said that not much oil has been stopped so far. But when oil costs more, petrol can cost more too.",
-    "why": "It can make things like petrol cost more for families."
+    "headline": "Oil costs more when it is hard to get, like the last sweets in the jar",
+    "body": "Oil is a liquid. It is used to make petrol for cars and fuel for planes. Ships carry it around the world. This week, some of those ships were attacked in the Middle East. Then people worried there would be less oil. When something becomes hard to get, people will pay more for it, like the last sweets in the jar.\nSo the price of oil went up. It went up by about five pennies in every hundred over the week. Oil is a big deal because many things use it, like cars, buses and lorries.\nSome grown-ups think there may soon be lots of oil again. Then the price could drop. When oil costs more, petrol and heating can cost more, too.",
+    "why": "It can change how much things cost."
    }
   ]
  },
  {
-  "id": "ecb-raises-rates-to-2-75-percent",
+  "id": "france-protests-december-19",
   "order": 7,
-  "topic": "Economy",
+  "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-  "headline": "ECB raises its deposit rate by 25 basis points to 2.75%, its third increase of 2026",
+  "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
+  "headline": "France sees another Saturday of nationwide anti-government protests as 70,000 police deploy",
   "terms": [
    {
-    "term": "Deposit facility rate",
-    "meaning": "The ECB's main interest rate, paid on money banks leave with it."
+    "term": "CGT",
+    "meaning": "One of France's biggest trade union groups."
    },
    {
-    "term": "Basis points",
-    "meaning": "One hundredth of a percentage point; 25 basis points is a quarter of a point."
+    "term": "living costs",
+    "meaning": "What people must spend on essentials such as food, rent and energy."
    },
    {
-    "term": "Eurozone",
-    "meaning": "The countries that use the euro."
+    "term": "detained",
+    "meaning": "Held temporarily by police."
    }
   ],
   "levels": [
    {
-    "headline": "ECB raises its deposit rate by 25 basis points to 2.75%, its third increase of 2026",
-    "body": "The European Central Bank raised its deposit facility rate by 25 basis points to 2.75% from 2.50% on 17 December 2026. It is the bank's third rate rise this year, and Euronews says an energy shock is keeping inflation high.\nThe ECB said it was not pre-committing to a particular rate path. Analysts were split on whether this will be the last hike. Sylvain Broyer of S&P Global Ratings said it may well be the last of this cycle, while one source says markets see roughly a 50% chance of another quarter-point rise in early 2027.\nThe decision came on the same day the Bank of England surprised markets by holding at 4%, and after the US Federal Reserve raised its target range to 4% to 4.25% on 9 December.\nThe ECB's leadership is also changing: Christine Lagarde is due to hand over to Pablo Hernández de Cos in early February. Figures vary by benchmark, as Trading Economics also lists a 2.90% main refinancing rate.",
-    "why": "The ECB's rate affects borrowing costs for businesses and households across the euro area and the value of the euro."
+    "headline": "France sees another Saturday of nationwide anti-government protests as 70,000 police deploy",
+    "body": "France held a further day of nationwide anti-government protests on Saturday 19 December, with about 70,000 police deployed and demonstrations banned in city centres. The Interior Ministry put turnout at about 73,000 people, including 5,500 in Paris. Organisers gave higher figures: a student union claimed more than 100,000.\nCourts banned a planned march across central Paris, approving instead a stationary rally on the eastern edge of the city in Vincennes. Police dispersed small groups elsewhere, including in Montmartre. Euronews reported around 370 people temporarily detained, while CNBC reported the minister saying 662 had been arrested, so counts differ.\nTurnout was well below the peak. The ministry recorded 575,000 protesters on 5 November, while the CGT trade union claimed 1.6 million. The protests have run for weeks over living costs and inequality, and traders warn that damage and disruption are hurting Christmas sales.",
+    "why": "It shows how strong public anger over living costs remains in one of Europe's biggest economies."
    },
    {
-    "headline": "ECB lifts deposit rate to 2.75% for the third time this year",
-    "body": "The European Central Bank raised its deposit facility rate by a quarter of a percentage point to 2.75% on 17 December 2026. This is its third increase of 2026, driven by an energy shock that keeps inflation high, according to Euronews.\nThe bank said it was not pre-committing to a path for rates. Analysts disagree on whether this was the last rise. S&P Global's Sylvain Broyer said it may be the last of the cycle, while one report puts the chance of another quarter-point rise in early 2027 at about 50%.\nThe Federal Reserve raised its range to 4% to 4.25% on 9 December, and the Bank of England held at 4% on the same day as the ECB.\nChristine Lagarde is expected to hand over to Pablo Hernández de Cos in early February. Trading Economics also lists a separate 2.90% main refinancing rate.",
-    "why": "It shapes loan and mortgage costs in the eurozone and the strength of the euro."
+    "headline": "French protests continue for another weekend, with turnout well below November's peak",
+    "body": "France saw nationwide anti-government protests again on Saturday 19 December. About 70,000 police were deployed and city centre demonstrations were banned. The Interior Ministry counted around 73,000 protesters, 5,500 of them in Paris, while a student union claimed more than 100,000.\nA court-backed ban stopped a march through central Paris, and a stationary rally was held at Vincennes instead. Small groups were dispersed in areas such as Montmartre. Reported arrest figures differ between outlets: about 370 temporarily detained according to Euronews, and 662 arrests according to CNBC.\nNumbers are far below the 575,000 the ministry recorded on 5 November, or the 1.6 million claimed by the CGT. The movement centres on living costs and inequality. Traders say lost Christmas sales are adding to the strain.",
+    "why": "Prolonged unrest can hurt confidence and spending in a major trading partner."
    },
    {
-    "headline": "European Central Bank raises interest rates again as energy costs keep inflation high",
-    "body": "The European Central Bank has raised its main interest rate, the deposit facility rate, by a quarter of a percentage point to 2.75%. It announced the rise on 17 December. It is the third increase this year, and Euronews says an energy shock is keeping inflation high.\nThe bank would not promise what it will do next. Analysts are divided. One said this may be the last rise of this cycle, while another report says there is roughly a 50% chance of another quarter-point rise in early 2027.\nThis came as the US Federal Reserve raised rates on 9 December to a range of 4% to 4.25%, and the Bank of England held at 4%.\nThe ECB's president, Christine Lagarde, is due to hand over to Pablo Hernández de Cos in early February.",
-    "why": "Rates in the euro area change what people and firms pay to borrow."
+    "headline": "Thousands protest across France again, with heavy police presence",
+    "body": "People across France protested against the government again on Saturday 19 December. About 70,000 police officers were sent out, and protests in city centres were banned. The Interior Ministry said about 73,000 people took part, including 5,500 in Paris. A student union said more than 100,000 joined in.\nParis was the main focus. A planned march through the centre was banned, so a rally was held in Vincennes on the eastern edge instead. Police broke up small groups elsewhere, including Montmartre. Some reports say around 370 people were held temporarily, while CNBC reported 662 arrests.\nThe turnout was much lower than the peak of 575,000 on 5 November. The protests are about living costs and inequality. Shopkeepers say damage and disruption are hurting sales in the busy Christmas period.",
+    "why": "It shows how worried many people are about the cost of living."
    },
    {
-    "headline": "European Central Bank puts up interest rates again",
-    "body": "The European Central Bank, which looks after the money for countries that use the euro, has raised its main interest rate again. On 17 December it put up the deposit facility rate by a quarter of a percentage point to 2.75%. This is the third rise this year. Euronews says high energy costs are keeping inflation up.\nThe bank would not say what it will do next. Experts disagree. One said this might be the last rise for now. Another report says there is about a 50% chance of one more in early 2027.\nIn the US, the Federal Reserve raised its rates on 9 December. The Bank of England kept its rate at 4%.\nThe head of the ECB, Christine Lagarde, is due to be replaced by Pablo Hernández de Cos in early February.",
-    "why": "It changes what people and companies pay to borrow in the euro area."
+    "headline": "People protested across France again, and many police were on the streets",
+    "body": "There were protests across France again on Saturday 19 December. People are angry with the government about the cost of living and about inequality. About 70,000 police officers were out. Protests in city centres were not allowed. The government said about 73,000 people took part. A student union said it was more than 100,000.\nIn Paris, a march through the middle of the city was banned. A rally was held on the eastern edge, in a place called Vincennes. Police broke up small groups in other places. Some reports say hundreds of people were held for a short time, but the exact number differs between news groups.\nFar fewer people came than in November, when the government counted 575,000. Shopkeepers say that damage and disruption are hurting Christmas sales.",
+    "why": "It shows how many people feel prices are too high."
    },
    {
-    "headline": "Europe's central bank has raised its interest rate again",
-    "body": "The European Central Bank looks after money for the countries that use the euro. On 17 December it raised its main interest rate by a quarter of a percentage point. The rate is now 2.75%. This is the third rise this year.\nThe interest rate is the cost of borrowing money. When it goes up, loans cost more. The bank did this because prices are rising too fast. Energy costs are one big reason.\nThe bank did not say what it will do next. Some experts think this may be the last rise for now. Others think there may be one more early next year.\nThis week, the Bank of England kept its rate the same, and the US Federal Reserve raised its rate earlier in December. The ECB's boss, Christine Lagarde, will hand over her job in February.",
-    "why": "It affects the cost of loans in countries that use the euro."
+    "headline": "Protests in France go on, but fewer people came than before",
+    "body": "People in France protested again on Saturday 19 December. They are upset about prices and about unfairness between rich and poor. About 70,000 police were out. The government said about 73,000 people came, and a student union said more than 100,000. The numbers are different because each side counts in its own way.\nIn Paris, a march through the city centre was banned, so a rally was held on the east side instead. Police broke up small groups in other places. Some people were held for a short time.\nIn November, more people came. The government counted 575,000. Shop owners say trouble on the streets is hurting Christmas sales.",
+    "why": "It shows how many people worry about the cost of living."
    },
    {
-    "headline": "Europe's central bank makes borrowing a little dearer",
-    "body": "Many countries in Europe use the same money, the euro. A bank called the European Central Bank looks after it. On 17 December it raised its main interest rate to 2.75%. That is a quarter of a percentage point higher than before. It is the third rise this year.\nThe interest rate is the price of borrowing money. When it goes up, loans cost more. The bank raised the rate because prices have been going up too fast, partly because energy costs a lot.\nThe bank did not say what it will do next. Some experts say this may be the last rise for a while. Others think there could be one more early next year.\nThe bank's boss, Christine Lagarde, will leave in February. A new boss, Pablo Hernández de Cos, will take over.",
-    "why": "It makes loans a bit dearer for people who use the euro."
+    "headline": "There were more protests in France on Saturday, with fewer people than before",
+    "body": "People in France protested against the government again on Saturday 19 December. They are upset about how much things cost and about unfairness between rich and poor. About 70,000 police were on duty. Protests in the middle of cities were banned. The government said about 73,000 people took part. A student union said more than 100,000.\nIn Paris, a march through the middle was banned, so people held a rally on the east side of the city. Police stopped small groups in other places. Some news reports say hundreds of people were held for a short time. The numbers are not the same in every report.\nIn November, many more people came. The government counted 575,000. Shop owners say damage and trouble are costing them sales just before Christmas.",
+    "why": "It shows many people are worried about rising costs."
    },
    {
-    "headline": "Europe's central bank has made borrowing dearer again",
-    "body": "The European Central Bank looks after the money for countries that use the euro. On 17 December it raised its main interest rate by a quarter of a percentage point, to 2.75%. It is the third rise this year.\nThe interest rate is the cost of borrowing. When it goes up, loans cost more. The bank did this because prices are rising too fast, and costly energy is one big reason.\nThe bank would not say what it will do next. Some experts think this may be the last rise for a while. Others think there could be one more early next year.\nIn the same week, the Bank of England kept its rate at 4%. The ECB's boss, Christine Lagarde, will hand over her job in February.",
-    "why": "It affects what people and firms pay to borrow in the euro area."
+    "headline": "People in France keep marching because prices feel too high",
+    "body": "For many weeks, people in France have been marching. They think food, homes and bills cost too much. On Saturday 19 December, they marched again. The government said about 73,000 people came. A student group said it was more than 100,000.\nMarching in the middle of cities was not allowed, so in Paris people met on the east side instead. About 70,000 police were there to keep order. Some people were held for a short time.\nFewer people came than in November. Shop owners say the trouble is costing them money just before Christmas, which is normally a busy time.",
+    "why": "It shows how people feel when things cost too much."
    },
    {
-    "headline": "Europe's money bank raised its price for borrowing",
-    "body": "Lots of countries in Europe use the euro as their money. A bank called the European Central Bank looks after it. On 17 December it made a change. It raised the interest rate. Interest is the extra money you pay back when you borrow. It is now 2.75%. That is a small rise of a quarter of a percentage point. It is the third rise this year.\nThe bank did this because prices have been going up too fast. Energy is dear, and that is one cause. When borrowing costs more, people spend a bit less. That can help prices to stop rising so fast.\nThe bank did not say if it will raise the rate again. Experts are not sure. The bank's boss, Christine Lagarde, will leave in February.",
-    "why": "It affects how much families and firms pay when they borrow money."
+    "headline": "People in France are still protesting about the cost of living",
+    "body": "People in France have been protesting for weeks. On Saturday 19 December, they did it again. They are upset that things cost so much, and that some people have so much more money than others. Many police were sent out, about 70,000. The government said about 73,000 people came to protest. A student group said more than 100,000.\nProtests in city centres were not allowed. In Paris, people held a rally on the east side of the city instead. Police broke up small groups in other places. Some people were held for a short time.\nFewer people came than in November, when 575,000 came, said the government. Shop owners say trouble on the streets is costing them money just before Christmas.",
+    "why": "It is about how hard life feels when prices go up."
    },
    {
-    "headline": "A bank for many countries has made borrowing cost more",
-    "body": "Some countries in Europe share the same money. It is called the euro. A big bank looks after it. It is called the European Central Bank. This bank sets the interest rate. Interest is the extra money you pay when you borrow. On 17 December the bank raised it a little, to 2.75%.\nThe bank did it because prices have been going up too fast. Energy costs a lot, and that is one reason. When it costs more to borrow, people spend a bit less. Then prices may stop rising so fast.\nThis is the third time this year that the bank has raised the rate. It did not say if it will do it again. The bank's boss, Christine Lagarde, will hand her job to a new boss in February.",
-    "why": "It can make loans a bit dearer for families in those countries."
+    "headline": "Many people in France are angry about prices, and they marched again on Saturday",
+    "body": "For many weeks, people in France have been marching in the streets. They are upset that food, homes and bills cost so much. On Saturday 19 December, they marched again. The government said about 73,000 people came out. A student group said it was more than 100,000. About 70,000 police were there to keep order.\nMarching in the middle of cities was not allowed. In Paris, people met on the east side instead. Police stopped small groups in other places. Some people were held for a short time.\nIn November, many more people marched. The government counted 575,000 then. Shop owners say the trouble is costing them money just before Christmas.",
+    "why": "It shows how people feel when things cost too much."
    },
    {
-    "headline": "A bank has made borrowing money a little dearer",
-    "body": "Imagine you borrow a toy from a friend. You promise to give it back with a little extra, like a sweet. That extra is a bit like interest. When you borrow money, you pay back a bit more.\nSome countries in Europe share the same money, the euro. A big bank looks after it. On 17 December it said borrowers must pay back a little more than before. It is the third time this year.\nThe bank did this because prices have been rising too fast. Energy costs lots of money right now. If borrowing costs more, people buy a bit less, and prices may stop rising so fast.\nThe bank did not say if it will do this again. Its boss, Christine Lagarde, will leave her job in February.",
-    "why": "It can make grown-ups pay a bit more when they borrow."
+    "headline": "When prices go up and people are upset, they sometimes march together to be heard",
+    "body": "In France, lots of people feel that things cost too much. They also feel that some people have much more money than others. So they have been marching together to be heard. On Saturday 19 December, they marched again. The government said about 73,000 people came out. About 70,000 police were there to keep everyone safe.\nMarching in the middle of cities was not allowed. In Paris, people met on the east side instead. Some people were held by police for a short time.\nFewer people came than before. In November, the government said 575,000 came. Shop owners say the trouble is costing them money just before Christmas, which is a busy time for shops.",
+    "why": "It shows how people speak up when they feel worried about money."
    }
   ]
  },
  {
-  "id": "ukraine-moldova-final-eu-accession-clusters",
+  "id": "crimean-bridge-and-hungary-veto",
   "order": 8,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova",
-  "headline": "Hungary lifts its veto as Ukraine and Moldova open the last two EU accession clusters",
+  "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+  "headline": "Ukraine says it struck the Crimean Bridge again as Hungary lifts its veto on EU talks",
   "terms": [
    {
-    "term": "Accession cluster",
-    "meaning": "A group of policy areas that a country must negotiate and reform before joining the EU."
+    "term": "accession cluster",
+    "meaning": "A group of topics, such as agriculture, that a country must negotiate to join the EU."
    },
    {
-    "term": "Veto",
-    "meaning": "The power of one member to block a decision that needs everyone's agreement."
+    "term": "veto",
+    "meaning": "A power to block a decision."
    },
    {
-    "term": "Unanimity",
-    "meaning": "When every member state must agree."
+    "term": "ballistic missile",
+    "meaning": "A missile launched high into the air that then falls onto its target."
    }
   ],
   "levels": [
    {
-    "headline": "Hungary lifts its veto as Ukraine and Moldova open the last two EU accession clusters",
-    "body": "Ukraine and Moldova have celebrated the opening of the last two clusters in their EU accession talks, Euronews reported on 18 December 2026, after Hungarian Prime Minister Péter Magyar gradually dropped his country's veto.\nThe two remaining clusters cover the green agenda and agriculture. Agriculture was the sticking point: the European Commission proposed carving out certain Ukrainian farm products from EU funding and the single market, and all member states except Hungary and Slovakia then dropped their objections after the negotiating mandate was amended. Hungary's move followed a deal with Kyiv on an education law for the Hungarian minority in Transcarpathia.\nOpening a cluster is not the same as closing it. Kyiv must still complete extensive reforms, and closing each cluster needs the unanimous agreement of EU member states. One report says Ukraine has completed only around 15% of the reforms required.\nReports from the same week differed on Slovakia's position, so the exact state of play is worth checking.",
-    "why": "It moves Ukraine and Moldova closer to EU membership, though the process still has many steps."
+    "headline": "Ukraine says it struck the Crimean Bridge again as Hungary lifts its veto on EU talks",
+    "body": "Ukraine's military said it hit the Crimean Bridge again on Sunday 20 December. Russia's occupation head for Crimea, Sergey Aksyonov, said more than 200 drones and missiles were launched. Ukraine's General Staff said the railway section was struck and made unusable for transport. These claims have not been independently verified, and satellite images from Saturday appeared to show repair work.\nRussia also kept up its attacks. On 19 December, ballistic missiles and jet-powered drones hit Cherkasy Oblast, killing one person and injuring seven. President Zelenskyy said four people were killed and 65 injured across Ukraine in 24 hours.\nOn the diplomatic side, Hungary's prime minister, Péter Magyar, dropped his veto at an EU summit, clearing the way to open the last two accession clusters for Ukraine and Moldova, including agriculture, by year's end. The move followed an agreement on the rights of ethnic Hungarians in western Ukraine, which Ukraine's parliament has passed. Formal approval is expected within days.",
+    "why": "It affects the war's course and Ukraine's path to joining the EU."
    },
    {
-    "headline": "Ukraine and Moldova open final EU negotiating clusters after Hungary drops its veto",
-    "body": "Euronews reported on 18 December 2026 that Ukraine and Moldova had opened the last two clusters in their EU accession negotiations, after Hungary's Prime Minister Péter Magyar gradually dropped the veto.\nThe clusters cover the green agenda and agriculture. The farm cluster caused the most difficulty. The Commission proposed carving out some Ukrainian agricultural products from EU funding and the single market, and every state except Hungary and Slovakia then dropped their objections. Hungary relented after Kyiv agreed an education law for the Hungarian minority in Transcarpathia.\nOpening a cluster does not mean finishing it. Ukraine still has extensive reforms to complete, one report estimating only 15% done, and each cluster can only be closed by unanimous agreement.\nSources differed on Slovakia's stance during the week.",
-    "why": "It is a major step towards EU membership for both countries, though it is far from the last."
+    "headline": "Fresh strikes on the Crimean Bridge are reported as Hungary clears Ukraine's route to EU talks",
+    "body": "Ukraine said its forces struck the Crimean Bridge again on Sunday 20 December. Crimea's Russian-installed head, Sergey Aksyonov, said over 200 drones and missiles were launched. Ukraine's General Staff said the rail section was hit and left unusable. None of this has been independently verified, and Saturday's satellite images appeared to show repairs underway.\nRussian strikes continued too. On 19 December ballistic missiles and jet-powered drones hit Cherkasy Oblast, killing one and wounding seven. Zelenskyy said four people died and 65 were injured across Ukraine over 24 hours.\nMeanwhile Hungary's prime minister, Péter Magyar, lifted his veto at an EU summit, allowing the last two accession clusters, including agriculture, to open for Ukraine and Moldova by the end of the year. This followed a deal on the rights of the ethnic Hungarian minority in western Ukraine, now passed by Ukraine's parliament. Formal approval is expected within days.",
+    "why": "It could shape both the war and Europe's future borders and trade."
    },
    {
-    "headline": "Ukraine and Moldova clear a key hurdle on the road to EU membership",
-    "body": "Ukraine and Moldova have opened the last two parts of their talks to join the EU, Euronews reported on 18 December. This happened after Hungary's Prime Minister, Péter Magyar, gradually dropped his country's veto, which is the power to block a decision.\nThe two final parts, called clusters, cover environment policy and agriculture. Farming was the hardest. The European Commission suggested carving out some Ukrainian farm products from EU funding and the single market. Every country except Hungary and Slovakia then dropped its objections. Hungary agreed after Kyiv promised an education law for the Hungarian minority in Transcarpathia.\nOpening the talks is not the same as finishing them. Ukraine still has many reforms to make, and each cluster can only be closed if every EU country agrees. One report says only 15% of the reforms are done.",
-    "why": "It brings both countries closer to joining the EU, but the process is long."
+    "headline": "Ukraine says it hit the Crimean Bridge again, and Hungary stops blocking EU talks",
+    "body": "Ukraine's military said it struck the Crimean Bridge again on Sunday 20 December. The bridge links Russia to Crimea. Russia's official in Crimea, Sergey Aksyonov, said more than 200 drones and missiles were launched. Ukraine said the railway part was left unusable. These claims have not been checked independently, and satellite images on Saturday seemed to show repairs.\nRussia also attacked Ukraine. On 19 December, it fired ballistic missiles and jet-powered drones at Cherkasy region, killing one person and hurting seven. President Zelenskyy said four people died and 65 were hurt across Ukraine in 24 hours.\nSeparately, Hungary's prime minister, Péter Magyar, dropped his veto at an EU summit. This clears the way to open the last two topic areas in Ukraine's and Moldova's talks to join the EU, including farming, by the end of the year. Formal approval is expected within days.",
+    "why": "It affects the war and Ukraine's hopes of joining the EU."
    },
    {
-    "headline": "Hungary stops blocking Ukraine's path towards joining the EU",
-    "body": "Ukraine and Moldova have started the last two sections of their talks to join the EU. Euronews reported this on 18 December. It happened after Hungary's Prime Minister, Péter Magyar, slowly stopped blocking the talks. A veto is the power of one country to stop a decision.\nThe talks are split into sections called clusters. The last two are about the environment and farming. Farming was the hardest part. The EU Commission suggested that some Ukrainian farm goods should be left out of EU funding and the single market. After that, nearly every country dropped its objections. Hungary agreed after Ukraine promised an education law for the Hungarian minority.\nStarting the sections is not the same as finishing them. Ukraine must make many reforms, and every EU country must agree before each section is closed.",
-    "why": "It is a step towards Ukraine and Moldova joining the EU, but they still have a long way to go."
+    "headline": "Ukraine says it attacked a key bridge again, and Hungary will no longer block its EU talks",
+    "body": "Ukraine's army says it attacked the Crimean Bridge again on Sunday 20 December. This bridge joins Russia to Crimea. A Russian official said more than 200 drones and missiles were fired. Ukraine says the railway part cannot be used now. Nobody outside the two sides has checked this. Pictures from space on Saturday seemed to show repairs.\nRussia also kept attacking Ukraine. On 19 December, its missiles and drones hit the Cherkasy region. One person died and seven were hurt. President Zelenskyy said four people died and 65 were hurt across Ukraine in one day.\nThere was also news about Ukraine joining the European Union. Hungary's leader, Péter Magyar, said Hungary will no longer block the next steps. That lets the last two topics start, including farming, by the end of the year. Formal agreement is expected within days.",
+    "why": "It matters for the war and for Ukraine's hopes to join the EU."
    },
    {
-    "headline": "Ukraine and Moldova take a step towards joining the EU",
-    "body": "Ukraine and Moldova want to join the EU, a group of European countries that work together. To join, a country must change many of its rules to match the EU's. The talks are split into sections called clusters.\nOn 18 December, news reports said the last two clusters had opened for both countries. These cover the environment and farming. For a while, Hungary blocked this. This is called a veto. It means one country can say no, and that stops everything. Hungary's Prime Minister, Péter Magyar, slowly stopped blocking. Hungary agreed after Ukraine promised a law on education for the Hungarian people who live in one part of Ukraine.\nBut opening a cluster is just the start. Ukraine still has many changes to make. Every EU country must agree before each cluster is closed. That could take years.",
-    "why": "It is one step closer to EU membership, but there is far to go."
+    "headline": "Ukraine says it hit a key bridge again, and Hungary stops blocking EU talks",
+    "body": "Ukraine says its army attacked the Crimean Bridge again on Sunday 20 December. The bridge joins Russia to Crimea. A Russian official said more than 200 drones and missiles were fired. Ukraine says the railway part can no longer be used. Nobody outside the two sides has checked this.\nRussia also kept attacking. On 19 December, its missiles and drones hit Cherkasy region, killing one person and hurting seven.\nUkraine wants to join the European Union, and every member must agree to each step. Hungary had been blocking some steps. Its leader, Péter Magyar, dropped that veto, which means the last two topics, including farming, can start by the end of the year.",
+    "why": "It matters for the war and for Ukraine's hopes of joining the EU."
    },
    {
-    "headline": "Ukraine and Moldova move closer to joining the EU",
-    "body": "Ukraine and Moldova are two countries in Europe. They both want to join the EU. The EU is a club of countries that work together on things like trade. To join, a country must change many of its rules. The talks about this are split into parts called clusters.\nOn 18 December, news reports said that the last two clusters had been opened. They are about the environment and farming. For a while, Hungary stopped this. It used its veto. A veto is when one member says no and that blocks everything. Then Hungary's leader, Péter Magyar, stopped blocking. Ukraine had promised a school law for Hungarian people living there.\nOpening a cluster is only the start. Ukraine still has to make lots of changes. And every country in the EU must agree before each part is finished.",
-    "why": "It gets two countries a step closer to joining the EU."
+    "headline": "Ukraine says it hit an important bridge, and Hungary stopped blocking Ukraine's EU talks",
+    "body": "Ukraine's army says it attacked a big bridge on Sunday 20 December. The bridge joins Russia to Crimea. A Russian official said more than 200 drones and missiles were fired at it. Ukraine says the train part cannot be used. Nobody else has checked this yet.\nRussia also kept attacking Ukraine. On 19 December, its missiles and drones hit a region called Cherkasy. One person died and seven were hurt. President Zelenskyy said four people died and 65 were hurt in a day across the country.\nThere was some other news too. Ukraine wants to join the European Union, which is a club of European countries. Hungary had been blocking some steps. Its leader, Péter Magyar, said Hungary would stop. Now the last two topics, including farming, can start by the end of the year.",
+    "why": "It is about the war and about Ukraine joining the EU."
    },
    {
-    "headline": "Two countries are closer to joining the EU",
-    "body": "Ukraine and Moldova want to join the EU, a group of European countries that work together. To join, a country must change many of its rules to match the group's. The talks are split into parts called clusters.\nOn 18 December, news reports said the last two clusters had opened. They are about the environment and farming. Hungary had been blocking this with a veto, which means one country saying no and stopping everything. Its leader, Péter Magyar, slowly stopped blocking, after Ukraine promised a school law for Hungarian people living there.\nBut opening a cluster is only the start. Ukraine still has many changes to make, and every EU country must agree before each part is closed. That could take years.",
-    "why": "It is one step closer to membership, but there is far to go."
+    "headline": "War goes on in Ukraine, while its EU talks move forward",
+    "body": "Ukraine and Russia are at war. On Sunday 20 December, Ukraine said it attacked a bridge that joins Russia to a place called Crimea. Russia said it was a large attack. Nobody else has checked what damage was done. Russia also attacked Ukraine, and some people were killed and hurt.\nThere was also news about the European Union, a group of countries in Europe. Ukraine wants to join it. All the countries must agree to each step. One country, Hungary, had been blocking some steps.\nNow Hungary's leader, Péter Magyar, says he will stop. This means the last topics can start by the end of the year. It does not end the war.",
+    "why": "It affects people in Ukraine and their hopes for the future."
    },
    {
-    "headline": "Two countries get closer to joining a club of countries",
-    "body": "Ukraine and Moldova are countries in Europe. They want to join a group called the EU. The EU is a bit like a club. Its members work together on money, rules and trade. To join, a country must change many things to fit the club's rules.\nThe job of changing is split into parts. These are called clusters. This month, news reports said the last two clusters have now started. They are about the environment and farming.\nFor a while Hungary said no to this. When one member of the club says no and stops everyone, it is called a veto. Hungary's leader, Péter Magyar, has now stopped blocking it. Ukraine promised a law on schools for Hungarian people who live there.\nBut starting the parts is not the same as finishing them. Ukraine has lots of work to do. Every member must agree before each part is done.",
-    "why": "It brings these countries closer to joining the club, but not yet."
+    "headline": "Fighting in Ukraine goes on, and one EU country stopped blocking Ukraine's path to the EU",
+    "body": "Ukraine and Russia are at war. On Sunday 20 December, Ukraine said it attacked a bridge that joins Russia to a place called Crimea. A Russian official said more than 200 drones and missiles were used. Nobody else has checked what damage was done.\nRussia also attacked Ukraine. One person died and seven were hurt in one region. Ukraine's president, Volodymyr Zelenskyy, said four people died and 65 were hurt across the country in one day.\nUkraine also wants to join the European Union, a group of European countries. All members must agree to each step. Hungary had said no to some steps. Its leader, Péter Magyar, now says yes. This lets the next talks start by the end of the year.",
+    "why": "It affects people's safety and Ukraine's future."
    },
    {
-    "headline": "Two countries step closer to joining a group of countries",
-    "body": "Ukraine and Moldova are two countries in Europe. They want to join a big group of countries called the EU. Members of the EU work together. To join, a country has to change many of its rules so they fit with the group's rules. This is done in parts called clusters.\nThis month, the last two parts began. One is about the environment and one is about farming. For a long time, Hungary said no and stopped it from happening. Saying no like that is called a veto. Now Hungary's leader has stopped. He did so after Ukraine promised a school law for Hungarian people who live there.\nBut starting is not finishing. Ukraine still has lots of rules to change. And all the members must say yes before each part is done.",
-    "why": "It is a step closer to joining, but there is a long way to go."
+    "headline": "The war in Ukraine goes on, but there was some news about Ukraine joining Europe's club of countries",
+    "body": "Ukraine and Russia are fighting a war. On Sunday 20 December, Ukraine said it attacked an important bridge. The bridge joins Russia to a place called Crimea. Russia said it was a big attack. Nobody else has checked what damage was done. Russia also attacked Ukraine, and some people were killed and hurt.\nThere was also news about the European Union, which is a group of countries in Europe that work together. Ukraine wants to join it. All the countries in the group must agree to each step. One country, Hungary, had said no to some steps.\nNow Hungary's leader says yes. That means the last topics in the talks can start by the end of the year.",
+    "why": "It affects people in Ukraine and Ukraine's hopes for the future."
    },
    {
-    "headline": "Two countries are a step closer to joining a team",
-    "body": "Imagine a team that two new children want to join. The team has rules. Before you can join, you must learn them and show you can follow them. Ukraine and Moldova want to join a team of countries in Europe called the EU.\nThe learning is split into parts. Two parts were left. One is about looking after nature and one is about farming. For a while, one team member, called Hungary, said no. When one member says no, everything has to stop. This month Hungary stopped saying no. Ukraine promised a school law for Hungarian people who live there.\nSo now the last two parts have started. But starting is not the same as finishing. Ukraine has lots of rules to learn. Every team member must say yes in the end.",
-    "why": "It brings the two countries a bit closer to joining, but it will take time."
-   }
-  ]
- },
- {
-  "id": "eu-fines-tiktok-1-91-billion-euros",
-  "order": 9,
-  "topic": "Economy",
-  "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
-  "headline": "EU fines TikTok €1.91bn, the largest penalty under the Digital Services Act, over addictive design",
-  "terms": [
-   {
-    "term": "Digital Services Act",
-    "meaning": "EU law setting safety and transparency duties for large online platforms."
-   },
-   {
-    "term": "Infinite scroll",
-    "meaning": "A feed that keeps loading new content so there is no natural stopping point."
-   },
-   {
-    "term": "Fine",
-    "meaning": "A money penalty for breaking a rule."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "EU fines TikTok €1.91bn, the largest penalty under the Digital Services Act, over addictive design",
-    "body": "The European Commission fined TikTok €1.91 billion on 17 December 2026 under the Digital Services Act. It is the largest fine under the law and more than triple any previous penalty.\nThe Commission said TikTok's addictive design, including infinite scroll, autoplay and personalised feeds, encourages compulsive use. It found breaches of Articles 34 and 35 of the act, with €317 million for the first and €1.59 billion for the second. It also wants core features changed and night-time access blocked for children.\nTikTok must pay within three months and submit an action plan by May 2027. If it fails to comply, the Commission can add daily penalties of up to 5% of its average daily global turnover. TikTok says it strongly disagrees and will challenge the decision in the EU courts.\nA separate investigation into the so-called rabbit hole effect of the For You feed is still open.",
-    "why": "It is a test of whether EU rules can force big platforms to change how their apps are designed, especially for young people."
-   },
-   {
-    "headline": "Brussels fines TikTok €1.91bn over addictive app design",
-    "body": "The European Commission fined TikTok €1.91 billion on 17 December 2026, the biggest penalty yet under the Digital Services Act and more than three times any earlier fine.\nIt said features such as infinite scroll, autoplay and personalised feeds encourage compulsive use. TikTok was found to have breached Articles 34 and 35 of the act, attracting fines of €317 million and €1.59 billion. The Commission also wants core features changed and night-time access blocked for children.\nThe company has three months to pay and must submit an action plan by May 2027. Further daily penalties of up to 5% of average daily global turnover are possible if it does not comply. TikTok strongly disagrees and plans to appeal in the EU courts.\nAnother investigation into the For You feed's rabbit hole effect remains open.",
-    "why": "It shows how far the EU will go to regulate the design of social media."
-   },
-   {
-    "headline": "EU gives TikTok a record €1.91bn fine for addictive design",
-    "body": "The European Commission has fined TikTok €1.91 billion. This was announced on 17 December. It is the largest fine under the EU's Digital Services Act, which sets safety rules for big online platforms. It is more than three times any earlier fine under the law.\nThe Commission said features like infinite scroll, autoplay and feeds tailored to each user push people to keep using the app. It wants these changed. It also wants the app blocked for children at night.\nTikTok must pay within three months and send an action plan by May 2027. If not, it could face extra daily fines. TikTok strongly disagrees and says it will challenge the decision in the EU courts.\nA separate investigation into the \"rabbit hole\" effect of the For You feed is still going.",
-    "why": "It could change how social media apps are built, especially for young users."
-   },
-   {
-    "headline": "EU fines TikTok €1.91 billion over addictive features",
-    "body": "The EU has given TikTok its biggest ever fine under the Digital Services Act. The European Commission announced on 17 December that TikTok must pay €1.91 billion. This law sets safety rules for large websites and apps. The fine is more than triple any earlier one.\nThe Commission said some of the app's features, such as endless scrolling, videos that play automatically, and feeds that are tailored to each person, make people use it too much. It wants these changed. It also wants children blocked from using the app at night.\nTikTok has three months to pay and must send a plan by May 2027. If it does not comply, it could face extra daily fines. TikTok says it disagrees and will challenge the decision in court.",
-    "why": "It may change how apps are designed, especially for children."
-   },
-   {
-    "headline": "The EU has given TikTok a huge fine",
-    "body": "The EU has fined the app TikTok €1.91 billion. This was announced on 17 December. It is the biggest fine ever under a law called the Digital Services Act, which sets safety rules for big apps and websites. A fine is money that must be paid for breaking a rule.\nThe EU says the app is built in a way that makes people use it too much. It points to videos that scroll on and on, videos that start by themselves, and a feed that learns what you like. The EU wants these changed. It also wants children to be blocked from the app at night.\nTikTok has three months to pay and must give a plan by May 2027. TikTok says it does not agree and will go to court to challenge it.",
-    "why": "It might change how apps are built and how much time young people spend on them."
-   },
-   {
-    "headline": "The EU says TikTok is built to be too addictive and has fined it",
-    "body": "The EU has told TikTok to pay a very big fine. It is €1.91 billion. A fine is money you pay as a punishment for breaking a rule. The EU announced it on 17 December. It is the biggest fine so far under a rule called the Digital Services Act. That law is about keeping people safe on big apps.\nThe EU says TikTok is made so that it is hard to stop using. Videos keep coming one after another. They even start on their own. The app also learns what you like and shows you more of it. The EU wants these things changed. It also wants children blocked from the app at night.\nTikTok has three months to pay. It says it does not agree. It plans to challenge the fine in court.",
-    "why": "It may change how apps are made and how much time children spend on them."
-   },
-   {
-    "headline": "TikTok has been given a huge fine for being too hard to stop using",
-    "body": "The EU has fined TikTok €1.91 billion. A fine is money you must pay for breaking a rule. It was announced on 17 December, and it is the biggest fine so far under a law about keeping people safe on big apps.\nThe EU says the app is built to be hard to put down. Videos scroll on and on. They start by themselves. The feed learns what you like and shows you more. The EU wants these things changed. It also wants children to be blocked from the app at night.\nTikTok has three months to pay and must send a plan by May 2027. It says it does not agree and will go to court to challenge the fine.",
-    "why": "It may change how apps are made and how much time young people spend on them."
-   },
-   {
-    "headline": "The EU has given a big fine to the TikTok app",
-    "body": "TikTok is an app where people watch short videos. The EU has said TikTok must pay a big fine. A fine is money you pay when you break a rule. This one is €1.91 billion. It was announced on 17 December.\nThe EU says the app is made in a way that makes people want to keep watching. The videos keep coming without stopping. They start by themselves. The app also learns what you like and shows you more. The EU thinks this is not good for people, especially children. It wants the app to change. It also wants children to be blocked from using it at night.\nTikTok says it does not agree. It will ask a court to look at it. It has three months to pay.",
-    "why": "It might change how much time children spend on apps."
-   },
-   {
-    "headline": "A video app has been told to pay a big fine",
-    "body": "TikTok is an app for watching short videos. A big group of countries in Europe, called the EU, has told TikTok to pay a very big fine. A fine is money you must pay if you break a rule. This one is €1.91 billion. That is a huge amount.\nThe grown-ups in charge said TikTok is made so it is hard to stop watching. One video ends and the next one starts by itself. They also said the app learns what you like and shows you more of it. They think this is not good for people, especially children. They want the app to change. They also want children to be stopped from using it at night.\nTikTok does not agree. It says it will ask a court.",
-    "why": "It might help children spend less time glued to a screen."
-   },
-   {
-    "headline": "A video app has been told it is too hard to stop watching",
-    "body": "Imagine a book where, as soon as you finish one page, the next one turns by itself, again and again. It would be very hard to stop reading and go to bed. The EU says the app TikTok is a bit like that. TikTok is an app where people watch short videos.\nThe EU is a group of countries in Europe. It has told TikTok to pay a very big fine. A fine is money you pay when you break a rule. It is €1.91 billion. The EU said the videos keep coming on their own, and that the app learns what you like. It wants this to change. It also wants children to be stopped from using the app at night.\nTikTok does not agree. It will ask a court to look at it.",
-    "why": "It could help children to spend less time on screens."
-   }
-  ]
- },
- {
-  "id": "lampedusa-migrant-boat-deaths-19",
-  "order": 10,
-  "topic": "Politics",
-  "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/19/death-toll-rises-to-19-after-migrant-boat-hits-rocks-off-italys-lampedusa-island",
-  "headline": "Death toll rises to 19 after migrant dinghy hits rocks off Italy's Lampedusa",
-  "terms": [
-   {
-    "term": "Coastguard",
-    "meaning": "The service that patrols the sea and rescues people in danger."
-   },
-   {
-    "term": "Dinghy",
-    "meaning": "A small inflatable boat."
-   },
-   {
-    "term": "Migrant",
-    "meaning": "A person who moves from one country to another to live."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Death toll rises to 19 after migrant dinghy hits rocks off Italy's Lampedusa",
-    "body": "The death toll from a migrant boat accident off the Italian island of Lampedusa has risen to 19, Euronews reported on 19 December 2026. Four more bodies were recovered from the rubber dinghy, which struck rocks shortly after midnight on Friday near Cala Maluk.\nThirty-two people were rescued, and searches are continuing for three people reported missing. An earlier report on 18 December had given a toll of 15 dead.\nThe boat is believed to have set out from Libya. Lampedusa, in the Mediterranean south of Sicily, is one of the main first points of arrival in Europe for people crossing from North Africa.\nThe figures have changed as the search has gone on and could change again, so they should be treated as provisional until the authorities confirm them.",
-    "why": "Migration across the Mediterranean is a major political issue in Europe, and each shipwreck renews the debate over rescue and border policy."
-   },
-   {
-    "headline": "Migrant boat toll off Lampedusa climbs to 19",
-    "body": "The number of people who died when a migrant boat hit rocks off Lampedusa has risen to 19, Euronews said on 19 December 2026. Four more bodies were found in the rubber dinghy, which struck rocks shortly after midnight on Friday near Cala Maluk.\nRescuers saved 32 people. Three are still missing and a search continues. An earlier report on 18 December put the death toll at 15.\nThe boat is thought to have left Libya. Lampedusa, south of Sicily, is among the main arrival points in Europe for people crossing the Mediterranean from North Africa.\nThe figures have shifted as searching has continued and may change again.",
-    "why": "Each tragedy adds pressure on European governments over rescue, migration and border policy."
-   },
-   {
-    "headline": "Nineteen dead after migrant boat hits rocks off Italian island",
-    "body": "At least 19 people have died after a migrant boat hit rocks off the Italian island of Lampedusa. Euronews reported the new toll on 19 December. Four more bodies were found in the rubber boat, which crashed into rocks just after midnight on Friday near a place called Cala Maluk.\nThirty-two people were rescued. Three are still missing, and the search goes on. A report the day before had said 15 people had died.\nThe boat is believed to have left Libya. Lampedusa is a small island in the Mediterranean Sea, south of Sicily. It is one of the main places where people arrive in Europe after crossing from North Africa.\nThe numbers have changed during the search, and could change again.",
-    "why": "It keeps attention on a difficult political issue for Europe: how to handle migration by sea."
-   },
-   {
-    "headline": "At least 19 people have died in a migrant boat accident near Italy",
-    "body": "A boat carrying migrants has hit rocks off the Italian island of Lampedusa. At least 19 people have died. Euronews reported the number on 19 December. A migrant is a person who moves from one country to another to live. The boat was a rubber dinghy. It crashed just after midnight on Friday, near a place called Cala Maluk.\nRescuers saved 32 people. Three are still missing, and the search goes on. The day before, the reported number of deaths was 15. It went up when four more bodies were found.\nThe boat is thought to have left Libya in North Africa. Lampedusa is a small island south of Sicily. It is one of the first places many people reach in Europe when they cross the Mediterranean Sea.",
-    "why": "It reminds us of the danger of these sea crossings and keeps the issue in the news."
-   },
-   {
-    "headline": "A migrant boat crashed on rocks near an Italian island",
-    "body": "A small boat full of migrants has crashed on rocks near an Italian island called Lampedusa. At least 19 people have died. Euronews told us this on 19 December. A migrant is someone who leaves one country to live in another. Many make the journey by sea in small, crowded boats.\nThe boat was a rubber dinghy. It hit the rocks just after midnight on Friday. Rescuers saved 32 people. Three more are missing, and people are still searching. The day before, reports said 15 people had died, but four more bodies were found.\nThe boat is thought to have come from Libya. Lampedusa is a small island in the Mediterranean Sea. It is one of the first places in Europe that many people reach.",
-    "why": "It shows how dangerous these journeys are and why leaders argue about what to do."
-   },
-   {
-    "headline": "A boat with migrants hit rocks near an island in Italy",
-    "body": "A boat full of people has hit rocks near an island in Italy. The island is called Lampedusa. At least 19 people have died. We learned this on 19 December. These people are called migrants. They leave their home country to try to live in another one. Many make the trip across the sea in small boats.\nThe boat was a rubber one. It hit the rocks just after midnight on Friday. Helpers saved 32 people. Three people are still missing. Helpers are still looking. The day before, people thought 15 had died. Then four more bodies were found.\nThe boat is thought to have started from Libya, in Africa. Lampedusa is a small island in the sea. Lots of boats try to reach it.",
-    "why": "It is a sad story that shows why leaders keep talking about how to help people at sea."
-   },
-   {
-    "headline": "At least 19 people have died after a boat hit rocks near an Italian island",
-    "body": "A small rubber boat carrying migrants hit rocks near the Italian island of Lampedusa. At least 19 people died, Euronews said on 19 December. A migrant is someone who leaves one country to live in another.\nThe boat crashed just after midnight on Friday. Rescuers saved 32 people, and three are still missing. A report the day before had said 15 had died, and the number rose when four more bodies were found. It could change again.\nThe boat is thought to have left Libya in North Africa. Lampedusa is a small island in the Mediterranean Sea and one of the first places in Europe that many people reach when they cross it.",
-    "why": "It shows how dangerous these journeys are and why leaders argue about migration."
-   },
-   {
-    "headline": "A sad accident happened to a boat full of people near Italy",
-    "body": "A sad thing has happened near an island called Lampedusa in Italy. A small rubber boat full of people hit some rocks in the sea. At least 19 people died. We were told this on 19 December.\nThe people on the boat were migrants. That means they were leaving their home country to try to live somewhere else. Many make the journey on small boats, which can be very dangerous.\nThe boat crashed just after midnight on Friday. Helpers saved 32 people. Three are still missing. Helpers are still looking for them. The boat is thought to have started in Libya, which is in Africa.\nThe number of people who died changed as the helpers found more. They might still find more news. Leaders in Europe often talk about how to stop this happening.",
-    "why": "It shows how dangerous such journeys are, and leaders in Europe often argue about what to do."
-   },
-   {
-    "headline": "A boat full of people crashed near an island",
-    "body": "Something very sad has happened in the sea near Italy. A small rubber boat hit some rocks near an island called Lampedusa. At least 19 people died. We heard the news on 19 December.\nThe people on the boat were called migrants. They were people who were leaving their home country. They hoped to live in a different country. They went across the sea in a small boat. That can be very dangerous.\nThe boat crashed in the night. Helpers saved 32 people. Three are still missing. The helpers are still looking for them. The boat probably started in Libya, which is in Africa.\nThe number of people who died went up as the helpers found more. Leaders in Europe often talk about how to stop this happening.",
-    "why": "It reminds us how dangerous the sea can be, and leaders are trying to decide what to do."
-   },
-   {
-    "headline": "A sad accident at sea",
-    "body": "Something sad has happened near an island in Italy. The island is called Lampedusa. A small rubber boat full of people hit some rocks in the sea. At least 19 of the people on it died. We found out on 19 December.\nThe people were leaving their home countries to find somewhere else to live. They went in a small boat because they did not have another way. A journey like that can be very dangerous, like trying to cross a stormy sea in a paddling pool.\nThe boat crashed in the night. Helpers saved 32 people. Three are still missing, and the helpers are still looking. The boat probably set off from Libya in Africa.\nGrown-ups in Europe often talk about how to stop sad accidents like this.",
-    "why": "It reminds us that grown-ups must think about how to keep people safe."
+    "headline": "A war is going on in Ukraine, and some countries are helping Ukraine join a big club",
+    "body": "Ukraine is a country in Europe. It is in a war with Russia. On Sunday 20 December, Ukraine said it attacked a big bridge. The bridge joins Russia to a place called Crimea. Nobody else has checked what happened. Russia also attacked Ukraine, and some people were hurt and some died. That is very sad.\nUkraine also wants to join a club of countries called the European Union. Every country in the club must say yes to each step. One country, Hungary, had been saying no to some steps. Now it has said it will stop.\nThis means the next steps can start by the end of the year. It does not stop the war, but it helps Ukraine's hopes.",
+    "why": "It matters for people in Ukraine and for their hopes for the future."
    }
   ]
  }
