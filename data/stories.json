@@ -1,95 +1,91 @@
 [
  {
-  "id": "hope-for-britain-ten-year-plan",
+  "id": "rough-sleeping-christmas-pledge",
   "order": 1,
   "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
-  "headline": "Burnham's ten-year plan puts EU options on the table and proposes replacing the Lords with an elected Senate",
+  "source": "GOV.UK",
+  "url": "https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas",
+  "headline": "Government says every area in England is confident of meeting its Christmas pledge to offer rough sleepers a route off the street",
   "terms": [
    {
-    "term": "customs union",
-    "meaning": "An arrangement where countries charge the same taxes on goods coming from outside the group and trade freely with each other."
+    "term": "rough sleeping",
+    "meaning": "Sleeping outside because you have no safe place to live."
    },
    {
-    "term": "single market",
-    "meaning": "The EU area where goods, services, money and people can move freely under shared rules."
-   },
-   {
-    "term": "House of Lords",
-    "meaning": "The unelected second chamber of the UK Parliament."
+    "term": "offer of accommodation",
+    "meaning": "A place such as a room in a shared house, supported housing or a hostel bed, usually with other help attached."
    }
   ],
   "levels": [
    {
-    "headline": "Burnham's ten-year plan puts EU options on the table and proposes replacing the Lords with an elected Senate",
-    "body": "On 17 December 2026 Prime Minister Andy Burnham published Hope for Britain, a ten-year plan for the country. It sets out four options for Britain's future relationship with the EU, ranging from closer cooperation under existing arrangements to joining the customs union, the single market or seeking full membership.\nBurnham has not endorsed membership. He has promised to consult the public and European partners, and to name his preferred option before the next general election. Options will be judged on growth and the cost of living, border security and migration, and protecting Britain's security and democratic values. Informal talks with Brussels are planned for early 2027.\nThe plan also proposes replacing the unelected House of Lords with an elected Senate of the Nations and Regions. The government says it will legislate for this in the current Parliament, with Euronews reporting a 2030 target. The Commons would keep primacy. A new Council Housing Delivery Fund would invest £60 billion in social and affordable housing over ten years.",
-    "why": "It could shape Britain's trade, borders and politics for a generation, and it lets voters weigh in before decisions are made."
+    "headline": "Government says every area in England is confident of meeting its Christmas pledge to offer rough sleepers a route off the street",
+    "body": "The government says every area of England is confident it will meet Prime Minister Andy Burnham's pledge to offer everyone sleeping rough a route off the street by Christmas. In an update dated 21 December, officials said 5,800 people received at least one offer in November and 12,992 offers were made across October and November.\nAbout 6,400 beds are expected to be open by Christmas Day. The programme is backed by £874 million, including £432 million announced at the October Budget to extend support beyond March 2027 to the end of this Parliament.\nThe pledge is an offer, not guaranteed housing. An offer can be a room in a shared house, supported accommodation or a hostel place, alongside mental health or addiction support. Ministers accept some people may not take an offer at first. Final December figures are due in January, and the progress figures are the government's own.",
+    "why": "It tests whether a high-profile promise on homelessness can be delivered, and the figures will be checked once final data comes out."
    },
    {
-    "headline": "Burnham publishes Hope for Britain plan with four EU options and an elected Senate to replace the Lords",
-    "body": "Prime Minister Andy Burnham launched Hope for Britain on 17 December, a ten-year plan covering the economy, housing, transport and the constitution. Its most striking section lists four possible relationships with the EU: closer cooperation under current arrangements, the customs union, the single market, or full membership.\nBurnham has stopped short of backing rejoining. He will consult the public and European governments first and declare a preference before the next election, judging each option on growth, the cost of living, border security and migration, and national security. Informal talks with Brussels are expected in early 2027.\nOn the constitution, the plan would replace the House of Lords with an elected Senate of the Nations and Regions, legislating in this Parliament while keeping the Commons as the dominant chamber. It also promises a £60 billion Council Housing Delivery Fund over a decade.",
-    "why": "It opens a serious debate on rejoining European structures and on reforming Parliament in the same plan."
+    "headline": "Ministers say every area of England is on track for the Christmas pledge to offer rough sleepers a route off the street",
+    "body": "Ministers say every area of England is confident it will meet the Prime Minister's pledge that everyone sleeping rough is offered a route off the street by Christmas. An update on 21 December said 5,800 people received at least one offer in November, with 12,992 offers made over October and November.\nAround 6,400 beds are expected to be open by Christmas Day. The programme has £874 million behind it, including £432 million from the October Budget that extends support past March 2027 until the end of this Parliament.\nThe pledge covers offers, not guaranteed homes. An offer could be a room in a shared house, supported accommodation or a hostel place, with help for mental health or drug and alcohol problems. The government accepts some people may refuse at first. Final December numbers arrive in January, and these figures come from the government itself.",
+    "why": "If the pledge is met it would be a visible success on homelessness, but the numbers come from the government and await independent checking."
    },
    {
-    "headline": "Ten-year plan lists four options on the EU and proposes an elected chamber in place of the Lords",
-    "body": "Andy Burnham, the Prime Minister, has published a ten-year plan called Hope for Britain. It gives four choices for Britain's future relationship with the EU, from working more closely within current rules to rejoining the customs union, the single market or the EU itself.\nHe has not said which he prefers. First he will ask the public and European partners, and he will give his view before the next general election. The government will weigh each option against economic growth and living costs, border security and migration, and protecting Britain's security and democracy.\nThe plan also says the unelected House of Lords should be replaced by an elected Senate of the Nations and Regions, with the House of Commons still in charge. A £60 billion fund over ten years would pay for more social and affordable housing.",
-    "why": "It signals a possible change in Britain's EU policy and a major reform to how laws are scrutinised."
+    "headline": "The government says it will meet its pledge to offer every rough sleeper a route off the street by Christmas",
+    "body": "The government says local areas across England are confident they will keep the Prime Minister's promise to offer everyone sleeping rough a way off the street by Christmas. An update on 21 December said 5,800 people were given at least one offer in November. Across October and November there were 12,992 offers in total.\nAbout 6,400 beds should be open by Christmas Day. The scheme is backed by £874 million, which includes £432 million announced at the October Budget so that support can carry on past March 2027.\nIt is a promise of an offer, not a guaranteed home. Offers include a room in a shared house, supported housing or a hostel bed, with help such as mental health or addiction treatment. Some people may not accept straight away. The final December figures will be published in January.",
+    "why": "Homelessness is a visible problem, and this shows how far an official promise to tackle it has been carried out."
    },
    {
-    "headline": "Prime Minister sets out ten-year plan, including EU choices and an elected second chamber",
-    "body": "The Prime Minister, Andy Burnham, has set out a ten-year plan for Britain. Among the proposals are four options on the EU, ranging from closer cooperation to full membership. He has not chosen one, and says he will consult the public and European partners and state a preference before the next election.\nThe options will be tested against three questions: will they help growth and living costs, do they help with border security and migration, and do they protect Britain's security and democracy? Informal talks with Brussels are due to begin in early 2027.\nBurnham also wants to replace the House of Lords, whose members are not elected, with an elected Senate of the Nations and Regions. The Commons would stay the more powerful chamber. The plan promises £60 billion over ten years for council and affordable housing.",
-    "why": "It could change Britain's relationship with its biggest trading partner and how Parliament works."
+    "headline": "Government says it is on track to offer every rough sleeper help off the streets by Christmas",
+    "body": "The government says it is on track to keep a promise made by Prime Minister Andy Burnham: that everyone sleeping rough in England will be offered a way off the street by Christmas. An update on 21 December said 5,800 people received an offer in November, and nearly 13,000 offers were made over October and November.\nAround 6,400 beds are expected to be ready by Christmas Day. The scheme is paid for with £874 million, including £432 million from the October Budget to keep it going after March 2027.\nThe promise is an offer of help, not a guaranteed home. It could be a room, supported housing or a hostel bed, plus help with health or addiction problems. Some people may say no at first. Final figures come in January and the numbers are the government's own.",
+    "why": "It shows whether the government can deliver a clear promise on homelessness, though the figures have yet to be independently checked."
    },
    {
-    "headline": "Burnham's ten-year plan: closer EU ties on the table and an elected replacement for the Lords",
-    "body": "The Prime Minister, Andy Burnham, has published a plan for the next ten years called Hope for Britain. One part looks at how close Britain should be to the European Union. There are four options. These include working together more closely, rejoining the customs union, which means shared rules on taxing imported goods, or joining the single market, or becoming a full EU member again.\nMr Burnham has not picked one. He says he will ask the public and European leaders first, then say what he prefers before the next general election. Talks with Brussels may start informally in early 2027.\nThe plan also proposes ending the House of Lords, a chamber of unelected members, and replacing it with an elected Senate. It would still be less powerful than the Commons. There is also £60 billion over ten years to build more social and affordable homes.",
-    "why": "It could change how Britain trades with Europe and how its laws are checked."
+    "headline": "The government says it will offer every person sleeping outside a place to go by Christmas",
+    "body": "The government says it expects to keep a promise to offer everyone who is sleeping rough in England a way off the street by Christmas. Sleeping rough means sleeping outside because you have nowhere safe to live. An update on 21 December said 5,800 people were given an offer in November, and nearly 13,000 offers were made across two months.\nAbout 6,400 beds should be ready by Christmas Day. The government has put £874 million into the plan, and promised more money so help can carry on after March 2027.\nAn offer is not the same as a home. It might be a room in a shared house or a bed in a hostel, with help for health problems. Some people may say no at first. The final numbers come in January, and they come from the government.",
+    "why": "Many people have nowhere safe to sleep in winter, so this shows how much help is really being offered."
    },
    {
-    "headline": "Prime Minister's big plan for Britain: a new look at the EU and an elected second chamber",
-    "body": "The Prime Minister, Andy Burnham, has shared a plan for the next ten years. It is called Hope for Britain. One big idea is to look again at Britain's links with the EU. He has listed four choices, from working more closely with the EU to becoming a full member again. He has not said which one he likes best.\nHe says he will ask people across Britain and leaders in Europe before he decides. He will tell voters his choice before the next general election. Early talks with the EU could begin in 2027.\nThe plan would also replace the House of Lords. At the moment its members are not chosen by voters. The new chamber, called the Senate, would be elected. The plan also promises £60 billion over ten years to build more homes that people can afford to rent.",
-    "why": "It could change the prices and rules affecting trade, travel and who helps make our laws."
+    "headline": "Ministers say people sleeping outside in England will be offered a place to go by Christmas",
+    "body": "Ministers say people who sleep outside in England, often called rough sleepers, will each be offered a place to go by Christmas. Prime Minister Andy Burnham made this promise. A government update on 21 December said 5,800 people were offered help in November, and nearly 13,000 offers were made over two months.\nAbout 6,400 beds should be open by Christmas Day. The government is spending £874 million on the plan, and it has promised more money so the help can continue after March 2027.\nAn offer is not a promise of a permanent home. It could be a room in a shared house or a hostel bed, with help for health or drug problems. Some people might not accept it straight away. The government will publish final numbers in January.",
+    "why": "Winter is dangerous for people without shelter, so it matters whether the promised help reaches them."
    },
    {
-    "headline": "The Prime Minister has a ten-year plan for Britain, and it includes the EU and the House of Lords",
-    "body": "The Prime Minister, Andy Burnham, has made a plan for the next ten years. It is called Hope for Britain. One part is about the European Union, or EU, which is a group of countries in Europe that work together. Britain left it. Mr Burnham has listed four ways Britain could work with it in future. One of them is to join again.\nHe has not picked one. He says he will ask people in Britain and leaders in Europe first. Then he will say what he thinks before the next big vote, called a general election.\nThe plan also wants to change the House of Lords. The people in it are not chosen by voters. Mr Burnham wants a new group that voters do choose. The plan also promises money over ten years to build more homes that families can afford.",
-    "why": "It may change how Britain trades with Europe and who gets a say in making laws."
+    "headline": "The government says everyone sleeping on the street will be offered a place to go by Christmas",
+    "body": "The government says everyone in England who is sleeping on the street will be offered somewhere to go by Christmas. The Prime Minister, Andy Burnham, promised this. On 21 December the government said 5,800 people were offered help in November. Almost 13,000 offers have been made in two months.\nAbout 6,400 beds should be ready by Christmas Day. The government is spending £874 million on this, and it has promised more money to keep going after March 2027.\nAn offer is not a forever home. It might be a room in a shared house or a bed in a hostel, with help for health problems. Some people may say no at first, and that is allowed. The government will share the final numbers in January.",
+    "why": "Nobody should have to sleep outside in the cold, so people want to know if the promise is being kept."
    },
    {
-    "headline": "The Prime Minister shares a ten-year plan to change how Britain is run",
-    "body": "The Prime Minister is called Andy Burnham. He has made a plan for the next ten years. One part is about the European Union, or EU. This is a group of countries in Europe that work together. Britain left it a few years ago. Now Mr Burnham has listed four choices for how close Britain should be to it. One choice is to join again.\nHe has not picked yet. He wants to ask ordinary people first. He will tell voters his choice before the next big vote, called a general election.\nThe plan also wants to change the House of Lords. This is a group of people who help check new laws, but nobody votes for them. Mr Burnham wants a new group that people do vote for. The plan also sets aside a lot of money to build homes.",
-    "why": "It could change how easy it is to trade and travel with Europe, and how laws get made."
+    "headline": "The government says it will find a place to stay for people sleeping outside by Christmas",
+    "body": "The government says it will offer a place to stay to people who are sleeping outside in England by Christmas. Some people have no home, so they sleep on the street. The Prime Minister, Andy Burnham, made a promise to help them. The government says 5,800 people were offered help in November.\nAbout 6,400 beds should be ready by Christmas Day. The government is spending £874 million on this plan. It has promised more money so the help does not stop in March 2027.\nA place to stay might be a room in a shared house or a bed in a hostel. Doctors and helpers can give support too. Some people may say no at first. The government will tell us the final numbers in January.",
+    "why": "Having a warm, safe place to sleep matters most in winter."
    },
    {
-    "headline": "The Prime Minister has shared a big plan for the next ten years",
-    "body": "The Prime Minister is the leader of the government. His name is Andy Burnham. He has made a plan for the next ten years. It is a list of things he wants to do. One thing is to think again about how close Britain should be to the EU. The EU is a club of countries in Europe. Britain left the club. Now he is looking at four ways to work with it. One way is to join again.\nHe has not chosen yet. He wants to ask people first. Then he will tell everyone what he thinks.\nThe plan has another big idea. At the moment some people help make laws but nobody voted for them. They sit in the House of Lords. He wants these people to be chosen in an election instead. The plan also says there will be money to build more homes.",
-    "why": "It could change how Britain works with its neighbours and who helps make the laws."
+    "headline": "People with no home are being offered a warm place to stay this Christmas",
+    "body": "Some people have no home, so they sleep outside on the street. The government says it wants to offer every one of them a warm place to stay by Christmas. The Prime Minister, Andy Burnham, made this promise. This month the government said thousands of people have been offered help.\nAbout 6,400 beds should be ready by Christmas Day. A bed is a place to sleep, like a room in a house or a hostel. The government is spending a lot of money on it. It has given £874 million, which is a very big number.\nSome people may say no at first, and that is allowed. Helpers will keep asking and keep trying to help. The government will say how well it did in January.",
+    "why": "Everyone needs a safe, warm place to sleep, especially when it is cold."
    },
    {
-    "headline": "The Prime Minister has made a big plan, like a list of goals for the whole country",
-    "body": "The Prime Minister is the person in charge of the country. He has made a plan, a bit like a list of goals for the next ten years. Imagine your class making a list of things to do by the end of school. This is like that, but for the whole country.\nOne goal is about our neighbours in Europe. Britain used to be in a team with them, called the EU, but left. Now he is thinking about whether to work with that team more closely again. He will ask people before he decides.\nAnother goal is about who helps make the rules. Right now some helpers are not picked by voters. He wants people to vote for them instead, like voting for a class captain. He also wants to build more homes for families.",
-    "why": "It shows leaders thinking about how the country is run, and that affects everyone."
+    "headline": "Helping people who have no home find a warm bed at Christmas",
+    "body": "Imagine it is a very cold night, and you have no home to go to. Some people in England sleep outside because they have nowhere safe to live. The Prime Minister, Andy Burnham, promised that every one of them would be offered a place to go by Christmas. The government says it is on its way to keeping that promise.\nIt says thousands of people have been offered a bed. A bed might be a room in a house or a place in a hostel. Helpers also give care, like a doctor would. The government has spent lots of money on it, just as a school might spend money to fix a classroom.\nSome people may say no at first, and that is fine. Helpers will keep trying. We will find out how well it went in January.",
+    "why": "Everyone should have somewhere warm and safe to sleep, like we do."
    }
   ]
  },
  {
-  "id": "wall-street-fourth-gain",
+  "id": "wall-street-snaps-streak",
   "order": 2,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-  "headline": "S&P 500 closes up 0.66% at 7,349.16 for a fourth straight gain as tech leads Wall Street higher",
+  "headline": "S&P 500 closes down 0.42% at 7,318.07 as chip stocks slide, ending a four-day winning run",
   "terms": [
    {
     "term": "S&P 500",
-    "meaning": "An index tracking the share prices of 500 of the biggest companies listed in the US."
+    "meaning": "An index tracking the share prices of 500 of the largest companies listed in the US."
    },
    {
     "term": "Nasdaq Composite",
-    "meaning": "An index of shares, heavy with technology companies."
+    "meaning": "An index dominated by technology companies."
    },
    {
     "term": "Dow Jones Industrial Average",
@@ -98,504 +94,693 @@
   ],
   "levels": [
    {
-    "headline": "S&P 500 closes up 0.66% at 7,349.16 for a fourth straight gain as tech leads Wall Street higher",
-    "body": "US stocks closed higher on Monday 21 December 2026, the last completed session. The S&P 500 rose 0.66% to 7,349.16, its fourth straight gain and its best four-day run since April 2025. The Nasdaq Composite gained 0.52% to 25,017.28, and the Dow Jones Industrial Average added 225.20 points, or 0.45%, to 49,799.83.\nTechnology led the rise. Alphabet gained more than 2%, while Meta Platforms and Microsoft each rose more than 1%. Last week the S&P 500 advanced 3.3%, the Nasdaq 5.5% and the Dow 1.2%.\nConcerns remain. The Nasdaq is about 9% below its 52-week high, and the S&P 500's technology sector is down around 16%. Investors are weighing doubts over the artificial intelligence boom and the prospect of more interest rate rises from the Federal Reserve.",
-    "why": "Share prices affect pensions, savings and company investment, and show how confident investors feel."
+    "headline": "S&P 500 closes down 0.42% at 7,318.07 as chip stocks slide, ending a four-day winning run",
+    "body": "The S&P 500 closed lower on Tuesday 22 December, the last completed session, falling 0.42% to 7,318.07. That ended a four-day run of gains. The Nasdaq Composite fell 1.08% to 24,745.98, while the Dow Jones Industrial Average lost 18.60 points, or 0.04%, to finish at 49,781.23.\nChip shares led the decline. They fell after Congress passed legislation tightening limits on China's access to advanced US chip technology. Nvidia dropped 4.6% after S&P Global Ratings cut the chipmaker's long-term credit rating from AA to AA-, citing potential export-control violations and weak executive oversight.\nThe Dow held up better because it has less exposure to technology. Investors were also waiting for the next reading of the Fed's preferred inflation gauge, due on Wednesday. Figures are from CNBC's live coverage, and small differences may appear between outlets.",
+    "why": "US share prices affect pension funds and savings around the world, and the chip sell-off shows how much markets lean on technology firms."
    },
    {
-    "headline": "Wall Street rises for a fourth session: S&P 500 up 0.66% to 7,349.16, Nasdaq up 0.52%, Dow up 0.45%",
-    "body": "Wall Street ended Monday 21 December higher, the last completed trading day. The S&P 500 climbed 0.66% to close at 7,349.16, extending its winning streak to four sessions, its best such stretch since April 2025. The Nasdaq Composite rose 0.52% to 25,017.28 and the Dow added 0.45%, or 225.20 points, to 49,799.83.\nBig technology names drove the move: Alphabet rose over 2% and Meta and Microsoft each gained more than 1%. For the previous week, the S&P 500 was up 3.3%, the Nasdaq 5.5% and the Dow 1.2%.\nThe rebound is incomplete. The Nasdaq is roughly 9% below its 52-week peak, and the S&P 500 technology sector is about 16% off its high, as investors question the artificial intelligence spending boom and more Federal Reserve rate rises.",
-    "why": "It shows a tentative recovery in technology shares that matters for pensions and company funding."
+    "headline": "Wall Street falls as chip shares slide on export curbs and an Nvidia downgrade",
+    "body": "US shares closed lower on Tuesday 22 December, the last completed session. The S&P 500 fell 0.42% to 7,318.07, ending a four-day winning run. The Nasdaq Composite dropped 1.08% to 24,745.98, and the Dow Jones Industrial Average slipped 18.60 points, or 0.04%, to 49,781.23.\nSemiconductor stocks led the fall after Congress passed a package tightening export controls on advanced chips bound for China. Nvidia shares dropped 4.6% after S&P Global Ratings lowered its credit rating a notch to AA-, pointing to potential export-control violations and gaps in executive oversight.\nThe Dow, which has fewer technology firms, was almost flat. Investors were also awaiting the Fed's preferred inflation measure, due on Wednesday. The figures come from CNBC's live blog, so other outlets may differ slightly.",
+    "why": "Moves in US tech stocks can ripple through global markets and the value of pension and savings funds."
    },
    {
-    "headline": "US stocks close higher on Monday as the S&P 500 notches its fourth straight rise",
-    "body": "US shares closed higher on Monday 21 December, the most recent full session. The S&P 500, which tracks 500 big US companies, rose 0.66% to 7,349.16. That was its fourth rise in a row and its best four-day run since April 2025. The Nasdaq Composite rose 0.52% to 25,017.28, and the Dow Jones Industrial Average gained 225.20 points, or 0.45%, to 49,799.83.\nTechnology companies led. Alphabet rose by more than 2%, and Meta and Microsoft each rose by over 1%. The week before, the S&P 500 gained 3.3%.\nEven so, tech shares are still well below their highs. Investors are unsure about how much money will pay off from artificial intelligence, and worry the Federal Reserve may raise interest rates again.",
-    "why": "Share prices affect pensions and savings, and show how confident investors are about the economy."
+    "headline": "US shares fall as chip stocks drop, ending a four-day rise",
+    "body": "US stocks ended lower on Tuesday 22 December, the latest completed trading day. The S&P 500 fell 0.42% to 7,318.07, which stopped a run of four daily gains. The Nasdaq fell 1.08% to 24,745.98. The Dow lost just 18.60 points, or 0.04%, to close at 49,781.23.\nChip makers were hit hardest. Congress passed laws making it harder for China to buy advanced US chip technology, and Nvidia fell 4.6% after a credit rating agency, S&P Global Ratings, cut its rating a notch to AA-. The agency pointed to possible breaches of export rules and weak oversight by executives.\nThe Dow barely moved because it holds fewer technology firms. Traders also waited for a key US inflation reading due on Wednesday. Figures are from CNBC and may vary slightly elsewhere.",
+    "why": "Share prices feed into pensions and savings, so big falls in tech stocks can matter well beyond Wall Street."
    },
    {
-    "headline": "US shares rise again on Monday, led by technology companies",
-    "body": "Wall Street finished higher on Monday 21 December, the last full day of trading. The S&P 500, an index of 500 large US companies, rose 0.66% to close at 7,349.16, its fourth straight daily gain. The Nasdaq Composite climbed 0.52% to 25,017.28, and the Dow Jones Industrial Average rose 0.45% to 49,799.83.\nTech firms led the way, with Alphabet up more than 2% and Meta and Microsoft up more than 1% each. It was the S&P 500's best four-day run since April 2025, after a week in which the index gained 3.3%.\nTech shares remain well below their recent highs, with investors worried about whether spending on artificial intelligence will pay off and whether the Federal Reserve will raise interest rates again.",
-    "why": "Many pensions and savings are invested in shares, so market moves matter beyond traders."
+    "headline": "Wall Street ends lower as chip shares fall",
+    "body": "US share prices ended lower on Tuesday 22 December, the most recent full day of trading. The S&P 500, which follows 500 big American companies, fell 0.42% to 7,318.07. That ended four days of gains in a row. The Nasdaq, which has many technology firms, fell 1.08% to 24,745.98. The Dow, which follows 30 large companies, barely changed. It fell 0.04% to 49,781.23.\nShares in chip makers fell the most. Congress passed new rules to limit what advanced chip technology can go to China. The chip company Nvidia fell 4.6% after a rating agency lowered its score for how safe it is to lend to.\nInvestors are also waiting for a new inflation figure from the US on Wednesday. These numbers come from CNBC and other sources may differ a little.",
+    "why": "Many pensions are invested in shares, so big moves in the US market can affect ordinary savers."
    },
    {
-    "headline": "US stock markets end Monday higher, with tech firms leading the gains",
-    "body": "US shares rose again on Monday 21 December, the last full day of trading. The S&P 500, an index that tracks 500 big American companies, gained 0.66% to close at 7,349.16, its fourth rise in a row. The Nasdaq Composite, which has many technology firms, added 0.52% to reach 25,017.28, and the Dow Jones Industrial Average, which follows 30 large companies, rose 0.45% to 49,799.83.\nTech firms led the gains. Alphabet, the owner of Google, rose more than 2%, and Meta and Microsoft each rose more than 1%. It was the S&P 500's best four-day run since April 2025.\nEven so, many tech shares remain well below their highs. Investors are unsure whether the huge spending on artificial intelligence will pay off, and they fear the Federal Reserve, the US central bank, may raise interest rates again.",
-    "why": "Share prices can affect pensions and savings, and show how confident investors feel."
+    "headline": "US shares fell on Tuesday, led by chip companies",
+    "body": "US shares ended lower on Tuesday 22 December, the last full day of trading. The S&P 500, a list of 500 big American companies, fell 0.42% to 7,318.07. It had gone up for four days in a row before that. The Nasdaq, which has lots of tech firms, fell 1.08% to 24,745.98. The Dow, a list of 30 large companies, hardly moved. It fell 0.04% to 49,781.23.\nCompanies that make computer chips fell the most. Congress passed new rules about selling advanced chip technology to China. One chip firm, Nvidia, fell 4.6% after a rating agency made its score a little lower.\nPeople who buy shares are also waiting for a new US inflation number. Inflation is how fast prices go up.",
+    "why": "Share prices affect pensions and savings, so people watch them closely."
    },
    {
-    "headline": "US shares went up again on Monday, helped by big technology firms",
-    "body": "US shares ended higher on Monday 21 December, the last full day of trading. The S&P 500, which follows 500 of America's biggest companies, rose 0.66% to 7,349.16. It has now gone up four days in a row. The Nasdaq, full of technology firms, rose 0.52% to 25,017.28. The Dow, which follows 30 large firms, rose 0.45% to 49,799.83.\nTechnology firms led the gains. Alphabet, the owner of Google, rose more than 2%. Meta and Microsoft each rose more than 1%. It was the best four-day run for the S&P 500 since April 2025.\nMany tech shares are still lower than a few months ago. Investors are not sure artificial intelligence will make as much money as hoped, and they worry that interest rates, the cost of borrowing, could rise again.",
-    "why": "Many people's pensions are tied to share prices, so these moves can affect them."
+    "headline": "US shares went down on Tuesday after four days of going up",
+    "body": "US shares ended lower on Tuesday 22 December, the last full day of trading. Shares are small pieces of companies that people can buy. The S&P 500, which follows 500 big American companies, fell 0.42% to 7,318.07. Before that, it had gone up four days in a row. The Nasdaq, with many tech firms, fell 1.08%. The Dow, which follows 30 big firms, hardly moved. It fell 0.04%.\nChip makers fell the most. Congress passed new rules to stop some advanced chips going to China. Nvidia, a big chip firm, fell 4.6% after a company that checks how safe firms are to lend to gave it a lower score.\nPeople are also waiting for a US inflation number. Inflation means prices rising.",
+    "why": "Many pensions are invested in shares, so share prices can matter to families."
    },
    {
-    "headline": "US share prices went up on Monday for the fourth day in a row",
-    "body": "Share prices in the US went up on Monday 21 December. The S&P 500 is a list of 500 big American companies. Its value rose 0.66% to 7,349.16. This was the fourth day in a row that it went up. The Nasdaq, which has lots of tech firms, rose 0.52% to 25,017.28. The Dow, a list of 30 big firms, rose 0.45% to 49,799.83.\nTech companies helped most. Alphabet, which owns Google, went up more than 2%. Meta and Microsoft rose more than 1%.\nTech shares are still lower than they were a while ago. People who buy shares worry that artificial intelligence may not make as much money as hoped. They also worry that borrowing money could get more expensive.",
-    "why": "Share prices can change how much money pensions and savings are worth."
+    "headline": "US shares fall on Tuesday as chip companies slide",
+    "body": "US shares fell on Tuesday 22 December. It was the last full day of trading. The S&P 500 is a list of 500 big American companies. It fell 0.42% to 7,318.07. Before that, it had risen for four days in a row. The Nasdaq, full of tech firms, fell 1.08% to 24,745.98. The Dow, a list of 30 large firms, fell just 0.04% to 49,781.23.\nChip makers fell the most. Congress passed new rules on selling advanced chip technology to China. Nvidia, a big chip firm, fell 4.6% after a rating agency gave it a slightly lower score.\nPeople who buy shares are waiting for a US inflation number on Wednesday. Inflation means prices going up.",
+    "why": "Many pensions are invested in shares, so big moves can matter to ordinary savers."
    },
    {
-    "headline": "Share prices in the United States went up again on Monday",
-    "body": "On Monday 21 December, share prices in the US went up. A share is a small piece of a company. When many people want to buy, the price goes up. A group of 500 big firms, called the S&P 500, rose 0.66%. That is 7,349.16 on its score. It has now gone up four days in a row. Another group, the Nasdaq, rose 0.52%. A third, the Dow, rose 0.45%.\nTech firms helped most. Alphabet, which owns Google, rose by over 2%. Meta and Microsoft rose by over 1%.\nSome tech shares are still lower than before. People worry about whether artificial intelligence will earn enough money. They also worry that banks may charge more to lend money.",
-    "why": "Share prices can change how much people's savings and pensions are worth."
+    "headline": "US share prices dropped on Tuesday, especially for computer chip firms",
+    "body": "On Tuesday 22 December, share prices in the United States went down. A share is a tiny piece of a company that you can buy. The S&P 500 is a list of 500 big American companies. Its value fell by 0.42% to 7,318.07. It had gone up for four days before that. Another list, the Nasdaq, fell by 1.08%. A third list, the Dow, hardly moved.\nCompanies that make computer chips fell the most. US lawmakers passed rules to limit which chips can be sold to China. A big chip firm called Nvidia fell 4.6%.\nPeople are now waiting for a new number about inflation. Inflation means prices are going up.",
+    "why": "Shares are part of many people's pensions, so falling prices can worry savers."
    },
    {
-    "headline": "Prices of shares in America went up on Monday",
-    "body": "On Monday, share prices in America went up. A share is a tiny piece of a company that you can buy. If many people want a piece, the price goes up. The big list of 500 companies, called the S&P 500, went up a little. It went up four days in a row. Two other lists, the Nasdaq and the Dow, went up too.\nCompanies that make things like phones, apps and computers helped the most. Google's owner, Alphabet, went up by over 2 out of every 100.\nBut many of these shares are still cheaper than a few months ago. Some people worry that robot-brain computers, called artificial intelligence, may not earn as much money as hoped.",
-    "why": "Share prices can change how much money people have saved."
+    "headline": "Share prices fell in America on Tuesday",
+    "body": "On Tuesday 22 December, share prices fell in America. A share is a tiny slice of a company. When lots of people want to buy it, the price goes up. When they want to sell it, the price goes down. A group of 500 big companies, called the S&P 500, went down a little. It fell 0.42%. It had gone up four days in a row before that.\nCompanies that make computer chips fell the most. The government made new rules about selling some chips to China. One big chip company, Nvidia, fell about 4.6%.\nAnother group of 30 big companies, called the Dow, hardly moved at all. People are now waiting for news about prices in shops.",
+    "why": "Many families save for the future by owning shares, so the prices matter."
    },
    {
-    "headline": "Share prices in America went up again, like a score that keeps climbing",
-    "body": "Think of a football league table where the scores can go up and down each day. In America there are lists that show how much big companies are worth. On Monday they all went up. The main one, called the S&P 500, went up four days in a row.\nCompanies that make things like computers and phones helped the most. When many people want to buy a small piece of a company, its price goes up, like when everyone wants the last toy in the shop.\nThe prices are still lower than they were a while ago. Some grown-ups worry the prices could drop again, like a score that goes up and down.",
-    "why": "Share prices matter because many grown-ups keep their savings in them."
+    "headline": "Why some company prices went down in America",
+    "body": "Think of a school cake sale. If lots of children want a cake, the price can go up. If they stop wanting cakes, the price goes down. Companies work a bit like that. On Tuesday 22 December, the prices of some American companies went down. A group of 500 big companies, called the S&P 500, fell a little. It had gone up for four days before that.\nCompanies that make computer chips fell the most. Chips are tiny parts inside computers. America's leaders made new rules about selling some chips to China, so people worried. One big chip company, Nvidia, fell by about 4.6%.\nAnother group of 30 big companies hardly changed at all. People are now waiting to hear more news.",
+    "why": "Lots of families save money in companies, so these prices matter to them."
    }
   ]
  },
  {
-  "id": "boe-holds-rates-4",
+  "id": "uk-gdp-flat-october",
   "order": 3,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-  "headline": "Bank of England holds interest rates at 4% in surprise 5-4 vote after markets expected a rise",
+  "url": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+  "headline": "UK economy shows no growth in October as car sales fall back, with three-month growth easing to 0.6%",
   "terms": [
    {
-    "term": "interest rate",
-    "meaning": "The cost of borrowing money, which also sets how much savers earn."
+    "term": "GDP",
+    "meaning": "Gross domestic product: the total value of goods and services an economy produces."
+   },
+   {
+    "term": "services sector",
+    "meaning": "Businesses such as shops, banks, hotels and restaurants that sell services rather than make goods."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "UK economy shows no growth in October as car sales fall back, with three-month growth easing to 0.6%",
+    "body": "The UK economy did not grow in October compared with September, the Office for National Statistics (ONS) said on 11 December. Economists had forecast growth of 0.1%. Growth over the three months to October was 0.6%, down from 0.7% in the three months to September.\nCar sales were a main drag. After a boost from new number plates in September, sales of cars and light commercial vehicles fell by 6%, with private, fleet and business buyers all pulling back. Production rose 0.3% and construction 0.7%, but services, the largest part of the economy, fell 0.1%.\nThe figures came days before the Bank of England's 17 December decision, when it held interest rates at 4%. Weak growth gives policymakers a reason for caution, while inflation of 3.6% pushes the other way.",
+    "why": "Slow growth affects jobs, pay and tax receipts, and it shapes how the Bank of England sets interest rates."
+   },
+   {
+    "headline": "The UK economy stalled in October as car sales dropped back",
+    "body": "Official figures show the UK economy did not grow in October compared with September. The Office for National Statistics reported this on 11 December. Economists had expected growth of 0.1%. Over the three months to October, output grew 0.6%, slightly lower than the 0.7% recorded in the three months to September.\nA fall in car sales was a big factor. September had been lifted by new number plates, and sales of cars and light commercial vehicles then dropped 6%. Production grew 0.3% and construction 0.7%, but services, the biggest part of the economy, shrank 0.1%.\nThe data arrived just before the Bank of England held interest rates at 4% on 17 December. Slow growth supports caution on rates, even though inflation remains high at 3.6%.",
+    "why": "Weak growth can hold back pay and jobs, and it complicates decisions on interest rates."
+   },
+   {
+    "headline": "UK economy flat in October as car sales fall",
+    "body": "The UK economy did not grow in October, the Office for National Statistics said on 11 December. That was weaker than economists had expected, as they had forecast growth of 0.1%. Over the three months to October, the economy grew 0.6%, down from 0.7% in the three months to September.\nCar sales fell back after a boost in September from new number plates. Sales of cars and light vans dropped 6%. Factories and mines produced 0.3% more and construction grew 0.7%. But services, the largest part of the economy, shrank by 0.1%.\nThe figures came shortly before the Bank of England decided to keep interest rates at 4%. Slow growth is a reason to be careful about raising rates, though inflation is still high.",
+    "why": "Slow growth can limit pay rises and job openings, and it affects how interest rates are set."
+   },
+   {
+    "headline": "The UK economy did not grow in October",
+    "body": "The UK economy did not grow in October, according to the Office for National Statistics, which collects official figures. This was announced on 11 December. Experts had expected growth of 0.1%. Over three months to October, the economy grew 0.6%, which is a bit slower than the 0.7% before.\nCar sales dropped back. In September they had been boosted by new number plates, which come out twice a year and encourage people to buy. Then sales fell 6%. Factories and building firms grew a little, but services, such as shops and hotels, shrank 0.1%. Services are the biggest part of the economy.\nThe news came just before the Bank of England kept interest rates at 4%. Slow growth is a reason to be careful with rates.",
+    "why": "A slow economy can mean fewer jobs and smaller pay rises."
+   },
+   {
+    "headline": "Britain's economy stood still in October",
+    "body": "Britain's economy did not grow in October. The Office for National Statistics, which collects official figures, announced this on 11 December. Experts had hoped for a small rise of 0.1%. Over the three months to October, the economy grew 0.6%, a little slower than before.\nOne reason was car sales. In September, lots of people bought cars because new number plates had just come out. In October, sales dropped by 6%. Factories and building firms grew a little. But services, such as shops and hotels, got a little smaller. Services are the biggest part of the economy.\nThe news came just before the Bank of England chose to keep interest rates at 4%. Slow growth is a reason to take care when changing rates.",
+    "why": "When the economy grows slowly, there are fewer new jobs and pay rises can be smaller."
+   },
+   {
+    "headline": "Britain's economy did not grow in October",
+    "body": "Britain's economy did not grow in October. The economy is all the things people make, sell and buy. Official experts said this on 11 December. They had thought it would grow a tiny bit. Over three months, it did grow by 0.6%, but that was a little slower than before.\nOne reason was that fewer people bought cars. In September, lots of people bought cars because new number plates had come out. In October, car sales fell 6%. Building firms and factories grew a little. But services, like shops and hotels, shrank a little.\nThe news came before the Bank of England kept interest rates at 4%. Interest rates are the cost of borrowing money.",
+    "why": "If the economy does not grow, there can be fewer jobs and smaller pay rises."
+   },
+   {
+    "headline": "Britain's economy did not grow in October as car sales fell",
+    "body": "The UK economy did not grow in October. The economy means everything people make, sell and buy. The Office for National Statistics said this on 11 December. Experts had thought it would grow by 0.1%. Over three months to October it did grow by 0.6%, a bit slower than the 0.7% before.\nCar sales fell by 6%. In September, new number plates had pushed sales up. Factories and building firms grew a little. Services, like shops and hotels, shrank by 0.1%. Services are the biggest part of the economy.\nThe news came before the Bank of England kept interest rates at 4%. Slow growth is a reason to be careful.",
+    "why": "Slow growth can mean fewer jobs and smaller pay rises."
+   },
+   {
+    "headline": "Britain's economy stopped growing for a month",
+    "body": "Britain's economy did not grow in October. The economy means all the things that people make, sell and buy. Experts counted it up and said this on 11 December. They had thought it would grow a tiny bit. Over three months it did grow, but only slowly.\nOne reason was that fewer people bought cars. In September, lots of people bought cars because new number plates came out. In October, they bought fewer. Shops and hotels also did a little less business. Building firms and factories did a bit more.\nThe news came before the Bank of England chose to keep interest rates the same. Interest rates are the cost of borrowing money.",
+    "why": "A slow economy can mean fewer jobs and smaller pay rises."
+   },
+   {
+    "headline": "Britain did not make or sell any more in October",
+    "body": "Every month, Britain makes things and sells things. This is called the economy. In October, the economy did not get bigger. It stayed the same. Experts said this on 11 December. They had thought it would grow a tiny bit.\nOne reason was that fewer people bought cars. Lots of people had bought cars in September, because new number plates came out then. In October, fewer people did. Shops and hotels also did a little less. Building firms and factories did a bit more.\nThe Bank of England looks at news like this. It is the bank for the whole country. It decided to keep the cost of borrowing money the same.",
+    "why": "If the economy does not grow, there may be fewer jobs and less money to go round."
+   },
+   {
+    "headline": "The country had a quiet month for money in October",
+    "body": "Think of a big school fair. In some months, lots of people come and spend money. In other months, it is quieter. Britain is a bit like that fair. In October, it was quiet. The country did not make or sell any more than in September. Experts said so on 11 December.\nOne reason was that fewer people bought cars. Lots of people had bought them in September, when new number plates came out. In October, fewer did. Shops and hotels sold a little less too.\nThe Bank of England looks after the country's money. When things are quiet, it takes extra care before changing the cost of borrowing.",
+    "why": "When the country has a quiet time, there can be fewer jobs and smaller pay rises."
+   }
+  ]
+ },
+ {
+  "id": "global-central-banks-december",
+  "order": 4,
+  "topic": "Economy",
+  "region": "Global",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+  "headline": "Fed and ECB raise rates in December while the Bank of England holds at 4% by five votes to four",
+  "terms": [
+   {
+    "term": "basis point",
+    "meaning": "One hundredth of a percentage point; 25 basis points is 0.25%."
    },
    {
     "term": "Monetary Policy Committee",
-    "meaning": "The nine-member group at the Bank of England that votes on interest rates."
-   },
-   {
-    "term": "basis points",
-    "meaning": "One hundredth of a percentage point; 25 basis points is a quarter of a percentage point."
+    "meaning": "The Bank of England group that votes on interest rates."
    }
   ],
   "levels": [
    {
-    "headline": "Bank of England holds interest rates at 4% in surprise 5-4 vote after markets expected a rise",
-    "body": "The Bank of England held its main interest rate at 4% on 17 December 2026, surprising markets that had priced in more than an 80% chance of a rise. The Monetary Policy Committee voted 5-4 to hold, with four members wanting a 25 basis point increase to 4.25%.\nThe Bank had raised the rate from 3.75% to 4% on 5 November, its first increase since August 2023. Energy prices linked to the Iran war are the main reason inflation has risen. The minutes say another rise early next year remains possible, especially if the war does not ease.\nThe decision came as growth has stalled. The ONS reported no growth in October, and early survey data showed private-sector growth slowing to a six-month low. The Bank now expects inflation to peak lower than it forecast in November, at around 4% by the middle of next year.",
-    "why": "Interest rates affect mortgages, loans and savings, so a surprise decision changes what millions of households pay."
+    "headline": "Fed and ECB raise rates in December while the Bank of England holds at 4% by five votes to four",
+    "body": "Three major central banks made rate decisions this month. The US Federal Reserve raised rates by 25 basis points on 9 December and signalled the possibility of two more increases in 2027. On 17 December the European Central Bank raised its key rate to 2.75% from 2.5%, its third hike of 2026.\nThe same day the Bank of England's Monetary Policy Committee voted five to four to hold at 4%. The four dissenters wanted a 25 basis point rise. Markets had priced in about a 74% chance of an increase, so the hold was a surprise, and the pound fell. One analyst said the split suggests a move in February rather than no move. The next decision is on 4 February 2027.\nThe hikes come as energy-driven inflation stays high.",
+    "why": "Interest rates set the cost of mortgages, loans and savings, so these decisions reach household budgets."
    },
    {
-    "headline": "Bank of England surprises markets by holding rates at 4% as four members vote to raise",
-    "body": "The Bank of England kept Bank Rate at 4% on 17 December, defying market expectations of a rise to 4.25%. The Monetary Policy Committee split 5-4, with the minority favouring a 25 basis point increase. Markets had put the chance of a hike above 80%.\nIt follows the 5 November rise from 3.75%, the first since August 2023, which was driven by energy costs from the Iran war. The minutes keep the door open to a further rise early in 2027 if the conflict persists.\nThe hold reflects weaker activity: the economy did not grow in October, and preliminary PMI surveys show private-sector growth at a six-month low. The Bank now sees inflation peaking at about 4% by mid-2027, lower than its November forecast.",
-    "why": "The split vote shows policymakers are torn between fighting energy-driven inflation and supporting weak growth."
+    "headline": "The Fed and ECB hike while the Bank of England surprises markets by holding",
+    "body": "The Federal Reserve raised interest rates by 25 basis points on 9 December and signalled it may raise them twice more in 2027. On 17 December the European Central Bank lifted its key rate to 2.75% from 2.5%, its third increase of 2026.\nThe Bank of England held at 4% that day, with its nine-member Monetary Policy Committee splitting five to four. The four dissenters voted for a 25 basis point rise. Markets had priced in about a 74% chance of a hike, and the pound fell. One analyst said the split points to a rise in February rather than a rejection of hikes. The next decision is due on 4 February 2027.\nCentral banks are tightening as energy costs keep inflation high.",
+    "why": "Central bank choices decide the cost of mortgages and loans for millions of households."
    },
    {
-    "headline": "Bank of England holds rates at 4% against expectations, with the vote split 5-4",
-    "body": "The Bank of England has kept its main interest rate at 4%. The decision on 17 December surprised markets, which had expected a rise to 4.25%. Five members of the Monetary Policy Committee voted to hold and four voted for a quarter-point increase.\nIn November the Bank raised the rate from 3.75% to 4%, the first rise since August 2023. Higher energy prices because of the Iran war have pushed up inflation. The Bank says another rise early next year is still possible if the war does not ease.\nThe UK economy did not grow in October, and surveys show businesses slowing. The Bank now expects inflation to peak at about 4% by the middle of next year, lower than it forecast before.",
-    "why": "Rates affect mortgage and loan costs and savings returns, and the split vote shows how finely balanced the decision was."
+    "headline": "Fed and ECB raise interest rates, while the Bank of England holds",
+    "body": "The US Federal Reserve raised interest rates by 0.25 percentage points on 9 December and said it could raise them twice more in 2027. On 17 December the European Central Bank raised its rate to 2.75% from 2.5%. That was its third rise this year.\nThe same day, the Bank of England kept its rate at 4%. Its nine-member committee voted five to four to hold, and the four who disagreed wanted a rise. Investors had expected a rise, and the pound fell. One analyst said the close vote suggests a rise may come in February. The next decision is on 4 February 2027.\nCentral banks are raising rates because high energy prices are keeping inflation up.",
+    "why": "Interest rates affect mortgages, loans and savings for ordinary households."
    },
    {
-    "headline": "Bank of England keeps interest rates at 4% in a surprise decision",
-    "body": "The Bank of England kept interest rates at 4% on 17 December, a surprise to markets that had expected a rise. Its Monetary Policy Committee voted 5-4 to hold, with four members voting for a quarter-point increase.\nThe Bank raised rates in November from 3.75%, the first rise since August 2023, because energy prices linked to the war in Iran were pushing up inflation. Its minutes suggest another rise early next year is still possible if the conflict continues.\nThe decision comes with the economy struggling. Official figures showed no growth in October and surveys show business activity slowing. The Bank now expects inflation to peak at around 4% by the middle of next year, a little lower than it had feared.",
-    "why": "Mortgage, loan and savings rates follow the Bank's decisions, so this affects household budgets."
+    "headline": "Rate rises in the US and eurozone, but a pause in the UK",
+    "body": "Three big central banks made decisions this month about interest rates. Interest rates are the cost of borrowing money. The US Federal Reserve raised its rate by 0.25 percentage points on 9 December. It said it might raise it twice more in 2027. On 17 December the European Central Bank raised its rate to 2.75% from 2.5%, its third rise this year.\nThe Bank of England kept its rate at 4%. Its nine-member committee voted five to four to hold. The four who disagreed wanted a rise. Many investors had expected one, and the pound fell. The next decision is on 4 February 2027.\nRates are rising because high energy prices keep inflation up.",
+    "why": "Interest rates change how much people pay on mortgages and loans, and earn on savings."
    },
    {
-    "headline": "Bank of England leaves interest rates at 4%, surprising the markets",
-    "body": "The Bank of England kept its main interest rate at 4% on 17 December. That surprised many people, because markets had expected a rise to 4.25%. Interest rates set the cost of borrowing, so they affect mortgages and loans, and they also affect what savers earn. Nine members of the Bank's Monetary Policy Committee vote, and the result was 5-4 to hold, with four wanting a quarter-point rise.\nThe Bank raised the rate in November from 3.75%, its first rise since August 2023. It did so because prices were climbing, helped by higher energy costs from the war in Iran.\nIt says another rise early next year is still possible. The UK economy did not grow in October, and it expects inflation to peak at about 4% by the middle of next year.",
-    "why": "It affects how much borrowers pay on loans and mortgages and what savers earn."
+    "headline": "Interest rates go up in the US and eurozone, but stay the same in the UK",
+    "body": "Three big banks that control interest rates made decisions this month. Interest rates are the cost of borrowing money. The US central bank, the Federal Reserve, raised its rate by 0.25 percentage points on 9 December. It said it might raise it twice more next year. On 17 December the European Central Bank raised its rate to 2.75%. That was its third rise this year.\nThe Bank of England kept its rate at 4%. Nine people voted. Five voted to keep it the same, and four wanted a rise. Many investors had expected a rise. The next decision is on 4 February 2027.\nRates are rising because high energy prices keep prices up.",
+    "why": "Interest rates change how much people pay on loans and mortgages."
    },
    {
-    "headline": "Bank of England keeps its main interest rate at 4%, even though many expected a rise",
-    "body": "The Bank of England has left its main interest rate at 4%. This is the rate that sets how much it costs to borrow money. It also affects how much savers earn. Most people expected the Bank to raise it to 4.25% on 17 December, so the decision was a surprise.\nNine people vote on the rate. Five wanted to keep it the same and four wanted a small rise. The Bank raised the rate in November because energy prices went up because of the war in Iran, and that made many things cost more.\nThe Bank says it may still raise the rate early next year if the war goes on. The economy did not grow in October, which is one reason some members wanted to wait.",
-    "why": "It affects how much people pay on loans and mortgages, and how much savers can earn."
+    "headline": "Interest rates rise in America and Europe, but not in Britain",
+    "body": "Interest rates are the cost of borrowing money. Three big banks that control them made decisions this month. The US bank, called the Federal Reserve, raised its rate a little on 9 December. It said it might do so twice more next year. On 17 December the European Central Bank raised its rate too, to 2.75%. That was its third rise this year.\nThe Bank of England kept its rate at 4%. Nine people voted. Five voted to keep it, and four wanted a rise. The next decision is on 4 February 2027.\nRates are going up because prices are rising too fast, partly because energy costs a lot.",
+    "why": "Interest rates change how much people pay on loans and earn on savings."
    },
    {
-    "headline": "The Bank of England has kept interest rates the same at 4%",
-    "body": "The Bank of England has kept its main interest rate at 4%. An interest rate is the price of borrowing money. When it goes up, loans and mortgages usually cost more, and savers can earn more. Many people thought the rate would rise on 17 December, so the news was a surprise.\nNine people at the Bank vote. Five wanted no change. Four wanted a small rise of a quarter of a percentage point. The Bank raised the rate in November because prices were rising fast, partly because of the war in Iran, which made energy cost more.\nThe Bank says it could raise the rate early next year if prices keep going up. Meanwhile, the UK economy did not grow in October. That is why some members wanted to wait and see.",
-    "why": "It affects what families pay on mortgages and loans and what savers earn."
+    "headline": "The Fed and ECB raise interest rates while the Bank of England waits",
+    "body": "Three big central banks made decisions this month about interest rates. Interest rates are the cost of borrowing money. The US central bank, the Federal Reserve, raised its rate by 0.25 percentage points on 9 December. It said it might raise it twice more in 2027. On 17 December the European Central Bank raised its rate to 2.75%.\nThe Bank of England kept its rate at 4%. Nine people voted. Five wanted to wait and four wanted a rise. The pound fell. The next decision is on 4 February 2027.\nRates are rising because prices are going up too fast, partly because of energy costs.",
+    "why": "Interest rates change what people pay on loans and mortgages."
    },
    {
-    "headline": "The Bank of England has decided not to change the interest rate",
-    "body": "The Bank of England has decided to keep interest rates at 4%. Interest is the extra money you pay when you borrow, such as for a house. It is also the extra money a bank pays you for saving. Many people thought the Bank would raise the rate this week. It did not, so people were surprised.\nNine people vote on this. Five voted to keep the rate the same. Four voted to raise it a little. The Bank raised it last month because prices were going up quickly. A war in Iran has made oil and gas cost more.\nThe Bank says it might still raise rates early next year. The economy also did not grow in October, which means it is not getting bigger. That is one reason to wait.",
-    "why": "It affects how much families pay when they borrow and how much they earn from saving."
+    "headline": "Banks in America and Europe raise the cost of borrowing, but Britain waits",
+    "body": "Interest rates are the cost of borrowing money. They are set by special banks called central banks. This month, the US central bank raised its rate a little. So did the central bank for countries that use the euro. But the Bank of England kept its rate the same, at 4%.\nNine people voted at the Bank of England. Five wanted to wait. Four wanted a small rise. The bank will decide again on 4 February.\nRates are going up because prices are rising too fast, partly because energy costs a lot.",
+    "why": "Interest rates change how much people pay on loans and earn on savings."
    },
    {
-    "headline": "The Bank of England has decided to keep interest rates at 4%",
-    "body": "The Bank of England is a special bank for the whole country. It decides how much it costs to borrow money. This cost is called the interest rate. It is now 4. That means if you borrow 100 pounds for a year, you pay back 4 extra pounds. Many people thought the Bank would make the cost go up this week. It did not.\nNine people at the Bank voted. Five said keep it the same. Four said make it a little bigger. The cost went up last month because prices in shops have been going up. A war far away has made fuel cost more.\nThe Bank might still raise the cost next year. It is waiting to see what happens with the war and with prices.",
-    "why": "It affects how much money families pay back when they borrow."
+    "headline": "Banks that set the cost of borrowing money made decisions",
+    "body": "Some banks are in charge of setting how much it costs to borrow money. This cost is called an interest rate. This month, the bank in America made it a little higher. So did the bank for countries that use the euro. But the Bank of England kept its rate the same.\nNine people voted at the Bank of England. Five wanted to wait. Four wanted a small rise. They will decide again on 4 February.\nRates are going up because prices are rising too fast. Energy costs a lot, and that makes many things cost more.",
+    "why": "Interest rates change how much people pay when they borrow money."
    },
    {
-    "headline": "The Bank that sets the cost of borrowing money has decided to keep it the same",
-    "body": "Imagine you borrow some pocket money from your big brother. He says you must pay back a little extra. That extra is called interest. There is a big bank for the whole country that decides how much extra people have to pay. It is called the Bank of England.\nPeople thought the Bank would make the extra amount bigger this week. But it said no, it will stay the same. Nine people voted. Five said keep it the same and four said make it bigger. It was a close vote, like a tight game.\nThe Bank made it bigger last month because things in shops cost more than before. It might do it again next year if prices keep going up.",
-    "why": "It matters because borrowing costs affect how much money families have each month."
+    "headline": "Who decides how much it costs to borrow money",
+    "body": "Imagine you borrow £10 from a friend, and you have to pay back a little extra as a thank you. That extra is a bit like interest. Some banks set how much extra people must pay when they borrow money. This month, the bank in America made it a little higher. So did the bank for countries that use the euro.\nThe Bank of England kept its extra the same. Nine people voted. Five wanted to wait, and four wanted a small rise. They will decide again on 4 February.\nPrices are rising too fast, so banks try to slow them down this way.",
+    "why": "Borrowing costs change how much grown-ups pay for things like homes."
    }
   ]
  },
  {
-  "id": "uk-inflation-3-6",
-  "order": 4,
+  "id": "uk-inflation-holds-3-6-november",
+  "order": 5,
   "topic": "Economy",
   "region": "United Kingdom",
-  "source": "Office for National Statistics",
+  "source": "ONS",
   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
-  "headline": "UK inflation holds at 3.6% in November, below forecasts, as energy and fuel price rises ease",
+  "headline": "UK inflation holds at 3.6% in November as easing fuel prices offset rises elsewhere",
   "terms": [
    {
     "term": "CPI",
-    "meaning": "The Consumer Prices Index, the main official measure of how fast prices are rising."
+    "meaning": "The Consumer Prices Index, the main measure of how fast prices for everyday goods and services are rising."
    },
    {
     "term": "core inflation",
-    "meaning": "Inflation measured without energy, food, alcohol and tobacco, which can change quickly."
-   },
-   {
-    "term": "inflation",
-    "meaning": "The rate at which prices rise over time, so each pound buys less."
+    "meaning": "Inflation excluding volatile items such as food and energy."
    }
   ],
   "levels": [
    {
-    "headline": "UK inflation holds at 3.6% in November, below forecasts, as energy and fuel price rises ease",
-    "body": "UK consumer price inflation was 3.6% in the 12 months to November 2026, unchanged from October, the Office for National Statistics reported on 16 December. Economists had expected a rise to 3.7%. The rate remains at its highest in a year. Core CPI, which excludes energy, food, alcohol and tobacco, was 2.8%, also unchanged.\nEnergy inflation eased to 17% from 19.4% in October, and motor fuel inflation slowed to 27.8% from 33.2%, according to Trading Economics, citing ONS data. The rise in energy costs is linked to the war in Iran. The ONS noted a small downward effect from liquid fuels such as heating oil.\nThe figure shaped the Bank of England's decision a day later to hold rates at 4%. The Bank expects inflation to rise to around 4% by the middle of next year. The next ONS release is due on 20 January 2027.",
-    "why": "Inflation decides how far wages, savings and benefits stretch, and it guides the Bank of England's interest rate choices."
+    "headline": "UK inflation holds at 3.6% in November as easing fuel prices offset rises elsewhere",
+    "body": "UK consumer price inflation was 3.6% in the 12 months to November 2026, unchanged from October, the Office for National Statistics reported. It was below the 3.7% economists had expected. CPIH, which includes owner occupiers' housing costs, was also 3.6%.\nMotor fuel inflation eased to 27.8% from 33.2% in October, which had been its highest since July 2022. Transport made the largest downward contribution, while clothing and footwear pushed the other way. Core inflation, which excludes food, energy, alcohol and tobacco, stayed at 2.8%. Food inflation rose to 1.5% from 0.9%.\nThe figure remains well above the Bank of England's 2% target, which is why it held rates at 4% rather than cutting. The next release is on 20 January 2027.",
+    "why": "Inflation shows how quickly prices are rising for households and guides the Bank of England's interest rate decisions."
    },
    {
-    "headline": "UK CPI inflation steady at 3.6% in November, with core inflation at 2.8% and fuel inflation easing",
-    "body": "UK CPI inflation held at 3.6% in the year to November 2026, the ONS said on 16 December, below the 3.7% consensus and equal to October, the highest rate in a year. Core inflation, excluding energy, food, alcohol and tobacco, was steady at 2.8%.\nEnergy inflation slowed to 17% from 19.4%, and motor fuel inflation to 27.8% from 33.2%. The pressure comes from higher energy costs linked to the Iran war. The ONS also noted a small downward contribution from liquid fuels such as domestic heating oil.\nThe data fed into the Bank of England's 5-4 decision a day later to keep rates at 4%. The Bank expects CPI to climb to around 4% by mid-2027. The next release is on 20 January 2027.",
-    "why": "The steady reading informs the Bank's rate path and wage and benefit settlements."
+    "headline": "UK inflation unchanged at 3.6% as fuel price rises ease",
+    "body": "UK CPI inflation held at 3.6% in the 12 months to November 2026, matching October, according to the Office for National Statistics. Economists had forecast 3.7%. CPIH, which includes housing costs for owner occupiers, was also 3.6%.\nMotor fuel inflation slowed to 27.8% from 33.2% in October, which had been the highest rate since July 2022. Transport gave the biggest downward pull, while clothing and footwear gave the largest upward push. Core inflation, which strips out volatile items such as food and energy, stayed at 2.8%, and food inflation increased to 1.5% from 0.9%.\nThe rate is still well above the Bank of England's 2% target. The next figures are due on 20 January 2027.",
+    "why": "The figure feeds into pay talks, benefits and the Bank of England's interest rate decisions."
    },
    {
-    "headline": "UK inflation unchanged at 3.6% in November, lower than the 3.7% economists expected",
-    "body": "The Office for National Statistics said UK inflation was 3.6% in the year to November, the same as in October. Economists had expected 3.7%. It is still the highest rate for a year. Core inflation, which leaves out energy, food, alcohol and tobacco, was 2.8%.\nPrice rises for energy eased to 17% from 19.4%, and for motor fuel to 27.8% from 33.2%. Energy costs have jumped because of the war in Iran. Prices of heating oil also had a small effect in pulling the figure down.\nThe Bank of England decided to keep interest rates at 4% the day after the figures. It expects inflation to reach about 4% by the middle of next year. The next official figures are due on 20 January 2027.",
-    "why": "It shows how far household budgets are being squeezed and shapes interest rate decisions."
+    "headline": "UK inflation stays at 3.6% in November",
+    "body": "UK inflation was 3.6% in the year to November, the same as in October, the Office for National Statistics said. That was a little lower than the 3.7% that economists expected. Inflation is the rate at which prices rise.\nPetrol and diesel prices rose more slowly than before. Fuel inflation eased to 27.8% from 33.2%, which had been the highest since July 2022. Clothing and footwear pushed prices up. Core inflation, which leaves out food and energy, stayed at 2.8%. Food inflation went up to 1.5% from 0.9%.\nThe rate is still well above the Bank of England's 2% target. The next figures come out on 20 January 2027.",
+    "why": "Prices rising faster than pay makes life harder, and the figure guides the Bank of England's decisions."
    },
    {
-    "headline": "UK inflation stays at 3.6%, with petrol and energy price rises slowing",
-    "body": "UK inflation held at 3.6% in November, the Office for National Statistics reported. That matched October and was slightly below the 3.7% that economists had predicted. It remains the highest level in a year. Core inflation, which strips out volatile items such as energy and food, also stayed at 2.8%.\nPrice rises for energy slowed to 17% a year from 19.4%, and fuel for vehicles to 27.8% from 33.2%. The jump in energy prices this year is linked to the war in Iran.\nThe Bank of England kept interest rates at 4% the next day. It expects inflation to rise to around 4% by the middle of next year. The next set of official figures comes on 20 January 2027.",
-    "why": "It affects the cost of living and influences what the Bank of England does with interest rates."
-   },
-   {
-    "headline": "UK prices rose 3.6% over the year to November, the same as in October",
-    "body": "Prices in the UK were 3.6% higher in November than a year earlier, the Office for National Statistics said on 16 December. This measure is called inflation. It matched October's figure and was a little below the 3.7% economists expected, but it is still the highest in a year. Core inflation, which leaves out energy, food, alcohol and tobacco, was 2.8%.\nPrice rises for energy slowed to 17% from 19.4%, and for vehicle fuel to 27.8% from 33.2%. Energy costs have risen sharply this year because of the war in Iran.\nThe next day the Bank of England kept interest rates at 4%. It expects inflation to reach around 4% by the middle of next year. New figures are due on 20 January 2027.",
-    "why": "It affects what families can afford and influences interest rates."
-   },
-   {
-    "headline": "UK prices are still rising at 3.6% a year, the same pace as last month",
-    "body": "Prices in the UK were 3.6% higher in November than a year earlier. That is the same as in October. The Office for National Statistics, which counts these things, said so on 16 December. This is called inflation. Experts had thought it might be 3.7%, so it was slightly better than expected.\nInflation without energy, food, alcohol and tobacco was 2.8%. Energy and petrol prices are still rising quickly, but not as fast as before. The war in Iran has pushed up the cost of oil and gas.\nThe Bank of England kept interest rates at 4% the next day. It thinks inflation could reach about 4% by the middle of next year.",
-    "why": "It affects how much food, fuel and bills cost families and what happens to interest rates."
-   },
-   {
-    "headline": "Prices in the UK are still going up by 3.6% a year",
-    "body": "Inflation means prices going up over time, so your money buys less. The Office for National Statistics said UK prices were 3.6% higher in November than a year before. That was the same as in October. Experts had thought it might be a little higher, at 3.7%.\nPrices for petrol and for home energy are still rising, but more slowly than before. A war in Iran has made oil and gas cost more around the world. Without energy and food, prices rose by 2.8%.\nThe Bank of England decided to keep the cost of borrowing at 4% the next day. It thinks prices could go up faster again next year, to about 4%.",
-    "why": "It affects what families can buy with their money and how much they pay for loans."
+    "headline": "UK inflation stays the same at 3.6%",
+    "body": "UK inflation was 3.6% in the year to November. That is the same as in October, the Office for National Statistics said. Experts had expected a slightly higher 3.7%. Inflation is how fast prices rise. At 3.6%, something that cost £100 a year ago would now cost £103.60.\nPetrol and diesel prices still rose, but more slowly than before. Fuel prices were 27.8% higher than a year ago, compared with 33.2% in October. Clothes and shoes cost more. Food prices rose faster too. Core inflation, which leaves out food and energy, stayed at 2.8%.\nThe Bank of England wants inflation of 2%, so it is still too high. The next figures come out on 20 January 2027.",
+    "why": "Prices rising faster than pay makes life harder for families."
    },
    {
     "headline": "Prices in the UK are rising at the same speed as last month",
-    "body": "Inflation means that prices go up over time. A sweet that cost 1 pound last year might cost a bit more now. The group that counts prices in the UK said they were 3.6% higher in November than a year before. That is the same as the month before. People who study this had guessed a tiny bit higher.\nPetrol and energy prices are still going up, but more slowly than before. A war in Iran made oil and gas cost more.\nThe Bank of England is the bank for the whole country. It decided to keep the cost of borrowing the same. It thinks prices could rise a bit faster next year.",
-    "why": "It affects how much families can buy with their money."
+    "body": "UK inflation was 3.6% in the year to November. That is the same as in October, the Office for National Statistics said. Inflation is how fast prices go up. At 3.6%, something that cost £100 a year ago would now cost £103.60.\nPetrol and diesel still cost more than a year ago, but prices are rising more slowly than before. Clothes and shoes cost more. Food prices rose faster too. One measure that leaves out food and energy stayed at 2.8%.\nThe Bank of England wants inflation of 2%, so 3.6% is still too high. The next figures come out on 20 January 2027.",
+    "why": "Prices rising faster than pay makes life harder."
    },
    {
-    "headline": "Prices in the UK are going up, but not faster than last month",
-    "body": "Things in shops usually cost a little more each year. This is called inflation. People who count prices said that things now cost 3.6% more than a year ago. That is the same as last month. So prices are going up, but not faster than before.\nPetrol and heating cost more because of a war far away. But those costs are rising more slowly now than before.\nGrown-ups at a big bank are watching this closely. They decided to keep the cost of borrowing money the same this month. They think prices might go up a bit faster next year.",
-    "why": "It matters because it changes how much you can buy with the same money."
+    "headline": "Prices in the UK are still going up at the same speed",
+    "body": "UK prices went up by 3.6% in the year to November. That is the same speed as the month before. This speed is called inflation. At 3.6%, something that cost £100 a year ago now costs £103.60.\nPetrol and diesel still cost more than a year ago, but prices are going up more slowly than before. Clothes and shoes cost more. Food costs more too.\nThe Bank of England is in charge of keeping prices steady. It wants prices to go up by only 2%, so 3.6% is still too high. We will hear the next figures on 20 January 2027.",
+    "why": "When prices rise faster than pay, families can buy less."
    },
    {
-    "headline": "Prices in shops are still going up, but not any faster than last month",
-    "body": "Think of a packet of crisps. Last year it cost 1 pound. Now it might cost a little bit more. When lots of things cost a bit more, that is called inflation. People who count these things say prices in the UK are about 3.6 pence higher for every pound than a year ago.\nThat is the same as last month, so prices are not speeding up. Things like petrol cost more because of a war far away. But they are rising more slowly now.\nGrown-ups at a big bank are keeping an eye on prices. They might make borrowing cost more next year if prices go up faster.",
-    "why": "It matters because it changes how much you can buy with your pocket money."
+    "headline": "UK prices still rising at 3.6% a year",
+    "body": "UK prices rose by 3.6% in the year to November. That is the same as in October. This is called inflation. It was a little lower than the 3.7% experts expected. At 3.6%, something that cost £100 a year ago now costs £103.60.\nPetrol and diesel still cost more than a year ago, but prices are rising more slowly than before. Clothes and food cost more. A measure that leaves out food and energy stayed at 2.8%.\nThe Bank of England wants prices to rise by only 2%, so this is still too high. New numbers come out on 20 January 2027.",
+    "why": "When prices rise faster than pay, families can buy less."
+   },
+   {
+    "headline": "Prices are still going up",
+    "body": "Prices in the UK are still going up. In the year to November, they went up by 3.6%. That means something that cost £100 last year now costs £103.60. This is called inflation. It is the same speed as the month before.\nPetrol and diesel cost more than a year ago, but prices are going up more slowly than before. Clothes and food cost more too.\nThe Bank of England wants prices to go up by only 2%, so it is still too fast. We will hear new numbers on 20 January 2027.",
+    "why": "When prices rise faster than pay, families can buy less."
+   },
+   {
+    "headline": "Things still cost a bit more than last year",
+    "body": "Things in shops cost a bit more than last year. In the year to November, prices went up by 3.6%. That means a toy that cost £100 last year now costs £103.60. This is called inflation. It is the same speed as the month before.\nPetrol costs more than last year too, but not as fast as before. Food and clothes cost more.\nThe people at the Bank of England want prices to go up by only 2%. So they think it is still too fast. We will hear new numbers on 20 January.",
+    "why": "When things cost more, families can buy a bit less."
+   },
+   {
+    "headline": "Why a sweet costs a bit more than last year",
+    "body": "Imagine a bag of sweets cost £1 last year. This year, the same bag costs 1p or 2p more, at the shop. That is what inflation is. It is how much prices go up over a year. In the UK, prices went up by 3.6% in the year to November. That is about 4p more for every £1.\nIt is the same speed as the month before. Petrol and food cost more. But petrol is going up more slowly than it was.\nThe Bank of England wants prices to go up only by 2%, which is 2p for every £1.",
+    "why": "When things cost more, our pocket money buys a bit less."
    }
   ]
  },
  {
-  "id": "national-media-licence",
-  "order": 5,
+  "id": "oil-houthi-hormuz-brent",
+  "order": 6,
+  "topic": "Economy",
+  "region": "Middle East",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+  "headline": "Oil jumps more than 3% on Middle East attacks, then eases after Trump says no immediate plan to strike Iran",
+  "terms": [
+   {
+    "term": "Brent crude",
+    "meaning": "The main international benchmark price for a barrel of oil."
+   },
+   {
+    "term": "Strait of Hormuz",
+    "meaning": "A narrow waterway between Iran and Oman through which a large share of the world's oil is shipped."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Oil jumps more than 3% on Middle East attacks, then eases after Trump says no immediate plan to strike Iran",
+    "body": "Oil prices rose more than 3% on Tuesday 22 December as attacks in the Middle East escalated. Brent crude climbed $2.74, or 3.02%, to $93.35 a barrel. The Iran-aligned Houthis said they had attacked Jazan port, the Uthmaniyah gas plant and Saudi Aramco facilities in Riyadh. Iran's Revolutionary Guards said explosives had struck four tankers in the Strait of Hormuz.\nPrices eased slightly on Wednesday after President Trump said the US had \"no immediate plan\" on Iran, though he said a decision would be needed if Tehran does not surrender.\nAnalysts at Eurasia Group expect the continuing attacks to keep Brent at the upper end of an $80 to $100 range. The Houthis have also threatened Saudi Red Sea ports, which serve as an alternative route to Hormuz.",
+    "why": "Oil prices feed into petrol, heating and shop prices, so disruption in the Gulf can raise the cost of living worldwide."
+   },
+   {
+    "headline": "Oil rises sharply on Gulf attacks before easing as Trump rules out immediate action on Iran",
+    "body": "Oil rose more than 3% on Tuesday 22 December as attacks in the Middle East intensified. Brent crude gained $2.74, or 3.02%, to $93.35 a barrel. The Iran-aligned Houthis said they had struck Jazan port, the Uthmaniyah gas plant and Saudi Aramco facilities in Riyadh. Iran's Revolutionary Guards said explosives had hit four tankers in the Strait of Hormuz.\nPrices slipped a little on Wednesday after President Trump said \"there's no immediate plan\" on Iran, although a decision would be needed if Tehran does not surrender.\nEurasia Group analysts expect the attacks to keep Brent in the upper part of an $80 to $100 range. The Houthis have also threatened Saudi Red Sea ports, which are an alternative to Hormuz.",
+    "why": "Higher oil prices push up fuel and energy bills, which keeps inflation and interest rates in focus."
+   },
+   {
+    "headline": "Oil prices jump on Middle East attacks, then ease after Trump comments on Iran",
+    "body": "Oil prices jumped more than 3% on Tuesday 22 December as attacks in the Middle East escalated. Brent crude rose $2.74, or 3.02%, to $93.35 a barrel. The Houthis, a group backed by Iran, said they had attacked a port, a gas plant and Aramco sites in Saudi Arabia. Iran's Revolutionary Guards said explosives had struck four tankers in the Strait of Hormuz.\nOn Wednesday prices eased a little after President Trump said there was \"no immediate plan\" on Iran. He added that the US would have to make a decision if Tehran does not surrender.\nAnalysts expect Brent to stay near the top of an $80 to $100 range. The Houthis have also threatened Saudi ports on the Red Sea.",
+    "why": "Oil costs affect petrol, heating and food prices, so events in the Gulf reach household budgets."
+   },
+   {
+    "headline": "Oil prices rise on attacks in the Middle East",
+    "body": "Oil prices rose by more than 3% on Tuesday 22 December because of attacks in the Middle East. Brent crude, the main international price, went up $2.74 to $93.35 a barrel. The Houthis, a group backed by Iran, said they had attacked a port, a gas plant and oil company sites in Saudi Arabia. Iran's Revolutionary Guards said explosives had hit four tankers in the Strait of Hormuz, a narrow sea route for oil.\nPrices fell back a little on Wednesday. President Trump said there was \"no immediate plan\" to attack Iran. He added that the US would have to decide what to do if Iran does not give in.\nAnalysts think oil will stay between $80 and $100 a barrel.",
+    "why": "Oil prices affect what we pay for petrol, heating and many goods."
+   },
+   {
+    "headline": "Oil gets more expensive after attacks in the Middle East",
+    "body": "Oil got more expensive on Tuesday 22 December, by more than 3%, because of attacks in the Middle East. A barrel of Brent oil, the main world price, cost $93.35. The Houthis, a group backed by Iran, said they had attacked a port, a gas plant and oil company sites in Saudi Arabia. Iran's Revolutionary Guards said bombs had hit four tankers, which are big oil ships, in the Strait of Hormuz. This is a narrow sea route for oil.\nOn Wednesday the price fell back a little. President Trump said there was \"no immediate plan\" to attack Iran. He said the US may have to decide later.\nExperts think the price will stay between $80 and $100.",
+    "why": "Oil prices change what we pay for petrol, heating and many other things."
+   },
+   {
+    "headline": "Oil costs more after attacks in the Middle East",
+    "body": "Oil cost more on Tuesday 22 December, because of attacks in the Middle East. Oil is used to make petrol and many other things. A barrel of Brent oil, the main world price, cost $93.35. That was over 3% more than the day before. A group called the Houthis said they had attacked sites in Saudi Arabia. Iran's Revolutionary Guards said bombs had hit four oil ships in the Strait of Hormuz. This is a narrow sea route for oil.\nOn Wednesday the price fell back a little. President Trump said there was \"no immediate plan\" to attack Iran.\nExperts think oil will stay between $80 and $100.",
+    "why": "When oil costs more, petrol, heating and shopping can cost more too."
+   },
+   {
+    "headline": "Oil prices rise on Middle East attacks, then ease a little",
+    "body": "Oil prices rose by more than 3% on Tuesday 22 December. There were attacks in the Middle East. A barrel of Brent oil, the main world price, cost $93.35. The Houthis, a group backed by Iran, said they had attacked sites in Saudi Arabia. Iran's Revolutionary Guards said explosives had hit four tankers, which are big oil ships, in the Strait of Hormuz. This is a narrow sea route for oil.\nOn Wednesday the price eased a little. President Trump said there was \"no immediate plan\" to attack Iran. He said the US may have to decide later.\nExperts think the price will stay between $80 and $100.",
+    "why": "Oil prices change what we pay for petrol, heating and many goods."
+   },
+   {
+    "headline": "Oil is getting more expensive because of fighting in the Middle East",
+    "body": "Oil got more expensive on Tuesday 22 December, because of fighting in the Middle East. Oil is used to make petrol for cars and lorries. A barrel of the main kind of oil, called Brent, cost $93.35. A group called the Houthis said they had attacked places in Saudi Arabia. Iran said bombs had hit four oil ships in a narrow sea route called the Strait of Hormuz.\nOn Wednesday the price fell back a little. The US President, Donald Trump, said the US had no plan to attack Iran right now.\nExperts think the price will stay high for some time.",
+    "why": "When oil costs more, many things in the shops can cost more too."
+   },
+   {
+    "headline": "Why fighting far away can make petrol cost more",
+    "body": "Oil is a thick liquid from under the ground. We use it to make petrol for cars and lorries. A lot of the world's oil comes from the Middle East, which is far from us. This week there was fighting there. A group called the Houthis said they had attacked places in Saudi Arabia. Iran said bombs hit four oil ships.\nWhen people worry that less oil will arrive, the price goes up. On Tuesday 22 December, a barrel of oil cost $93.35. On Wednesday it fell back a little, after the US President said he had no plan to attack Iran right now.\nExperts think it will stay high for a while.",
+    "why": "When oil costs more, petrol and many things in the shops can cost more."
+   },
+   {
+    "headline": "Why a fight far away can make things cost more here",
+    "body": "Imagine your school gets all its pencils from one shop. If the road to the shop is blocked, there will be fewer pencils, and each one could cost more. Oil works a bit like that. A lot of it comes from the Middle East. This week there was fighting there. People worry that less oil will arrive.\nWhen people worry, the price goes up. On Tuesday 22 December, a barrel of oil cost $93.35, more than the day before. On Wednesday it fell back a little, after the US President said he had no plan to attack Iran right now.\nOil is used to make petrol, so this can change what grown-ups pay.",
+    "why": "When oil costs more, many things we buy can cost more too."
+   }
+  ]
+ },
+ {
+  "id": "chip-export-bill-nvidia-downgrade",
+  "order": 7,
+  "topic": "Politics",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+  "headline": "Congress passes tighter AI chip export controls as S&P cuts Nvidia's credit rating",
+  "terms": [
+   {
+    "term": "export controls",
+    "meaning": "Government rules limiting what goods or technology can be sold to other countries."
+   },
+   {
+    "term": "credit rating",
+    "meaning": "A score from an agency showing how likely a borrower is to repay its debts."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Congress passes tighter AI chip export controls as S&P cuts Nvidia's credit rating",
+    "body": "The US House of Representatives passed a package of AI chip export controls by 331 to 0 on Monday 21 December, after the Senate approved it unanimously over the weekend. It now goes to President Trump. It includes language from three bills, the AI Overwatch Act, the MATCH Act and the Chip Security Act.\nThe MATCH Act could push US allies to tighten controls on their own firms and would limit the ability of the Dutch company ASML to sell some products and services in China. ASML said it was concerned. The EU has urged the US to rethink.\nOn Tuesday S&P Global Ratings cut Nvidia's credit rating from AA to AA-, citing potential export-control violations, investigations and deficiencies in executive oversight. Nvidia shares closed down 4.6%.",
+    "why": "Rules on advanced chips shape the technology race between the US and China and the profits of firms around the world."
+   },
+   {
+    "headline": "US lawmakers tighten AI chip export rules as Nvidia's credit rating is cut",
+    "body": "The House of Representatives passed a package tightening export controls on AI chips by 331 votes to nothing on Monday 21 December. The Senate had already approved it unanimously, so it now goes to President Trump. It draws on the AI Overwatch Act, the MATCH Act and the Chip Security Act.\nThe MATCH Act could press allies to impose tougher controls on their own companies and would restrict ASML's ability to service some products in China. ASML said it was concerned. The EU has also asked Washington to reconsider.\nOn Tuesday, S&P Global Ratings lowered Nvidia's credit rating a notch, from AA to AA-, pointing to possible export-control breaches, investigations and weak executive oversight. Nvidia shares ended down 4.6%.",
+    "why": "The rules could change who can buy cutting-edge chips, affecting technology firms and relations between major economies."
+   },
+   {
+    "headline": "Congress passes new limits on AI chip sales to China, and Nvidia's credit rating falls",
+    "body": "The US House of Representatives voted 331 to nothing on Monday 21 December to pass tighter limits on exports of AI chips. The Senate had approved the package unanimously, so it now goes to President Trump. It combines three bills: the AI Overwatch Act, the MATCH Act and the Chip Security Act.\nThe MATCH Act could push US allies to tighten their own controls. It would also limit what the Dutch firm ASML can sell and service in China, and ASML says it is concerned. The EU has asked the US to rethink.\nOn Tuesday, S&P Global Ratings cut Nvidia's credit rating one notch to AA-. It cited possible breaches of export rules, investigations and weak oversight by executives. Nvidia shares fell 4.6%.",
+    "why": "Chips power AI and defence technology, so who can buy them is a big issue for governments and companies."
+   },
+   {
+    "headline": "US passes tougher rules on selling AI chips, and Nvidia's credit score is cut",
+    "body": "The US Congress has passed tougher rules on selling advanced computer chips for artificial intelligence (AI). The House voted 331 to nothing on Monday 21 December, after the Senate agreed unanimously. The package now goes to President Trump. It joins together three bills aimed at stopping powerful chips from reaching China.\nOne of them, the MATCH Act, could push US allies to tighten their own rules. It would also limit what the Dutch firm ASML can sell and service in China. ASML says it is worried. The EU has asked the US to think again.\nOn Tuesday, a rating agency, S&P Global Ratings, cut the credit rating of chip firm Nvidia to AA-. It cited possible export-rule breaches and weak oversight. Nvidia's shares fell 4.6%.",
+    "why": "Advanced chips are key to AI, so the rules affect jobs, profits and relations between countries."
+   },
+   {
+    "headline": "The US is making it harder to sell top computer chips to China",
+    "body": "The US Congress has passed new rules to make it harder to sell very powerful computer chips to China. These chips are used for artificial intelligence (AI). The House voted 331 to nothing on Monday 21 December. The Senate had already agreed. The package now goes to President Trump.\nOne part, the MATCH Act, could push countries that are friends of the US to make their own rules tighter. It would also limit what a Dutch company called ASML can sell in China. ASML says it is worried. The EU has asked the US to think again.\nOn Tuesday, a rating agency cut the score of chip firm Nvidia to AA-. It said there may have been breaches of export rules. Nvidia's shares fell 4.6%.",
+    "why": "These chips matter for AI and for national security, so the rules affect many countries."
+   },
+   {
+    "headline": "The US passes new rules on selling powerful computer chips to China",
+    "body": "The US Congress has passed new rules about selling very powerful computer chips to China. The chips are used for artificial intelligence, or AI. The House voted 331 to nothing on Monday 21 December. The Senate had already agreed, so the package now goes to President Trump.\nOne part, called the MATCH Act, could ask other countries to make their rules stricter too. It would limit what a Dutch company called ASML can sell in China. ASML says it is worried. The EU has asked the US to think again.\nOn Tuesday, a rating agency cut its score for the chip firm Nvidia. It said there may have been breaches of export rules. Nvidia's shares fell 4.6%.",
+    "why": "Powerful chips are used in AI and for national security, so these rules matter to many countries."
+   },
+   {
+    "headline": "The US passes tougher rules on selling AI chips to China",
+    "body": "The US Congress has passed tougher rules on selling powerful computer chips. These chips help run artificial intelligence, or AI. The House voted 331 to nothing on Monday 21 December. The Senate had already agreed. The package now goes to President Trump.\nOne part, the MATCH Act, could push friendly countries to tighten their own rules. It would limit what a Dutch firm called ASML can sell and service in China. ASML says it is worried. The EU has asked the US to think again.\nOn Tuesday, a rating agency gave the chip firm Nvidia a slightly lower score, citing possible breaches of export rules. Nvidia's shares fell 4.6%.",
+    "why": "The rules affect who can buy AI chips, and so many firms and countries."
+   },
+   {
+    "headline": "The US is limiting who can buy its most powerful computer chips",
+    "body": "The United States has made new rules about its most powerful computer chips. These chips help run artificial intelligence, or AI, which is computer software that can learn. US leaders do not want them to go to China. The House voted 331 to nothing on Monday 21 December, and the Senate had already said yes. Now President Trump will decide.\nA Dutch company called ASML makes machines that help build chips. It says the rules could make its work in China harder. The EU has asked the US to think again.\nOn Tuesday, a firm that checks how safe companies are to lend to gave Nvidia, a big chip maker, a slightly lower score. Nvidia's shares fell 4.6%.",
+    "why": "Powerful chips matter for AI and safety, so many countries care about the rules."
+   },
+   {
+    "headline": "The US wants to stop its best computer chips going to China",
+    "body": "The United States has made new rules about its best computer chips. These chips help run artificial intelligence, or AI, which is software that can learn. US leaders do not want them to go to China. Nearly all of them voted yes. On Monday 21 December, the House of Representatives voted 331 to nothing. Now President Trump will decide.\nA Dutch company called ASML makes machines that help build chips. It says the rules could make its work in China harder. The EU has asked the US to think again.\nOn Tuesday, a firm that checks how safe companies are gave the chip maker Nvidia a slightly lower score. Nvidia's shares fell 4.6%.",
+    "why": "Chips are in everything from phones to AI, so rules about them affect many people."
+   },
+   {
+    "headline": "Rules about who can have the best computer chips",
+    "body": "Imagine your school has a very special set of tools that nobody else has. You might not want to share them with another school that is a rival. The US is a bit like that with its best computer chips. These chips help run artificial intelligence, or AI. Leaders in the US do not want them to go to China. On Monday 21 December, they voted nearly all yes to new rules.\nA Dutch company called ASML makes machines that help build chips. It says the rules could make its work harder. Other countries have asked the US to think again.\nOn Tuesday, one big chip company called Nvidia was given a slightly lower score. Its shares fell about 4.6%.",
+    "why": "Chips are inside many things we use, so rules about them affect everyone."
+   }
+  ]
+ },
+ {
+  "id": "tommy-robinson-suspended-sentence",
+  "order": 8,
   "topic": "Politics",
   "region": "United Kingdom",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/16/every-uk-household-to-pay-for-bbc-under-burnhams-licence-fee-overhaul",
-  "headline": "Government plans National Media Licence of £150 for every household to replace the BBC licence fee",
+  "url": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
+  "headline": "Tommy Robinson given 12-month suspended sentence for harassing two journalists",
   "terms": [
    {
-    "term": "licence fee",
-    "meaning": "A yearly charge paid by households to fund the BBC."
+    "term": "suspended sentence",
+    "meaning": "A prison sentence that is not served unless the person breaks conditions or commits another offence in a set period."
    },
    {
-    "term": "charter",
-    "meaning": "The royal document that sets out the BBC's purpose and rules."
-   },
-   {
-    "term": "streaming",
-    "meaning": "Watching programmes over the internet rather than live on a TV channel."
+    "term": "restraining order",
+    "meaning": "A court order that bans someone from contacting or approaching named people."
    }
   ],
   "levels": [
    {
-    "headline": "Government plans National Media Licence of £150 for every household to replace the BBC licence fee",
-    "body": "The government has proposed replacing the TV licence fee with a National Media Licence of £150 a year, about £12.50 a month, paid by every UK household. A new £100 basic tier would also be introduced. Euronews gives the current charge as £180. The levy would start in 2028 if Parliament approves it.\nHouseholds that only stream programmes would lose their current exemption. The government says annual savings would be at least £30 for the 80% of households that currently pay the fee. Ministers also say there will be no more political appointments to the BBC board, although the government would still appoint the Chair, and tougher controls on executive pay are expected.\nConservative leader Kemi Badenoch called it a tax on every family, and Reform UK's Nigel Farage said he would abolish the licence fee entirely. A consultation is planned for the new year, and legislation will follow when parliamentary time allows.",
-    "why": "It would change what households pay for the BBC and who pays, and it raises questions about how public broadcasting is funded."
+    "headline": "Tommy Robinson given 12-month suspended sentence for harassing two journalists",
+    "body": "The activist known as Tommy Robinson has been given a 12-month prison sentence, suspended for two years, for harassing two journalists. Judge John Cavanagh said he had behaved aggressively towards freelance reporter Andrew Young and Daily Mail editor Jacob Dirnhuber in August 2024.\nThe trial at Southwark Crown Court heard that he later criticised them online and hired private investigators to find their home addresses. A jury found him guilty by a majority of 10 to two in October. He had denied the charge.\nThe judge imposed restraining orders barring contact with the reporters or their families and warned that a breach could mean up to five years in jail. Robinson must also pay £5,000 in prosecution costs. He already has 14 convictions for 17 offences, including assault, fraud and contempt of court.",
+    "why": "The case tests how the law protects journalists from harassment, and it shows what a suspended sentence means in practice."
    },
    {
-    "headline": "Burnham government proposes £150 National Media Licence paid by all households from 2028",
-    "body": "Ministers have set out plans to replace the licence fee with a National Media Licence at £150 a year, payable by every household, with a £100 basic tier. Euronews puts the current fee at £180. The government says the change would start in 2028 subject to legislation, after a consultation in the new year.\nStreaming-only households would lose their exemption, but the government says at least £30 a year would be saved by the 80% of homes that now pay. Political appointments to the BBC board would end, though ministers would still appoint the Chair, with tighter rules on executive pay.\nThe opposition is sharp. Kemi Badenoch described the plan as a tax on every family and Nigel Farage said he would scrap the licence fee altogether.",
-    "why": "It would widen the base of payers while cutting the headline fee, and it sets up a political fight over public broadcasting."
+    "headline": "Court gives Tommy Robinson a suspended sentence over harassment of two reporters",
+    "body": "The activist known as Tommy Robinson was given a 12-month prison sentence suspended for two years at Southwark Crown Court for harassing two journalists. Judge John Cavanagh said Robinson acted aggressively towards freelance reporter Andrew Young and Daily Mail editor Jacob Dirnhuber in August 2024.\nThe court heard he later attacked them online and hired private investigators to find their home addresses. A jury convicted him by a majority of 10 to two in October. He had denied the charge.\nRestraining orders now bar him from contacting the two men or their families, and the judge warned a breach could bring up to five years in jail. He must pay £5,000 in prosecution costs. Euronews reports he has 14 previous convictions for 17 offences.",
+    "why": "Harassing reporters can threaten press freedom, so the sentence is being watched closely."
    },
    {
-    "headline": "Licence fee to be replaced by a £150 charge on every household under new BBC plan",
-    "body": "The government wants to scrap the TV licence and replace it with a National Media Licence. It would cost £150 a year, or £12.50 a month, and every household would pay. A cheaper basic tier of £100 would also exist. Euronews says the current fee is £180. The new charge would start in 2028 if Parliament agrees.\nPeople who only use streaming services would now have to pay. The government says the 80% of homes that already pay would save at least £30 a year. Ministers would no longer have a say over who sits on the BBC board, apart from the Chair, and executive pay would be more tightly controlled.\nKemi Badenoch called the plan a tax on every family. Nigel Farage said he would abolish the licence fee. A public consultation is planned for the new year.",
-    "why": "It could change what every home pays for the BBC and how the BBC is funded in future."
+    "headline": "Tommy Robinson gets suspended jail term for harassing journalists",
+    "body": "The activist known as Tommy Robinson has been given a 12-month prison sentence, suspended for two years, for harassing two journalists. Judge John Cavanagh said he had been aggressive towards freelance reporter Andrew Young and Daily Mail editor Jacob Dirnhuber in August 2024.\nThe court heard he later criticised the pair online and paid private investigators to find where they live. A jury at Southwark Crown Court found him guilty by 10 votes to two in October. He denied the charge.\nHe is banned from contacting the two journalists or their families. The judge warned that breaking the order could mean up to five years in prison. Robinson must also pay £5,000 towards the cost of the case. He has several earlier convictions.",
+    "why": "The case shows how courts treat harassment of journalists and what limits come with a suspended sentence."
    },
    {
-    "headline": "Every household would pay for the BBC under plan to replace the licence fee",
-    "body": "The government has announced plans to replace the BBC licence fee with a National Media Licence. It would cost £150 a year, about £12.50 a month, and be paid by every household. A cheaper £100 option would also be offered. The new system would begin in 2028 if MPs approve it.\nAt the moment, people who only watch streaming services do not need a licence. Under the plan, they would have to pay. The government says the 80% of households that already pay would save at least £30 a year.\nMinisters also say there will be no more political appointments to the BBC board, though the government would still choose the Chair. Conservative leader Kemi Badenoch called the plan a tax on every family, and Reform UK's Nigel Farage wants to scrap the fee entirely.",
-    "why": "It would change who pays for the BBC and how much, including streaming-only households."
+    "headline": "Tommy Robinson given suspended sentence for harassing two reporters",
+    "body": "The activist who calls himself Tommy Robinson has been given a 12-month prison sentence that is suspended for two years. That means he will not go to prison unless he breaks the conditions. A court found he harassed two journalists, Andrew Young and Jacob Dirnhuber, after an aggressive encounter in August 2024.\nThe court heard he later criticised them online and hired private investigators to find their home addresses. A jury found him guilty in October. Ten of the twelve jurors agreed. He had said he was not guilty.\nThe judge, John Cavanagh, banned him from contacting the reporters or their families. Breaking this order could lead to up to five years in jail. Robinson must also pay £5,000 in costs. He has been convicted of other offences before.",
+    "why": "It shows how courts protect reporters, and what a suspended sentence means."
    },
    {
-    "headline": "BBC licence fee to be replaced by a charge that every home pays",
-    "body": "The government plans to replace the TV licence fee with a National Media Licence. It would cost £150 a year, or £12.50 a month, and every UK household would pay it, with a cheaper £100 basic tier too. Euronews gives the current fee as £180. It would start in 2028, but only if Parliament agrees.\nPeople who only watch streaming services, who do not need a licence today, would have to pay. The government says the 80% of homes that already pay would save at least £30 a year. Ministers would no longer make political appointments to the BBC board, apart from the Chair.\nConservative leader Kemi Badenoch called it a tax on every family, and Reform UK's Nigel Farage said he would abolish the fee. A public consultation is planned for the new year.",
-    "why": "It could change what your household pays and how the BBC is funded."
+    "headline": "Tommy Robinson avoids prison for now after harassing two journalists",
+    "body": "A man who calls himself Tommy Robinson has been given a 12-month prison sentence, but it is suspended for two years. This means he will not go to prison unless he breaks the rules he has been given. A court found he harassed two journalists, Andrew Young and Jacob Dirnhuber. It began with an aggressive meeting in August 2024.\nAfterwards, he criticised them online and paid private detectives to find out where they live. In October, a jury decided he was guilty. Ten of the twelve agreed. He said he was not guilty.\nThe judge told him not to contact the two reporters or their families. If he does, he could go to prison for up to five years. He must also pay £5,000 towards the costs of the case.",
+    "why": "Reporters should be able to do their jobs without being followed or frightened."
    },
    {
-    "headline": "Plan to change how the BBC is paid for: a lower charge, but paid by every home",
-    "body": "The government wants to change how the BBC is paid for. Today, households pay a licence fee, which Euronews says is £180 a year. The plan is to replace it with a new charge called the National Media Licence. It would be £150 a year, or £12.50 a month, and every home in the UK would pay it. There would also be a cheaper £100 choice.\nRight now, people who only watch streaming services such as Netflix do not need a licence. Under the plan, they would have to pay too. The government says most homes that pay now would save at least £30 a year.\nSome politicians do not like the idea. Kemi Badenoch called it a tax on every family. Nigel Farage wants to get rid of the fee. The change would start in 2028, and MPs must agree first.",
-    "why": "It could change what families pay each year and who has to pay."
+    "headline": "A man known as Tommy Robinson was given a suspended sentence for harassing reporters",
+    "body": "A man who calls himself Tommy Robinson has been given a prison sentence that he does not have to serve yet. It is 12 months, but suspended for two years. This means he only goes to prison if he breaks the rules. A court found that he harassed two reporters, Andrew Young and Jacob Dirnhuber. Harassing someone means scaring or upsetting them again and again.\nThe court heard he paid private detectives to find out where the reporters live. A jury, which is a group of ordinary people, decided he was guilty. Ten of the twelve agreed.\nThe judge said he must not contact the reporters or their families. He must also pay £5,000 towards the cost of the case.",
+    "why": "Reporters need to be safe from harassment so that they can tell people what is happening."
    },
    {
-    "headline": "The government wants every home to pay a lower fee to fund the BBC",
-    "body": "The BBC makes TV, radio and websites. Many UK homes pay a yearly fee to help fund it. It is called the licence fee. The government now wants to change it. The new fee would be £150 a year, and every home would pay it, even homes that only watch shows online. There would also be a cheaper £100 choice.\nThe government says homes that pay now would save at least £30 a year. The change would not start until 2028, and MPs have to agree to it first. There will be a public chance to give views too.\nNot everyone likes the plan. Kemi Badenoch called it a tax on every family. Nigel Farage said he would scrap the fee. The government also says it wants fewer political choices about who runs the BBC.",
-    "why": "It could change how much families pay each year and who has to pay."
+    "headline": "A man was found guilty of harassing two reporters, but he will not go to prison yet",
+    "body": "A man who calls himself Tommy Robinson has been told he must obey strict rules for two years. If he breaks them, he could go to prison. A court found that he harassed two reporters, Andrew Young and Jacob Dirnhuber. Harassing someone means upsetting or frightening them again and again.\nThe court heard he paid private detectives to find out where the reporters live. A jury, a group of ordinary people, decided he was guilty. Most of them agreed.\nThe judge said he must not contact the reporters or their families. He must also pay £5,000 towards the cost of the case. The judge said breaking the rules could mean up to five years in prison.",
+    "why": "Reporters help us learn what is happening, and they should not be frightened."
    },
    {
-    "headline": "The government wants a new, cheaper way to pay for the BBC",
-    "body": "The BBC is a company that makes TV and radio shows. Most homes with a TV pay a yearly fee to help pay for it. The government wants a new way. In the new way, every home would pay £150 a year. That is a bit less than the fee now. There would also be a cheaper choice of £100.\nToday, people who only watch shows on the internet do not have to pay. In the new way, they would. The government says most people who pay now would save some money.\nThe change would start in 2028, and only if MPs agree. Some leaders do not like it. One called it a tax on every family. Another said the fee should end.",
-    "why": "It could change how much money families pay each year."
+    "headline": "A court says a man must not bother two reporters",
+    "body": "A man called Tommy Robinson went to court. A jury, which is a group of ordinary people, decided he had upset and frightened two reporters. He had also paid people to find out where they live. That is called harassment, and it is against the law.\nThe judge gave him a prison sentence, but he does not go to prison now. He must follow strict rules for two years. If he breaks them, he could go to prison. The rules say he must not contact the reporters or their families.\nHe must also pay £5,000 towards the cost of the court case. A reporter's job is to tell people what is happening, so they must be kept safe.",
+    "why": "Reporters should be able to do their work without being frightened."
    },
    {
-    "headline": "The government wants a new way to pay for the BBC",
-    "body": "The BBC makes TV and radio shows. To pay for it, most homes with a TV pay money each year. This is called the licence fee. The government wants to change this. In the new plan, every home would pay £150 a year. That is a little less than the fee now. There would also be a cheaper choice for £100.\nRight now, homes that only watch shows on the internet do not pay. In the new plan, they would pay too.\nThe change would not happen until 2028. First, the people who make the laws must agree. Some leaders think the plan is a good idea and some think it is not.",
-    "why": "It could change how much your family pays for shows."
+    "headline": "A court tells a man to leave two reporters alone",
+    "body": "A man called Tommy Robinson went to court. A jury of ordinary people decided he had been unkind and scary to two reporters. A reporter is someone whose job is to find out what is happening and tell people. He had also paid people to find out where the reporters live. That is against the law.\nThe judge said he must stay away from the two reporters and their families. He also has to follow strict rules for two years. If he breaks them, he could go to prison, which is like a very serious time out.\nHe also has to pay £5,000 towards the cost of the court case.",
+    "why": "Everyone should feel safe when they do their job."
    },
    {
-    "headline": "The government wants a new way to pay for the BBC, with every home paying a bit",
-    "body": "The BBC makes TV shows and radio programmes, like the ones you may watch at home. Someone has to pay for them, so most homes pay a bit of money each year. The government wants to change how that works.\nIn the new plan, every home would pay the same amount, a bit less than before. It is like everyone in the class putting a small coin in a jar for a class party, instead of only some children. There would be a cheaper jar too.\nThe change would not start for a few years. First, grown-ups in charge of laws must agree. Some think it is fair and some do not.",
-    "why": "It could change how families pay for the shows they watch."
+    "headline": "Why a judge told a man to stay away from two reporters",
+    "body": "Imagine someone keeps following you around the playground and trying to scare you. You would want a teacher to step in. Something like that happened to two reporters, who tell people the news. A man called Tommy Robinson was found to have upset them and tried to find out where they live. A jury of ordinary people decided that was against the law.\nThe judge told him to stay away from them and their families. He has to follow strict rules for two years. If he breaks them, he could go to prison.\nHe also has to pay £5,000 towards the cost of the case.",
+    "why": "Everyone should be able to do their job without being frightened."
    }
   ]
  },
  {
-  "id": "ecb-raises-rates-2-75",
-  "order": 6,
+  "id": "serbia-munitions-blast-toll",
+  "order": 9,
+  "topic": "Politics",
+  "region": "Europe",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+  "headline": "Death toll from Serbian explosives factory blasts rises to 20 as EU says it is 'deeply concerned' by reports of Russian involvement",
+  "terms": [
+   {
+    "term": "Eurojust",
+    "meaning": "The EU agency that helps national prosecutors work together on cross-border crime."
+   },
+   {
+    "term": "sabotage",
+    "meaning": "Deliberately damaging or destroying something to harm an enemy or disrupt a country."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Death toll from Serbian explosives factory blasts rises to 20 as EU says it is 'deeply concerned' by reports of Russian involvement",
+    "body": "The death toll from huge blasts at the Prva Iskra munitions factory in Barič, south-west of Belgrade, has risen to 20, Serbia's interior minister Ivica Dačić said on Tuesday 22 December. More than 1,700 people were injured in the explosions on 12 December.\nThe New York Times reported that US intelligence believes Russia's military intelligence agency was responsible, citing anonymous American officials. This is unverified. Russia rejected the \"insinuations\" and said it wanted to take part in any foreign investigation. The EU said it is \"deeply concerned\" but that it is for Serbian authorities to establish the cause.\nSerbia has not announced a cause, and its military security chief said it was impossible to say whether this was sabotage, an accident or human error. A Eurojust team is helping, and the EU has offered €60 million.",
+    "why": "If sabotage were confirmed, it would raise security concerns across Europe, and the investigation affects Serbia's relations with the EU and Russia."
+   },
+   {
+    "headline": "Serbian factory blast toll reaches 20 as EU voices concern over reports of Russian involvement",
+    "body": "The number of people killed by the explosions at Serbia's Prva Iskra munitions factory in Barič, near Belgrade, has risen to 20, interior minister Ivica Dačić said on Tuesday 22 December. The blasts on 12 December injured more than 1,700.\nThe New York Times reported that US intelligence suspects Russia's military intelligence agency, citing anonymous officials. That claim is unverified. Russia rejected the \"insinuations\" and said it wanted to join any foreign investigation. The EU said it was \"deeply concerned\" but that Serbia must determine the cause.\nNo cause has been announced. Serbia's military security chief said sabotage, an accident and human error all remain possible. A Eurojust team is assisting the inquiry, and the EU has offered €60 million in support.",
+    "why": "The inquiry will show whether this was an accident or sabotage, which matters for European security."
+   },
+   {
+    "headline": "Death toll from Serbian munitions plant explosions climbs to 20",
+    "body": "The number of people killed in the explosions at a munitions factory in Barič, near Belgrade, has risen to 20, Serbia's interior minister said on Tuesday 22 December. The blasts at the Prva Iskra plant on 12 December also injured more than 1,700 people.\nThe New York Times reported that US intelligence believes Russia's military spy agency was behind it, citing unnamed American officials. This has not been confirmed. Russia denies this and said it wants to take part in any foreign inquiry. The EU says it is \"deeply concerned\" but that it is for Serbia to investigate.\nSerbia has not said what caused the blasts. An official said it was impossible to say if it was sabotage, an accident or human error. The EU has offered €60 million in aid.",
+    "why": "The cause matters for security in Europe and for how Serbia deals with both the EU and Russia."
+   },
+   {
+    "headline": "Twenty people have died after explosions at a factory in Serbia",
+    "body": "The number of people killed by the explosions at a factory in Serbia has risen to 20. The interior minister said so on Tuesday 22 December. The factory made explosives and ammunition. It is in Barič, near the capital, Belgrade. The blasts happened on 12 December. More than 1,700 people were hurt.\nThe New York Times reported that US spies think Russia's military spy agency was behind it. This has not been proved. Russia says it was not involved. The EU said it is \"deeply concerned\", but it is up to Serbia to find the cause.\nSerbia has not said what caused it. Officials say it could be sabotage, an accident or a mistake. The EU has offered €60 million to help.",
+    "why": "Finding out the cause matters for safety in Europe, and for the people hurt and homeless."
+   },
+   {
+    "headline": "Twenty people have died after blasts at a factory in Serbia",
+    "body": "Twenty people have now died after huge explosions at a factory in Serbia. The interior minister said so on Tuesday 22 December. The factory made explosives and ammunition. It is in a village called Barič, near the capital, Belgrade. The blasts happened on 12 December. More than 1,700 people were hurt.\nA US newspaper, the New York Times, reported that US spies think Russia's military spy group was behind it. This has not been proved. Russia says it was not involved. The EU said it is \"deeply concerned\", but it is up to Serbia to find out the cause.\nSerbia has not said what caused the blasts. The EU has offered €60 million to help people rebuild.",
+    "why": "Knowing the cause helps keep people safe, and helps those who lost homes."
+   },
+   {
+    "headline": "Twenty people have died after big explosions at a factory in Serbia",
+    "body": "Twenty people have now died after big explosions at a factory in Serbia. Serbia is a country in Europe. The factory made explosives and ammunition. It is in a village called Barič, near the capital city, Belgrade. The blasts happened on 12 December. More than 1,700 people were hurt, and many homes were damaged.\nA US newspaper said American spies think Russia might be behind it. Nobody has proved this. Russia says it was not involved. The European Union said it is worried, but Serbia must find out the real cause.\nSerbia has not said yet what caused it. The EU has offered €60 million to help people rebuild.",
+    "why": "Finding out the cause helps keep people safe and helps families rebuild."
+   },
+   {
+    "headline": "Twenty people have died after blasts at a Serbian factory",
+    "body": "Twenty people have now died after huge explosions at a factory in Serbia. The interior minister said so on Tuesday 22 December. The factory made explosives and ammunition. It is in Barič, near the capital, Belgrade. The blasts were on 12 December. More than 1,700 people were hurt.\nA US newspaper reported that American spies think Russia's military spy agency was behind it. This is not proved, and Russia says it was not involved. The EU said it is \"deeply concerned\" but that Serbia must find the cause.\nSerbia has not said what caused it. The EU has offered €60 million to help.",
+    "why": "Knowing the cause matters for safety and for those who lost homes."
+   },
+   {
+    "headline": "A factory in Serbia exploded and twenty people have died",
+    "body": "A factory in Serbia exploded on 12 December. Serbia is a country in Europe. Twenty people have now died. The factory made explosives and ammunition. It is in a village called Barič, near the capital city, Belgrade. More than 1,700 people were hurt, and many homes were damaged.\nPeople do not yet know why it blew up. A US newspaper said American spies think Russia might be behind it. Nobody has proved this, and Russia says it was not involved. The European Union said it is worried. It also said that Serbia must find out the real reason.\nThe EU has offered €60 million to help people rebuild.",
+    "why": "Families have lost people and homes, and they need help and answers."
+   },
+   {
+    "headline": "A factory exploded in Serbia and many people were hurt",
+    "body": "A factory in a country called Serbia exploded on 12 December. It made explosives, which are things that go bang. Twenty people have died, and more than 1,700 were hurt. Many homes nearby were damaged too. The factory was in a village called Barič, near the big city of Belgrade.\nNobody knows for sure why it exploded. It could have been a mistake, an accident or something done on purpose. People are looking into it. A newspaper said Russia might be to blame, but nobody has proved it.\nOther countries in Europe want to help. The European Union has offered money to help people rebuild their homes.",
+    "why": "Many people lost loved ones or homes, and they need help."
+   },
+   {
+    "headline": "A big accident far away, and how people are helping",
+    "body": "Imagine a big fire at a factory near your town. Lots of people are hurt, and many homes are damaged. That is what happened in a country called Serbia on 12 December. A factory that made explosives blew up. Twenty people have died, and more than 1,700 were hurt.\nNobody knows for sure why it happened. Experts are looking into it, like detectives. It could have been a mistake. Some people think it was done on purpose, but nobody has proved this.\nOther countries want to help. The European Union has offered money so people can rebuild their homes.",
+    "why": "When something terrible happens, people in other places often help."
+   }
+  ]
+ },
+ {
+  "id": "commerzbank-ceo-unicredit",
+  "order": 10,
   "topic": "Economy",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-  "headline": "ECB raises key interest rate to 2.75% for the third time this year as the energy shock keeps inflation high",
+  "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+  "headline": "Commerzbank chief executive Bettina Orlopp and three board members to step down as UniCredit takes control",
   "terms": [
    {
-    "term": "deposit rate",
-    "meaning": "The ECB's key interest rate, paid on money banks leave with it."
+    "term": "hostile takeover",
+    "meaning": "A bid to buy a company that its management does not want."
    },
    {
-    "term": "eurozone",
-    "meaning": "The 20 or so EU countries that use the euro."
-   },
-   {
-    "term": "energy shock",
-    "meaning": "A sudden rise in oil and gas prices that pushes up costs across the economy."
+    "term": "supervisory board",
+    "meaning": "A group that oversees a German company's management board."
    }
   ],
   "levels": [
    {
-    "headline": "ECB raises key interest rate to 2.75% for the third time this year as the energy shock keeps inflation high",
-    "body": "The European Central Bank raised its key deposit rate by 25 basis points to 2.75% on 17 December 2026, its third increase of the year. The new rate takes effect on 23 December. The ECB said the energy shock that began in March had proved more persistent over recent months.\nStaff now project inflation averaging 3.1% in both 2026 and 2027. Christine Lagarde, chairing her last meeting as president, said the Governing Council was under a cloud of uncertainty. She leaves on 7 February 2027, and Pablo Hernández de Cos is her successor.\nAnalysts disagree on what comes next. Deutsche Bank's Mark Wall expects this to be the last rise of the cycle, while Pantheon's Claus Vistesen forecasts a further increase to 3% in March. The move came after the US Federal Reserve raised rates on 9 December, while the Bank of England held at 4%.",
-    "why": "It affects borrowing costs for millions in the eurozone and signals how central banks are responding to the energy shock."
+    "headline": "Commerzbank chief executive Bettina Orlopp and three board members to step down as UniCredit takes control",
+    "body": "Commerzbank chief executive Bettina Orlopp and three other board members are set to leave as Italy's UniCredit takes control of the German bank. Euronews reported on 22 December that Orlopp, deputy Michael Kotzbauer, finance chief Carsten Schmitt and human resources chief Sabine Mlnarsky have made binding offers to the supervisory board to agree termination deals.\nUniCredit gained effective control after a hostile takeover bid, raising its holding to around 50% despite opposition from management, employee representatives and the German government. The four will stay until successors are appointed, with agreements to be signed by the new supervisory board after an extraordinary general meeting in early February.\nUniCredit withdrew its request for a no-confidence vote on all seven management board members. UniCredit chief Andrea Orcel welcomed the move.",
+    "why": "It marks a major shift in European banking, as a large German lender passes into Italian control."
    },
    {
-    "headline": "ECB lifts deposit rate by a quarter-point to 2.75%, its third rise in 2026, on persistent energy-driven inflation",
-    "body": "The ECB raised its deposit rate by a quarter-point to 2.75% on 17 December, the third hike this year, with effect from 23 December. It said the energy shock that began in March had proved more persistent than expected.\nStaff forecast inflation of 3.1% in 2026 and in 2027. Christine Lagarde, in her final meeting as president, said policymakers were under a cloud of uncertainty. She departs on 7 February 2027, to be succeeded by Pablo Hernández de Cos.\nViews differ on the outlook: Deutsche Bank expects this to be the last increase, while Pantheon forecasts a rise to 3% in March. The ECB acted after the Federal Reserve's rise on 9 December, in contrast with the Bank of England's surprise hold.",
-    "why": "It shows central banks are still tightening in response to energy-driven inflation, with consequences for sterling and trade."
+    "headline": "Commerzbank's boss and three colleagues to leave as UniCredit takeover succeeds",
+    "body": "Commerzbank chief executive Bettina Orlopp and three other executives are due to step down as UniCredit takes control of the German lender, Euronews reported on 22 December. The others are deputy Michael Kotzbauer, finance chief Carsten Schmitt and human resources chief Sabine Mlnarsky. They have made binding offers to the supervisory board to agree termination deals.\nUniCredit took effective control after a hostile bid, lifting its stake to roughly 50% against the wishes of management, employee representatives and the German government. The four will remain until successors are named, and the agreements are due to be signed after an extraordinary general meeting in early February.\nUniCredit dropped its call for a no-confidence vote on all seven management board members.",
+    "why": "The move reshapes banking in Europe's biggest economy and shows how far consolidation is going."
    },
    {
-    "headline": "European Central Bank raises interest rates to 2.75% in Lagarde's final meeting as president",
-    "body": "The European Central Bank has raised its main interest rate by a quarter of a percentage point, to 2.75%. It is the third rise this year. The new rate starts on 23 December. The ECB said that high energy prices, which began in March, have lasted longer than it expected, and are keeping inflation high.\nIts staff expect inflation of 3.1% in both 2026 and 2027. It was the last meeting led by Christine Lagarde as president. She will leave on 7 February 2027, and Pablo Hernández de Cos will take over. She said the bank was under a cloud of uncertainty.\nExperts disagree about what comes next. Some think this is the last rise, while others expect another in March, to 3%.",
-    "why": "It affects loans and mortgages across the eurozone and shows how central banks are reacting to higher energy prices."
+    "headline": "Commerzbank boss to step down as UniCredit takes control",
+    "body": "Commerzbank chief executive Bettina Orlopp and three other board members are set to leave the German bank as Italy's UniCredit takes control. The others are deputy Michael Kotzbauer, finance chief Carsten Schmitt and human resources chief Sabine Mlnarsky. They have offered to agree termination deals with the supervisory board.\nUniCredit won effective control after a hostile takeover bid, building its stake to around 50% even though management, staff representatives and the German government opposed it. The four will stay until replacements are found. Agreements should be signed after a shareholder meeting in early February.\nUniCredit also dropped its request for a no-confidence vote on all seven board members. UniCredit's chief, Andrea Orcel, welcomed the news.",
+    "why": "A big German bank is changing hands, which could affect customers, staff and competition in European banking."
    },
    {
-    "headline": "European Central Bank raises interest rates again, to 2.75%",
-    "body": "The European Central Bank raised interest rates by 0.25 percentage points to 2.75% on 17 December, its third increase this year. The new rate applies from 23 December. The bank said the energy shock that began in March has been more lasting than it hoped, and it is keeping inflation high.\nIt expects inflation to average 3.1% in both 2026 and 2027. This was Christine Lagarde's last meeting as president. She leaves on 7 February 2027 and will be replaced by Pablo Hernández de Cos. She told reporters the bank was under a cloud of uncertainty.\nAnalysts are split. Some believe this will be the final rise of the cycle, while others expect a further increase to 3% in March.",
-    "why": "It affects loan costs in countries that trade closely with the UK and hints at how other central banks may act."
+    "headline": "Commerzbank's chief executive and three board members to leave after UniCredit takeover",
+    "body": "The boss of the German bank Commerzbank, Bettina Orlopp, and three other board members are going to leave. This is because UniCredit, an Italian bank, has taken control of Commerzbank. The others are Michael Kotzbauer, Carsten Schmitt and Sabine Mlnarsky. They have offered to agree to leave.\nUniCredit made a takeover bid that Commerzbank's managers did not want. This is called a hostile takeover. UniCredit now holds around half of the bank's shares, even though staff representatives and the German government were against it.\nThe four will stay until replacements are found. A shareholder meeting is planned for early February. UniCredit's boss, Andrea Orcel, welcomed the news.",
+    "why": "It changes who runs a large German bank, which matters for customers and workers."
    },
    {
-    "headline": "Europe's central bank raises its main interest rate to 2.75%",
-    "body": "The European Central Bank, which sets interest rates for the countries that use the euro, raised its key rate by a quarter of a percentage point to 2.75% on 17 December. It is the third rise this year, and it takes effect on 23 December. The bank said the jump in energy prices that began in March has lasted longer than expected and is keeping inflation high.\nIt expects prices to rise by about 3.1% a year in both 2026 and 2027. It was Christine Lagarde's last meeting as president. She leaves on 7 February 2027, and Pablo Hernández de Cos takes over. She said the bank is under a cloud of uncertainty.\nExperts are split. Some think this is the last rise, and others expect another, to 3%, in March.",
-    "why": "It affects loans and savings in Europe and hints at what other banks may do."
+    "headline": "The boss of a big German bank is leaving after an Italian bank took control",
+    "body": "The boss of the German bank Commerzbank, Bettina Orlopp, is going to leave. So are three other top managers. This is because UniCredit, an Italian bank, has taken control of Commerzbank. UniCredit made an offer to buy shares that Commerzbank's managers did not want. This is called a hostile takeover. UniCredit now owns about half the shares.\nStaff representatives and the German government were against it. Even so, it went ahead. The four managers will stay until new people are found. A meeting of shareholders is planned for early February.\nThe boss of UniCredit, Andrea Orcel, said he welcomed the news.",
+    "why": "A big bank changing owners can affect customers and workers."
    },
    {
-    "headline": "Europe's central bank has raised interest rates for the third time this year",
-    "body": "The European Central Bank, which sets interest rates for countries that use the euro, has raised its main rate to 2.75%. That is up by a quarter of a percentage point and is the third rise this year. It starts on 23 December. The bank says high oil and gas prices, which began in March, are lasting longer than it hoped. These keep inflation, or rising prices, high.\nThe bank expects prices to rise by about 3.1% a year in 2026 and 2027. It was the last meeting with Christine Lagarde as president. She leaves in February, and Pablo Hernández de Cos takes over.\nSome experts think this is the last rise. Others think there will be another one in March.",
-    "why": "It changes borrowing costs across Europe and shows how banks are dealing with high prices."
+    "headline": "The boss of a German bank is leaving after another bank took over",
+    "body": "The boss of a big German bank called Commerzbank is going to leave. Her name is Bettina Orlopp. Three other top managers are leaving too. This is because an Italian bank called UniCredit has taken control. A bank is a company that looks after money. UniCredit bought about half of the shares, even though the managers did not want it. This is called a hostile takeover.\nThe German government and staff were against it too, but it went ahead. The managers will stay until new people are found. The shareholders will meet in early February.",
+    "why": "When a big bank changes owners, customers and workers can be affected."
    },
    {
-    "headline": "Europe's central bank has put up its interest rate again",
-    "body": "The European Central Bank is the bank in charge of the euro. The euro is the money used in countries such as France, Germany and Spain. The bank has put up its main interest rate to 2.75%. An interest rate is the price of borrowing money. This is the third time it has gone up this year. The new rate starts on 23 December.\nThe bank did this because prices have been going up fast. A rise in the cost of oil and gas began in March and has not gone away. It thinks prices will rise by about 3.1% a year.\nIt was the last meeting for the bank's boss, Christine Lagarde. She leaves in February. Some experts think there will be one more rise in March.",
-    "why": "It changes what people in Europe pay to borrow, and it shows how banks are handling rising prices."
+    "headline": "Commerzbank's boss and three managers will leave after a takeover",
+    "body": "The boss of the German bank Commerzbank, Bettina Orlopp, will leave. Three other top managers will go too. An Italian bank, UniCredit, has taken control of Commerzbank. It made an offer to buy shares that Commerzbank's managers did not want. This is called a hostile takeover. UniCredit now holds about half the shares.\nStaff representatives and the German government were against it, but it went ahead. The four managers will stay until new people are found. Shareholders will meet in early February.\nThe boss of UniCredit, Andrea Orcel, welcomed the news.",
+    "why": "A change of owner at a big bank can affect customers and workers."
    },
    {
-    "headline": "The bank that sets interest rates for much of Europe has raised them again",
-    "body": "A big bank in Europe has made borrowing money cost more. It is called the European Central Bank. It looks after the euro, the money used in countries such as France and Spain. It has put up its main interest rate to 2.75%. That is the third time this year. Interest is the extra money you pay when you borrow.\nThe bank did this because prices in shops are going up too fast. Oil and gas started to cost much more in March, and it has stayed that way.\nThis was the last meeting for the boss, Christine Lagarde. She leaves in February. Some experts think there will be one more rise in March.",
-    "why": "It changes what people in Europe pay when they borrow."
+    "headline": "A big bank in Germany is getting new bosses",
+    "body": "A big bank in Germany called Commerzbank is going to get new bosses. A bank is a company that looks after people's money. The old boss, Bettina Orlopp, is leaving. Three other top managers are leaving too. This is because another bank, called UniCredit, from Italy, has taken over. It bought about half of Commerzbank, even though the managers did not want that.\nThe managers will stay until new people are found. A meeting is planned for early February.\nThe boss of the Italian bank said he was pleased.",
+    "why": "When a bank changes owners, customers and workers can be affected."
    },
    {
-    "headline": "The bank for countries that use the euro has made borrowing cost more",
-    "body": "Many countries in Europe use the same money, called the euro. A big bank looks after it. It is called the European Central Bank. This week it made borrowing money cost a bit more. It did this for the third time this year. The cost is now 2.75 for every 100 euros.\nThe bank did this because prices in shops keep going up. Oil and gas have cost more since March. When prices go up too fast, the bank tries to slow things down.\nIt was the last meeting for the bank's boss, Christine Lagarde. She will leave soon. A new boss will take over.",
-    "why": "It changes how much people in Europe pay when they borrow money."
+    "headline": "A big bank has been bought by another bank",
+    "body": "A bank is a place that looks after people's money. In Germany there is a big bank called Commerzbank. A bank from Italy, called UniCredit, has bought about half of it. The people in charge of Commerzbank did not want this to happen. Now they have said they will leave.\nThe boss of the bank is called Bettina Orlopp. She and three others will stay until new bosses are found. That is expected after a meeting in early February.\nThe boss of the Italian bank said he was pleased.",
+    "why": "When banks change owners, the people who work there and use them can be affected."
    },
    {
-    "headline": "The big bank for many European countries has made borrowing cost a little more",
-    "body": "Many countries in Europe all use the same coins and notes, called euros. They share one big bank to look after them. This week the bank made borrowing money cost a little bit more. It is like a library charging a tiny fee if you keep a book too long.\nThe bank did this because things in shops keep costing more. Fuel and heating have cost more since March. Making borrowing cost more can slow down price rises.\nIt was also the last meeting for the bank's boss, a woman called Christine Lagarde. A new boss will start soon.",
-    "why": "It shows how big banks try to stop prices rising too fast."
+    "headline": "When one bank buys another bank",
+    "body": "Imagine one school buys another school. The new owners would want to choose the teachers and the head. That is a bit like what has happened with two banks. A bank is a place that looks after people's money. A bank from Italy, called UniCredit, bought about half of a German bank called Commerzbank. The people in charge of Commerzbank did not want that.\nNow the head of Commerzbank, Bettina Orlopp, and three others will leave. They will stay until new people are found, which is expected in early February.\nThe boss of the Italian bank said he was pleased.",
+    "why": "When a bank changes owners, customers and workers can be affected."
    }
   ]
  },
  {
-  "id": "hungary-lifts-ukraine-veto",
-  "order": 7,
-  "topic": "Politics",
+  "id": "europe-cost-of-living-top-worry",
+  "order": 11,
+  "topic": "Economy",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova",
-  "headline": "Hungary lifts its veto on the remaining EU membership talks for Ukraine and Moldova",
+  "url": "https://www.euronews.com/2026/12/22/cost-of-living-is-the-top-challenge-in-europe-who-worries-most",
+  "headline": "Cost of living is the top national challenge across Europe, European Investment Bank survey finds",
   "terms": [
    {
-    "term": "veto",
-    "meaning": "A power to block a decision, even when other countries support it."
+    "term": "cost of living",
+    "meaning": "How much money people need to pay for everyday things such as food, rent and energy."
    },
    {
-    "term": "accession",
-    "meaning": "The process of a country joining the EU."
-   },
-   {
-    "term": "cluster",
-    "meaning": "A group of policy areas, such as justice or trade, that a country must negotiate before joining."
+    "term": "European Investment Bank",
+    "meaning": "The EU's lending institution, which also carries out surveys."
    }
   ],
   "levels": [
    {
-    "headline": "Hungary lifts its veto on the remaining EU membership talks for Ukraine and Moldova",
-    "body": "Hungary has lifted its veto on the remaining accession clusters for Ukraine and Moldova. Prime Minister Péter Magyar dropped his objections at a European Council summit in mid-December, and an Intergovernmental Conference was due to formally open the clusters on 17 December. The summit text calls for opening the remaining clusters by the end of the year.\nThe veto dated from Viktor Orbán's government. Magyar ousted Orbán in a landslide election victory in April. Hungary allowed the first cluster to open in June, a second in July and two more in October. Moldova's bid had been tied to Ukraine's, and Euronews calls it the real winner because it aims to finish talks by 2028.\nCaveats remain. Magyar opposes fast-tracking Ukraine and wants any eventual membership put to a referendum in Hungary. The Commission says Ukraine has completed only 15% of the required reforms, so opening clusters does not guarantee membership.",
-    "why": "It moves two countries closer to the EU and shows how a change of government in one member state can change Europe's direction."
+    "headline": "Cost of living is the top national challenge across Europe, European Investment Bank survey finds",
+    "body": "A new European Investment Bank survey, reported by Euronews on 22 December, finds that the cost of living is the top national challenge for many Europeans. Overall 49% of EU respondents named it as one of the three biggest challenges facing their country. It ranks first in 19 of the 27 EU countries.\nConcern is highest in Cyprus, at 80%, and lowest in Sweden and Hungary, at 36%. Climate change is second at EU level with 30%. Housing comes first in Luxembourg and Spain, healthcare in Latvia, Hungary and Poland, unemployment in Finland and the threat of war in Lithuania.\nThe worry reflects rising prices. Euronews cites Eurostat data showing EU inflation of 3.7% in November, up from 2.4% a year earlier.",
+    "why": "It shows what voters across Europe want from their governments, and what may shape elections and policy."
    },
    {
-    "headline": "Hungary drops its veto on remaining accession clusters, clearing the way for Ukraine and Moldova talks",
-    "body": "Hungary has dropped its veto on opening the remaining EU accession clusters for Ukraine and Moldova. Péter Magyar lifted the objection at the European Council, and an intergovernmental conference was set to open the clusters on 17 December, in line with a summit call to do so by year-end.\nThe blockade began under Viktor Orbán, whom Magyar defeated in April. Hungary allowed one cluster in June, another in July and two in October. Because Moldova's bid was linked to Ukraine's, Euronews says it benefits most, as it targets finishing negotiations by 2028.\nMagyar still opposes fast-tracking Ukraine and wants a Hungarian referendum on eventual membership. The Commission says Ukraine has delivered only 15% of the reforms required.",
-    "why": "It unblocks the final negotiating steps and shows how Hungary's change of government is reshaping EU policy."
+    "headline": "Europeans rank the cost of living as their country's biggest challenge, survey shows",
+    "body": "A European Investment Bank survey, reported by Euronews on 22 December, shows that the cost of living is the leading national concern for many Europeans. Some 49% of EU respondents listed it among their country's three biggest challenges, and it comes first in 19 of the 27 member states.\nWorry is greatest in Cyprus at 80% and lowest in Sweden and Hungary at 36%. Climate change is second across the EU at 30%. Housing tops the list in Luxembourg and Spain, healthcare in Latvia, Hungary and Poland, unemployment in Finland and the threat of war in Lithuania.\nPrices are a likely reason. Eurostat figures cited by Euronews put EU inflation at 3.7% in November, against 2.4% a year earlier.",
+    "why": "Public worries about prices can influence elections, central bank decisions and government spending."
    },
    {
-    "headline": "Hungary ends its blockade of the last EU accession steps for Ukraine and Moldova",
-    "body": "Hungary has stopped blocking the next steps in EU membership talks for Ukraine and Moldova. Prime Minister Péter Magyar dropped his objection at a summit of EU leaders. The remaining groups of negotiating topics, called clusters, were due to be opened on 17 December, with leaders aiming to do so by the end of the year.\nThe blocking began under Viktor Orbán, who lost power to Magyar in April. Hungary had already allowed some clusters to open in June, July and October. Moldova's request to join had been tied to Ukraine's, and it hopes to finish talks by 2028.\nMagyar still does not want to rush Ukraine's membership, and wants Hungarians to vote on it in a referendum. The European Commission says Ukraine has completed only 15% of the reforms it needs.",
-    "why": "It clears a long-running obstacle to Ukraine and Moldova's EU bids and signals a shift in Hungarian policy."
+    "headline": "Cost of living is Europe's top worry, a survey finds",
+    "body": "A survey by the European Investment Bank, reported on 22 December, finds that rising living costs are the biggest concern for many Europeans. About 49% of people in the EU named it as one of their country's three biggest challenges. It is the top concern in 19 of the 27 EU countries.\nPeople in Cyprus are most worried, at 80%. People in Sweden and Hungary are least worried, though still at 36%. Climate change comes second across the EU, at 30%. Some countries have different top worries, such as housing in Spain, healthcare in Poland and unemployment in Finland.\nPrices are rising faster. EU inflation was 3.7% in November, up from 2.4% a year before.",
+    "why": "What voters worry about shapes what governments promise and do."
    },
    {
-    "headline": "Hungary stops blocking Ukraine and Moldova's EU membership talks",
-    "body": "Hungary has lifted its veto on the remaining EU membership talks for Ukraine and Moldova. At a summit of EU leaders, Prime Minister Péter Magyar dropped his objections, and the last groups of topics, known as clusters, were due to be opened on 17 December.\nThe veto was first used under Viktor Orbán, who lost the April election to Magyar. Since then Hungary has allowed clusters to open in stages, in June, July and October. Moldova, whose bid had been held up alongside Ukraine's, hopes to finish talks by 2028.\nEven so, joining is far off. Magyar opposes fast-tracking Ukraine and wants a referendum in Hungary on any final decision. The European Commission says Ukraine has completed only 15% of the required reforms.",
-    "why": "It moves Ukraine and Moldova closer to the EU after a long blockage and could reshape Europe's borders and trade."
+    "headline": "Rising living costs are Europe's biggest worry, a survey shows",
+    "body": "A new survey says that the cost of living is the biggest worry for many people in Europe. The cost of living means how much you must pay for everyday things like food, rent and energy. The survey was run by the European Investment Bank and reported on 22 December. About half of people in the EU, 49%, put it in their top three worries for their country. In 19 of the 27 countries it came first.\nPeople in Cyprus worried most, at 80%. People in Sweden and Hungary worried least, at 36%. Climate change came second, at 30%.\nPrices are rising faster. EU inflation was 3.7% in November, up from 2.4% a year earlier.",
+    "why": "What worries people can decide how they vote and what leaders promise."
    },
    {
-    "headline": "Hungary no longer blocks EU membership talks for Ukraine and Moldova",
-    "body": "Hungary has stopped blocking the final steps in EU membership talks for Ukraine and Moldova. At a summit of EU leaders, Prime Minister Péter Magyar dropped his objection. The remaining clusters, which are groups of policy topics a country must negotiate, were due to be opened on 17 December, and leaders wanted this done by the end of the year.\nThe blocking began under Viktor Orbán, who lost the April election to Magyar. Hungary had already let clusters open in June, July and October. Moldova's request had been tied to Ukraine's, and it hopes to finish by 2028.\nJoining is still far off. Magyar does not want to rush Ukraine, and wants Hungarians to vote on it. The Commission says Ukraine has done only 15% of the reforms needed.",
-    "why": "It moves two countries a step nearer to the EU, which could change Europe over the coming years."
+    "headline": "People in Europe are worried most about the cost of living, a survey says",
+    "body": "A new survey says that the cost of living is the biggest worry for many people in Europe. The cost of living means how much you must pay for everyday things like food, rent and energy. A bank called the European Investment Bank ran the survey. About half of people in the EU, 49%, put it in their top three worries for their country.\nIn Cyprus, 80% of people worried. In Sweden and Hungary it was 36%. Climate change came second, at 30%.\nThis is probably because prices are going up faster. Prices in the EU rose 3.7% in the year to November. A year earlier they rose 2.4%.",
+    "why": "What people worry about can change how they vote."
    },
    {
-    "headline": "Hungary has stopped blocking Ukraine and Moldova from moving closer to joining the EU",
-    "body": "Ukraine and Moldova want to join the European Union, a group of countries that work together. To join, a country must agree to many rules, in groups of topics called clusters. All EU countries must agree to open each one. Hungary had said no for a long time. Now its leader, Péter Magyar, has stopped blocking the last ones.\nThe earlier blocking happened under a different leader, Viktor Orbán, who lost an election in April. Hungary had already let some clusters open this year. Moldova wants to finish by 2028.\nThis does not mean Ukraine or Moldova will join soon. Mr Magyar does not want to rush Ukraine and wants Hungarians to vote on it. Ukraine has done only 15% of the changes it needs to make.",
-    "why": "It moves two countries nearer to joining the EU, which could change Europe over time."
+    "headline": "A survey says Europeans worry most about how much things cost",
+    "body": "A new survey says that the cost of living is the biggest worry for many people in Europe. The cost of living is how much you must pay for things like food, a home and energy. A bank called the European Investment Bank asked people what worried them most. About half of people in the EU, 49%, said the cost of living was one of their country's three biggest problems.\nIn Cyprus, 80% said so. In Sweden and Hungary it was 36%. Climate change came second.\nPrices have been going up faster. In November they were 3.7% higher than a year before. A year earlier, the rise was 2.4%.",
+    "why": "Leaders listen to what people worry about."
    },
    {
-    "headline": "Hungary has stopped saying no to Ukraine and Moldova moving closer to the EU",
-    "body": "The European Union, or EU, is a group of countries in Europe that work together. Ukraine and Moldova want to join. To do that, they must talk about many topics and make changes to match EU rules. Every EU country must agree before each topic can start. Hungary had said no. Now Hungary has stopped saying no.\nHungary's old leader, Viktor Orbán, started the blocking. He lost an election in April, and the new leader, Péter Magyar, was more willing. Moldova hopes to finish its talks by 2028.\nBut joining is still far away. Mr Magyar does not want to rush Ukraine. He wants Hungarians to vote on it. Ukraine has finished only 15 out of every 100 changes it needs to make.",
-    "why": "It could change which countries are part of the EU in the future."
+    "headline": "Europeans worry most about the cost of living, a survey finds",
+    "body": "A survey says the cost of living is the biggest worry for many people in Europe. That means how much you pay for everyday things like food, rent and energy. The European Investment Bank ran the survey. About half of people in the EU, 49%, put it in their top three worries for their country.\nIn Cyprus, 80% of people said so. In Sweden and Hungary, 36% did. Climate change came second, at 30%.\nPrices are rising faster. In November, EU prices were 3.7% higher than a year before. A year earlier the rise was 2.4%.",
+    "why": "What people worry about can change how they vote."
    },
    {
-    "headline": "Hungary has stopped blocking two countries that want to join the EU",
-    "body": "The EU is a club of countries in Europe. Two countries, Ukraine and Moldova, want to join the club. To join, they must talk about lots of topics and change some of their rules. All the club's countries must agree to start each topic. For a long time, Hungary said no. Now it has stopped saying no.\nThe old leader of Hungary, Viktor Orbán, did the blocking. He lost an election, and the new leader, Péter Magyar, changed things. Moldova hopes to finish its talks in 2028.\nJoining is still a long way off. Mr Magyar does not want to rush Ukraine. He wants the people of Hungary to vote on it. Ukraine has done only 15 out of every 100 of the changes it needs.",
-    "why": "It could one day change which countries are in the EU."
+    "headline": "Many people in Europe worry about how much things cost",
+    "body": "A survey asked people in Europe what worries them most. Many said the cost of living. That means how much you must pay for things like food, a home and heating. About half of the people asked said it was one of the three biggest problems in their country.\nIn Cyprus, 8 out of 10 people said so. In Sweden and Hungary, it was fewer, but still more than a third. The next biggest worry was climate change.\nPrices have been rising faster. In November, prices were 3.7% higher than a year before. A year earlier, the rise had been 2.4%.",
+    "why": "Leaders listen to what people worry about."
    },
    {
-    "headline": "Hungary has stopped saying no to two countries that want to join the EU",
-    "body": "Imagine a club that two new children want to join. Before they can join, they must learn the club rules. Every member of the club has to say yes before each lesson starts. For a long time, one member, called Hungary, kept saying no. Now it has stopped.\nThe club is called the EU, and the two children are the countries Ukraine and Moldova. Hungary has a new leader who has made a different choice.\nJoining will still take a long time. The new leader does not want to rush. He wants the people in his country to vote on it first. Ukraine still has most of its homework left to do.",
-    "why": "It could one day change which countries work together in Europe."
+    "headline": "People in Europe say things cost too much",
+    "body": "A group asked lots of people in Europe what worries them most. The biggest answer was how much things cost. This means food, a home and heating. About half of the people asked said it was one of their country's biggest problems.\nIn one country, called Cyprus, 8 out of 10 people said so. The next biggest worry was the weather and the planet getting hotter.\nPrices have been going up faster than before. This means the same amount of money buys a bit less than it used to. That is why so many people feel worried.",
+    "why": "Leaders listen to what people worry about."
    },
    {
-    "headline": "A country has stopped saying no to two other countries joining a big club",
-    "body": "Imagine a school club. Two new children want to join, but one member keeps saying no. The club is the EU, a group of countries in Europe. The children are Ukraine and Moldova. The member who said no is Hungary.\nNow Hungary has stopped saying no. That means the two new children can start learning the club's rules, like a trial before they join.\nIt will still take a long time. They have a lot of homework to do first. Ukraine has finished only a small part of it so far.",
-    "why": "It matters because it is a step towards two countries joining a big group of friends."
-   }
-  ]
- },
- {
-  "id": "iran-hormuz-oil-90",
-  "order": 8,
-  "topic": "Politics",
-  "region": "Middle East",
-  "source": "CNBC",
-  "url": "https://cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-  "headline": "Rubio says US not close to ending Iran war as tanker attacks continue and Brent oil holds near $90",
-  "terms": [
-   {
-    "term": "Strait of Hormuz",
-    "meaning": "A narrow sea route out of the Gulf through which much of the world's oil is shipped."
-   },
-   {
-    "term": "blockade",
-    "meaning": "Using ships to stop other ships from entering or leaving a place."
-   },
-   {
-    "term": "Brent crude",
-    "meaning": "The main international price benchmark for oil, measured in dollars a barrel."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Rubio says US not close to ending Iran war as tanker attacks continue and Brent oil holds near $90",
-    "body": "US Secretary of State Marco Rubio said on 21 December that the United States is not any closer to resolving its war with Iran. Iran's forces claimed two tankers were hit over the weekend in the Strait of Hormuz for transiting unauthorised routes, and the maritime agency UKMTO reported attacks on a bulk carrier and a tanker on Monday, though it was unclear if these were the same ships. Attribution is often unclear and some claims are disputed.\nThe US keeps a naval blockade of Iranian shipping and has escorted oil tankers through a southern Omani lane. Qatar has acted as mediator. Reports said Iran's conditions include lifting sanctions and ending the blockade, while Trump has called an earlier Islamabad memorandum null and void.\nOil has swung on the attacks. Brent crude settled at about $90 a barrel and WTI near $81. The International Energy Agency expects global supply to exceed demand by 2.5 million barrels a day next year, which limits price rises.",
-    "why": "The war and attacks on shipping keep energy prices high, which feeds into inflation and interest rates worldwide."
-   },
-   {
-    "headline": "Rubio says no progress towards ending the Iran war as Hormuz tanker attacks continue, with Brent near $90 a barrel",
-    "body": "Marco Rubio told Fox News on 21 December that Washington is no closer to resolving its war with Iran. Iranian forces said two tankers were hit over the weekend for using unauthorised routes through the Strait of Hormuz, and UKMTO reported further attacks on a bulk carrier and a tanker on Monday, although it is unclear if the incidents overlap.\nThe US maintains a naval blockade of Iranian shipping and escorts tankers through a southern Omani lane. Qatar has mediated, and reports said Tehran wants sanctions lifted and the blockade ended. President Trump has declared an earlier Islamabad memorandum null and void.\nBrent settled around $90 a barrel and WTI near $81 after recent swings. The IEA projects a supply surplus of 2.5 million barrels a day in 2027, which caps gains.",
-    "why": "Persistent Hormuz disruption keeps energy risk premiums elevated, feeding inflation and central bank decisions."
-   },
-   {
-    "headline": "US says it is no closer to resolving the Iran war as ships are hit in the Strait of Hormuz",
-    "body": "US Secretary of State Marco Rubio said on 21 December that the US is not any closer to ending its war with Iran. Iran says two tankers were hit at the weekend in the Strait of Hormuz for using unauthorised routes. The UKMTO, which monitors shipping, reported attacks on a bulk carrier and a tanker on Monday. It is not clear whether these are the same ships, and it is often unclear who is responsible.\nThe US has a naval blockade of Iranian shipping and escorts oil tankers through a southern Omani route. Qatar has been trying to mediate. Iran reportedly wants sanctions lifted and the blockade ended.\nOil prices have moved with the news. Brent crude is about $90 a barrel, and US crude near $81. The International Energy Agency expects more oil than demand next year, which should hold prices back.",
-    "why": "The conflict keeps oil prices volatile and helps explain high inflation and rising interest rates in many countries."
-   },
-   {
-    "headline": "US says Iran war is not close to a resolution as attacks on ships go on",
-    "body": "The US is not any closer to ending its war with Iran, Secretary of State Marco Rubio said on 21 December. Tanker attacks in the Strait of Hormuz have continued. Iran said it hit two tankers over the weekend for using unauthorised routes, and UKMTO, the shipping monitor, reported attacks on a bulk carrier and a tanker on Monday. Who is responsible is often unclear.\nThe United States keeps a naval blockade on Iranian shipping, and Qatar has tried to mediate. Reports say Tehran wants sanctions lifted and the blockade ended, but President Trump has rejected an earlier agreement as worthless.\nOil prices have swung with the attacks. Brent crude, the global benchmark, is about $90 a barrel. The International Energy Agency expects supply to exceed demand next year, which limits how high prices can go.",
-    "why": "It helps explain why energy costs, inflation and interest rates remain high in the UK and elsewhere."
-   },
-   {
-    "headline": "US says there is no end in sight to the Iran war, and attacks on ships continue",
-    "body": "US Secretary of State Marco Rubio said on 21 December that the United States is not any closer to ending its war with Iran. Ships have been attacked in the Strait of Hormuz, a narrow sea route that carries much of the world's oil. Iran said it hit two tankers over the weekend, and the shipping monitor UKMTO reported attacks on a bulk carrier and a tanker on Monday. Who is responsible is often unclear.\nThe US keeps a naval blockade of Iranian shipping, which means it uses ships to stop Iranian vessels. Qatar has tried to mediate. Iran reportedly wants sanctions lifted and the blockade ended.\nBrent crude, the global oil benchmark, is about $90 a barrel. The International Energy Agency expects more supply than demand next year, which limits rises.",
-    "why": "It helps explain high fuel and energy bills and why interest rates have risen."
-   },
-   {
-    "headline": "The US says the war with Iran is not close to ending, and ships are still being attacked",
-    "body": "The United States and Iran are at war, and it is not ending soon. US Secretary of State Marco Rubio said on 21 December that the US is not closer to a deal. Ships have been attacked in the Strait of Hormuz, a narrow sea route that much of the world's oil goes through. Iran said it hit two tankers. A shipping watchdog reported more attacks on Monday.\nThe US has stopped Iranian ships from moving freely, which is called a blockade. Qatar has been trying to help both sides talk. Iran reportedly wants the blockade and sanctions to end.\nOil prices have gone up and down because of the attacks. A barrel of the main kind of oil, Brent, costs about $90. That matters, because dearer oil makes petrol and many other things cost more.",
-    "why": "It helps explain why petrol and energy bills are high and why interest rates have gone up."
-   },
-   {
-    "headline": "The US says its war with Iran is not close to ending, and oil ships are still being attacked",
-    "body": "The United States and Iran are fighting a war. A top US leader, Marco Rubio, said on 21 December that it is not close to ending. Ships carrying oil have been attacked near a narrow sea path called the Strait of Hormuz. A large amount of the world's oil travels through it. Iran said it hit two tankers. Watchers of shipping reported more attacks on Monday.\nThe US has stopped some Iranian ships from moving freely, called a blockade. Qatar has tried to help the two sides talk, but they have not made a deal.\nOil prices go up and down with the news. A barrel of oil costs about $90. When oil costs more, petrol, heating and many shop prices can cost more too.",
-    "why": "It helps explain why petrol and heating cost so much and why prices are rising."
-   },
-   {
-    "headline": "The US says the war with Iran is not nearly over, and ships at sea are still being attacked",
-    "body": "There is a war between the United States and Iran. A leader from the US, Marco Rubio, said it is not near the end. Ships that carry oil have been attacked in a narrow sea path called the Strait of Hormuz. Lots of the world's oil goes through there. Iran says it hit two ships. More attacks were reported on Monday.\nThe US has stopped some Iranian ships from sailing, which is called a blockade. A small country, Qatar, has tried to help the two sides talk. They have not agreed yet.\nWhen oil ships are in danger, oil costs more. Right now a barrel costs about 90 dollars. Oil is used for petrol, so this can make things cost more for families.",
-    "why": "It helps explain why petrol and heating cost more."
-   },
-   {
-    "headline": "A war with Iran is still going on, and ships carrying oil are still being attacked",
-    "body": "There is a war far away between two countries, the US and Iran. A US leader said it is not nearly over. Ships carrying oil have been attacked at sea. Oil is a thick liquid that is made into petrol for cars and lorries.\nAnother country, Qatar, is trying to help the two sides talk, like a teacher who helps two friends who have fallen out. They have not made up yet.\nWhen oil ships are attacked, oil costs more. That can make petrol and many things in shops cost a bit more too. Some people think there will be plenty of oil next year, so prices may not go much higher.",
-    "why": "It helps explain why petrol costs more for families."
-   },
-   {
-    "headline": "A war far away is still going on, and it is making fuel cost more",
-    "body": "Two countries far away, the US and Iran, have had a big fight. It is called a war. A leader said it is not nearly over. Some ships that carry oil have been attacked. Oil is used to make petrol for cars.\nAnother country is trying to help them stop, like a teacher with two friends who have fallen out. It has not worked yet.\nWhen oil ships are in danger, oil costs more. That can make things in shops cost a bit more too, like when your favourite sweet runs low.",
-    "why": "It helps explain why some things cost more in shops."
+    "headline": "Why grown-ups worry when things cost more",
+    "body": "Imagine you get pocket money every week. One week, your favourite sweets cost more, so you can buy fewer. Grown-ups feel the same way when food, heating and homes cost more. A group asked lots of people in Europe what worries them most. The biggest answer was how much things cost. About half said it was one of their country's biggest problems.\nPrices have been going up faster than before. This means the same money buys a bit less than it used to.\nThe next biggest worry was the weather and the planet getting hotter.",
+    "why": "Leaders listen to what grown-ups worry about."
    }
   ]
  }
