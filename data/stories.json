@@ -1,72 +1,72 @@
 [
  {
-  "id": "burnham-christmas-rough-sleeping",
+  "id": "boe-holds-rate-inflation-3-6",
   "order": 1,
-  "topic": "Politics",
+  "topic": "Economy",
   "region": "United Kingdom",
-  "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+  "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote as UK inflation stands at 3.6%",
   "terms": [
    {
-    "term": "Rough sleeping",
-    "meaning": "Sleeping outdoors because you have no home."
+    "term": "Bank Rate",
+    "meaning": "The Bank of England's main interest rate, which influences borrowing costs across the economy."
    },
    {
-    "term": "Pledge",
-    "meaning": "A firm public promise to do something."
+    "term": "CPI inflation",
+    "meaning": "The official measure of how fast consumer prices are rising over a year."
    }
   ],
-  "headline": "Burnham delivers Christmas message from homelessness charity, says every area expects to meet rough sleeping pledge",
   "levels": [
    {
-    "headline": "Burnham delivers Christmas message from homelessness charity, says every area expects to meet rough sleeping pledge",
-    "body": "Prime Minister Andy Burnham delivered his 2026 Christmas message from Your Place, a homelessness charity in East London, rather than from Downing Street. He linked the Christmas story to his drive to end rough sleeping, saying every area in England is confident it will have met his pledge by Christmas.\nThe pledge dates back to August, when he said everyone sleeping rough who needs it would be offered a route off the streets by Christmas, backed by £442 million. A later Budget added further funding, bringing the total commitment to £874 million.\nHe also thanked people working over the holiday, including staff in hospitals and care homes, the emergency services and the Armed Forces. Letters to several of those groups were published on 23 December.\nThe claim is the government's own. Official figures for December, due in January, will show whether the pledge was met. It concerns offers of help, and not everyone accepts them.",
-    "why": "It tests whether a flagship promise by the new Prime Minister has been delivered, and affects some of the most vulnerable people in England."
+    "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote as UK inflation stands at 3.6%",
+    "body": "The Bank of England's Monetary Policy Committee (MPC) held Bank Rate at 4% on 17 December, voting five to four to keep it unchanged. Markets had expected a rise, with about a 74% chance priced in beforehand, so the decision was a surprise.\nThe Office for National Statistics reported on 16 December that CPI inflation was 3.6% in November. Services inflation was 3.7% for the third month running, while core inflation was 2.8%, slightly softer than forecast.\nThe Bank had raised rates to 4% in November. Its minutes said another increase early next year remains possible, especially if the violence linked to the Iran war does not ease. Governor Andrew Bailey's letter to the Chancellor puts inflation at around 3¾% in the first quarter of 2027 and around 4% in the second, based on energy futures as of 14 December.\nEnergy is the main driver of this year's surge in UK inflation, which has been linked mainly to the Iran war.",
+    "why": "A split vote shows how finely balanced the Bank is between tackling inflation and protecting growth."
    },
    {
-    "headline": "PM gives Christmas message from London homelessness charity, says councils expect to meet rough sleeping promise",
-    "body": "Andy Burnham gave his Christmas message from a homelessness charity in East London called Your Place, rather than from Downing Street. He tied the Christmas story to his push to end rough sleeping and said every area in England is confident it will meet his pledge by Christmas.\nThe promise was made in August: anyone sleeping rough who needs help would be offered a route off the streets by Christmas. It came with £442 million, and a later Budget lifted total funding to £874 million.\nHe also thanked those working over the holiday, such as hospital and care home staff, emergency workers and the Armed Forces.\nThe claim comes from the government itself. Figures due in January will show whether it was achieved, and the pledge is about offering help, which some people may turn down.",
-    "why": "It is a test of a headline promise from the new Prime Minister, and it affects very vulnerable people."
+    "headline": "Bank of England holds interest rate at 4% after a narrow 5-4 vote",
+    "body": "The Bank of England's Monetary Policy Committee kept Bank Rate at 4% on 17 December. Five members voted to hold and four wanted a rise. Investors had expected an increase, with roughly three in four betting on one, so the hold came as a surprise.\nThe day before, the Office for National Statistics said consumer price inflation was 3.6% in November. Services inflation was 3.7% and core inflation, which strips out volatile items such as energy and food, was 2.8%.\nThe Bank raised the rate to 4% in November. Minutes of the meeting say a further rise early in 2027 is still possible, particularly if violence in the Iran war continues. Governor Andrew Bailey's letter to the Chancellor expects inflation near 3¾% in early 2027 and around 4% by the second quarter.\nEnergy prices, pushed up by the Iran war, are the main reason inflation has risen this year.",
+    "why": "The decision affects mortgage costs, savings returns and the wider economy."
    },
    {
-    "headline": "Burnham marks Christmas at homelessness charity, says rough sleeping pledge is on track",
-    "body": "Prime Minister Andy Burnham chose a homelessness charity in East London, Your Place, as the setting for his Christmas message. He said every area in England is confident it has met his promise to offer people sleeping rough a route off the streets by Christmas.\nHe made the promise in August and backed it with £442 million. A later Budget added money, so the total is now £874 million.\nMr Burnham also thanked people who work over Christmas, including NHS staff, carers, police, firefighters and the armed forces.\nThe claim is the government's own, and official figures due in January will show whether it was met. The pledge is that help is offered. Not everyone will accept it.",
-    "why": "It shows whether the government can deliver on a big promise to help people with nowhere to live."
+    "headline": "The Bank of England leaves interest rates at 4%, but the vote was close",
+    "body": "The Bank of England decided on 17 December to keep its main interest rate, Bank Rate, at 4%. The nine people who make the decision split five to four. Four of them wanted to raise it. Many investors had expected a rise, so the news surprised them.\nOfficial figures published a day earlier showed prices were 3.6% higher in November than a year before. That is well above the Bank's 2% target. Prices for services, such as haircuts and restaurant meals, rose 3.7%. Core inflation, which leaves out food and energy, was lower at 2.8%.\nThe Bank had put the rate up to 4% in November. It says another rise early next year could still happen if the Iran war keeps pushing energy prices up. It expects inflation of about 3¾% early next year and about 4% by the summer.\nHigher energy costs are the main reason prices are rising.",
+    "why": "Interest rates shape what people pay on mortgages and earn on savings."
    },
    {
-    "headline": "Prime Minister says every area expects to meet Christmas pledge on rough sleeping",
-    "body": "The Prime Minister, Andy Burnham, spoke about homelessness in his Christmas message. He recorded it at Your Place, a charity in East London that helps homeless people, instead of at Downing Street.\nHe said councils across England are confident they will have met his promise that everyone who needs it is offered a way off the streets by Christmas. He made the promise in August, with £442 million of funding. A later Budget raised the total to £874 million.\nHe also thanked people working over the holiday, such as nurses, care workers, police and soldiers.\nThis is what the government says. Official figures due in January will show if it is true. The promise is about offering help, and some people may say no.",
-    "why": "It shows whether a promise made to people who are homeless has really been kept."
+    "headline": "Bank of England keeps interest rates at 4% as prices keep rising",
+    "body": "The Bank of England has decided to keep interest rates at 4%. The decision, on 17 December, was close. Five members of its committee voted to hold the rate and four voted to raise it. Many people in financial markets had expected an increase.\nAt the same time, official figures show that prices are rising at 3.6% a year. This is called inflation. The Bank wants it to be 2%, so it is well above target. Prices for services rose by 3.7%, while the measure that leaves out food and energy was lower, at 2.8%.\nThe Bank put rates up in November. It says it could raise them again early next year if energy prices keep climbing because of the war involving Iran. It expects inflation to stay near 4% into the summer.\nThe bank uses interest rates to slow price rises, because higher rates make borrowing more expensive.",
+    "why": "What the Bank does with rates affects loans, mortgages and savings."
    },
    {
-    "headline": "Prime Minister says help has been offered to rough sleepers by Christmas",
-    "body": "Prime Minister Andy Burnham gave his Christmas message from a charity for homeless people in East London. He said every area of England believes it has kept his promise to offer a way off the streets to anyone sleeping rough by Christmas.\nRough sleeping means having no home and sleeping outside. The promise was made in August, and the government set aside £442 million to pay for it. A later Budget added more, so the total is £874 million.\nHe thanked people who work at Christmas, like hospital staff, carers and the emergency services.\nThe government is saying this itself, so figures due in January will check it. The promise is to offer help, and some people may not take it.",
-    "why": "Having somewhere safe to sleep matters hugely, and the country will find out if the promise was kept."
+    "headline": "Bank of England holds interest rates at 4%, but a rise is still possible",
+    "body": "The Bank of England has kept its main interest rate at 4%. A committee of nine people made the decision on 17 December, and it was close: five voted to leave it alone, while four wanted to raise it. Interest is the price of borrowing money. A higher rate makes loans, including many mortgages, cost more, and it pays savers more.\nThe Bank changes the rate to control inflation, which is how quickly prices go up. Prices in November were 3.6% higher than a year earlier, above the Bank's 2% target.\nThe Bank raised the rate in November, and it says it may do so again early next year. A big reason is that energy has become more expensive because of the war involving Iran. The Bank thinks inflation will be around 4% by the middle of next year.\nThis matters because the Bank is trying to bring prices under control without hurting jobs and businesses too much.",
+    "why": "It shows how hard it is to cut prices without hurting the economy."
    },
    {
-    "headline": "Prime Minister says homeless people have been offered help by Christmas",
-    "body": "The Prime Minister, Andy Burnham, gave his Christmas message at a charity that helps homeless people. He said every part of England thinks it has kept his promise. The promise was that anyone sleeping outside, with nowhere to live, would be offered help to get off the street by Christmas.\nHe made the promise in August. The government put aside £442 million to pay for it. Later it added more money, making £874 million.\nHe also said thank you to people who work on Christmas Day. That includes nurses, carers, police officers and soldiers.\nThis is what the government says. Official numbers in January will show if it is right. Help is offered, but some people may say no.",
-    "why": "It shows if people with no home really got the help they were promised."
+    "headline": "The Bank of England leaves the cost of borrowing unchanged, despite rising prices",
+    "body": "The Bank of England has decided not to change the interest rate. It stays at 4%. The decision, made on 17 December, was close: five people on the Bank's committee voted to leave it, and four wanted to put it up. Many experts had thought it would go up.\nThe interest rate is the price of borrowing money, and it also decides how much savers earn. The Bank uses it to keep prices steady. Right now they are not steady. In November, prices were 3.6% higher than a year before. The Bank would like that figure to be 2%.\nThe main cause is the cost of energy. Oil and gas have become dearer because of the war involving Iran. The Bank says it may raise the rate early next year if that does not improve. It thinks price rises will be about 4% by next summer.\nFor families, a higher rate usually means higher mortgage payments.",
+    "why": "It affects the monthly cost of loans and the return on savings."
    },
    {
-    "headline": "The Prime Minister says homeless people were offered help for Christmas",
-    "body": "The Prime Minister is called Andy Burnham. He gave his Christmas message at a charity that helps people with no home. He said every part of England thinks it has done what he promised.\nHe promised that anyone sleeping outside would be offered a way to get off the street by Christmas. The government set aside £442 million for this. Later it added more money, so the total is £874 million.\nHe also thanked people who work at Christmas, like nurses, police and soldiers.\nThis is what the government says. Numbers in January will show if it is true. Some people may not accept the help, even when it is offered.",
-    "why": "Everyone should have a safe place to sleep, especially in winter."
+    "headline": "The Bank of England did not change interest rates, and prices are still going up",
+    "body": "The Bank of England is in charge of a number called the interest rate. On 17 December it decided to keep the rate at 4%. Interest is the extra money you pay back when you borrow, or the extra you earn when you save.\nThe decision was close. Five people on the Bank's committee wanted to keep the rate the same. Four wanted to put it up. The aim is to stop prices rising too fast. Prices going up over time is called inflation. In November, prices were 3.6% higher than a year before. The Bank would like that to be only 2%.\nA big reason for higher prices is the cost of energy, which has gone up because of a war involving Iran. The Bank has said it might raise the rate again early next year.\nIf the rate goes up, loans and mortgages cost more.",
+    "why": "Interest rates can change how much families pay each month."
    },
    {
-    "headline": "The Prime Minister says people with no home were offered help",
-    "body": "The Prime Minister, Andy Burnham, spoke at Christmas. He stood in a charity that helps people who have no home. He said every part of England thinks it has kept his promise.\nHis promise was simple. Anyone sleeping outside would be offered help to find a safe place. He said this in August. The government gave a lot of money to pay for it, more than £400 million at first and more later.\nHe also said thank you to nurses, police, soldiers and carers who work on Christmas Day.\nThe government says it has done this. We will know for sure in January, when the numbers come out. Some people may say no to help.",
-    "why": "Nobody should have to sleep outside in the cold."
+    "headline": "The Bank of England kept its interest rate at 4%",
+    "body": "The Bank of England looks after the money system in the UK. It sets an interest rate, which is the price of borrowing money. On 17 December it kept the rate at 4%. Nine people vote on it. Five said keep it. Four said raise it.\nWhy does the rate matter? When prices go up too fast, we call it inflation. Shops, energy and food cost more. A higher interest rate can help slow this down, because people and firms borrow and spend less. Prices are now 3.6% higher than a year ago. The Bank wants only 2%.\nOne big reason is that energy costs more because of a war involving Iran. The Bank says it may put the rate up again early next year.\nA higher rate means mortgages can cost families more each month.",
+    "why": "Your family's bills and savings can depend on this rate."
    },
    {
-    "headline": "The Prime Minister says people with no home were offered help",
-    "body": "The Prime Minister is the person who leads the country. His name is Andy Burnham. At Christmas he talked to us from a place that helps people with no home.\nSome people have to sleep outside because they have nowhere to live. In August he promised that every one of them would be offered help by Christmas. The government kept a lot of money to pay for it.\nHe says every part of England thinks it has done this. That is what the government says. In January there will be numbers to check.\nSome people might say no to help, and that is allowed.\nHe also said thank you to nurses, police and others who work at Christmas.",
-    "why": "Everyone needs a warm, safe bed at night."
+    "headline": "The Bank of England said no to a rise in interest rates, for now",
+    "body": "There is a bank that looks after money for the whole country. It is called the Bank of England. It sets an interest rate. This is the price you pay to borrow money. On 17 December it left the rate at 4%.\nSome of the bank's workers wanted the rate to go up. Four of them did. Five wanted it to stay the same. So it stayed the same.\nWhy might it go up? Prices in shops are rising. That is called inflation. A year ago things cost less. Now they cost 3.6% more on average. The bank wants prices to rise by only 2%.\nOil and gas cost more because of a war. That makes bills go up. The bank says it might raise the rate early next year.\nWhen the rate is high, borrowing is dearer for grown-ups.",
+    "why": "It can change how much families pay for their homes."
    },
    {
-    "headline": "The Prime Minister wants nobody to sleep outside at Christmas",
-    "body": "The Prime Minister is the grown-up who helps lead the country. At Christmas he went to a place that helps people with no home. Imagine having no bed and having to sleep outside in the cold. That happens to some people.\nHe made a promise. He said everyone who needed it would be offered help to find somewhere safe to stay. The government set aside lots of money, a bit like a big pot of pocket money, to pay for it.\nHe says it has worked in every part of England. We will check in January.\nHe also said thank you to nurses, police and soldiers who work on Christmas Day.",
-    "why": "Everybody deserves a safe, warm place to sleep."
+    "headline": "A big bank said that borrowing money will not cost more yet",
+    "body": "Imagine you borrow £10 from a friend. You promise to pay back a bit extra as a thank you. That extra bit is called interest. Banks do this too, but with much more money.\nThere is one very important bank in the UK. It is called the Bank of England. It decides how much extra people should pay when they borrow. On 17 December it said the amount should stay the same.\nThe bank was worried because things in shops cost more than before. A snack that cost £1 last year now costs a bit more. Grown-ups call this inflation.\nSome people at the bank wanted to make borrowing cost more, to slow prices down. But most said wait. They might change their minds early next year.\nThe bank is trying to keep prices fair.",
+    "why": "Shops stay fairer when prices do not shoot up."
    }
   ]
  },
@@ -77,209 +77,209 @@
   "region": "United States",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+  "headline": "S&P 500 closes up 0.71% at 7,430.93 in the shortened Christmas Eve session",
   "terms": [
    {
     "term": "S&P 500",
     "meaning": "An index tracking the share prices of 500 large US companies."
    },
    {
-    "term": "Santa Claus rally",
-    "meaning": "A rise in shares often seen in the last days of the year."
+    "term": "Nasdaq Composite",
+    "meaning": "An index of most shares traded on the Nasdaq exchange, heavy with technology firms."
    }
   ],
-  "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
   "levels": [
    {
-    "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
-    "body": "The S&P 500 rose 0.71% to close at 7,430.93 on Christmas Eve, the last completed session. US markets closed at 1pm Eastern for the holiday and are shut today, 25 December.\nThe Dow Jones Industrial Average gained 432.69 points, or 0.86%, to finish at 50,539.15. The Nasdaq Composite rose 0.63% to 25,187.15.\nThe Dow and S&P 500 were each up almost 2% over the week, their second straight weekly gain. Investors are hoping for a Santa Claus rally into the year end.\nDecember has been volatile. The S&P 500 fell as much as 12% from its October peak in early December before rebounding, with tech shares, especially Nvidia, driving much of the swings.",
-    "why": "The S&P 500 shapes the value of many pensions and savings, including those of UK investors with US shares."
+    "headline": "S&P 500 closes up 0.71% at 7,430.93 in the shortened Christmas Eve session",
+    "body": "The S&P 500 rose 0.71% to close at 7,430.93 on Thursday 24 December, the last completed trading session. US markets shut at 1pm Eastern time for the Christmas holiday and were closed on Christmas Day. They are also closed today, a Saturday, so no new session has taken place.\nThe Dow Jones Industrial Average gained 0.86% to finish at 50,539.15, and the Nasdaq Composite added 0.63% to reach 25,187.15, according to CNBC. Trading Economics gives the same Dow and S&P closes.\nBefore the session, the S&P 500 and Nasdaq were each more than 7% higher for the year, and the Dow more than 4% higher. Rising shares outnumbered falling ones in the S&P 500 by about four to one, according to FactSet.\nThe rally followed the extension of the US-China trade truce, announced on 23 December. Markets reopen on Monday 28 December.",
+    "why": "The S&P 500 shapes the value of many pensions and savings, including those held by UK investors."
    },
    {
-    "headline": "US shares rise in short session, S&P 500 up 0.71% at 7,430.93",
-    "body": "The S&P 500 closed up 0.71% at 7,430.93 on Christmas Eve, in a session cut short to 1pm Eastern. US markets are closed today.\nThe Dow rose 432.69 points, or 0.86%, to 50,539.15, and the Nasdaq gained 0.63% to 25,187.15.\nBoth the Dow and the S&P 500 gained almost 2% across the week, a second weekly rise in a row, and traders are talking about a Santa Claus rally, the tendency for shares to rise in the final days of a year.\nIt has been a bumpy month. The S&P 500 slid as much as 12% from its October high in early December, then recovered. Swings in tech shares, notably Nvidia, did much of the work.",
-    "why": "Movements in US shares affect global markets and many people's retirement savings."
+    "headline": "US shares rise in a half-day Christmas Eve session",
+    "body": "The S&P 500, which tracks 500 large US companies, closed up 0.71% at 7,430.93 on Christmas Eve. US markets shut at 1pm Eastern time and stayed closed on Christmas Day. Because today is Saturday, that remains the latest completed session. Trading resumes on Monday.\nThe Dow Jones Industrial Average, made up of 30 big US firms, rose 0.86% to 50,539.15. The Nasdaq Composite, which is weighted towards technology shares, added 0.63% to close at 25,187.15.\nThe S&P 500 and Nasdaq are each more than 7% higher so far this year, while the Dow is up more than 4%. On Christmas Eve, about four shares rose for every one that fell in the S&P 500.\nInvestors have been encouraged by the extension of the US-China trade truce, announced on 23 December.",
+    "why": "US share prices affect pension funds and investments held around the world."
    },
    {
-    "headline": "Wall Street ends higher before Christmas as S&P 500 gains 0.71%",
-    "body": "US shares ended higher in a shortened Christmas Eve session. The S&P 500 gained 0.71% to close at 7,430.93. Markets shut at 1pm Eastern and stay closed today.\nThe Dow Jones Industrial Average added 432.69 points, or 0.86%, to 50,539.15, while the tech-heavy Nasdaq rose 0.63% to 25,187.15.\nOver the week, the Dow and S&P 500 each rose by nearly 2%. That is their second weekly gain in a row, and investors hope for a so-called Santa Claus rally into the new year.\nDecember has been choppy. The S&P 500 fell by as much as 12% from its October peak early in the month before bouncing back, driven largely by swings in tech shares such as Nvidia.",
-    "why": "US share prices influence markets worldwide, including pensions invested in them."
+    "headline": "Wall Street ends a short Christmas Eve session higher",
+    "body": "Share prices in the United States ended higher on Christmas Eve. The S&P 500, an index that follows 500 big American companies, rose 0.71% to close at 7,430.93. The Dow Jones Industrial Average, which follows 30 large companies, gained 0.86% to 50,539.15. The Nasdaq Composite, which has many technology firms, rose 0.63% to 25,187.15.\nThe stock market shut early, at 1pm New York time, so traders could start the holiday. It stayed closed on Christmas Day and is closed today, so Thursday's close is still the latest.\nAll three indexes are up for the year. The S&P 500 and Nasdaq have each gained more than 7%, and the Dow more than 4%.\nA good mood about the extended trade truce between the US and China has helped. Trading starts again on Monday.",
+    "why": "Many pensions and savings plans are invested in US shares."
    },
    {
-    "headline": "US stocks rise on Christmas Eve, S&P 500 up 0.71%",
-    "body": "The main US share index, the S&P 500, rose 0.71% on Christmas Eve and closed at 7,430.93. The stock market shut early, at 1pm New York time, and is closed today for Christmas.\nThe Dow Jones, another index, rose 0.86% to 50,539.15. The Nasdaq, which has many tech firms, rose 0.63% to 25,187.15.\nFor the whole week the Dow and the S&P 500 went up by almost 2%. This was the second week in a row of gains. Some investors hope for a Santa Claus rally, which is when shares tend to rise at the end of the year.\nIt has been a bumpy December. Shares fell by about 12% from their October high, then recovered, with big tech firm Nvidia causing many of the swings.",
-    "why": "Share prices affect pensions and savings, and show how confident investors feel."
+    "headline": "American shares rose on Christmas Eve, ending a short trading day",
+    "body": "American share prices went up on Christmas Eve. The main measure, the S&P 500, rose by 0.71%. It finished the day at 7,430.93. This index follows the share prices of 500 of the biggest companies in the United States.\nTwo other well-known measures also rose. The Dow Jones went up 0.86% to 50,539.15. The Nasdaq, which has many technology companies, went up 0.63% to 25,187.15.\nThe stock market only opened for part of the day. It closed at 1pm in New York so people could celebrate Christmas. It was shut on Christmas Day and is shut today. The next trading day is Monday.\nOver the whole year, shares are higher. One reason for good feeling this week was that the US and China agreed to carry on with their trade truce, which keeps taxes on goods from rising.",
+    "why": "Share prices can change the value of pensions and savings."
    },
    {
     "headline": "US share prices went up on Christmas Eve",
-    "body": "The S&P 500 is a list of 500 big American companies and their share prices. On Christmas Eve it rose by 0.71% and closed at 7,430.93. The US stock market closed early and is shut today.\nTwo other measures also rose. The Dow went up 0.86% to 50,539.15. The Nasdaq went up 0.63% to 25,187.15.\nOver the whole week, the Dow and the S&P 500 each rose by nearly 2%. That is two good weeks in a row. Some people hope for a Santa Claus rally, when shares often rise at the end of the year.\nDecember has been bumpy. Share prices dropped by about 12% early in the month. Then they bounced back.",
-    "why": "Share prices show how confident investors are, and they affect people's savings."
+    "body": "Share prices in the United States went up on Christmas Eve. A share is a small piece of a company. When many companies' shares are worth more, an index, which is a score for a group of shares, goes up too.\nThe most watched score, the S&P 500, rose by 0.71%. It ended the day at 7,430.93. It follows 500 big American firms. The Dow Jones, which follows 30 firms, rose by 0.86%. The Nasdaq, which has lots of tech firms, rose by 0.63%.\nThe market closed early at 1pm in New York for the holiday. It is closed today too, so Monday is the next trading day.\nShares have risen this year overall. People were also pleased that the US and China agreed to keep their trade deal going. A trade deal is an agreement about the taxes charged on goods sold between countries.",
+    "why": "Lots of pensions are invested in shares, so these prices matter."
    },
    {
-    "headline": "US share prices rose on Christmas Eve",
-    "body": "A share is a small part of a company that people can buy. The S&P 500 follows the share prices of 500 large American companies. On Christmas Eve it rose by 0.71% and ended at 7,430.93. The market closed early, at 1pm in New York, and it is shut today.\nThe Dow and the Nasdaq, two other ways of tracking shares, also went up. The Dow rose 0.86% and the Nasdaq rose 0.63%.\nAcross the week, prices went up by almost 2%, which is two good weeks in a row. Some investors hope for a Santa Claus rally, when prices often rise as the year ends.\nIt was a bumpy December. Prices fell by about 12% early in the month and then recovered.",
-    "why": "Share prices show how confident investors feel, and they affect people's savings."
+    "headline": "Shares in big American companies rose on Christmas Eve",
+    "body": "Share prices in the United States rose a little on Christmas Eve. A share is a small part of a company, and people buy and sell them on the stock market. The most watched measure, the S&P 500, follows 500 of the biggest American companies. It went up by 0.71% and ended the day at 7,430.93.\nTwo other measures rose too. The Dow Jones, which follows 30 large companies, went up 0.86%. The Nasdaq, which has many technology firms, went up 0.63%.\nThe market closed early, at 1pm in New York, so that people could enjoy the holiday. It was shut on Christmas Day and is shut today, a Saturday. Trading starts again on Monday.\nShares have risen over the year as a whole. That matters because many pensions and savings are invested in them, so rising prices can make people's savings worth more.",
+    "why": "Many people's pensions and savings are linked to share prices."
    },
    {
-    "headline": "US share prices rose a little on Christmas Eve",
-    "body": "Shares are small parts of companies that people can buy. A big list of 500 American companies is called the S&P 500. On Christmas Eve its price went up by 0.71%. It ended at 7,430.93. The market closed early and is shut today.\nTwo other lists went up too. The Dow rose 0.86% and the Nasdaq rose 0.63%.\nOver the week, share prices rose by nearly 2%. That is the second good week in a row. Some people hope for a Santa Claus rally, when prices often rise at the end of the year.\nDecember was bumpy. Prices fell by about 12% early on, then climbed back up.",
-    "why": "Many people have savings tied to share prices, so these ups and downs matter."
+    "headline": "American company shares were worth more at the end of Christmas Eve",
+    "body": "A share is a tiny slice of a company. If you own a share, you own a bit of that company. People buy and sell shares in a place called the stock market. Prices go up and down every day.\nOn Christmas Eve, share prices in the United States went up. A score called the S&P 500 follows 500 of the biggest companies. It went up by 0.71%. That is a small rise, less than one penny in every pound. Two other scores, the Dow and the Nasdaq, went up too.\nThe market closed early so people could go home for Christmas. It was shut on Christmas Day and is shut today. It opens again on Monday.\nPrices have gone up over the year. Many grown-ups save money for the future by owning shares, so they like it when prices rise.",
+    "why": "Many people's savings are tied up in shares."
    },
    {
-    "headline": "American share prices went up on Christmas Eve",
-    "body": "A share is a tiny piece of a company. You can buy and sell shares. The S&P 500 shows the prices of 500 big American companies. On Christmas Eve it went up by 0.71%. The market closed early, and it is shut today for Christmas.\nTwo other lists went up too. The Dow went up by 0.86%. The Nasdaq went up by 0.63%.\nOver the whole week prices rose by nearly 2%. That is the second good week in a row.\nIt was a bumpy December. Early in the month prices dropped by about 12%. Then they rose again. Many grown-ups hope prices keep rising until the new year.",
-    "why": "People save money in shares, so it matters when prices go up or down."
+    "headline": "Prices of shares in big American companies rose a little",
+    "body": "What is a share? It is a very small piece of a company. People buy shares and hope they will be worth more later. The place where shares are bought and sold is the stock market.\nOn Christmas Eve, the prices of shares in 500 big American companies went up. They went up a little, by less than one penny in each pound. The market shut early that day so people could go home for Christmas. It was also shut on Christmas Day. It is closed today as well.\nTwo other groups of shares went up too. One has big, old firms. The other has lots of computer firms.\nThis year, prices have gone up overall. Some grown-ups keep their savings in shares. They like it when the prices rise, as their savings are then worth more.",
+    "why": "People can use savings in shares to plan for later in life."
    },
    {
-    "headline": "American share prices went up on Christmas Eve",
-    "body": "A share is a tiny piece of a company. If you own a share, you own a little bit of that company. People buy and sell shares at a place called the stock market.\nOn Christmas Eve the prices of shares in 500 big American companies went up a little. The market shut early so people could go home for Christmas. It is closed today.\nPrices went up two weeks in a row. But December was bumpy. Early in the month prices fell a lot, and then they climbed back up.\nSome grown-ups hope prices keep going up until the new year. They call it a Santa Claus rally.",
-    "why": "Lots of people save for the future by owning shares."
+    "headline": "Share prices in America went up a bit before Christmas",
+    "body": "Do you know what a share is? It is a tiny piece of a shop or a factory. Many people own little pieces of big companies. When the company does well, the pieces can be worth more.\nOn the day before Christmas, the shares of lots of American companies became worth a bit more. It was only a small rise. It was like a sweet jar getting one more sweet for every hundred.\nThe place where shares are bought is called the stock market. It closed early so that everyone could go home to be with their families. It was shut on Christmas Day, and it is shut today too. It opens again on Monday.\nThis year shares have grown in value. Grown-ups who save money in shares are pleased when that happens.",
+    "why": "It helps grown-ups who are saving money for later."
    },
    {
-    "headline": "American shares went up a little on Christmas Eve",
-    "body": "Imagine a big company is a giant pizza. A share is one tiny slice. People can buy and sell slices, and the price of a slice goes up and down.\nOn Christmas Eve, the price of slices in 500 big American companies went up a little. The place where people trade them closed early so everyone could go home for Christmas. It is shut today.\nPrices have gone up two weeks in a row. But December was wobbly, a bit like a wobbly bike ride. Early on prices dropped, then they climbed back up.\nSome grown-ups hope for more good news before the new year.",
-    "why": "Many families save money in shares for the future."
+    "headline": "The shop for shares shut early and prices were up",
+    "body": "Shares are tiny pieces of a company. A big place called the stock market is like a huge shop where grown-ups buy and sell them.\nOn the day before Christmas, the shop shut early so everybody could go home. Before it closed, shares in many American companies cost a little bit more than before. It is like a toy that cost one pound and now costs one pound and a few pennies.\nPeople watch a special score to see if prices are up or down. On Christmas Eve the score went up. That made many grown-ups happy.\nThe shop was shut on Christmas Day. It is shut today, too. It opens again on Monday.\nIf you keep a bit of your pocket money in a jar and it grows, that is a bit like a good day for shares.",
+    "why": "Some grown-ups save for the future this way."
    }
   ]
  },
  {
-  "id": "uk-borrowing-november-2026",
+  "id": "burnham-buses-fare-cap",
   "order": 3,
-  "topic": "Economy",
+  "topic": "Politics",
   "region": "United Kingdom",
-  "source": "Office for National Statistics",
-  "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+  "source": "GOV.UK",
+  "url": "https://www.gov.uk/government/news/all-aboard-for-the-holidays-extra-buses-to-help-people-get-out-and-about-this-christmas",
+  "headline": "Government funds extra Christmas buses as the £2 bus fare cap approaches",
   "terms": [
    {
-    "term": "Public sector borrowing",
-    "meaning": "The gap when the government spends more than it receives in tax and other income."
+    "term": "Fare cap",
+    "meaning": "A limit on the most a bus passenger can be charged for a single journey."
    },
    {
-    "term": "OBR",
-    "meaning": "The Office for Budget Responsibility, the official forecaster of public finances."
+    "term": "Department for Transport",
+    "meaning": "The government department responsible for transport policy in England."
    }
   ],
-  "headline": "UK government borrowing £8.7 billion in November, below official forecast",
   "levels": [
    {
-    "headline": "UK government borrowing £8.7 billion in November, below official forecast",
-    "body": "The UK government borrowed £8.7 billion in November 2026, according to the Office for National Statistics (ONS) figures published on 22 December. That was £1.1 billion, or 11.5%, less than in November 2025 and £0.6 billion below the forecast of the Office for Budget Responsibility (OBR).\nThe ONS also lowered its estimate for the month by £5.9 billion to reflect the freeze to the student loan repayment threshold announced in the November 2025 Budget.\nIn the financial year to November, borrowing reached £117.1 billion, which is £8.5 billion below the latest OBR forecast and 3.7% of GDP.\nNet debt stood at 95.8% of GDP at the end of November, 0.1 percentage points below the OBR's October forecast.",
-    "why": "Borrowing and debt shape how much room the government has for tax, spending and services."
+    "headline": "Government funds extra Christmas buses as the £2 bus fare cap approaches",
+    "body": "The Department for Transport has announced up to £5 million of government funding for extra buses over the holiday period, including on Boxing Day, to help people get out and about. The announcement comes ahead of the £2 bus fare cap coming into force on 1 January 2027.\nThe move is part of a run of Christmas-week announcements from Prime Minister Andy Burnham's government. Mr Burnham has been Prime Minister since 20 July 2026. On 23 December he published letters thanking emergency services workers, Armed Forces personnel, NHS staff and frontline carers.\nOn 21 December he visited a London homelessness charity, where officials said every area in England was confident of meeting his pledge to offer a route off the streets to everyone sleeping rough by Christmas.\nAll of these details come from government sources, so they reflect official messaging rather than independent checks.",
+    "why": "Cheaper and more frequent buses can make a real difference to household budgets, especially outside big cities."
    },
    {
-    "headline": "UK borrowing in November comes in below forecast at £8.7 billion",
-    "body": "Official figures from the ONS show the government borrowed £8.7 billion in November. That is 11.5% less than a year earlier and £0.6 billion below what the OBR, the official forecaster, expected.\nThe ONS cut its estimate for the month by £5.9 billion to reflect the freeze on the income level at which student loans are repaid, a measure from the November 2025 Budget.\nBorrowing for the financial year so far totals £117.1 billion, which is £8.5 billion lower than the OBR forecast and equal to 3.7% of the size of the economy.\nNet debt was 95.8% of GDP at the end of November, slightly lower than the forecaster predicted in October.",
-    "why": "The figures show whether the public finances are on track, which affects taxes and spending."
+    "headline": "Up to £5 million for extra holiday buses before the £2 fare cap begins",
+    "body": "The Department for Transport has said it will provide up to £5 million so more buses run over the Christmas and New Year period, including on Boxing Day. The aim is to help people get out and about during a time when services are often thin.\nThe funding comes just before the £2 bus fare cap takes effect on 1 January 2027. Under such a cap, the most a passenger pays for a single journey is limited.\nThe announcement sits alongside other Christmas-week government messages. Prime Minister Andy Burnham, in post since 20 July 2026, published thank-you letters on 23 December to emergency services, the Armed Forces, NHS workers and frontline carers.\nThese are government announcements, so they should be read as official statements rather than independent reporting.",
+    "why": "Bus services are a lifeline for many people who do not have a car."
    },
    {
-    "headline": "Government borrows less than expected in November",
-    "body": "The government borrowed £8.7 billion in November, the Office for National Statistics said. That was £0.6 billion less than the official forecaster had expected, and 11.5% lower than in November last year.\nThe ONS also reduced the figure for the month by £5.9 billion because of the freeze on the income level at which people start repaying student loans.\nSince April, the government has borrowed £117.1 billion. That is £8.5 billion less than forecast, and equal to 3.7% of the economy. The total national debt is 95.8% of the size of the economy.\nBorrowing means spending more than is raised in taxes. Lower borrowing gives ministers more room for tax and spending decisions.",
-    "why": "It shows how healthy the public finances are, which affects tax and spending."
+    "headline": "Extra buses over Christmas, and a £2 fare cap from 1 January",
+    "body": "The government is putting up to £5 million into extra bus services over the holidays, including on Boxing Day. The Department for Transport says it will help people get out and about at a time when many services are reduced.\nThe money comes shortly before a new £2 cap on bus fares starts on 1 January 2027. A fare cap means a single bus journey cannot cost more than a set price, here £2.\nIt is part of a series of Christmas announcements from the government of Prime Minister Andy Burnham, who took office on 20 July 2026. He also sent letters on 23 December to workers in the NHS, the emergency services, the Armed Forces and care.\nThe information comes from official government sources, not independent checks.",
+    "why": "Lower fares and more services can help people with the cost of getting to work, school and family."
    },
    {
-    "headline": "Government borrowed less than expected in November",
-    "body": "The government spends money on things like schools, hospitals and pensions. When it spends more than it collects in taxes, it borrows the difference. In November it borrowed £8.7 billion, according to the Office for National Statistics.\nThat was less than a year ago, and a little less than the official forecasters had expected.\nSince April, the government has borrowed £117.1 billion, which is £8.5 billion lower than forecast. The total debt it owes is about 95.8% of the size of the whole economy.\nThe figures were also adjusted for a freeze on the level of pay at which people start repaying student loans.\nBorrowing less gives the government more choice over taxes and spending.",
-    "why": "It shows whether the government can afford its plans without raising taxes."
+    "headline": "Government pays for extra holiday buses and promises £2 fares from 1 January",
+    "body": "The government will spend up to £5 million so that extra buses can run over the Christmas holidays, including on Boxing Day. It says the aim is to help people get out and about when buses are often few and far between.\nFrom 1 January 2027, a new £2 cap on bus fares will also begin. That means a single bus trip will not cost more than £2. The government hopes this will help people who rely on buses and are watching what they spend.\nThe announcement is one of several made over Christmas week by Prime Minister Andy Burnham's government. He became Prime Minister in July. He has also written thank-you letters to nurses, firefighters, soldiers and carers.\nThese facts come from the government itself.",
+    "why": "Buses help people reach work, school and friends without a car."
    },
    {
-    "headline": "The government borrowed less money than expected in November",
-    "body": "The government pays for schools, hospitals and pensions. It gets most of its money from taxes. When it spends more than it gets, it has to borrow money. This is called government borrowing.\nIn November it borrowed £8.7 billion. That is less than it borrowed a year ago. It is also a bit less than experts had guessed.\nSince April the government has borrowed £117.1 billion. That is £8.5 billion less than the experts expected.\nThe total debt is about 95.8% of the size of the economy. Think of it as a very large bill that has to be paid back over time.\nBorrowing less helps the government keep taxes down.",
-    "why": "It affects whether taxes go up or services get money."
+    "headline": "More buses for the holidays, and a £2 cap on fares is coming",
+    "body": "The government has said it will spend up to £5 million on extra buses over Christmas, including on Boxing Day. Many bus routes run less often on public holidays, which can leave people stuck at home. The money is meant to help.\nA new rule is also on the way. From 1 January 2027, a single bus fare will be capped at £2. That means you will never pay more than £2 for one journey, however far you go.\nThe news comes from the government of Prime Minister Andy Burnham, who has been in charge since July. This week he also wrote letters to thank NHS staff, carers, soldiers and the emergency services.\nThe details were published by the government, so they show its own view.",
+    "why": "It could save money for families who use buses a lot."
    },
    {
-    "headline": "The government borrowed less than expected in November",
-    "body": "The government pays for schools, hospitals, pensions and roads. Most of the money comes from taxes. When it spends more than it collects, it has to borrow the difference. This is called government borrowing.\nIn November the government borrowed £8.7 billion, according to the Office for National Statistics. That was less than in November last year and a little less than the official forecasters expected.\nSince April, it has borrowed £117.1 billion, which is £8.5 billion less than forecast. Its total debt is about 95.8% of the size of the economy.\nBorrowing less gives the government more choice. It could cut taxes or spend more, or it could simply need to borrow less in future.",
-    "why": "It affects whether taxes rise and how much is spent on public services."
+    "headline": "The government pays for more holiday buses and will cap fares at £2",
+    "body": "The government says it will pay for extra buses over the Christmas holidays, including on Boxing Day. It will spend up to £5 million. Buses often run less on public holidays, which can make it hard for people without a car to get around.\nFrom 1 January 2027, a new rule will also begin. A single bus journey will cost no more than £2. This is called a fare cap, and it means passengers know the most they will pay.\nThe announcements come from the government of Prime Minister Andy Burnham, who has led the country since July. This week he also wrote thank-you letters to NHS staff, care workers, the emergency services and the Armed Forces.\nThese details were published by the government itself, so they show its own account of events.",
+    "why": "Lower, predictable fares could help families who rely on buses."
    },
    {
-    "headline": "The government borrowed less money than experts expected",
-    "body": "The government needs money to pay for schools, hospitals and pensions. Most of it comes from taxes. If it spends more than it gets, it borrows the rest, like taking out a loan.\nIn November it borrowed £8.7 billion. That is less than last November, and a bit less than experts thought.\nSince April it has borrowed £117.1 billion in total. That is £8.5 billion less than the experts expected.\nAll the money the government owes is called debt. It is about as big as the whole economy.\nBorrowing less is good news for the government, because it can spend or cut taxes with more confidence.",
-    "why": "It helps decide whether taxes go up or down, and how much money schools and hospitals get."
+    "headline": "Extra holiday buses, and bus fares will be limited to £2",
+    "body": "The government says it will pay for extra buses to run over the Christmas holidays. It will spend up to £5 million. Some of the buses will run on Boxing Day. On holidays, buses often run less, so it can be hard to get out and see people.\nThe government has also made a rule about fares. From 1 January, one bus ride will cost no more than £2. This is called a fare cap. It means that you know the most you will have to pay.\nThe Prime Minister is Andy Burnham. A prime minister is the person who leads the government. This week he also wrote letters to say thank you to nurses, carers, soldiers and people who help in emergencies.\nThese facts come from the government, so they are its own news.",
+    "why": "People who use buses could pay less."
    },
    {
-    "headline": "The government borrowed less than people thought",
-    "body": "The government spends money on schools, hospitals and roads. Most of the money comes from taxes, which people pay. Sometimes the government spends more than it gets. Then it has to borrow money, like a loan.\nIn November the government borrowed £8.7 billion. That is a lot of money. But it is less than last year. It is also less than experts thought it would borrow.\nThe government also owes money from the past. This is called debt. The debt is nearly as big as everything the country makes in a year.\nBorrowing less is good news for the government.",
-    "why": "It helps decide how much money there is for schools and hospitals."
+    "headline": "Extra buses are coming for the holidays, and bus rides will cost £2 at most",
+    "body": "The government is paying for more buses over the Christmas holidays. It will spend up to £5 million. That is a lot of money. Some of the extra buses will run on Boxing Day, which is the day after Christmas. Usually fewer buses run then.\nFrom 1 January, there is also a new rule. A bus ride cannot cost more than £2. A rule like this is called a cap. It keeps the price from going too high.\nThe person in charge of the government is called the Prime Minister. His name is Andy Burnham. He wrote letters to say thank you to people who work at Christmas, like nurses and firefighters.\nThe news came from the government itself.",
+    "why": "Cheaper bus rides help families who do not have a car."
    },
    {
-    "headline": "The government borrowed less money than before",
-    "body": "The government is in charge of a lot of things, like schools and hospitals. They cost money. The money comes from taxes, which is money people pay.\nSometimes the government needs more money than it gets. So it borrows some. Borrowing means you have to give it back later.\nIn November it borrowed a big amount, £8.7 billion. But that is less than before. It is also less than people expected.\nThe government owes money from the past too. That is called debt. It is very big.\nBorrowing less is good, because there is less to pay back.",
-    "why": "The money you owe has to be paid back one day."
+    "headline": "There will be more buses at Christmas, and bus tickets will cost no more than £2",
+    "body": "Some people do not have a car. They use the bus to go to school, to work and to see their friends. At Christmas, there are fewer buses. That can be a problem.\nThe people who run the country have said they will pay for extra buses. They will give up to £5 million. A million is a very big number. Some buses will run on Boxing Day, the day after Christmas.\nThere is another change coming on 1 January. A bus ticket will never cost more than £2 for one trip. Think of it like a sweet shop that promises no sweet will cost more than £2.\nThe leader of the country is called the Prime Minister. He is Andy Burnham. He also said thank you to nurses and firefighters.",
+    "why": "Families can plan trips knowing the most they will pay."
    },
    {
-    "headline": "The government borrowed a bit less than it thought it would",
-    "body": "Imagine your school needs new books but has run out of money. It might borrow some money and promise to pay it back. The government does this too, but with far bigger sums.\nThe government pays for schools, hospitals and roads. It gets money from taxes. If it needs more, it borrows.\nIn November it borrowed a lot, but a bit less than people guessed. That is good news, like finding out you spent less pocket money than you feared.\nThe government still owes lots of money from before. It will take a long time to pay back.",
-    "why": "The less the government has to borrow, the easier it is to pay for things we all use."
+    "headline": "The government will help more buses to run, so people can go out",
+    "body": "Buses are big vehicles that take lots of people from one place to another. Many families use them to go to school, to the shops and to see their grandparents.\nAt Christmas, not many buses go out. So the people in charge of the country, called the government, will pay for more buses to run. They want everyone to be able to get out and about.\nThe government is also making a new rule that starts after New Year. A bus ride will never cost more than £2. It is like saying that the price of one ride is never more than two pound coins.\nThe leader of the government is called the Prime Minister. His name is Andy Burnham. He also wrote thank-you notes to nurses and firefighters.",
+    "why": "It means more people can visit family and friends."
    }
   ]
  },
  {
-  "id": "gilt-yields-bank-rate-hold",
+  "id": "uk-gilt-yields-borrowing",
   "order": 4,
   "topic": "Economy",
   "region": "United Kingdom",
   "source": "Trading Economics",
   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+  "headline": "UK 10-year gilt yield at 5.04% as borrowing runs £8.5 billion below forecast",
   "terms": [
    {
     "term": "Gilt",
     "meaning": "A bond issued by the UK government to borrow money."
    },
    {
-    "term": "Yield",
-    "meaning": "The return an investor gets on a bond, which rises when the bond's price falls."
+    "term": "OBR",
+    "meaning": "The Office for Budget Responsibility, the official forecaster of the public finances."
    }
   ],
-  "headline": "UK 10-year gilt yield around 5% as Bank of England holds rate at 4% after split vote",
   "levels": [
    {
-    "headline": "UK 10-year gilt yield around 5% as Bank of England holds rate at 4% after split vote",
-    "body": "The yield on UK 10-year government bonds, known as gilts, stood at 5.06% on 23 December, according to Trading Economics. That is 0.14 percentage points lower than a month earlier but 0.55 points higher than a year ago. The yield on a 30-year gilt auction eased to 5.57% on 24 December.\nThe Bank of England recently held its main interest rate at 4% in a 5-4 vote, after raising it by 0.25 percentage points in early November. A further rise in February remains possible.\nMarkets have been reacting to lower oil prices, as hopes grew of calmer relations with Iran, and to weaker than expected growth data. Lower government borrowing in November also helped.\nYields set the cost to the government of borrowing.",
-    "why": "Gilt yields influence government borrowing costs and, indirectly, mortgage rates."
+    "headline": "UK 10-year gilt yield at 5.04% as borrowing runs £8.5 billion below forecast",
+    "body": "The yield on UK 10-year government bonds, known as gilts, was 5.04% on 24 December, according to Trading Economics. That is 0.10 percentage points lower than a month earlier but 0.53 points higher than a year ago.\nA yield is the return an investor receives, and it rises when a bond's price falls. It sets the cost to the government of borrowing money by issuing bonds.\nPublic finance figures from the Office for National Statistics show cumulative borrowing in the financial year so far reached £117.1 billion. That is £8.5 billion below the projections of the Office for Budget Responsibility (OBR), the official forecaster.\nThe Bank of England held Bank Rate at 4% on 17 December in a 5-4 vote, and its minutes say a further rise early next year remains possible if energy-driven inflation persists.",
+    "why": "Gilt yields influence the government's borrowing costs and, indirectly, mortgage rates."
    },
    {
-    "headline": "Gilt yields stay near 5% after Bank of England keeps rates at 4%",
-    "body": "The yield on the 10-year gilt was 5.06% on 23 December, Trading Economics reports. It is down 0.14 points over a month but 0.55 points above a year ago. The 30-year gilt yield eased to 5.57% at an auction on 24 December.\nThe Bank of England held interest rates at 4% by a narrow 5-4 vote, after lifting them by a quarter of a point in early November. Another increase in February has not been ruled out.\nGilts have been helped by lower oil prices, which ease fears about inflation, by weaker than expected economic growth data and by borrowing in November that came in below forecast.\nThe yield is the return on a bond and moves opposite to its price.",
-    "why": "Higher yields cost the government more to borrow and can push up mortgage and loan rates."
+    "headline": "Gilt yields remain near 5% while public borrowing comes in below forecast",
+    "body": "UK 10-year gilt yields stood at 5.04% on 24 December. That is 0.10 percentage points below a month earlier, but still 0.53 points above where they were a year ago.\nGilts are bonds the government sells to raise money. The yield is the annual return buyers get. When demand falls, bond prices drop and yields rise, which makes it more expensive for the government to borrow.\nThe Office for National Statistics reports that borrowing for the financial year so far totals £117.1 billion. This is £8.5 billion lower than the Office for Budget Responsibility had forecast.\nThe Bank of England kept its rate at 4% on 17 December in a close 5-4 vote. It says another rise early in 2027 is possible if inflation, driven by energy prices, does not ease.",
+    "why": "Government borrowing costs feed through to the tax and spending choices open to ministers."
    },
    {
-    "headline": "UK government borrowing costs hover around 5% as interest rates stay at 4%",
-    "body": "The interest the UK government pays to borrow for ten years was about 5.06% on 23 December, according to Trading Economics. That is lower than a month ago but higher than a year ago. For 30 years, the rate eased to 5.57% at an auction on 24 December.\nThe Bank of England kept its main interest rate at 4%, with members of its committee split 5-4. It had raised the rate in early November, and another rise in February is still possible.\nBorrowing costs have eased as oil prices fell on hopes of calmer relations with Iran, and as growth figures came in weaker than expected.\nThese rates, known as gilt yields, matter because they set what the government pays on its debt.",
-    "why": "They affect the cost of government debt, and can feed through to mortgages and loans."
+    "headline": "UK government borrowing costs stay high, though the public finances look a little better",
+    "body": "The cost of UK government borrowing remains high. The yield on 10-year gilts, which are bonds issued by the government, was 5.04% on 24 December. It has fallen slightly over the past month but is still above the level of a year ago.\nThe yield is the return an investor gets for lending to the government. If investors want a higher return, the government pays more interest on what it borrows.\nThere is some better news on the public finances. Official figures show the government has borrowed £117.1 billion so far this financial year, which is £8.5 billion less than the Office for Budget Responsibility predicted.\nThe Bank of England has kept interest rates at 4%, but it says it could raise them again early next year if energy-driven inflation continues.",
+    "why": "Higher borrowing costs leave the government less room to spend or cut taxes."
    },
    {
-    "headline": "The cost of government borrowing stays high as interest rates are held at 4%",
-    "body": "The government borrows money by selling bonds, called gilts. Investors who buy them get a yearly return, called the yield. For a bond lasting ten years, the yield was about 5.06% on 23 December. That is lower than a month ago but higher than a year ago.\nThe Bank of England sets the main interest rate. It kept it at 4% in a close 5-4 vote. It raised the rate in early November, and it might raise it again in February.\nBorrowing costs have eased a little because oil prices have fallen, which helps keep prices down, and because economic growth was weaker than expected.\nWhen the government pays more to borrow, there is less left for other things.",
-    "why": "It affects how much the government pays on its debt, and can affect mortgages."
+    "headline": "The cost of government borrowing stays near 5%, but the government is borrowing less than expected",
+    "body": "The UK government borrows money by selling bonds called gilts. Investors who buy them earn a return called the yield. On 24 December the yield on 10-year gilts was 5.04%. That was a little lower than a month ago, but higher than a year ago.\nA high yield means borrowing is expensive for the government, because it has to pay investors more.\nThere is a bit of good news. Official figures show the government has borrowed £117.1 billion since April. That is £8.5 billion less than the official forecaster, the Office for Budget Responsibility, expected.\nMeanwhile, the Bank of England has kept interest rates at 4%. It says it might put them up again early next year if prices keep rising because of high energy costs.",
+    "why": "What the government pays to borrow can affect taxes, services and mortgages."
    },
    {
-    "headline": "The government is paying a lot to borrow money again",
-    "body": "When the government needs money, it sells bonds called gilts. Someone who buys a gilt is lending money to the government and gets paid a little extra every year. This extra is called the yield. For gilts that last ten years, the yield was about 5% on 23 December, which is higher than a year ago.\\nThe Bank of England sets the main interest rate, which is the cost of borrowing. It left the rate at 4%. The vote was close, 5 to 4. It raised the rate in early November and may do so again in February.\\nBorrowing costs have eased a little because oil is cheaper and the economy grew less than expected.\\nIf borrowing costs more, the government has less money left for other things.",
-    "why": "It affects how much the government can spend on things like schools, and can affect mortgages."
+    "headline": "It still costs the government a lot to borrow money, but it is borrowing less than expected",
+    "body": "Just like people, the government sometimes borrows money. It does this by selling bonds, called gilts. People and firms who buy them get paid interest. The rate of that payment is called the yield. On 24 December, the yield on a 10-year gilt was 5.04%. That is a little lower than a month ago, but higher than a year ago.\nWhen the yield is high, borrowing is dearer for the government. That can leave less money for things like schools or hospitals.\nThe government has borrowed £117.1 billion since April. That is £8.5 billion less than forecasters expected, which is good news.\nThe Bank of England is also keeping interest rates at 4%. It says it may raise them again if prices keep going up.",
+    "why": "The price of borrowing can change what the government can afford."
    },
    {
-    "headline": "Borrowing costs for the government are still high",
-    "body": "The government borrows money by selling bonds called gilts. People who buy a gilt get paid a little extra each year. This extra is called the yield. For ten-year gilts, it was about 5% on 23 December. That is higher than a year ago.\nThe Bank of England decides the main interest rate. This is the price of borrowing money. The Bank kept it at 4%. Its committee voted 5-4, so it was a close decision. It put the rate up in November and might do so again in February.\nBorrowing costs have gone down a little. Oil has got cheaper, and the economy grew less than people thought.\nWhen borrowing costs more, the government has less to spend on other things.",
-    "why": "The cost of government borrowing affects what it can spend on schools and hospitals, and can affect mortgages."
+    "headline": "The government is paying about 5% to borrow money, but borrowing less than expected",
+    "body": "The government borrows money by selling bonds called gilts. People and firms who buy them are paid interest. On 24 December, the rate on 10-year gilts, called the yield, was 5.04%. That is slightly lower than a month ago, but higher than a year ago.\nA high rate means borrowing is costly for the government, because it must pay more interest to the people it borrows from. That leaves less money for other things.\nThere is some better news. The government has borrowed £117.1 billion since April, which is £8.5 billion less than the official forecaster expected.\nThe Bank of England has also kept its own interest rate at 4%. It says it could raise it again early next year if prices keep going up because of energy costs.",
+    "why": "It affects how much the government can spend on services."
    },
    {
-    "headline": "The government is still paying a lot to borrow money",
-    "body": "When the government needs money, it sells bonds called gilts. People who buy them are lending money to the government. In return, they get a bit extra every year. This extra is called the yield. The yield on ten-year gilts was about 5% on 23 December.\nThe Bank of England decides the main interest rate. A higher rate makes borrowing cost more for everybody. The Bank kept the rate at 4%. Its members voted 5-4, so the decision was close. It might raise the rate in February.\nBorrowing costs have eased a bit. Oil has got cheaper, and the economy grew by less than expected.\nIf the government pays more to borrow, it has less for other things.",
-    "why": "It affects how much money is left for schools and hospitals, and can change mortgage costs."
+    "headline": "The government is borrowing less than expected, but borrowing is still costly",
+    "body": "The government spends more money than it gets from taxes. To fill the gap, it borrows. It does this by selling bonds called gilts. Anyone who buys one lends money to the government and gets paid interest.\nThe interest rate on these loans, called the yield, is now about 5% a year. That is quite high. It was a bit lower a month ago, but higher a year ago. The higher the rate, the more the government has to pay back.\nThere is one piece of good news. Since April, the government has borrowed £117.1 billion. That is £8.5 billion less than the experts guessed it would.\nThe Bank of England is keeping its interest rate at 4%. It may raise it again if prices keep rising.",
+    "why": "If borrowing costs more, there may be less money for schools and hospitals."
    },
    {
-    "headline": "The government still pays a lot to borrow money",
-    "body": "The government sometimes borrows money. It does this by selling bonds. A bond is a promise to pay the money back with a little extra. People who buy the bonds are lending the money.\nThe extra is about 5% each year. That is quite a lot. It is more than a year ago.\nThe Bank of England is in charge of interest rates. An interest rate is the price of borrowing money. The Bank kept the rate at 4%. Some of its team wanted a change, so the vote was close, 5 to 4.\nThings have got slightly cheaper to borrow, because oil costs less.\nPaying more to borrow leaves less for other things.",
-    "why": "If borrowing costs more, there is less money for schools and hospitals."
+    "headline": "The government has to pay quite a lot to borrow money",
+    "body": "When a family wants to buy a house, it often borrows money from a bank. The government borrows too, when it spends more than it gets from taxes. It does this by selling something called a gilt. A gilt is like an IOU. The buyer lends money and the government promises to pay it back with extra.\nThe extra is called interest. At the moment, the government pays about 5 pence extra each year for every pound it borrows for ten years. That is quite a lot.\nThe good news is that the government has borrowed less than experts thought this year. It has borrowed £117.1 billion. Experts had guessed £8.5 billion more.\nThe big bank in charge of money, the Bank of England, is also keeping its own rate at 4%.",
+    "why": "Money the government spends on interest cannot be spent on other things."
    },
    {
-    "headline": "The government is still paying a lot to borrow",
-    "body": "Sometimes the government has to borrow money. It asks people to lend it money. It promises to give it back with a little extra. The extra is called interest.\nRight now the extra is about 5 out of every 100 pounds each year. That is quite a lot.\nThe Bank of England is a special bank for the whole country. It decides how expensive borrowing is. This week it kept the price the same. Its team voted, and it was a close vote, 5 to 4.\nA bit of good news is that oil is cheaper now.\nIf borrowing costs more, there is less money left for other things.",
-    "why": "Borrowing costs affect how much money is left for things like schools."
+    "headline": "The country borrows money, and the cost is a bit high",
+    "body": "Sometimes you need to borrow something. Maybe you borrow a pen from a friend. You give it back later. The government does this with money. It borrows it from people and companies, and it promises to give it back with a little extra. The little extra is called interest.\nRight now, for every £100 the government borrows for ten years, it pays about £5 extra every year. That is more than a year ago. It is a bit less than last month.\nThere is some good news. The government has borrowed £117.1 billion this year. It is about £8.5 billion less than people had thought it would need.\nThe people who run the country have to be careful. Money used to pay back borrowing cannot be spent on other things.",
+    "why": "It affects how much money is left for things like schools."
    },
    {
-    "headline": "Borrowing money still costs the government quite a lot",
-    "body": "Imagine you borrow £100 from a friend. You promise to give it back with a little extra. That extra is like a thank-you, and it is called interest. The government borrows money in a similar way, but with much bigger amounts.\nRight now, the extra is about £5 for every £100 each year. That is quite a lot.\nA special bank called the Bank of England helps decide how big the extra should be. This week the bank kept it the same. Its team voted, and it was very close.\nThe more the government pays back in extras, the less it has for things like schools and hospitals.",
-    "why": "If borrowing costs a lot, there is less money for the things we all share."
+    "headline": "The country borrows money, and it costs a bit extra to do so",
+    "body": "Imagine you borrow a pound from a friend. You say, \"I will give you back a pound and 5 pence.\" The 5 pence is a thank-you for lending. This is called interest.\nThe government sometimes needs to borrow money to pay for things like schools, roads and hospitals. It borrows from people who are happy to lend it, and it pays them a bit extra back, just like in your game.\nRight now the extra is about 5 pence for every pound, each year. That is a bit high.\nThe good news is that the government has borrowed less than grown-ups thought it would this year.\nIf the government has to pay a lot extra, it has less left for other things, like the playground fund at school.",
+    "why": "Money for interest is money that cannot be used for other things."
    }
   ]
  },
@@ -290,6 +290,7 @@
   "region": "United Kingdom",
   "source": "Euronews",
   "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
+  "headline": "Burnham's ten-year 'Hope for Britain' plan would replace the Lords with a Senate of nations and regions",
   "terms": [
    {
     "term": "House of Lords",
@@ -300,209 +301,280 @@
     "meaning": "A chamber of a parliament; here, one representing the UK's nations and regions."
    }
   ],
-  "headline": "Burnham's ten-year 'Hope for Britain' plan would replace the Lords with a Senate of nations and regions",
   "levels": [
    {
     "headline": "Burnham's ten-year 'Hope for Britain' plan would replace the Lords with a Senate of nations and regions",
-    "body": "Prime Minister Andy Burnham launched his 'Hope for Britain' ten-year plan on 17 December and made a statement to the House of Commons the same day. Euronews reports that the blueprint rejects the post-Brexit status quo and would replace the unelected House of Lords with a Senate representing the UK's nations and regions.\nMr Burnham became Prime Minister on 20 July 2026, and promised on taking office to set out a ten-year plan to stabilise the country.\nThe reporting I found gives the main outline rather than full detail, and the proposals would need approval from Parliament before taking effect.\nThe House of Lords is the second chamber of Parliament, and most of its members are appointed rather than elected.",
-    "why": "Replacing the Lords would be one of the biggest changes to how the UK is governed in over a century."
+    "body": "Prime Minister Andy Burnham launched his 'Hope for Britain' ten-year plan on 17 December and made a statement to the House of Commons the same day. He has been Prime Minister since 20 July 2026 and promised on taking office to set out a long-term plan to stabilise the country.\nEuronews reports that the blueprint rejects the post-Brexit status quo and pledges to set out a preferred model for closer ties with the European Union before the next general election. It would also replace the unelected House of Lords with a Senate representing the UK's nations and regions.\nThe reporting available gives the main outline rather than the full detail. Any such change to Parliament would need approval from MPs and peers, and the Lords has historically been reluctant to vote itself out of existence.\nReplacing the Lords would be one of the biggest changes to how the UK is governed in over a century.",
+    "why": "It could reshape how laws are made and how the nations and regions of the UK are represented."
    },
    {
-    "headline": "Burnham sets out ten-year plan, with a Senate to replace the Lords",
-    "body": "On 17 December Prime Minister Andy Burnham launched his 'Hope for Britain' plan, a ten-year blueprint, and updated MPs in the Commons. According to Euronews, it rejects the post-Brexit status quo and would replace the unelected House of Lords with a Senate that represents the UK's nations and regions.\nHe took office on 20 July 2026 and promised at the time to produce a ten-year plan to stabilise the country.\nOnly the broad outline is available in the reports I found, and any change to the Lords would need the backing of Parliament.\nThe Lords is the second chamber of Parliament, and most of its members are appointed, not elected.",
-    "why": "It could reshape how laws are made and how the nations and regions are represented."
+    "headline": "Burnham's ten-year plan proposes a Senate in place of the House of Lords",
+    "body": "Prime Minister Andy Burnham set out his 'Hope for Britain' ten-year plan on 17 December, in a launch speech and a statement to MPs. He took office on 20 July 2026 and had promised a long-term plan to steady the country.\nAccording to Euronews, the plan rejects the current post-Brexit arrangements with the European Union. Mr Burnham says he will set out a preferred model for closer ties before the next general election. The plan would also abolish the unelected House of Lords and put a Senate in its place, representing the UK's nations and regions.\nThe reports describe the outline, not every detail. Changes of this size would need Parliament's approval, including from the Lords itself.\nIt would be among the largest changes to the UK's system of government in more than a hundred years.",
+    "why": "Changes to Parliament affect who makes the country's laws and how regions are heard."
    },
    {
-    "headline": "Prime Minister proposes new Senate to replace the House of Lords",
-    "body": "Prime Minister Andy Burnham has launched a ten-year plan called 'Hope for Britain'. He presented it on 17 December and spoke to MPs about it the same day. Euronews reports that it would replace the House of Lords, whose members are not elected, with a Senate representing the UK's nations and regions.\nMr Burnham became Prime Minister in July and promised to produce a long-term plan to stabilise the country. Reports say the plan also turns away from the post-Brexit status quo.\nThe full detail is not yet clear. Any change to the Lords would need Parliament to agree.\nThe Lords is the second chamber of Parliament, where laws are checked and amended.",
-    "why": "It could change who helps make the country's laws, and how the nations and regions are heard."
+    "headline": "The Prime Minister wants to replace the House of Lords with a Senate",
+    "body": "Prime Minister Andy Burnham has launched a ten-year plan called 'Hope for Britain'. He presented it on 17 December and spoke about it to the House of Commons that day. He has been Prime Minister since July.\nThe plan makes two big points, according to Euronews. First, it does not accept things as they are with the European Union since Brexit. Mr Burnham says that before the next general election he will say what kind of closer relationship he wants. Second, it would replace the House of Lords, whose members are mostly not elected, with a Senate. This would speak for the nations and regions of the UK.\nFull details are not yet clear. Parliament would have to agree to any change.\nIt would be a very big change to how the country is run.",
+    "why": "It could change how decisions are made in the UK."
    },
    {
-    "headline": "Prime Minister wants a new Senate instead of the House of Lords",
-    "body": "The Prime Minister, Andy Burnham, has put forward a ten-year plan called 'Hope for Britain'. He launched it on 17 December. Reports say it would replace the House of Lords with a new Senate. The Senate would speak for the different nations and regions of the UK.\nThe House of Lords is part of Parliament, where laws are checked and changed. Most of its members are not elected by voters.\nMr Burnham became Prime Minister in July. He said then that he would make a ten-year plan to steady the country.\nWe only know the broad idea so far. Parliament would have to agree before anything changed.",
-    "why": "It could change who makes the country's laws and how the regions have a say."
+    "headline": "Burnham's plan would swap the House of Lords for a Senate",
+    "body": "Prime Minister Andy Burnham has published a long-term plan for the country called 'Hope for Britain'. It covers ten years. He launched it on 17 December and told MPs about it in the House of Commons.\nTwo ideas stand out. One is about the European Union. Mr Burnham does not want to leave things as they are since Brexit. He says he will explain what kind of closer relationship he prefers before the next general election. The other idea is to get rid of the House of Lords and have a Senate instead. A Senate would include people who speak for the UK's nations and regions.\nWe do not yet know all the details. MPs and peers would need to agree before anything changed.\nThe House of Lords has existed for centuries, so replacing it would be a very big step.",
+    "why": "It would change who helps to make the laws that affect everyone."
    },
    {
-    "headline": "The Prime Minister has a ten-year plan, including a new Senate",
-    "body": "The Prime Minister, Andy Burnham, has shared a big plan for the next ten years. It is called 'Hope for Britain'. He launched it on 17 December.\nOne idea is to get rid of the House of Lords. This is a group of people in Parliament who check new laws. Most of them are chosen, not voted for. The plan would replace it with a Senate. A Senate would speak for the different parts of the UK, like England, Scotland, Wales and Northern Ireland, and the regions.\nMr Burnham became Prime Minister in July. We only know the main idea so far. Parliament would have to agree to any change.",
-    "why": "It could change who helps make the laws we all follow."
+    "headline": "The Prime Minister has a ten-year plan, and one idea is to replace the House of Lords",
+    "body": "The Prime Minister, Andy Burnham, has shared a plan for the next ten years. He calls it 'Hope for Britain'. He presented it on 17 December and spoke about it to MPs, the people elected to run the country's laws.\nOne idea in the plan is to get rid of the House of Lords. This is a group of people who check the laws that MPs make. Most of its members are not elected by voters. In its place there would be a new group called a Senate. It would speak for England, Scotland, Wales, Northern Ireland and the regions.\nAnother idea is about the European Union. Mr Burnham wants closer links. He says he will explain his plan before the next election.\nParliament would have to agree to these changes first.",
+    "why": "Who makes our laws affects everybody."
    },
    {
-    "headline": "The Prime Minister wants a Senate to replace the House of Lords",
-    "body": "The Prime Minister, Andy Burnham, has a plan for the next ten years called 'Hope for Britain'. He launched it on 17 December. Part of it is about Parliament, which is where the country's laws are made and checked.\\nParliament has two parts. One is the House of Commons, where MPs sit, and voters choose them. The other is the House of Lords, where most members are chosen and not voted for. The plan would replace the Lords with a Senate. The Senate would speak for the different nations and regions of the UK.\\nMr Burnham became Prime Minister in July. We only know the main idea so far. The rest of Parliament would have to agree before anything changed.",
-    "why": "It could change who helps make the country's laws."
+    "headline": "The Prime Minister wants to change the group that checks laws in the UK",
+    "body": "The Prime Minister is the leader of the government. The Prime Minister now is Andy Burnham. On 17 December he shared a plan for the next ten years. It is called 'Hope for Britain'.\nThe plan has a big idea. The UK has a group called the House of Lords. It checks the laws that are made by MPs. The people in it are mostly not chosen by voters. Mr Burnham wants to replace it with a Senate, a new group that would speak for all the different parts of the UK.\nHe also says he wants the UK to have closer links with the European Union again. He will say how before the next election.\nMPs and the Lords would have to say yes before anything changes.",
+    "why": "It would change how the UK is run for a long time."
    },
    {
-    "headline": "The Prime Minister wants a new group to replace the House of Lords",
-    "body": "The Prime Minister is Andy Burnham. He has a plan for the next ten years. It is called 'Hope for Britain'. He shared it on 17 December.\nParliament has two parts. One part is the House of Commons, where people we vote for sit. The other is the House of Lords. Most people in the Lords were chosen, not voted for. They check new laws.\nThe plan says the Lords should be replaced with a new group called a Senate. It would speak for the different parts of the UK.\nWe only know the main idea. Parliament must agree first. That could take a long time.",
-    "why": "It could change who helps make the rules for everyone."
+    "headline": "The Prime Minister has a big idea for how the country is run",
+    "body": "The UK has a group of people called the House of Lords. Their job is to look again at the laws that are made, to check they are good ones. Most of them were not picked by voters.\nThe Prime Minister, Andy Burnham, wants to change this. On 17 December he told people about a ten-year plan called 'Hope for Britain'. In it, he says the House of Lords should go. A new group called a Senate would take its place. It would have people who speak for England, Scotland, Wales, Northern Ireland and other parts of the country.\nHe also says he wants closer links with the countries of the European Union. He will explain how before the next election.\nThe MPs would need to agree. It is a very big change.",
+    "why": "It could change how fair and local our laws feel."
    },
    {
-    "headline": "The Prime Minister wants to change Parliament",
-    "body": "The Prime Minister is called Andy Burnham. He has a big plan for the next ten years. It is called 'Hope for Britain'.\nOne part of the plan is about Parliament, the place where people make the laws of the country. Parliament has two parts. In one part, people are voted for. In the other, called the House of Lords, most people were chosen and not voted for.\nThe Prime Minister wants to replace the House of Lords with a new group called a Senate. It would speak for all the different parts of the country.\nHe cannot do it alone. Parliament has to agree first.",
-    "why": "Laws affect everyone, so it matters who makes them."
+    "headline": "The leader of the country has a big plan for the next ten years",
+    "body": "The leader of the country is called the Prime Minister. At the moment it is Andy Burnham. He has made a plan for the next ten years. The plan has a name: 'Hope for Britain'.\nIn the UK, laws are made by a group of people called MPs. Another group, called the House of Lords, checks the laws. Most of the people in the Lords were not chosen by voters. Mr Burnham would like to change that. He wants a new group called the Senate. It would have people from all the parts of the UK, so that every place has a say.\nHe also wants to be friends with the countries nearby in Europe again.\nThe people who make laws have to say yes before anything changes.",
+    "why": "Everyone should have a say about the place they live."
    },
    {
-    "headline": "The Prime Minister wants to change who helps make laws",
-    "body": "The Prime Minister is the leader who helps run the country. His name is Andy Burnham. He has a big plan for the next ten years.\nIn our country, a group of people called Parliament makes the rules. One part of Parliament is called the House of Lords. The people in it were mostly chosen, and we did not vote for them.\nThe Prime Minister wants a new group instead. It is called a Senate. It would speak for all the different parts of the country.\nBut he cannot do it alone. The rest of Parliament must say yes first.",
-    "why": "The rules affect everyone, so it matters who makes them."
+    "headline": "The Prime Minister wants every part of the country to have a say",
+    "body": "A country has lots of parts. The UK has England, Scotland, Wales and Northern Ireland. Think of it like a school with four houses. Each house wants to be heard.\nThere is a group of grown-ups called the House of Lords. They help check the rules that the country makes. Most of them were not chosen by voters. The leader, called the Prime Minister, thinks that is not fair. He is called Andy Burnham.\nHe has a plan. He wants to swap the Lords for a new group called the Senate. It would have people from every part of the country, like a team captain from each house.\nHe also wants to be closer to countries in Europe. First, the grown-ups in charge have to say yes.",
+    "why": "Everyone likes to be listened to."
    },
    {
-    "headline": "The Prime Minister has a big idea for a new group of rule-makers",
-    "body": "Think of your school. It has rules, and some people help decide them. Our country is similar. A group called Parliament makes the rules.\nPart of Parliament is called the House of Lords. Most of its people were picked by others. Grown-ups did not get to vote for them. That is a bit like a class where some helpers were chosen by the teacher and not by the class.\nThe Prime Minister, Andy Burnham, wants a new group instead. It would speak for all the different places in the country.\nHe has to ask everyone else in Parliament first, and they might say no.",
-    "why": "The rules affect everyone, so we should all have a say."
+    "headline": "The Prime Minister has an idea for a team that listens to every part of the country",
+    "body": "Imagine your school has four houses, each with its own colour. The head teacher wants each house to have a say when the school makes rules.\nThe UK is a bit like that. It has four parts: England, Scotland, Wales and Northern Ireland. There is a group of grown-ups who check the country's rules. It is called the House of Lords. Most of the people in it were not picked by voters, which some people think is not fair.\nThe leader of the country is called the Prime Minister. His name is Andy Burnham. He has an idea. He wants a new group to replace the Lords, called a Senate. It would have people from every part of the country.\nFirst the grown-ups in charge have to agree.",
+    "why": "Everyone is happier when they are listened to."
    }
   ]
  },
  {
-  "id": "ukraine-christmas-truce",
+  "id": "france-election-dates-2027",
   "order": 6,
   "topic": "Politics",
   "region": "Europe",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+  "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
+  "headline": "France moves its 2027 presidential election to 11 and 25 April after May Day concerns",
   "terms": [
    {
-    "term": "Ceasefire",
-    "meaning": "An agreement to stop fighting for a period of time."
+    "term": "First round",
+    "meaning": "The first vote in a two-stage election, from which the top candidates go through."
    },
    {
-    "term": "Prisoner exchange",
-    "meaning": "A swap of captured soldiers or civilians between two sides in a war."
+    "term": "Élysée Palace",
+    "meaning": "The official residence and office of the French president."
    }
   ],
-  "headline": "Ukraine and allies urge Russia to extend fragile Christmas truce after deadly strikes",
   "levels": [
    {
-    "headline": "Ukraine and allies urge Russia to extend fragile Christmas truce after deadly strikes",
-    "body": "A fragile Christmas truce is holding in Ukraine, though both sides accuse each other of violations in frontline areas. Ukraine and Russia agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first began at 23:01 Kyiv time on 23 December and runs until late on Friday 25 December.\nIt began after Russian strikes killed at least 19 people, damaged the Red Cross's main Kyiv office and hit a building housing Canadian diplomats, prompting Canada to summon Russia's ambassador. President Zelenskyy said Russia fired nearly 30 ballistic missiles at Kyiv.\nKyiv and its allies want the truce extended into January. The Kremlin says it has not discussed that.\nThe truces were brokered by the US, alongside a prisoner exchange of 3,404 people.",
-    "why": "It is a rare pause in the war, and a test of whether wider talks are possible."
+    "headline": "France moves its 2027 presidential election to 11 and 25 April after May Day concerns",
+    "body": "The Élysée Palace has announced that France's 2027 presidential election will be held on Sunday 11 April for the first round and Sunday 25 April for the second round. The decision followed a new round of consultations with political forces.\nThe earlier plan, with dates of 18 April and 2 May, drew criticism because the second round would have fallen the day after the traditional May Day demonstrations on 1 May. Several candidates who hope to succeed President Emmanuel Macron had asked for the 11 and 25 April dates instead.\nThe new dates coincide with the spring school holidays, which run from 3 April to 2 May across France's three school holiday zones. That could affect turnout, though the reports do not say how.\nPresident Macron cannot stand again after serving two terms.",
+    "why": "France's presidential election will shape the country's role in Europe, NATO and the response to the war in Ukraine."
    },
    {
-    "headline": "Fragile Christmas truce holds in Ukraine as allies press Russia to extend it",
-    "body": "Ukraine and Russia agreed to three 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first started at 23:01 Kyiv time and lasts until late on 25 December. Both sides report violations along the front line, but President Zelenskyy said no missile strikes or large drone attacks had been recorded.\nThe truce followed heavy Russian strikes that killed at least 19 people, hit the Red Cross's main Kyiv office and damaged a building with Canadian diplomatic staff. Canada summoned Russia's ambassador.\nUkraine and Western allies want the pause extended into January. The Kremlin says it has not discussed it.\nThe US brokered the ceasefires, plus a prisoner swap of 3,404 people.",
-    "why": "A pause in fighting brings relief to civilians and shows whether more talks could follow."
+    "headline": "France brings forward its 2027 presidential election dates",
+    "body": "France will hold the first round of its 2027 presidential election on Sunday 11 April and the second round on Sunday 25 April. The Élysée Palace announced the change after a new set of consultations with political parties.\nThe original dates were 18 April and 2 May. They were criticised because the run-off would have come just after the May Day demonstrations on 1 May. Several candidates wanted 11 and 25 April.\nThe new dates fall within the spring school holidays, which run from 3 April to 2 May across the three school holiday zones in France.\nPresident Emmanuel Macron, who has served two terms, cannot run again. A field of candidates is competing to succeed him.",
+    "why": "The date can affect how many people vote and how campaigns are run."
    },
    {
-    "headline": "Christmas truce begins in Ukraine after deadly Russian strikes",
-    "body": "Ukraine and Russia have agreed three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first began late on 23 December, Kyiv time, and ends late tonight. Both sides say the other has broken the truce in places along the front, but President Zelenskyy said no missile strikes or major drone attacks had been recorded.\nRussian strikes just before it killed at least 19 people and hit the Red Cross's main Kyiv office. Canada called in Russia's ambassador after a building with Canadian diplomats was damaged.\nUkraine and its allies want the truce extended into January. The Kremlin says it has not discussed this.\nThe US arranged the truces and a swap of 3,404 prisoners.",
-    "why": "It brings a short break for civilians and could show whether more talks are possible."
+    "headline": "France changes the dates of its 2027 presidential election",
+    "body": "France has changed the dates for its next presidential election. The first round will now be held on Sunday 11 April 2027, and the second round on Sunday 25 April. The president's office, the Élysée Palace, announced it after talking to political parties.\nThe first plan was for 18 April and 2 May. People complained, because the second vote would have come right after 1 May, when there are traditional protest marches. Some candidates asked for the earlier dates.\nThe new dates fall during the spring school holidays. These run from 3 April to 2 May, depending on where in France you live.\nPresident Macron cannot stand again. Many people hope to take his place.",
+    "why": "Choosing a date can change how many people turn out to vote."
    },
    {
-    "headline": "A fragile Christmas ceasefire has started in Ukraine",
-    "body": "Russia and Ukraine have agreed to stop fighting for short periods over Christmas. There are three ceasefires, each lasting 48 hours, between 24 December and Orthodox Christmas on 6 January. The first one ends late today.\nBefore it began, Russian strikes killed at least 19 people in Ukraine. They also hit the main Kyiv office of the Red Cross. President Zelenskyy said no big missile or drone attacks had happened since the truce began. Each side says the other has broken the rules in some places.\nUkraine and its allies want the ceasefire to be longer. The Kremlin says it has not talked about that.\nThe US helped to arrange it, and also a swap of 3,404 prisoners.",
-    "why": "Even a short pause means fewer people are hurt or killed."
+    "headline": "France moves its presidential election to April",
+    "body": "France will vote for its next president in April 2027. The president's office has announced the dates. The first round will be on Sunday 11 April. The second round will be two weeks later, on Sunday 25 April. The top two candidates from the first round go into the second.\nThe earlier plan was for 18 April and 2 May. That was criticised, because the second vote would have been just after 1 May. On that day there are traditional marches and protests. Several candidates asked for the changed dates, and the government agreed after talking to the political parties.\nThe new dates are during the spring school holidays. These are from 3 April to 2 May, depending on the region.\nPresident Macron cannot run again.",
+    "why": "The result will affect how France works with the UK and the rest of Europe."
    },
    {
-    "headline": "Russia and Ukraine stop fighting for Christmas, but it is fragile",
-    "body": "Russia and Ukraine have been at war for years. For Christmas they agreed to stop fighting for short times. This is called a ceasefire. There are three, each lasting two days, between 24 December and 6 January, which is Christmas for many Orthodox Christians.\nBefore it began, Russian attacks killed at least 19 people. President Zelenskyy, Ukraine's leader, said things have been quiet since the truce began. But each side says the other has broken the rules in some places.\nUkraine and its friends want the quiet to last longer. Russia says it has not talked about that.\nThe US helped arrange it, and a swap of 3,404 prisoners.",
-    "why": "A pause in the war means people are safer, and it might lead to more talks."
+    "headline": "France has picked new dates for choosing its next president",
+    "body": "In France, people vote to choose their president. The next vote is in 2027. The government has now said when it will happen. The first vote is on Sunday 11 April. The second vote is on Sunday 25 April. There are two votes because many people stand in the first one. Only the best two candidates go on to the second.\nThe government first planned 18 April and 2 May. But the second date was close to 1 May. On that day, many people march in the streets. People did not like that idea. Some of the people hoping to win asked for different dates.\nThe new dates are in the spring school holidays. President Macron has been president for two terms. He cannot stand again.",
+    "why": "France is a close neighbour of the UK, so its leader matters to us."
    },
    {
-    "headline": "Russia and Ukraine pause their war for Christmas",
-    "body": "Russia and Ukraine have been at war for years. For Christmas they agreed to stop fighting for short periods. This is called a ceasefire. There are three of them, and each lasts two days. They run from 24 December until 6 January, which is Christmas for many Orthodox Christians.\\nJust before the first ceasefire, Russian attacks killed at least 19 people. Since it began, Ukraine's president, Volodymyr Zelenskyy, says there have been no big missile or drone attacks. But each side says the other has broken the rules in a few places.\\nUkraine and its allies want the break to be longer. Russia has not agreed. The US helped to arrange it, along with a swap of 3,404 prisoners.",
-    "why": "Every day without fighting is a day fewer people are hurt."
+    "headline": "France will choose its next president on 11 April, with a second vote on 25 April",
+    "body": "France has decided when it will vote for its next president. The first vote will be on Sunday 11 April 2027, and the second on Sunday 25 April. There are two votes because many candidates stand. If no one is chosen in the first, the top two face each other in the second.\nThe first plan was 18 April and 2 May. People complained that the second vote would come the day after 1 May, when there are traditional marches in the streets. Some candidates asked for the earlier dates, and the president's office agreed after talking to the political parties.\nThe new dates fall in the spring school holidays, which run from 3 April to 2 May in different parts of France.\nPresident Emmanuel Macron has served two terms and cannot stand again, so France will have a new leader.",
+    "why": "France is a close neighbour, and its leader affects Europe."
    },
    {
-    "headline": "A short Christmas break in the fighting in Ukraine",
-    "body": "Russia and Ukraine are at war. For Christmas they agreed to stop fighting for a short time. This is called a ceasefire. There are three ceasefires, and each lasts two days. They run until 6 January, which is Christmas for many Orthodox Christians.\nJust before the first one, Russian attacks killed at least 19 people. Since then, Ukraine's leader, President Zelenskyy, says it has been quiet. But both sides say the other has broken the rules a little.\nUkraine and its friends would like the quiet to last longer. Russia says it has not talked about that.\nThe two sides also swapped 3,404 prisoners.",
-    "why": "People in Ukraine get a little safety, and talks might follow."
+    "headline": "France will choose a new president in April 2027",
+    "body": "In France, the leader of the country is called the president. People vote for the president. The current president is Emmanuel Macron. He cannot stand again, so a new person will be chosen in 2027.\nThe government has just said when the votes will take place. The first vote will be on Sunday 11 April. The second one will be on Sunday 25 April. There are two votes because a lot of people try to win. After the first vote, only two are left for the second vote.\nThe first plan had later dates. But the second date would have come just after 1 May. On that day there are marches in the streets. People complained, so the dates were changed.",
+    "why": "The French president has an important voice in Europe."
    },
    {
-    "headline": "A short pause in the war in Ukraine",
-    "body": "Russia and Ukraine are fighting a war. For Christmas they agreed to stop for a little while. This is called a ceasefire.\nThey agreed to stop for two days at a time, three times. The last one ends around 6 January, which is Christmas for many people in the east of Europe.\nJust before it began, Russian attacks killed at least 19 people. Now it is much quieter. But both sides say the other has broken the rules a little.\nUkraine and its friends want the pause to last longer. Russia says it has not talked about that yet.\nThe two sides also swapped many prisoners.",
-    "why": "When fighting stops, fewer people get hurt."
+    "headline": "France has decided when it will pick its next leader",
+    "body": "France is a country next to ours, across the sea. It has a leader called a president. The president is picked by voters. The leader now is called Emmanuel Macron, but he is not allowed to stay after two terms. So France will pick a new one.\nThe voting is in April 2027. The first vote is on Sunday 11 April. If nobody wins by enough, there is a second vote on Sunday 25 April. Only the top two people can be in it.\nThe government first planned for later days. Many people did not like that, because it was just after a day when people march in the streets. So the days were changed.",
+    "why": "A new leader in France can change how Europe works together."
    },
    {
-    "headline": "The war in Ukraine stops for a short time",
-    "body": "Ukraine and Russia are two countries that are at war. For Christmas they said they would stop fighting for a short while. This is called a ceasefire.\nThey will stop for two days, then again, then again. It lasts until 6 January, which is Christmas for many people in that part of the world.\nBefore it began, a lot of people were hurt in attacks. Now it is much quieter. But both sides say the other has not kept the rules perfectly.\nUkraine wants the quiet to last longer. Russia has not said yes.\nThe two sides also swapped many prisoners, who went home.",
-    "why": "When the fighting stops, people are safer."
+    "headline": "France will choose a new leader in the spring",
+    "body": "France is a country in Europe. It is not far from the UK. The leader of France is called the president. People in France choose the president by voting.\nThe president now is Emmanuel Macron. He cannot stay for ever. Soon people will vote for a new president. The votes will take place in April next year. There will be a first vote on 11 April. After that there may be a second vote on 25 April, with only two people left to pick between.\nThe date was first set for a bit later. Some people said that was not a good idea, because it came after a day of marches. So the date was moved.\nSpring school holidays are happening then too.",
+    "why": "We live next to France, so its choices matter to us too."
    },
    {
-    "headline": "The fighting in Ukraine stops for Christmas",
-    "body": "Two countries, Ukraine and Russia, are in a big fight called a war. For Christmas they agreed to stop for a little while. Imagine two groups arguing in the playground, and a teacher says, 'Take a break for two days.' That is a ceasefire.\nIt is quiet now, mostly. But each side says the other has not kept the rules perfectly.\nUkraine and its friends would like the break to be longer. Russia has not said yes yet.\nThe two sides also swapped prisoners, so many people could go home to their families.",
-    "why": "When the fighting stops, children and families are safer."
+    "headline": "France will vote for a new leader in April",
+    "body": "Sometimes a class chooses a class captain. Everyone votes. Then the captain stays for a while, and later, there is a new vote.\nFrance has a leader too. He is called the president. His name is Emmanuel Macron, and soon he has to stop. So the people in France will vote for a new one.\nThe vote will take place in April next year. First, many people try to win. Everyone votes for one. Then only two are left. A week later, everyone votes again and one of the two wins. In France, the votes will be on 11 April and 25 April.\nThe grown-ups first chose a different day, but some people did not like it, so they changed it.",
+    "why": "A new leader will make new choices."
    }
   ]
  },
  {
-  "id": "us-china-trade-truce-july-2027",
+  "id": "un-interim-secretary-general-pollard",
   "order": 7,
-  "topic": "Economy",
-  "region": "Asia",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+  "topic": "Politics",
+  "region": "Global",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+  "headline": "UN appoints Catherine Pollard as interim secretary-general after 11 failed Security Council votes",
   "terms": [
    {
-    "term": "Tariff",
-    "meaning": "A tax on goods imported from another country."
+    "term": "Secretary-general",
+    "meaning": "The head of the United Nations' administration and its main public voice."
    },
    {
-    "term": "Rare earths",
-    "meaning": "Minerals used in electronics and other technology, which China mostly supplies."
+    "term": "Security Council",
+    "meaning": "The UN body with the main say on international peace and security, with five permanent members."
    }
   ],
-  "headline": "US and China extend trade truce by six months, to 10 July 2027",
   "levels": [
    {
-    "headline": "US and China extend trade truce by six months, to 10 July 2027",
-    "body": "The United States and China have extended their trade truce by six months, to 10 July 2027. The truce had been due to expire on 10 January 2027. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced it on 23 December, saying it avoids unnecessary disruption to the economy while the US intensifies efforts to restore critical industries.\nThe deal dates from the October 2025 meeting in Busan: Washington eased trade restrictions, while Beijing relaxed curbs on critical mineral exports and pledged to buy more US farm products. Existing tariffs stay in force, and the US expects China to keep supplying rare earths.\nIt is the second extension since September. Risks remain, including Reuters reporting that China is weighing new rare earth restrictions in response to US chip legislation.",
-    "why": "The world's two largest economies keep trading on stable terms, which affects prices and supply chains everywhere."
+    "headline": "UN appoints Catherine Pollard as interim secretary-general after 11 failed Security Council votes",
+    "body": "Catherine Pollard, a Guyanese diplomat aged 66, was sworn in on 23 December as the United Nations' interim secretary-general. The General Assembly approved a two-month term for her, beginning on 1 January.\nThe appointment was needed because the Security Council has still not agreed on a successor to Antonio Guterres. It has held 11 unsuccessful votes since July. The Council's resolution did not set out her responsibilities during the interim period, but said she should not be considered a candidate for the permanent post.\nMs Pollard has worked at the UN since 1989 and is currently under-secretary-general for management strategy, policy and compliance, overseeing the organisation's budget. Mr Guterres praised her, saying he had worked with her for the last 10 years.\nShe would be the first woman to head the UN in its 81-year history. This detail comes from a single Euronews report.",
+    "why": "The UN needs a leader to run its work, from peacekeeping to humanitarian aid, while governments argue over a permanent choice."
    },
    {
-    "headline": "US and China agree six more months of trade truce",
-    "body": "The US and China have extended their trade truce by six months, to 10 July 2027. It was due to run out on 10 January. Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the move on 23 December.\nThe truce rests on a deal struck in Busan in October 2025. The US eased some trade restrictions, and China relaxed its limits on exports of critical minerals and agreed to buy more American farm goods. Current tariffs stay in place.\nThis is the second extension since September. Tensions continue over chips: Reuters reported that China is considering broad new rare earth restrictions in response to US legislation aimed at limiting its access to advanced chips.",
-    "why": "It keeps trade between the two biggest economies stable for now, which affects prices worldwide."
+    "headline": "Catherine Pollard named interim UN secretary-general amid a deadlock over Guterres's successor",
+    "body": "The United Nations has appointed Catherine Pollard, 66, a Guyanese diplomat, as interim secretary-general. She was sworn in on 23 December. The General Assembly approved a two-month term starting on 1 January.\nThe stopgap arrangement follows a deadlock in the Security Council, which has voted 11 times since July without agreeing on a successor to Antonio Guterres. The Council said Ms Pollard must not be considered for the permanent job, though it did not spell out her duties in the interim period.\nShe has been at the UN since 1989 and is currently the under-secretary-general who handles management strategy, policy and compliance, including the budget. Mr Guterres said he had worked closely with her for ten years.\nShe would be the first woman to lead the UN in its 81 years. The details come from one Euronews report.",
+    "why": "A leaderless UN would struggle to coordinate aid, peacekeeping and diplomacy."
    },
    {
-    "headline": "US and China extend trade truce until July 2027",
-    "body": "The US and China have agreed to extend their trade truce by six months, until 10 July 2027. It would otherwise have ended on 10 January. The announcement was made on 23 December by US Treasury Secretary Scott Bessent and trade representative Jamieson Greer.\nThe truce follows a deal reached in October 2025, under which the US eased some trade restrictions and China relaxed limits on exports of key minerals and promised to buy more US farm products. Tariffs remain in place for now.\nIt is the second extension since September. But there are warning signs, with reports that China may tighten rules on rare earths in response to US moves on computer chips.",
-    "why": "Stable trade between the two biggest economies helps keep prices steady around the world."
+    "headline": "The UN picks a temporary leader because countries cannot agree on a permanent one",
+    "body": "The United Nations has chosen Catherine Pollard as its temporary secretary-general. She is 66 and comes from Guyana. She was sworn in on 23 December, and her two-month term begins on 1 January, after the General Assembly approved it.\nA temporary leader is needed because the Security Council has not agreed who should replace Antonio Guterres. It has voted 11 times since July without success. The Council has said Ms Pollard cannot be a candidate for the permanent job.\nShe has worked at the UN since 1989 and now looks after its budget and management. Mr Guterres praised her, saying they have worked together for ten years.\nShe will be the first woman in charge of the UN in its 81-year history. This comes from one news report.",
+    "why": "The UN still needs a leader while countries decide who should take the permanent role."
    },
    {
-    "headline": "US and China extend trade truce for six months, to July 2027",
-    "body": "The US and China have agreed to extend their trade truce by six months, until 10 July 2027. It was due to end on 10 January. Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced it on 23 December.\\nIn a trade dispute, countries put taxes called tariffs on each other's goods. The truce comes from a deal made in October 2025. The US eased some trade restrictions, and China relaxed limits on selling key minerals and agreed to buy more US farm products. The tariffs already in place remain.\\nThis is the second extension since September. There are still risks, such as reports that China could limit exports of rare earths if the US keeps restricting its access to computer chips.",
-    "why": "It keeps trade between the two biggest economies steadier, which affects prices around the world."
+    "headline": "The UN names a temporary head, the first woman to lead it",
+    "body": "The United Nations has a new temporary leader. She is Catherine Pollard, a 66-year-old diplomat from Guyana. She took her oath on 23 December. Her two-month term starts on 1 January. The General Assembly, where all member countries have a vote, agreed to it.\nThe UN needs a stand-in because the Security Council cannot agree on who should take over from Antonio Guterres. The Council has held 11 votes since July and none has worked. It said Ms Pollard cannot try to get the permanent job.\nShe has worked at the UN since 1989. Her current job is looking after its money and management. Mr Guterres said he has worked with her for ten years.\nShe is the first woman to lead the UN in its 81 years. We have only one news report for this.",
+    "why": "The world's biggest meeting place for countries still needs someone in charge."
    },
    {
-    "headline": "US and China agree to keep their trade truce going for six more months",
-    "body": "The US and China have agreed to extend their pause in a trade fight by six months. The truce will now last until 10 July 2027. It was meant to end on 10 January.\nA trade fight like this is when countries put taxes, called tariffs, on each other's goods. The truce comes from a deal made in October 2025. The US eased some rules, and China agreed to sell more key minerals and buy more American farm products. The tariffs that are already in place stay.\nThis is the second time the truce has been extended since September. But there are still worries, because China may limit exports of some minerals after the US acted on computer chips.",
-    "why": "Trade fights between big countries can make everyday goods cost more."
+    "headline": "The United Nations has a temporary leader, and she is a woman for the first time",
+    "body": "The United Nations, or UN, is a group of almost every country in the world. It tries to keep the peace and to help people in need. It has a leader, called the secretary-general. The leader now is Antonio Guterres, but he is leaving.\nThe countries have not been able to agree on who should take over. A small group of them, called the Security Council, has voted 11 times since July. None of the votes picked someone.\nSo the UN has chosen a temporary leader. Her name is Catherine Pollard. She is 66 and from Guyana. She has worked for the UN since 1989. Her job as leader will start on 1 January and last two months.\nShe is the first woman to lead the UN in its 81 years.",
+    "why": "The UN helps countries to work together instead of fighting."
    },
    {
-    "headline": "The US and China keep their trade truce for six more months",
-    "body": "The US and China are the two biggest economies in the world. They have been arguing about trade. They put taxes, called tariffs, on each other's goods. A few months ago they agreed to a truce, which means a pause in the fighting.\nThe truce was going to end on 10 January. Now it will last until 10 July 2027. The US agreed to ease some rules. China agreed to keep selling important minerals and to buy more American farm food.\nThe tariffs that were already there will stay.\nNot everything is calm, though. China may limit some minerals if the US keeps blocking its computer chips.",
-    "why": "When the two biggest economies argue, prices of everyday things can go up."
+    "headline": "The UN names Catherine Pollard as a temporary leader, the first woman in the role",
+    "body": "The United Nations has named Catherine Pollard as its temporary leader, called the interim secretary-general. She is 66 and from Guyana. She took her oath on 23 December, and her two-month term begins on 1 January. All member countries in the General Assembly agreed to the choice.\nA stand-in is needed because the Security Council, the UN's most powerful group, cannot agree on who should replace Antonio Guterres. It has voted 11 times since July without success. It said Ms Pollard cannot be a candidate for the permanent job.\nShe has worked at the UN since 1989, and now looks after its budget and management. Mr Guterres said they have worked together for ten years.\nShe is the first woman to lead the UN in its 81 years. This comes from one news report.",
+    "why": "The UN needs someone in charge while countries decide on a permanent leader."
    },
    {
-    "headline": "The US and China agree to carry on their trade truce",
-    "body": "The US and China are two very big countries. They have been arguing over trade. Each put taxes, called tariffs, on things sold from the other country. Taxes like this can make things in shops cost more.\nThey agreed to a pause in the argument, called a truce. It was going to end in January. Now it will last until July 2027.\nChina agreed to keep selling some important minerals. These are used to make phones and other gadgets. The US agreed to ease some rules.\nBut it is not totally calm. China is thinking about limiting minerals if the US keeps blocking its computer chips.",
-    "why": "Trade fights can make phones, clothes and food cost more."
+    "headline": "The UN has a stop-gap leader because countries cannot agree on a long-term one",
+    "body": "The United Nations, or UN, is a group where most of the world's countries work together. It tries to keep the peace and help people in trouble. Its main leader is called the secretary-general. Antonio Guterres has been in the job, but he is about to leave.\nSome important countries have to agree on who should take over. They have tried 11 times since July and have not managed it.\nSo for now the UN has picked a temporary leader. She is Catherine Pollard, from the country of Guyana. She is 66 and has worked at the UN since 1989. She will lead for two months from 1 January.\nShe will be the first woman ever to lead the UN. It has been going for 81 years.",
+    "why": "The UN helps countries to talk instead of fight."
    },
    {
-    "headline": "America and China agree to carry on with their trade truce",
-    "body": "America and China are the two biggest economies in the world. They have been arguing about trade. Each has put taxes, called tariffs, on the other's goods. These taxes can make things in the shops cost more.\\nThey agreed to pause the argument. This is called a truce. It was going to end in January, but now it will last until July 2027. China will keep selling some key minerals that are used in phones and other gadgets, and will buy more American farm food. The US eased some rules.\\nThe tariffs that were already there will stay.\\nIt is not totally calm. China may limit its minerals if the US keeps blocking its computer chips.",
-    "why": "Trade arguments between big countries can make everyday things cost more."
+    "headline": "A group of countries has chosen a temporary leader",
+    "body": "Lots of countries work together in a group called the United Nations. It helps to keep the peace. It also helps people who are hungry or hurt. The person in charge is called the secretary-general.\nThe person in charge now is leaving. The countries have to choose someone new. But a small, important group of them cannot agree. They have voted 11 times, and still they cannot decide.\nSo the countries have picked a stand-in leader for a short time. Her name is Catherine Pollard. She comes from a country called Guyana. She is 66 years old. She has worked for the UN for a long time, since 1989. She will lead for two months, starting on 1 January.\nNo woman has ever led the UN before.",
+    "why": "It keeps the group of countries running while they decide."
    },
    {
-    "headline": "America and China keep their trade truce going",
-    "body": "America and China are two huge countries. They sell things to each other, like clothes, phones and food. But they have been arguing. Each one put extra taxes on the other's goods. This makes things more expensive.\nThey agreed to stop the argument for a while. This is called a truce. It was going to end in January. Now it will last until July 2027.\nChina keeps selling special minerals that are used in phones. America lets some things be sold more easily.\nBut there are still some worries. They could argue again about computer chips.",
-    "why": "When big countries argue about trade, the things we buy can cost more."
+    "headline": "The world's countries have a new temporary boss",
+    "body": "Imagine a big club that nearly all the countries in the world belong to. It is called the United Nations. It tries to stop wars and to help people. The boss of the club is called the secretary-general.\nThe boss is leaving. The countries have to choose a new one. A few of them are in charge of the choice, and they have tried 11 times. They could not agree.\nThey did not want the club to have no boss. So they chose a stand-in. Her name is Catherine Pollard. She is from Guyana. She will be boss for only two months from 1 January. She has worked at the UN for a very long time.\nShe is the first woman to be the boss of the club.",
+    "why": "A club needs someone in charge."
    },
    {
-    "headline": "America and China agree to keep the peace in their trade fight",
-    "body": "Imagine two big countries are two shopkeepers who swap things. America and China swap lots of things, like toys and phones. But they got cross and charged each other extra money for the things they sold.\nThen they agreed to take a break from the quarrel. It is called a truce. It was going to end soon. Now it will last until July 2027.\nBut it is a bit wobbly, like a truce between friends in the playground. They could still argue again about computer chips.\nWhen the two shopkeepers get along, toys and phones stay cheaper for everyone.",
-    "why": "When big countries get along, things in the shops cost less."
+    "headline": "The big club of countries has a stand-in boss",
+    "body": "Think about your class. If your teacher is away, a different teacher comes in for a short time. That teacher is called a supply teacher. They keep the class going until the real teacher is back or a new one arrives.\nThe United Nations is a very big club that nearly all countries belong to. It has a leader, who is leaving. The countries have tried to pick a new leader again and again. They have tried 11 times, and they cannot agree.\nSo they have chosen a stand-in leader, just like a supply teacher. Her name is Catherine Pollard. She comes from Guyana. She will do the job for two months. She has worked at the UN for many years.\nShe is the first woman ever to lead it.",
+    "why": "Someone needs to look after the club in the meantime."
+   }
+  ]
+ },
+ {
+  "id": "japan-record-defence-budget",
+  "order": 8,
+  "topic": "Economy",
+  "region": "Asia",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+  "headline": "Japan's cabinet approves a record defence budget of more than 13.4 trillion yen",
+  "terms": [
+   {
+    "term": "Defence budget",
+    "meaning": "The amount a government plans to spend on its armed forces in a year."
+   },
+   {
+    "term": "Stealth strike capability",
+    "meaning": "Weapons designed to reach targets without being easily detected."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Japan's cabinet approves a record defence budget of more than 13.4 trillion yen",
+    "body": "Japan's cabinet approved a record draft defence budget on Friday 25 December for the 2027 fiscal year. It is worth more than 13.4 trillion yen, or about €77.3 billion, and is nearly 50% higher than the 9 trillion yen set for 2026.\nSpending is weighted towards drones and stealth strike capability. The draft sets aside 400 billion yen to develop and mass-produce drones for reconnaissance, targeting and attack. It contains no money for research into a nuclear-powered submarine, and Prime Minister Sanae Takaichi said her government will decide by March 2028 whether to pursue one.\nIt is the first year of a five-year defence programme covering fiscal 2027 to 2031, which involves a 54% rise on the previous 43 trillion yen level. Another report says annual military spending would reach about 20 trillion yen, around 3% of GDP, by 2031, short of the 3.5% or more that Washington has requested.\nChina, Russia and North Korea have reacted adversely. The draft still needs parliamentary approval.",
+    "why": "Japan is among the world's largest economies, so a big rise in military spending affects regional security and public finances."
+   },
+   {
+    "headline": "Japan approves a record draft defence budget focused on drones",
+    "body": "Japan's cabinet has approved a record draft defence budget for the 2027 fiscal year. It exceeds 13.4 trillion yen (about €77.3 billion), almost 50% more than the 9 trillion yen budgeted for 2026. The cabinet approved it on Friday 25 December.\nA large share goes to drones and stealth strike capability. The draft includes 400 billion yen to develop and mass-produce drones for reconnaissance, targeting and attack. There is no funding yet for research into a nuclear-powered submarine. Prime Minister Sanae Takaichi said a decision on that will come by March 2028.\nThe budget is the first year of a five-year plan for fiscal 2027 to 2031. Annual spending could reach around 20 trillion yen, or about 3% of GDP, by 2031. Washington has asked for 3.5% or more.\nChina, Russia and North Korea have reacted negatively. Parliament must still approve the budget.",
+    "why": "It signals how quickly Asia's security situation is changing and what governments are willing to pay for defence."
+   },
+   {
+    "headline": "Japan plans record military spending, with drones a priority",
+    "body": "Japan's government has agreed a record draft budget for defence in the year ahead. The cabinet approved it on 25 December. It is worth more than 13.4 trillion yen, about €77.3 billion. That is almost half as much again as the 9 trillion yen set for this year.\nMuch of the money is for drones and for weapons that can hit targets without being easily spotted. About 400 billion yen is set aside for drones. There is nothing in this budget for research on a nuclear-powered submarine. Prime Minister Sanae Takaichi says her government will decide by March 2028.\nThe budget is the start of a five-year plan. By 2031 yearly spending could reach about 3% of the country's economic output. The US has asked for 3.5% or more.\nChina, Russia and North Korea have reacted badly. Parliament still has to approve it.",
+    "why": "Defence spending affects taxes, public services and how safe the region feels."
+   },
+   {
+    "headline": "Japan's government has agreed to spend a record amount on defence",
+    "body": "Japan has agreed to spend more on its armed forces than ever before. The government's cabinet approved the plan on 25 December. The budget for the coming year is more than 13.4 trillion yen, which is about €77.3 billion. Last year's was 9 trillion yen, so this is a jump of nearly 50%.\nA lot of the money will go on drones, which are aircraft with no pilot on board, and on long-range weapons that are hard to detect. It does not include money for a submarine powered by nuclear energy. The Prime Minister, Sanae Takaichi, says she will decide that by March 2028.\nThis is the first year of a five-year plan. By 2031 the country could be spending about 3% of what it earns each year on defence.\nChina, Russia and North Korea are not happy about it.",
+    "why": "It shows how worried many countries are about security."
+   },
+   {
+    "headline": "Japan will spend a lot more on its armed forces",
+    "body": "Japan's government has agreed to spend a record amount on its army, navy and air force. The plan was approved on 25 December. For the coming year, it comes to more than 13.4 trillion yen. That is about €77.3 billion. It is nearly half as much again as this year's 9 trillion yen.\nA big part of the money is for drones, which are flying machines without a pilot, and for weapons that are hard for others to spot. There is no money yet for a nuclear-powered submarine. The Prime Minister, Sanae Takaichi, says she will decide that by March 2028.\nThe plan is the first year of a five-year plan. By 2031 Japan could be spending about 3% of its yearly income on defence.\nChina, Russia and North Korea do not like the news.",
+    "why": "Countries spend more on defence when they feel less safe."
+   },
+   {
+    "headline": "Japan agrees its biggest ever defence budget, with a big focus on drones",
+    "body": "Japan's government has agreed to spend more on defence than ever before. The cabinet approved the budget on 25 December. It is more than 13.4 trillion yen, or about €77.3 billion, for the year ahead. That is nearly 50% more than the 9 trillion yen budgeted for this year.\nA lot of the money is for drones, which are aircraft without a pilot on board, and for weapons that can strike targets without being easily seen. About 400 billion yen is for drones. There is no money yet for a nuclear-powered submarine. The Prime Minister, Sanae Takaichi, says she will decide by March 2028.\nThis is the first year of a five-year plan. By 2031 Japan could be spending around 3% of its yearly economic output on defence.\nChina, Russia and North Korea have reacted badly. Parliament must still agree.",
+    "why": "It shows how much countries are spending to feel safe."
+   },
+   {
+    "headline": "Japan will spend nearly half as much again on its armed forces",
+    "body": "A budget is a plan for how to spend money. Japan has made a new budget for its armed forces. The leaders agreed to it on 25 December. It is the biggest ever. The money comes to more than 13.4 trillion yen. That is about €77.3 billion. This year's budget was 9 trillion yen.\nA lot of the money is for drones. A drone is a small aircraft that flies without anyone inside it. The plan also includes weapons that are hard to see. A nuclear-powered submarine is not included yet. The Prime Minister, Sanae Takaichi, will decide about that later.\nThe plan is for five years.\nChina, Russia and North Korea are unhappy about it. Japan's parliament still has to say yes.",
+    "why": "Armies cost money that could be spent on other things."
+   },
+   {
+    "headline": "Japan is going to spend a lot more money on its army, navy and air force",
+    "body": "Japan is a country in Asia, made of islands. It has an army, a navy and an air force. Each year its government makes a plan for how much to spend on them. The plan is called a defence budget.\nThis year, the government has agreed to the biggest one it has ever made. It is nearly half as much again as last year's. The money is for things like drones, which fly without a pilot. A nuclear submarine is not in the plan yet.\nThe plan lasts for five years. The leader, Prime Minister Sanae Takaichi, says it will make Japan safer.\nNot everyone agrees. China, Russia and North Korea do not like it. The Japanese parliament has to say yes before it is final.",
+    "why": "A country's choices about safety can worry its neighbours."
+   },
+   {
+    "headline": "Japan is planning to spend more on staying safe",
+    "body": "A country has people who keep it safe. They are soldiers, sailors and pilots. They need ships, planes and other equipment, and that costs money.\nJapan is a country made of islands in Asia. Its leaders have just agreed to spend more on keeping the country safe than ever before. They will spend nearly half as much again as last year. A lot of the money is for drones, which are little aircraft that fly without a pilot.\nThe leader of Japan is called the Prime Minister. Her name is Sanae Takaichi. She says the plan is needed. Some other countries, like China and North Korea, do not like it.\nThe grown-ups who make laws in Japan still have to say yes.",
+    "why": "It is a big choice about how to spend lots of money."
+   },
+   {
+    "headline": "Japan will spend more money on keeping people safe",
+    "body": "Imagine your school wants to buy new things to keep everyone safe. It could be new gates, or more people to help in the playground. That costs money. The school has to decide how much to spend.\nA country does the same. Japan is a country made of islands. Its leaders have agreed to spend more money than ever before on the people who keep it safe. That includes its soldiers, sailors and pilots.\nSome of the money is for drones. They are small aircraft that fly without a pilot inside.\nThe leader is called Prime Minister Sanae Takaichi. Some other countries are not pleased about this. The people who make laws in Japan still have to agree.",
+    "why": "Money spent on one thing cannot be spent on another."
    }
   ]
  },
  {
   "id": "hormuz-tankers-oil-prices",
-  "order": 8,
+  "order": 9,
   "topic": "Economy",
   "region": "Middle East",
   "source": "Euronews",
   "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+  "headline": "Iran says tankers hit mines in Hormuz as Brent crude trades around $90 a barrel",
   "terms": [
    {
     "term": "Brent crude",
@@ -513,67 +585,209 @@
     "meaning": "A narrow sea passage between Iran and Oman through which much of the world's oil is shipped."
    }
   ],
-  "headline": "Iran says tankers hit mines in Hormuz while oil falls after Trump rules out immediate military action",
   "levels": [
    {
-    "headline": "Iran says tankers hit mines in Hormuz while oil falls after Trump rules out immediate military action",
-    "body": "Iran's Revolutionary Guard said on 23 December that three tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. It said the ships were using routes it called unauthorised and had US air cover. The US Central Command and the UK maritime trade body UKMTO had not commented. Euronews also reports that four tankers were said to have been hit.\nOil prices fell after President Trump said he had no plans for imminent military action against Iran. Brent crude dropped 2% to $92.06 a barrel and West Texas Intermediate fell 1.7% to $82.92.\nPrices remain volatile. Brent was above $117 in late October, and had fallen to $83.17 by mid-December before rebounding. Analysts see a looming surplus, while Saudi Arabia cut output by more than 10% in November.",
-    "why": "The Strait of Hormuz carries a large share of the world's oil, so attacks there can push up petrol and energy bills."
+    "headline": "Iran says tankers hit mines in Hormuz as Brent crude trades around $90 a barrel",
+    "body": "Iran's Revolutionary Guard said on 23 December that three tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. Euronews later reported Iran saying four tankers were hit. The Guard said the ships were using routes it called unauthorised and had US air cover. US Central Command and the UK maritime trade body UKMTO had not commented in the coverage found.\nOil prices fell after President Trump said he had no plans for imminent military action against Iran. Brent crude gained 3.6% to $93.90 on 22 December, then fell. Trading Economics put it at $90.80 on 24 December.\nPrices remain volatile. Brent was above $117 in late October and near $83 in mid-December. It is on course for an annual gain of over 40%, its biggest since 2021, amid disruption linked to the US-Iran conflict. Analysts expect oversupply next year.",
+    "why": "The Strait of Hormuz carries a large share of the world's oil, so attacks there can raise petrol and energy bills."
    },
    {
-    "headline": "Tanker blasts in Hormuz as oil falls on Trump's comments",
-    "body": "Iran's Revolutionary Guard said three tankers exploded after hitting sea mines in the Strait of Hormuz on 23 December. It said the vessels were using unauthorised routes with US air cover. The US military and UKMTO had not commented at the time.\nOil prices fell when President Trump said he had no plans for imminent military action against Iran. Brent crude was down 2% at $92.06 a barrel, and US benchmark West Texas Intermediate was down 1.7% at $82.92.\nPrices have swung widely. Brent topped $117 in late October and was $83.17 in mid-December, before bouncing back. Analysts expect a surplus of oil to emerge, and Saudi Arabia cut output by more than 10% in November.",
-    "why": "Attacks on shipping can raise the price of oil, and so of petrol, heating and many goods."
+    "headline": "Tanker blasts in the Strait of Hormuz keep oil prices volatile",
+    "body": "Iran's Revolutionary Guard said on 23 December that three tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. Euronews has since reported Iran saying four tankers were hit. Iran says the ships took routes it called unauthorised and were under US air cover. US Central Command and UKMTO had not commented in the reports available.\nOil prices dropped after President Trump said he had no plans for new military action against Iran. Brent crude rose 3.6% to $93.90 on 22 December, then fell back to about $90.80 on 24 December.\nPrices have swung widely. Brent was above $117 in late October and about $83 in mid-December. It is heading for a gain of more than 40% this year, its largest since 2021, as the US-Iran conflict disrupts supply. Analysts still expect a surplus next year.",
+    "why": "Energy prices feed into petrol, heating bills and UK inflation."
    },
    {
-    "headline": "Oil prices fall even as Iran reports more tanker explosions in Hormuz",
-    "body": "Iran's Revolutionary Guard says three tankers exploded and caught fire after hitting sea mines in the Strait of Hormuz. It said they were on unauthorised routes with US air cover. The US military and UKMTO had not commented.\nDespite this, oil prices fell after President Trump said he had no plans for immediate military action against Iran. Brent crude fell 2% to $92.06 a barrel. West Texas Intermediate, the US benchmark, fell 1.7% to $82.92.\nIt has been a volatile few months. Brent was above $117 in late October and had dropped to $83.17 by mid-December. Analysts expect too much oil in the market soon, and Saudi Arabia cut its output by more than 10% in November.",
-    "why": "Oil prices feed into what people pay for petrol, heating and food."
+    "headline": "Oil stays near $90 after tankers hit mines in the Strait of Hormuz",
+    "body": "Iran said on 23 December that tankers had exploded and caught fire in the Strait of Hormuz after hitting sea mines. First it said three ships, and later reports said four. The Revolutionary Guard, part of Iran's military, said the ships were using routes it called unauthorised and were protected by US aircraft. No comment from the US military or the UK shipping body was found.\nOil prices fell when President Trump said he had no plans to attack Iran straight away. Brent crude, the main international price, had jumped 3.6% to $93.90 on 22 December, then eased to about $90.80 by 24 December.\nPrices have been very bumpy. Brent topped $117 in late October and sank to about $83 in mid-December. It is up more than 40% this year. Experts think there will be too much oil next year.",
+    "why": "Attacks on shipping can push up fuel and energy costs for households."
    },
    {
-    "headline": "Oil prices fall after Trump rules out immediate action on Iran",
-    "body": "Oil prices fell on 23 December after President Trump said he had no plans for imminent military action against Iran. Brent crude, the main international price, dropped 2% to $92.06 a barrel. West Texas Intermediate, the US benchmark, fell 1.7% to $82.92.\\nThe fall came even though Iran's Revolutionary Guard said three tankers exploded and caught fire after hitting sea mines in the Strait of Hormuz, the narrow sea passage through which much of the world's oil is shipped. The US military had not commented.\\nPrices have swung widely in recent weeks. Analysts expect there may soon be a surplus of oil, and Saudi Arabia cut its output by more than 10% in November.",
-    "why": "The price of oil influences what we pay for petrol, heating and many goods."
+    "headline": "Oil prices swing as ships are damaged in a key sea route",
+    "body": "Iran's Revolutionary Guard says tankers hit sea mines and caught fire in the Strait of Hormuz on 23 December. The strait is a narrow stretch of sea between Iran and Oman, and a lot of the world's oil travels through it. Iran said three ships were hit. Later reports said four. It said the ships were on routes it had not allowed and had US air cover. The US military and a UK shipping body had not responded in the reports found.\nOil prices fell after President Trump said he did not plan to attack Iran right away. The price of Brent crude, the main global benchmark, was about $90.80 a barrel on 24 December.\nIt has gone up and down a lot. It was above $117 in October and about $83 in December. For the whole year it is up more than 40%.",
+    "why": "When oil costs more, petrol, flights and heating can cost more as well."
    },
    {
-    "headline": "Oil gets cheaper after Trump says no immediate attack on Iran",
-    "body": "The Strait of Hormuz is a narrow stretch of sea near Iran. A lot of the world's oil travels through it on ships called tankers. Iran says three tankers hit sea mines there and caught fire. The US military had not said anything about this.\nStill, the price of oil went down. President Trump said he had no plans for an attack on Iran soon. Brent crude, the main world oil price, fell 2% to $92.06 a barrel. The US price fell to $82.92.\nPrices have jumped around a lot. They were above $117 in October. Experts think there may soon be more oil than the world needs.",
-    "why": "The price of oil affects what we pay for petrol, heating and many goods."
+    "headline": "Ships were hit by sea mines near Iran, and the price of oil is bumpy",
+    "body": "Iran says some oil tankers hit sea mines and caught fire on 23 December. A sea mine is a hidden bomb in the water. It happened in the Strait of Hormuz, a narrow sea route next to Iran. A big share of the world's oil travels through it by ship. At first Iran said three ships were hit. Later reports said four.\nIran said the ships were on routes it had not agreed to, and that US aircraft were guarding them. Nobody from the US military has said anything in the reports we found.\nThe price of oil went down when President Trump said he was not planning to attack Iran at once. A barrel of the main kind, called Brent, cost about $90.80 on 24 December.\nOil has cost more this year, by over 40%.",
+    "why": "Oil makes the fuel that we use to travel and heat our homes."
    },
    {
-    "headline": "Oil prices drop after Trump says there is no plan to attack Iran right now",
-    "body": "A lot of the world's oil is carried on big ships through a narrow sea passage near Iran, called the Strait of Hormuz. Iran says three of these tankers hit mines in the sea and caught fire. Nobody from the US military has said anything yet.\nBut the price of oil still went down. This is because President Trump said the US had no plan to attack Iran soon. A barrel of the main kind, Brent, cost $92.06, which is 2% less.\nPrices have been bouncing around. In October a barrel cost more than $117. Experts say there could soon be more oil than people need.",
-    "why": "Oil prices change what we pay for petrol, heating and food."
+    "headline": "Oil tankers were damaged near Iran, and oil is still costing a lot more than last year",
+    "body": "Iran says some oil tankers hit mines in the sea and caught fire on 23 December. A mine is a hidden bomb in the water. The ships were in the Strait of Hormuz, a narrow sea route next to Iran. A large share of the world's oil travels through it. At first Iran said three ships were hit. Later reports said four.\nIran said the ships were on routes it had not allowed, and that US aircraft were guarding them. The US military and a UK shipping body had not said anything in the reports we found.\nThe price of oil fell when the US President, Donald Trump, said he was not planning to attack Iran straight away. A barrel of Brent oil cost about $90.80 on 24 December.\nOil is up by more than 40% this year, which helps explain why petrol and energy bills have been higher.",
+    "why": "Higher oil prices can make fuel and energy more expensive for families."
    },
    {
-    "headline": "Oil gets cheaper after the US says it won't attack Iran soon",
-    "body": "Oil is used to make petrol for cars. A lot of it goes on big ships called tankers. Many of them sail through a narrow sea near Iran. Iran says three tankers hit mines in the sea and caught fire.\nStill, the price of oil went down. The US President, Donald Trump, said he did not plan to attack Iran soon. This made people less worried. A barrel of oil now costs about $92. That is 2% less than before.\nThe price has been going up and down a lot. It was over $117 in October. Experts think there will soon be more oil than people need.",
-    "why": "When oil is cheaper, petrol and heating can cost less."
+    "headline": "Oil tankers were damaged near Iran, and oil costs a lot more this year",
+    "body": "Oil is a liquid that is dug from under the ground. It is turned into fuel for cars, planes and heating. A lot of it is moved around the world in big ships called tankers.\nOn 23 December, Iran said some tankers hit mines in the sea and caught fire. A mine is a hidden bomb. The ships were in a narrow stretch of water called the Strait of Hormuz. Much of the world's oil goes through it. Iran said three ships were hit. Later it was reported that four were.\nThe price of oil dropped when the US President, Donald Trump, said he was not about to start a fight with Iran. A barrel now costs about $90. This year it has gone up by over 40%.",
+    "why": "A higher oil price can mean higher costs for everyone."
    },
    {
-    "headline": "Oil gets cheaper because Iran news sounds calmer",
-    "body": "Oil is used to make petrol for cars. A lot of oil travels on big ships called tankers through a narrow sea near Iran. Iran says three tankers hit mines in the sea and caught fire. Mines are hidden bombs that float or sit under the water. The US military has not said anything about this yet.\\nStill, the price of oil went down. The American president said he did not plan to attack Iran soon, and that made people less worried. Oil now costs about $92 a barrel, which is 2% less.\\nIn October it was over $117, so it has come down a long way. Experts think there could soon be more oil than the world needs.",
-    "why": "Cheaper oil can mean cheaper petrol and heating."
+    "headline": "Ships carrying oil were damaged, and oil costs more than last year",
+    "body": "Oil is dug from the ground and made into fuel. Ships carry it all over the world. Some of these ships are called tankers.\nIn a narrow part of the sea near Iran, a few tankers were damaged. Iran says they hit mines, which are hidden bombs in the water, and caught fire. People first said three ships were hit. Later they said four. This is a very important place, because a lot of the world's oil goes through it.\nWhen the oil is harder to move, it costs more. But the price went down a bit when the US President said he would not attack Iran right now.\nA barrel of oil costs about $90. At the start of the year it was much cheaper. That is why petrol costs more.",
+    "why": "Fuel prices change what we pay to get around."
    },
    {
-    "headline": "Oil gets cheaper after good news about Iran",
-    "body": "Oil is what makes petrol for cars. A lot of oil is carried on big ships. Many of them sail through a narrow bit of sea near Iran. Iran says three ships hit mines in the sea and caught fire.\nBut the price of oil went down anyway. The US leader said he did not plan to attack Iran soon. That made people less worried.\nOil is now about $92 for a barrel. That is a little less than before. In October it was over $117, so it has come down a lot.\nWhen oil is cheaper, petrol and heating can cost less.",
-    "why": "Cheaper oil can mean cheaper petrol."
+    "headline": "Some ships were damaged, and fuel is costing more money",
+    "body": "Cars, buses and planes need fuel. Fuel comes from something called oil, which is found deep in the ground. Ships carry the oil around the world.\nThere is a very narrow bit of sea near a country called Iran. A lot of the world's oil ships have to go through it. Last week some ships there were damaged. Iran said they hit mines. A mine is a bomb hidden in the water. The ships caught fire.\nWhen oil ships are in danger, the price of oil can go up. The price went down a little when the US President said he did not want to fight Iran just now.\nOil costs more than it did last year. That means petrol costs more, and so do some other things.",
+    "why": "It can change how much we pay for fuel and heating."
    },
    {
-    "headline": "Oil gets cheaper after calmer news about Iran",
-    "body": "Cars need petrol, and petrol comes from oil. Oil is carried on huge ships across the sea. Many of them go through a narrow bit of water near Iran. Iran says three ships hit mines there and caught fire. Mines are hidden bombs in the sea.\nBut the price of oil went down. The American leader said he did not plan to attack Iran soon, so people felt a little calmer. Think of a playground where everyone relaxes when the grown-up says there is no trouble.\nCheaper oil can mean cheaper petrol for cars and cheaper heating for homes.",
-    "why": "Cheaper oil can help families spend less on petrol and heating."
+    "headline": "Ships that carry fuel got into trouble, and fuel costs more",
+    "body": "Think of a very narrow corridor at school that everyone has to walk through to get to lunch. If something blocks it, everyone is late and upset.\nThere is a corridor like that in the sea near a country called Iran. Ships carrying oil, which is used to make fuel, must pass through it. Last week, some ships were damaged there. Iran said they hit hidden bombs in the water.\nWhen the corridor is not safe, oil can cost more. Oil is what we use to make the fuel for cars and buses and to heat homes.\nSome grown-ups said they would not start a fight, so the price went down a little. But oil still costs more than last year.",
+    "why": "Oil can make things cost more at the petrol station."
+   }
+  ]
+ },
+ {
+  "id": "ukraine-christmas-truce",
+  "order": 10,
+  "topic": "Politics",
+  "region": "Europe",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+  "headline": "Russia and Ukraine accuse each other of breaking a fragile Christmas ceasefire",
+  "terms": [
+   {
+    "term": "Ceasefire",
+    "meaning": "An agreement to stop fighting for a period of time."
+   },
+   {
+    "term": "Prisoner exchange",
+    "meaning": "A swap of captured soldiers or civilians between two sides in a war."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Russia and Ukraine accuse each other of breaking a fragile Christmas ceasefire",
+    "body": "Russia and Ukraine accused each other of breaching their fragile Christmas ceasefire on 25 December, while President Putin said it holds, according to Euronews. Ukraine and Russia agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first began at 23:01 Kyiv time on 23 December and runs until late on Friday 25 December.\nIt began after Russian strikes killed at least 19 people, damaged the Red Cross's main Kyiv office and hit a building housing Canadian diplomats, prompting Canada to summon Russia's ambassador. President Zelenskyy said Russia fired nearly 30 ballistic missiles at Kyiv.\nKyiv and its allies want the truce extended into January. The Kremlin says it has not discussed that. The truces were brokered by the US, alongside a prisoner exchange of 3,404 people.\nIt is a rare pause in the war, and a test of whether wider talks are possible.",
+    "why": "A lasting pause in the fighting could save lives and open the way to peace talks."
+   },
+   {
+    "headline": "Fragile Christmas truce in Ukraine tested by claims of violations",
+    "body": "Ukraine and Russia have each accused the other of breaking their Christmas ceasefire, while President Putin says it is holding, Euronews reports. The two sides agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first started at 23:01 Kyiv time on 23 December and ends late on 25 December.\nIt followed Russian strikes that killed at least 19 people, damaged the Red Cross's main office in Kyiv and hit a building housing Canadian diplomats. Canada summoned Russia's ambassador. President Zelenskyy said Russia fired nearly 30 ballistic missiles at Kyiv.\nUkraine and its allies want the truce extended into January, but the Kremlin says it has not discussed this. The US brokered the truces, along with an exchange of 3,404 prisoners.",
+    "why": "The truce is a test of whether Russia and Ukraine can move towards wider talks."
+   },
+   {
+    "headline": "Ukraine's Christmas ceasefire is shaky as both sides claim breaches",
+    "body": "A Christmas ceasefire between Russia and Ukraine is fragile. Each side says the other has broken it, though President Putin says it holds. The two countries agreed to three separate 48-hour pauses in the fighting, between 24 December and Orthodox Christmas on 6 January. The first started on 23 December and runs until late on 25 December.\nThe truce came after Russian strikes killed at least 19 people. They also damaged the Red Cross's main office in Kyiv and hit a building with Canadian diplomats inside, so Canada called in Russia's ambassador. Ukraine's president, Volodymyr Zelenskyy, said Russia fired nearly 30 ballistic missiles at Kyiv.\nUkraine and its allies want more days added in January. The Kremlin says it has not talked about that. The US helped to arrange the truces and a swap of 3,404 prisoners.",
+    "why": "A pause shows whether peace talks are possible."
+   },
+   {
+    "headline": "Russia and Ukraine blame each other as their Christmas truce wobbles",
+    "body": "Russia and Ukraine have agreed to a short break in the fighting for Christmas, but it is shaky. Each says the other has broken the rules. Russia's President Putin says the break is holding. There are three separate pauses of 48 hours each, between 24 December and Orthodox Christmas on 6 January. The first one ends late on 25 December.\nThe truce began after Russian attacks killed at least 19 people in Ukraine. They damaged the Red Cross's main office in Kyiv, and hit a building where Canadian diplomats work. Canada called in Russia's ambassador to complain. Ukraine's president says Russia fired nearly 30 missiles at Kyiv.\nUkraine and its friends want the pauses to carry on into January. Russia says it has not talked about this. The US helped to arrange the deal.",
+    "why": "Even a short pause in a war can save lives."
+   },
+   {
+    "headline": "A short Christmas pause in the war in Ukraine is wobbly",
+    "body": "Russia and Ukraine are at war. For Christmas, they agreed to stop fighting for a short time. This is called a ceasefire. There are three pauses, each 48 hours long, between 24 December and 6 January, the day of Orthodox Christmas. The first one finishes late on 25 December.\nBut it is not going smoothly. Each country says the other has broken the deal, though Russia's leader, Vladimir Putin, says it is working.\nJust before the pause, Russian attacks killed at least 19 people. They also damaged an office of the Red Cross in Kyiv, the capital of Ukraine. Canada was angry because a building with its diplomats in it was hit.\nUkraine wants the pause to last longer. Russia says it has not talked about it. The US helped to set it up.",
+    "why": "Stopping the fighting even for a while can help people stay safe."
+   },
+   {
+    "headline": "Russia and Ukraine say the other broke their Christmas pause in the fighting",
+    "body": "Russia and Ukraine are at war. For Christmas they agreed to stop fighting for short periods. This is called a ceasefire. There are three pauses of 48 hours each, between 24 December and 6 January, the day of Orthodox Christmas. The first ends late on 25 December.\nThe pause is shaky. Each country says the other has broken the rules. Russia's President Putin says it is holding.\nBefore it began, Russian strikes killed at least 19 people in Ukraine and damaged the Red Cross's main office in Kyiv. A building with Canadian diplomats in it was also hit, so Canada called in Russia's ambassador.\nUkraine and its allies want the pause to last into January. Russia says it has not talked about that. The US helped to arrange the deal and a swap of 3,404 prisoners.",
+    "why": "Even a short pause can save lives and show whether peace talks are possible."
+   },
+   {
+    "headline": "The war in Ukraine has a short Christmas break, but it is shaky",
+    "body": "Russia and Ukraine have been at war for a long time. For Christmas, the two sides agreed to stop fighting for a few days. This is called a ceasefire. They made three pauses of two days each. They are between 24 December and 6 January, the day of Orthodox Christmas, which many people in both countries celebrate.\nThe pauses are shaky. Each country says the other has broken the rules. Russia's leader says the pause is working.\nBefore the pause, Russian missiles killed at least 19 people. Ukraine wants the pause to carry on into January. Russia says it has not talked about that.\nThe United States helped to arrange the deal. Thousands of prisoners were also swapped.",
+    "why": "A break from fighting is good for people who live in the war zone."
+   },
+   {
+    "headline": "There is a short stop to the fighting in Ukraine, but people say it is not working well",
+    "body": "Two countries, Russia and Ukraine, are fighting a war. At Christmas, they agreed to stop for a few days. It is called a ceasefire. They will stop for two days, three times, until 6 January. That is the day when many people in those countries have their Christmas.\nBut both sides say the other did not follow the rules. Russia's leader says it is going fine.\nJust before the pause started, missiles from Russia hit a city called Kyiv and killed at least 19 people. A building used by the Red Cross, which helps hurt people, was damaged.\nUkraine wants the pause to be longer. Russia has not agreed. The United States helped to make the deal. Some prisoners were also swapped.",
+    "why": "Many families are waiting for the fighting to stop."
+   },
+   {
+    "headline": "Two countries agreed to stop fighting for a little while at Christmas",
+    "body": "Russia and Ukraine are two countries that are at war. This means people are fighting and many people have been hurt. At Christmas, they agreed to stop for a short time. It will be two days, and then a break, and then two days again, until 6 January.\nBut it is not going well. Each country says the other one did not keep its promise. The leader of Russia says it is going fine.\nSome people were hurt just before the pause. Ukraine's friends want the pause to last longer. Russia says it has not talked about that. Another country, the United States, helped them to agree.\nSome prisoners were also given back, so they could go home.",
+    "why": "A pause helps people to stay safe and be with family."
+   },
+   {
+    "headline": "Two countries tried to stop fighting for Christmas",
+    "body": "Sometimes two friends have a big argument. They stop speaking. Then a teacher asks them to stop for a little while and have a calm day.\nRussia and Ukraine are two countries that have been in a war. Over Christmas, they agreed to stop fighting for a short time. But now each one says the other broke the promise.\nOne leader says the calm is holding. The other country is not so sure.\nBefore the pause, many people were hurt. Ukraine and its friends would like the calm to last longer. Russia has not said yes.\nAnother country helped them to agree, a bit like a teacher helping.",
+    "why": "A calm time helps people to feel safer."
+   }
+  ]
+ },
+ {
+  "id": "us-china-trade-truce-july-2027",
+  "order": 11,
+  "topic": "Economy",
+  "region": "Asia",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+  "headline": "US and China extend trade truce by six months, to 10 July 2027",
+  "terms": [
+   {
+    "term": "Tariff",
+    "meaning": "A tax on goods imported from another country."
+   },
+   {
+    "term": "Rare earths",
+    "meaning": "Minerals used in electronics and other technology, which China mostly supplies."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "US and China extend trade truce by six months, to 10 July 2027",
+    "body": "The United States and China have extended their trade truce by six months, to 10 July 2027. The truce had been due to expire on 10 January 2027. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced it on 23 December, saying it avoids unnecessary disruption to the economy while the US intensifies efforts to restore critical industries.\nThe deal dates from the October 2025 meeting in Busan. Washington eased trade restrictions, while Beijing relaxed curbs on critical mineral exports and pledged to buy more US farm products. Existing tariffs stay in force, and the US expects China to keep supplying rare earths.\nIt is the second extension since September. Risks remain, including Reuters reporting that China is weighing new rare earth restrictions in response to US chip legislation.\nUS shares rose after the news.",
+    "why": "The world's two largest economies keep trading on stable terms, which affects prices and supply chains everywhere."
+   },
+   {
+    "headline": "Washington and Beijing prolong their trade truce until July 2027",
+    "body": "The US and China have agreed to extend their trade truce by six months, until 10 July 2027. It was due to run out on 10 January 2027. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the extension on 23 December. They said it avoids needless disruption to the economy while the US works to rebuild critical industries.\nThe truce rests on an October 2025 agreement in Busan. The US eased some trade restrictions, and China relaxed limits on exports of critical minerals and promised to buy more American farm goods. Existing tariffs remain, and the US expects China to keep supplying rare earths.\nThis is the second extension since September. Reuters has reported that China is weighing new rare earth limits in response to US chip legislation.",
+    "why": "A stable US-China relationship supports global trade and prices."
+   },
+   {
+    "headline": "The US and China agree to keep their trade truce going for six more months",
+    "body": "The United States and China have agreed to keep their trade truce going until 10 July 2027. It was going to end on 10 January. The US Treasury Secretary, Scott Bessent, and Trade Representative, Jamieson Greer, announced it on 23 December. They said it avoids needless damage to the economy while the US tries to rebuild key industries.\nThe truce comes from a deal made in October 2025 in Busan. The US relaxed some trade rules. China eased limits on exports of important minerals and promised to buy more US farm produce. Taxes on imports, called tariffs, stay in place. The US expects China to keep supplying rare earths, minerals used in technology.\nThis is the second extension since September. There are still risks. A news report says China is considering new limits on rare earths.",
+    "why": "It helps keep the prices of goods and the supply of parts steady worldwide."
+   },
+   {
+    "headline": "The US and China keep their trade truce for another six months",
+    "body": "The two biggest economies in the world, the US and China, have agreed to keep a trade truce going. It will now last until 10 July 2027. It was due to end on 10 January. Two US officials announced the extension on 23 December. They said it avoids upsetting the economy while the US works on rebuilding important industries.\nThe truce comes from an agreement reached in October 2025. The US relaxed some of its trade rules. China eased limits on the sale of key minerals and said it would buy more American farm goods. Tariffs, which are taxes on goods brought into a country, are still there. The US expects China to keep selling it rare earths, which are minerals used in electronics.\nThere is still some risk. China may be thinking about new limits on rare earths.",
+    "why": "Trade between big countries affects the price of things we buy."
+   },
+   {
+    "headline": "The US and China agree to keep their trade peace for six more months",
+    "body": "The United States and China trade a lot of goods with each other. Some time ago they argued about taxes on those goods. Taxes on goods that come from another country are called tariffs. In 2025 they made a deal to calm things down. This is called a truce. It was going to end in January.\nOn 23 December, two US leaders said the truce will now last until 10 July 2027. They said this stops harm to the economy while the US works to build up its own important industries.\nUnder the deal, the US eased some rules, and China agreed to sell more minerals that are needed for technology and to buy more American farm goods. The tariffs are still there. There are still some risks.",
+    "why": "It helps to stop prices from jumping."
+   },
+   {
+    "headline": "The US and China agree to keep their trade truce for six more months",
+    "body": "The United States and China, the two biggest economies in the world, have agreed to keep their trade truce going until 10 July 2027. It was due to end on 10 January. US officials announced the extension on 23 December and said it avoids harming the economy while the US rebuilds important industries.\nA truce is a pause in a dispute. Here, the dispute is about tariffs, which are taxes on goods brought into a country. Under the deal, made in October 2025, the US eased some rules and China relaxed limits on selling rare earths, minerals used in electronics. China also promised to buy more American farm goods.\nExisting tariffs are still in place. A news report says China is considering new limits on rare earths, so risks remain.\nUS shares rose after the news.",
+    "why": "Calm trade between the two giants helps keep prices and supplies steady."
+   },
+   {
+    "headline": "The US and China will keep calm about trade for a few more months",
+    "body": "Countries buy and sell things to each other. This is called trade. The United States and China trade a huge amount. Sometimes they argue, and each country puts a tax on the other's goods. This kind of tax is called a tariff.\nIn 2025, the two countries made a deal to calm things down. This kind of deal is called a truce. It was going to end in January. Now they have agreed to carry on until July 2027, which is six more months.\nChina sells some special minerals that are used to make phones and computers. The US wants to keep getting them. China promised to buy more American farm food too.\nThe tariffs are still in place. Some people worry about the future.",
+    "why": "It affects the cost of phones, computers and clothes."
+   },
+   {
+    "headline": "The US and China agreed to keep being fair about trade for longer",
+    "body": "The US and China are two very big countries. They buy and sell a lot of things to each other, such as phones, farm food and clothes. This is called trade. A while ago they argued. Each country put an extra tax on things from the other. These taxes are called tariffs.\nThe two countries then made a deal to calm things down. This deal had an end date in January. Now the leaders have said it will go on until July next year.\nChina has special minerals that are needed to make phones and computers. The US wants to keep getting them. China wants to sell more to the US.\nSome of the extra taxes are still there. People are still a bit worried.",
+    "why": "It helps to keep phones and clothes from costing more."
+   },
+   {
+    "headline": "Two big countries agreed to keep their trade deal going",
+    "body": "Countries sell things to one another. America sells farm food. China sells lots of things, such as phones and the special parts inside them. This is called trade.\nA while ago, America and China had an argument about trade. They each put extra costs on the other's goods. Then they made a deal to calm things down. It was going to stop in January. But now the leaders have agreed that it will carry on until July next year.\nThat is good for people who buy things, because prices will probably not jump up. China also keeps selling the American factories important parts. Some of the extra costs are still there.\nThe deal could end again, so leaders must keep talking.",
+    "why": "Calm trade helps to keep shop prices steady."
+   },
+   {
+    "headline": "Two big countries agreed to keep sharing and swapping things",
+    "body": "Imagine two children in a class who swap things. One has stickers. The other has sweets. They swap so that both get what they like.\nCountries do this as well. It is called trade. America and China swap a lot of things. China sells phones, toys and parts for computers. America sells food from its farms.\nA while ago, they argued, and each one made the other pay extra to swap. Then they agreed to be friendly for a while. That agreement was going to stop soon. But now the two countries have agreed to carry on being friendly until July next year.\nThat is good for shoppers. Things stay about the same price.",
+    "why": "Things cost less when countries get along."
    }
   ]
  },
  {
   "id": "pakistan-funeral-bombing",
-  "order": 9,
+  "order": 12,
   "topic": "Politics",
   "region": "Asia",
   "source": "Euronews",
   "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+  "headline": "Suicide bomber kills at least 27 at a funeral in north-western Pakistan",
   "terms": [
    {
     "term": "Pakistani Taliban (TTP)",
@@ -584,57 +798,56 @@
     "meaning": "A local group of community figures who help to settle disputes."
    }
   ],
-  "headline": "Suicide bomber kills at least 27 at funeral in north-west Pakistan",
   "levels": [
    {
-    "headline": "Suicide bomber kills at least 27 at funeral in north-west Pakistan",
-    "body": "A suicide bomber killed at least 27 people and wounded dozens more at a funeral in north-western Pakistan on 24 December, Euronews reports. A provincial government spokeswoman said 37 people were injured.\nMourners had gathered for funeral prayers for a mediator on a local peace committee.\nPolice blamed the Pakistani Taliban (TTP) and other militant groups. The TTP denied involvement, and no one has yet claimed responsibility.\nThe reports do not say whether the bomber was also killed in the blast.\nThe attack is among the deadliest in the region this year, but the coverage I found does not give a full count of earlier incidents, so that comparison is not made here.",
-    "why": "It shows continuing danger from militant violence in north-western Pakistan, particularly for community figures working for peace."
+    "headline": "Suicide bomber kills at least 27 at a funeral in north-western Pakistan",
+    "body": "A suicide bomber killed at least 27 people and wounded dozens more at a funeral in north-western Pakistan on 24 December, Euronews reports. A provincial government spokeswoman said 37 people were injured.\nMourners had gathered for funeral prayers for a mediator on a local peace committee.\nPolice blamed the Pakistani Taliban (TTP) and other militant groups. The TTP denied involvement, and no one has yet claimed responsibility.\nThe reports do not say whether the bomber was also killed in the blast.\nThe attack is among the deadliest in the region this year, but the coverage found does not give a full count of earlier incidents, so that comparison is not made here.\nIt shows continuing danger from militant violence in north-western Pakistan, particularly for community figures working for peace.",
+    "why": "It shows the continuing threat to ordinary people and community peacemakers in the region."
    },
    {
-    "headline": "Funeral bombing in north-west Pakistan kills at least 27",
-    "body": "At least 27 people were killed and dozens injured when a suicide bomber attacked a funeral in north-western Pakistan on 24 December. A provincial government spokeswoman said 37 were wounded.\nPeople had come to pray for a member of a local peace committee, a group that helps mediate disputes.\nPolice blamed the Pakistani Taliban and other militant groups. The Pakistani Taliban denied any role, and nobody has claimed the attack.\nThere is no confirmation in the reports I found about whether the attacker also died.\nFuneral prayers are held soon after a death, so the gathering was large. Peace committees are community groups that help settle disputes, which is why the dead man's role matters. Investigations are continuing.",
-    "why": "It highlights the ongoing militant threat in the region and the risks faced by local mediators."
+    "headline": "At least 27 dead in a suicide attack on a funeral in north-west Pakistan",
+    "body": "A suicide bomber killed at least 27 people at a funeral in north-western Pakistan on 24 December, according to Euronews. Dozens more were wounded. A provincial government spokeswoman said 37 people were injured.\nPeople had gathered for the funeral prayers of a mediator who served on a local peace committee.\nPolice blamed the Pakistani Taliban, known as the TTP, and other militant groups. The TTP has denied any part in the attack. No group has claimed responsibility.\nThe reports found do not say whether the bomber also died.\nThe attack is among the deadliest in the area this year, but there is no full count in the coverage found, so no comparison is made.\nIt highlights the ongoing danger from militancy in the north-west, especially for people who work for peace.",
+    "why": "Violence against mourners and peace workers makes local reconciliation harder."
    },
    {
-    "headline": "Dozens killed in suicide attack on funeral in Pakistan",
-    "body": "A suicide bomber attacked a funeral in north-western Pakistan on 24 December. At least 27 people were killed and 37 were wounded, according to a spokeswoman for the provincial government.\\nThe mourners had gathered for funeral prayers for a mediator on a local peace committee. Such committees are made up of community figures who help settle disputes.\\nPolice blamed the Pakistani Taliban and other militant groups. The Pakistani Taliban, known as the TTP, denied involvement, and no one has said it carried out the attack.\\nThe reports do not make clear whether the attacker died in the blast. Investigations are continuing.",
-    "why": "It shows how much danger militant violence still poses in parts of Pakistan."
+    "headline": "Suicide bomber kills dozens at a funeral in Pakistan",
+    "body": "A suicide bomber has killed at least 27 people at a funeral in north-western Pakistan. The attack happened on 24 December. Dozens of other people were hurt. An official from the provincial government said 37 were injured.\nThe mourners were there to pray for a man who had helped to settle disputes as part of a local peace committee.\nPolice have blamed the Pakistani Taliban, also called the TTP, and other armed groups. The TTP says it was not involved. Nobody has said they did it.\nThe reports do not say if the bomber died too.\nIt is one of the deadliest attacks in the area this year, but we do not have a full count of earlier attacks.\nIt shows that militant violence remains a danger in the north-west.",
+    "why": "It is a reminder of the risks faced by communities in the area."
    },
    {
-    "headline": "At least 27 killed in suicide bombing at funeral in Pakistan",
-    "body": "A suicide bomber has killed at least 27 people at a funeral in north-western Pakistan. Another 37 were hurt, according to a spokeswoman for the provincial government. The attack happened on 24 December.\nThe mourners were there for funeral prayers for a man who had worked as a mediator on a local peace committee.\nPolice have blamed the Pakistani Taliban and other armed groups. The Pakistani Taliban says it was not involved. So far no group has said it carried out the attack.",
-    "why": "It shows the danger people face from militant violence in this part of Pakistan."
-   },
-   {
-    "headline": "A suicide bomber killed at least 27 people at a funeral in Pakistan",
-    "body": "A suicide bomber attacked a funeral in the north-west of Pakistan on 24 December. At least 27 people died and 37 were hurt.\nThe people at the funeral had come to say goodbye to a man who helped settle arguments in his community. He was part of a local peace committee.\nThe police say armed groups, including the Pakistani Taliban, are to blame. The Pakistani Taliban says it did not do it. No group has said it was responsible.\nA suicide bomber is someone who sets off a bomb that kills themselves as well as others. The reports do not confirm whether this happened here.",
-    "why": "It reminds us that violence still threatens communities in parts of Pakistan."
+    "headline": "At least 27 people killed by a bomber at a funeral in north-west Pakistan",
+    "body": "A man who was wearing a bomb killed at least 27 people at a funeral in the north-west of Pakistan on 24 December. Dozens more were hurt. A spokeswoman for the local government said 37 people were injured.\nPeople had come together to say prayers for a man who helped solve arguments in his area as part of a local peace committee.\nThe police say the Pakistani Taliban, a group known as the TTP, and other armed groups were to blame. The TTP says it had nothing to do with it. No one has said they did it.\nThe reports do not say if the bomber was killed too.\nIt is one of the worst attacks in the area this year.\nThe attack shows how dangerous life can be there.",
+    "why": "People trying to keep the peace are at risk."
    },
    {
     "headline": "A bomb at a funeral in Pakistan killed at least 27 people",
-    "body": "On 24 December, a person set off a bomb at a funeral in the north-west of Pakistan. At least 27 people died. Another 37 were hurt.\nThe people were at the funeral of a man who helped to solve arguments in his town. He was part of a group that works for peace.\nThe police say armed groups, including one called the Pakistani Taliban, are to blame. The Pakistani Taliban says it was not them. Nobody has said they did it.\nThis is very sad news for the families. Police are still trying to find out who did it.\nA group like a peace committee is made of local people who help neighbours stop arguing. Losing a member is a loss for the whole community.",
-    "why": "It shows how dangerous life is for people in some parts of Pakistan."
+    "body": "A very sad thing happened in the north-west of Pakistan on 24 December. A man with a bomb on his body went to a funeral. A funeral is a gathering for someone who has died. The bomb went off and killed at least 27 people. Many more were hurt. An official said 37 people were injured.\nThe funeral was for a man who helped people in his area to stop arguing. He was part of a group called a peace committee.\nThe police say a group called the Pakistani Taliban, and other armed groups, were to blame. The Taliban group says it had nothing to do with it. Nobody has said they did it.\nIt is one of the worst attacks in that area this year.",
+    "why": "People who help to keep the peace are in danger."
    },
    {
-    "headline": "A bomb at a funeral in Pakistan kills at least 27 people",
-    "body": "On 24 December, a man set off a bomb at a funeral in the north-west of Pakistan. At least 27 people died and 37 more were hurt. The bomb was a suicide bomb, which means the person carrying it dies too, although the reports do not say for certain that this happened here.\\nThe people at the funeral had come to say goodbye to a man who helped settle arguments in his community. He was part of a local peace committee.\\nThe police say armed groups, including one called the Pakistani Taliban, are to blame. That group says it did not do it. Nobody has said they carried out the attack.",
-    "why": "It shows how dangerous life is for people in some parts of Pakistan."
+    "headline": "A bomb at a funeral in north-west Pakistan kills at least 27 people",
+    "body": "On 24 December, a man wearing a bomb went to a funeral in the north-west of Pakistan and set it off. At least 27 people were killed and dozens more were hurt. A spokeswoman for the local government said 37 people were injured.\nThe funeral was for a man who helped settle disputes in his area as part of a local peace committee. The police blamed a group called the Pakistani Taliban, also known as the TTP, and other armed groups. The TTP said it was not involved. Nobody has said they carried out the attack.\nThe reports do not say whether the bomber also died.\nIt is among the deadliest attacks in the area this year, though we do not have a full count of earlier ones.\nIt shows that violence by armed groups is still a danger there.",
+    "why": "It shows the risk faced by communities and peace workers in the region."
    },
    {
-    "headline": "A bomb at a funeral in Pakistan hurt many people",
-    "body": "On 24 December, a bomb went off at a funeral in the north-west of Pakistan. At least 27 people died. Many more were hurt.\nA funeral is when people come together to say goodbye to someone who has died. This one was for a man who helped people in his town stop arguing. He worked for peace.\nThe police think armed groups are to blame. One group said it was not them. Nobody has said they did it.\nThis is very sad for the families. The police are trying to find out who did it.",
-    "why": "People who help others live peacefully should be kept safe."
+    "headline": "A bomb exploded at a funeral in Pakistan, killing at least 27 people",
+    "body": "Pakistan is a country in Asia. In the north-west of the country, a man with a bomb went to a funeral on 24 December. A funeral is when people gather to say goodbye to someone who has died. At least 27 people were killed. Many more were hurt. An official said 37 people were injured.\nThe person who had died helped settle arguments in his area. He was part of a local group that tried to keep the peace.\nThe police say that a group called the Pakistani Taliban, and some others, are to blame. The Taliban group says it was not them. Nobody has said they did it yet.\nIt is one of the worst attacks in the area this year.",
+    "why": "It is very sad, and it shows how unsafe the area is."
    },
    {
-    "headline": "A bomb went off at a funeral in Pakistan",
-    "body": "On 24 December, a bomb went off at a funeral in Pakistan. Many people were at the funeral. At least 27 of them died. Many more were hurt.\nA funeral is where people say goodbye to someone who has died. This one was for a man who helped people in his town stop arguing.\nThe police are trying to find out who did it. Nobody has said they did.\nThis is very sad news for the families and for the town.\nThe police are working hard to find out what happened. Doctors and nurses are looking after the people who were hurt. Many people in other countries feel sad about it too.",
-    "why": "Everyone deserves to be safe, especially when they are sad."
+    "headline": "A bomb hurt many people at a sad gathering in Pakistan",
+    "body": "Pakistan is a country in Asia. Last week, something terrible happened in the north-west. A man hid a bomb on his body. He went to a funeral. A funeral is a time when people come together to say goodbye to someone who has died.\nThe bomb went off. At least 27 people died. Many more were hurt. One official said 37.\nThe person who had died was a man who helped people stop arguing. He worked in a group that tries to keep the peace.\nThe police say that some armed groups are to blame, but one of them says it was not them. No one has said they did it.\nMany people are very sad.",
+    "why": "People who help others should be kept safe."
    },
    {
-    "headline": "A very sad thing happened at a funeral in Pakistan",
-    "body": "In a country called Pakistan, a very sad thing happened. People had come together to say goodbye to a man who had died. This is called a funeral. He had helped people in his town stop arguing.\nBut then a bomb went off. At least 27 people died, and many more were hurt.\nThe police are trying to find out who did it. Nobody has said they did.\nThis is very sad for the families. Many people around the world feel sad when they hear it. Helpers like doctors and police are looking after everybody.\nA funeral should be a quiet, safe time. The grown-ups in charge are working hard to find out who did this and to help the people who were hurt.",
-    "why": "Everyone should be safe, and people look after each other in sad times."
+    "headline": "A very sad event happened at a funeral in Pakistan",
+    "body": "Pakistan is a country far away from the UK. A funeral is when people come together to say goodbye to someone who has died.\nLast week, at one funeral in Pakistan, a man set off a bomb. At least 27 people died. Many more were hurt. It is very sad.\nThe person who had died was someone who helped others to stop arguing. He was in a group that tried to keep the peace.\nThe police say that a group of armed people was to blame. One group says it was not them. Nobody has said they did it yet.\nPeople all over the world are sad when this sort of thing happens. Many hope that the people who live there can be safe.",
+    "why": "People everywhere deserve to feel safe."
+   },
+   {
+    "headline": "Something very sad happened in a country far away",
+    "body": "Sometimes sad things happen. A funeral is when people come together to say goodbye to someone who has died. They are sad, and they hold on to each other.\nLast week, at a funeral in a country called Pakistan, a man set off a bomb. It hurt many people. More than 20 people died. Lots of others were hurt.\nThe person who had died was a helper. He used to help people to stop arguing and make friends again.\nThe police are trying to find out who did it. Nobody has said they did it.\nGrown-ups all over the world are sad about it. They hope that the people there can feel safe again soon.",
+    "why": "Everyone should be able to feel safe."
    }
   ]
  }
