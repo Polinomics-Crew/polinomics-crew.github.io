@@ -1,853 +1,640 @@
 [
  {
-  "id": "boe-holds-rate-inflation-3-6",
+  "id": "burnham-eu-options",
   "order": 1,
-  "topic": "Economy",
+  "topic": "Politics",
   "region": "United Kingdom",
   "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-  "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote as UK inflation stands at 3.6%",
+  "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
+  "headline": "Burnham puts closer EU ties, up to rejoining, on the table in 10-year plan",
   "terms": [
    {
-    "term": "Bank Rate",
-    "meaning": "The Bank of England's main interest rate, which influences borrowing costs across the economy."
+    "term": "Customs union",
+    "meaning": "An agreement where countries charge the same taxes on goods from outside the group and do not charge each other."
    },
    {
-    "term": "CPI inflation",
-    "meaning": "The official measure of how fast consumer prices are rising over a year."
+    "term": "Single market",
+    "meaning": "An area where goods, services, money and people can move freely between member countries."
    }
   ],
   "levels": [
    {
-    "headline": "Bank of England holds Bank Rate at 4% in a 5-4 vote as UK inflation stands at 3.6%",
-    "body": "The Bank of England's Monetary Policy Committee (MPC) held Bank Rate at 4% on 17 December, voting five to four to keep it unchanged. Markets had expected a rise, with about a 74% chance priced in beforehand, so the decision was a surprise.\nThe Office for National Statistics reported on 16 December that CPI inflation was 3.6% in November. Services inflation was 3.7% for the third month running, while core inflation was 2.8%, slightly softer than forecast.\nThe Bank had raised rates to 4% in November. Its minutes said another increase early next year remains possible, especially if the violence linked to the Iran war does not ease. Governor Andrew Bailey's letter to the Chancellor puts inflation at around 3¾% in the first quarter of 2027 and around 4% in the second, based on energy futures as of 14 December.\nEnergy is the main driver of this year's surge in UK inflation, which has been linked mainly to the Iran war.",
-    "why": "A split vote shows how finely balanced the Bank is between tackling inflation and protecting growth."
+    "headline": "Burnham puts closer EU ties, up to rejoining, on the table in 10-year plan",
+    "body": "Prime Minister Andy Burnham has published Hope for Britain, a 206-page ten-year plan subtitled \"A ten year plan to take back control\". It sets out four options for the UK's future relationship with the European Union, ranging from closer cooperation under existing arrangements, through joining the customs union or the single market, to full EU membership.\nMr Burnham has stopped short of endorsing membership. He has pledged to consult the public and European partners, and to set out a preferred model before the next general election. In September he said the most ambitious route would be to go \"all the way\", though he suggested the time was not right to rerun the Brexit referendum.\nA November EU-UK summit agreed measures on agricultural and food standards, emissions trading and a youth mobility scheme, and informal talks between London and Brussels are due to begin in early 2027.",
+    "why": "It could shape trade, prices and travel rules between the UK and its nearest neighbours for years."
    },
    {
-    "headline": "Bank of England holds interest rate at 4% after a narrow 5-4 vote",
-    "body": "The Bank of England's Monetary Policy Committee kept Bank Rate at 4% on 17 December. Five members voted to hold and four wanted a rise. Investors had expected an increase, with roughly three in four betting on one, so the hold came as a surprise.\nThe day before, the Office for National Statistics said consumer price inflation was 3.6% in November. Services inflation was 3.7% and core inflation, which strips out volatile items such as energy and food, was 2.8%.\nThe Bank raised the rate to 4% in November. Minutes of the meeting say a further rise early in 2027 is still possible, particularly if violence in the Iran war continues. Governor Andrew Bailey's letter to the Chancellor expects inflation near 3¾% in early 2027 and around 4% by the second quarter.\nEnergy prices, pushed up by the Iran war, are the main reason inflation has risen this year.",
-    "why": "The decision affects mortgage costs, savings returns and the wider economy."
+    "headline": "Burnham puts closer EU ties, up to rejoining, on the table in 10-year plan",
+    "body": "The Prime Minister, Andy Burnham, has launched a 206-page ten-year plan called Hope for Britain. It lists four possible futures for the UK's relationship with the European Union: closer cooperation under existing deals, joining the customs union, joining the single market, or full membership.\nHe has not backed any single option yet. He says he will consult the public and European partners, then set out a preferred model before the next general election. In September he said the boldest path would be to go \"all the way\", but that now is not the moment to rerun the Brexit referendum.\nA summit in November agreed steps on food standards, emissions trading and youth mobility. Informal talks with Brussels are expected to start in early 2027.",
+    "why": "It could shape trade, prices and travel rules between the UK and its nearest neighbours for years."
    },
    {
-    "headline": "The Bank of England leaves interest rates at 4%, but the vote was close",
-    "body": "The Bank of England decided on 17 December to keep its main interest rate, Bank Rate, at 4%. The nine people who make the decision split five to four. Four of them wanted to raise it. Many investors had expected a rise, so the news surprised them.\nOfficial figures published a day earlier showed prices were 3.6% higher in November than a year before. That is well above the Bank's 2% target. Prices for services, such as haircuts and restaurant meals, rose 3.7%. Core inflation, which leaves out food and energy, was lower at 2.8%.\nThe Bank had put the rate up to 4% in November. It says another rise early next year could still happen if the Iran war keeps pushing energy prices up. It expects inflation of about 3¾% early next year and about 4% by the summer.\nHigher energy costs are the main reason prices are rising.",
-    "why": "Interest rates shape what people pay on mortgages and earn on savings."
+    "headline": "Burnham puts closer EU ties, up to rejoining, on the table in 10-year plan",
+    "body": "Prime Minister Andy Burnham has published a long ten-year plan, Hope for Britain, which includes four choices for how close the UK should be to the European Union. These range from working more closely under current agreements to joining the customs union or single market, or even rejoining the EU.\nMr Burnham has not picked one. He says he will ask the public and European governments what they think, and will name his preferred choice before the next general election. He has said that rejoining would be the most ambitious route, but that it is too soon to hold another referendum.\nIn November the UK and EU agreed some smaller deals on food standards, carbon trading and young people's travel. More informal talks are planned for early 2027.",
+    "why": "It could shape trade, prices and travel rules between the UK and its nearest neighbours for years."
    },
    {
-    "headline": "Bank of England keeps interest rates at 4% as prices keep rising",
-    "body": "The Bank of England has decided to keep interest rates at 4%. The decision, on 17 December, was close. Five members of its committee voted to hold the rate and four voted to raise it. Many people in financial markets had expected an increase.\nAt the same time, official figures show that prices are rising at 3.6% a year. This is called inflation. The Bank wants it to be 2%, so it is well above target. Prices for services rose by 3.7%, while the measure that leaves out food and energy was lower, at 2.8%.\nThe Bank put rates up in November. It says it could raise them again early next year if energy prices keep climbing because of the war involving Iran. It expects inflation to stay near 4% into the summer.\nThe bank uses interest rates to slow price rises, because higher rates make borrowing more expensive.",
-    "why": "What the Bank does with rates affects loans, mortgages and savings."
+    "headline": "Burnham's 10-year plan opens the door to closer EU ties",
+    "body": "Andy Burnham, the Prime Minister, has set out a ten-year plan for Britain. One big part is how close the UK should be to the European Union, which it left in 2020 after the Brexit vote. The plan lists four options, from working together more closely to full membership.\nHe has not chosen yet. He wants to hear from the public and from European leaders first, and he says he will say which option he prefers before the next general election. He has said rejoining would be the boldest step, but that it is not time for another vote.\nThe UK and EU already agreed some deals in November, covering food rules and young people's travel. More talks will begin early next year.",
+    "why": "It could shape trade, prices and travel rules between the UK and its nearest neighbours for years."
    },
    {
-    "headline": "Bank of England holds interest rates at 4%, but a rise is still possible",
-    "body": "The Bank of England has kept its main interest rate at 4%. A committee of nine people made the decision on 17 December, and it was close: five voted to leave it alone, while four wanted to raise it. Interest is the price of borrowing money. A higher rate makes loans, including many mortgages, cost more, and it pays savers more.\nThe Bank changes the rate to control inflation, which is how quickly prices go up. Prices in November were 3.6% higher than a year earlier, above the Bank's 2% target.\nThe Bank raised the rate in November, and it says it may do so again early next year. A big reason is that energy has become more expensive because of the war involving Iran. The Bank thinks inflation will be around 4% by the middle of next year.\nThis matters because the Bank is trying to bring prices under control without hurting jobs and businesses too much.",
-    "why": "It shows how hard it is to cut prices without hurting the economy."
+    "headline": "Burnham's 10-year plan opens the door to closer EU ties",
+    "body": "Prime Minister Andy Burnham has shared a long plan for the next ten years. Part of it is about Britain's relationship with the European Union, the group of countries the UK left after the Brexit vote. The plan gives four choices, from working more closely together to rejoining completely.\nMr Burnham has not picked a choice. First he wants to ask the public and leaders in Europe what they think. He says he will tell people his favourite choice before the next general election.\nA customs union means countries agree to charge the same taxes on goods coming from outside, and none between themselves. The UK and EU already made some small deals in November, and more talks start next year.",
+    "why": "It could shape trade, prices and travel rules between the UK and its nearest neighbours for years."
    },
    {
-    "headline": "The Bank of England leaves the cost of borrowing unchanged, despite rising prices",
-    "body": "The Bank of England has decided not to change the interest rate. It stays at 4%. The decision, made on 17 December, was close: five people on the Bank's committee voted to leave it, and four wanted to put it up. Many experts had thought it would go up.\nThe interest rate is the price of borrowing money, and it also decides how much savers earn. The Bank uses it to keep prices steady. Right now they are not steady. In November, prices were 3.6% higher than a year before. The Bank would like that figure to be 2%.\nThe main cause is the cost of energy. Oil and gas have become dearer because of the war involving Iran. The Bank says it may raise the rate early next year if that does not improve. It thinks price rises will be about 4% by next summer.\nFor families, a higher rate usually means higher mortgage payments.",
-    "why": "It affects the monthly cost of loans and the return on savings."
+    "headline": "The Prime Minister says Britain could move closer to the EU",
+    "body": "Prime Minister Andy Burnham has released a long plan for the next ten years, called Hope for Britain. One section is about how close the UK should be to the European Union, which it left after the Brexit vote. It offers four choices, from working together more closely to rejoining the EU.\nHe has not picked one yet. He says he will ask the public and European governments what they think, and will say which choice he prefers before the next general election. He has said rejoining is the boldest option but that it is too soon for another referendum.\nA customs union means countries charge the same taxes on goods from outside and none between themselves. The UK and EU made small deals in November, and more talks begin in early 2027.",
+    "why": "It could change how easily Britain trades and travels with its neighbours."
    },
    {
-    "headline": "The Bank of England did not change interest rates, and prices are still going up",
-    "body": "The Bank of England is in charge of a number called the interest rate. On 17 December it decided to keep the rate at 4%. Interest is the extra money you pay back when you borrow, or the extra you earn when you save.\nThe decision was close. Five people on the Bank's committee wanted to keep the rate the same. Four wanted to put it up. The aim is to stop prices rising too fast. Prices going up over time is called inflation. In November, prices were 3.6% higher than a year before. The Bank would like that to be only 2%.\nA big reason for higher prices is the cost of energy, which has gone up because of a war involving Iran. The Bank has said it might raise the rate again early next year.\nIf the rate goes up, loans and mortgages cost more.",
-    "why": "Interest rates can change how much families pay each month."
+    "headline": "The Prime Minister says Britain could move closer to the EU",
+    "body": "The Prime Minister, Andy Burnham, has made a plan for the next ten years. It talks about how close Britain should be to the European Union. The EU is a group of countries in Europe that work together. Britain left it in 2020.\nThe plan has four choices. Britain could work more closely with the EU, or join its customs union, or join its single market. Or it could rejoin the EU. The single market lets goods and people move freely between countries.\nMr Burnham has not chosen yet. He wants to ask people first. He will say what he prefers before the next election. Talks with the EU will start early next year.",
+    "why": "It could change how easily Britain trades and travels with its neighbours."
    },
    {
-    "headline": "The Bank of England kept its interest rate at 4%",
-    "body": "The Bank of England looks after the money system in the UK. It sets an interest rate, which is the price of borrowing money. On 17 December it kept the rate at 4%. Nine people vote on it. Five said keep it. Four said raise it.\nWhy does the rate matter? When prices go up too fast, we call it inflation. Shops, energy and food cost more. A higher interest rate can help slow this down, because people and firms borrow and spend less. Prices are now 3.6% higher than a year ago. The Bank wants only 2%.\nOne big reason is that energy costs more because of a war involving Iran. The Bank says it may put the rate up again early next year.\nA higher rate means mortgages can cost families more each month.",
-    "why": "Your family's bills and savings can depend on this rate."
+    "headline": "The Prime Minister says Britain could get closer to Europe",
+    "body": "The Prime Minister is called Andy Burnham. He has made a big plan for the next ten years. Part of it is about Europe. Britain used to be in the European Union, a club of countries that trade and work together. It left in 2020.\nNow he says Britain could get closer to the club again. There are four choices. The smallest is to work together a bit more. The biggest is to join the club again. He has not picked one yet.\nFirst he wants to ask ordinary people and other countries what they think. Before the next election, he will say which choice he likes best. Some talks with Europe will start early next year.",
+    "why": "It could change how easily Britain trades and travels with its neighbours."
    },
    {
-    "headline": "The Bank of England said no to a rise in interest rates, for now",
-    "body": "There is a bank that looks after money for the whole country. It is called the Bank of England. It sets an interest rate. This is the price you pay to borrow money. On 17 December it left the rate at 4%.\nSome of the bank's workers wanted the rate to go up. Four of them did. Five wanted it to stay the same. So it stayed the same.\nWhy might it go up? Prices in shops are rising. That is called inflation. A year ago things cost less. Now they cost 3.6% more on average. The bank wants prices to rise by only 2%.\nOil and gas cost more because of a war. That makes bills go up. The bank says it might raise the rate early next year.\nWhen the rate is high, borrowing is dearer for grown-ups.",
-    "why": "It can change how much families pay for their homes."
+    "headline": "The Prime Minister says Britain could get closer to Europe",
+    "body": "The Prime Minister, Andy Burnham, has made a plan. It is about how Britain should work with Europe. Many years ago, Britain left a group of countries called the European Union. Now he is thinking about getting closer to them again.\nHe has thought of four ideas. One is to work together a little more. Another is to join the group again. He has not picked yet. He wants to ask people what they think first.\nBefore the next election, he will say his favourite idea. Talks with Europe will begin early next year. A decision is still a long way off.",
+    "why": "It could change how easily Britain trades and travels with its neighbours."
    },
    {
-    "headline": "A big bank said that borrowing money will not cost more yet",
-    "body": "Imagine you borrow £10 from a friend. You promise to pay back a bit extra as a thank you. That extra bit is called interest. Banks do this too, but with much more money.\nThere is one very important bank in the UK. It is called the Bank of England. It decides how much extra people should pay when they borrow. On 17 December it said the amount should stay the same.\nThe bank was worried because things in shops cost more than before. A snack that cost £1 last year now costs a bit more. Grown-ups call this inflation.\nSome people at the bank wanted to make borrowing cost more, to slow prices down. But most said wait. They might change their minds early next year.\nThe bank is trying to keep prices fair.",
-    "why": "Shops stay fairer when prices do not shoot up."
+    "headline": "The Prime Minister says Britain could get closer to Europe",
+    "body": "Imagine a school club that your class left some years ago. Now the person in charge says, maybe we should be friends with that club again. That is what is happening with Britain and Europe.\nThe leader of Britain is the Prime Minister, Andy Burnham. He has a plan with four ideas. One idea is to share a bit more with the club. Another is to join it again. He has not picked.\nFirst he wants to ask lots of people what they think, just like a class vote. He will tell everyone his choice before the next big vote. Talks start early next year.",
+    "why": "It could change how easily Britain trades and travels with its neighbours."
+   }
+  ]
+ },
+ {
+  "id": "senate-of-nations-regions",
+  "order": 2,
+  "topic": "Politics",
+  "region": "United Kingdom",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/video/2026/12/17/uk-pm-andy-burnham-plans-to-abolish-house-of-lords-for-elected-senate",
+  "headline": "Burnham plans to replace the House of Lords with an elected Senate",
+  "terms": [
+   {
+    "term": "House of Lords",
+    "meaning": "The unelected second chamber of Parliament, which checks and suggests changes to laws."
+   },
+   {
+    "term": "Legislation",
+    "meaning": "A law, or the set of proposals that become law once Parliament agrees them."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Burnham plans to replace the House of Lords with an elected Senate",
+    "body": "Prime Minister Andy Burnham has announced plans to replace the unelected House of Lords with an elected upper chamber, to be called the Senate of the Nations and Regions. The announcement is part of his Hope for Britain programme, launched on 17 December.\nHe said the government would bring forward legislation to establish the new chamber. Under the proposal, its membership would be determined by the votes cast at the next general election for the House of Commons, rather than by appointment or inheritance.\nThe House of Lords currently scrutinises and amends legislation passed by the Commons. Reform of the chamber has been debated for more than a century, and any bill would need to pass through Parliament, including the Lords itself, before taking effect.",
+    "why": "It would change who helps make Britain's laws, and how much say voters have."
+   },
+   {
+    "headline": "Burnham plans to replace the House of Lords with an elected Senate",
+    "body": "Andy Burnham, the Prime Minister, has said he wants to replace the unelected House of Lords with an elected upper chamber called the Senate of the Nations and Regions. The idea is part of his Hope for Britain programme, launched on 17 December.\nHe said the government would introduce legislation to create the new chamber. Its members would be decided by the votes cast at the next general election for the House of Commons, instead of by appointment or inheritance.\nThe Lords currently examines and amends laws passed by the Commons. People have argued about reforming it for over a century, and a bill would have to pass Parliament, including the Lords, before it could take effect.",
+    "why": "It would change who helps make Britain's laws, and how much say voters have."
+   },
+   {
+    "headline": "Burnham plans to replace the House of Lords with an elected Senate",
+    "body": "Prime Minister Andy Burnham wants to replace the House of Lords, whose members are not elected, with a new chamber that voters would choose. It would be called the Senate of the Nations and Regions. He announced this as part of his Hope for Britain plan on 17 December.\nThe government says it will bring in a new law to set up the Senate. The number of members from each party would depend on how people vote at the next general election, rather than members being appointed or inheriting their seats.\nToday the Lords checks laws passed by the House of Commons and can suggest changes. People have talked about reforming it for a hundred years. A new law would need Parliament's approval, including the Lords.",
+    "why": "It would change who helps make Britain's laws, and how much say voters have."
+   },
+   {
+    "headline": "Government plans an elected Senate to replace the Lords",
+    "body": "Andy Burnham, the Prime Minister, says he wants to get rid of the House of Lords and put an elected Senate in its place. It would be called the Senate of the Nations and Regions, and he announced it on 17 December as part of his plan for Britain.\nHe says the government will bring in a new law to create it. Seats would be shared out according to how people vote at the next general election, so members would no longer be appointed or inherit their place.\nAt the moment the Lords looks over new laws and can ask for changes. People have argued about reforming it for a very long time. Any new law would still need to be approved by Parliament first.",
+    "why": "It would change who helps make Britain's laws, and how much say voters have."
+   },
+   {
+    "headline": "Government plans an elected Senate to replace the Lords",
+    "body": "The Prime Minister, Andy Burnham, wants to replace the House of Lords. The Lords is part of Parliament, the place where laws are made, but its members are not chosen by voters. He wants a new chamber called the Senate of the Nations and Regions.\nVoters would decide who sits in it. The seats would be shared out using the votes at the next general election. Today, many Lords are chosen by leaders, and some are there because of their family.\nThe Lords checks new laws and can ask for changes. The government says it will write a new law to make the change. Parliament would have to agree to it first, and that may take a long time.",
+    "why": "It would change who helps make Britain's laws, and how much say voters have."
+   },
+   {
+    "headline": "Plan to swap the House of Lords for an elected Senate",
+    "body": "The Prime Minister, Andy Burnham, wants to replace the House of Lords, which is the part of Parliament that nobody votes for. In its place he would create a Senate of the Nations and Regions, with members chosen by voters. He announced this on 17 December.\nSeats in the new chamber would be shared out using the votes at the next general election, which is the vote that decides who runs the country. At present, some Lords are appointed and some inherit their place.\nThe Lords checks and can change laws the Commons has passed. A new law to set up the Senate would need Parliament to agree, so any change is likely to take a long time.",
+    "why": "It could change who makes laws and give voters more say."
+   },
+   {
+    "headline": "Plan to swap the House of Lords for an elected Senate",
+    "body": "The Prime Minister, Andy Burnham, has a plan to change Parliament. Parliament is where laws are made. It has two parts. One part, the Commons, is chosen by voters. The other, the House of Lords, is not.\nMr Burnham wants to replace the Lords with a new group called the Senate of the Nations and Regions. People would vote for it at the next general election. A general election is when everyone old enough can vote for who runs the country.\nThe Lords checks new laws and can ask for changes. The Prime Minister would need Parliament to agree to the plan. That could take a long time.",
+    "why": "It could change who makes laws and give voters more say."
+   },
+   {
+    "headline": "A plan to swap the House of Lords for a Senate that people vote for",
+    "body": "The Prime Minister is Andy Burnham. He wants to change part of Parliament. Parliament is a big group of people who make the rules for the whole country. It has two halves.\nOne half is the House of Commons. People vote for them. The other half is the House of Lords. People do not vote for them. Some are chosen by leaders, and some are there because of their family.\nMr Burnham wants to swap the Lords for a new group called the Senate. People would vote for it. But Parliament must agree first, so it will take time.",
+    "why": "It could change who makes laws and give voters more say."
+   },
+   {
+    "headline": "A plan to swap the House of Lords for a Senate that people vote for",
+    "body": "The Prime Minister, Andy Burnham, has an idea about Parliament. Parliament is the group of people who decide the rules for our country. Part of it is called the House of Lords. Nobody votes for the people in it.\nHe wants to swap it for a new group called the Senate. This time, people would get to vote. That means the group would be chosen by everyone, not just a few leaders.\nHe cannot do it alone. Parliament has to agree first. It may take a long time, and the plan could change.",
+    "why": "It could change who makes laws and give voters more say."
+   },
+   {
+    "headline": "A plan to swap the House of Lords for a Senate that people vote for",
+    "body": "Think about choosing a class council at school. Now imagine that some of the council were picked by the teacher and never voted for. That is a bit like the House of Lords in Parliament.\nParliament is where the grown-ups who run our country make the rules. The Prime Minister, Andy Burnham, wants to change the Lords into a new group called the Senate. This time, people would vote for it.\nHe must ask Parliament first, a bit like asking the whole school if they agree. It will take a long time.",
+    "why": "It could change who makes laws and give voters more say."
+   }
+  ]
+ },
+ {
+  "id": "bbc-levy-plan",
+  "order": 3,
+  "topic": "Politics",
+  "region": "United Kingdom",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/16/every-uk-household-to-pay-for-bbc-under-burnhams-licence-fee-overhaul",
+  "headline": "Every UK household would pay for the BBC under licence fee overhaul",
+  "terms": [
+   {
+    "term": "Licence fee",
+    "meaning": "A yearly charge paid by households that watch live TV or use BBC iPlayer, which funds the BBC."
+   },
+   {
+    "term": "Levy",
+    "meaning": "A compulsory charge, a kind of tax."
+   }
+  ],
+  "levels": [
+   {
+    "headline": "Every UK household would pay for the BBC under licence fee overhaul",
+    "body": "The government wants to replace the BBC licence fee with a levy on every household. The licence fee is currently £180 a year for people who watch live TV. The proposed levy would be £150 for all homes and would start in 2028 if Parliament approves it.\nMinisters present it as a cut: payments would fall from about £15 to £12.50 a month for existing payers, saving at least £30 a year for the 80% of households that already pay. Homes that only use streaming services would no longer be exempt.\nOpposition leaders have objected. Kemi Badenoch called the plan a \"tax on every family\", and Nigel Farage has pledged to abolish the licence fee altogether. The proposals form part of the government's wider BBC charter review.",
+    "why": "It affects what households pay for the BBC and how the broadcaster is funded."
+   },
+   {
+    "headline": "Every UK household would pay for the BBC under licence fee overhaul",
+    "body": "The government plans to replace the BBC licence fee, currently £180 a year, with a £150 levy on every UK household from 2028, if Parliament approves. At present, only people who watch live TV or use BBC iPlayer have to pay.\nMinisters call it a cut: existing payers would pay about £12.50 a month instead of about £15, saving at least £30 a year. That covers about 80% of households. Homes that only use streaming services would lose their exemption.\nKemi Badenoch called the plan a \"tax on every family\", and Nigel Farage has promised to abolish the fee entirely. The proposal sits within the wider review of the BBC's royal charter.",
+    "why": "It affects what households pay for the BBC and how the broadcaster is funded."
+   },
+   {
+    "headline": "Every UK household would pay for the BBC under licence fee overhaul",
+    "body": "Ministers want to replace the BBC licence fee, currently £180 a year, with a £150 levy on every household from 2028, if Parliament agrees. Today only people who watch live TV or use BBC iPlayer have to pay.\nThe government says this is a cut. Existing payers would pay about £12.50 a month instead of about £15, saving at least £30 a year. That covers around 80% of households. Homes that only stream online would lose their exemption.\nKemi Badenoch has called it a \"tax on every family\", and Nigel Farage has promised to abolish the fee completely. The plan is part of a wider review of the BBC's royal charter.",
+    "why": "It affects what households pay for the BBC and how the broadcaster is funded."
+   },
+   {
+    "headline": "Government plans to replace the BBC licence fee with a levy on every home",
+    "body": "The government wants to scrap the BBC licence fee and put a levy on every home instead. At the moment people pay £180 a year if they watch live TV. The new charge would be £150 for all homes, from 2028, if Parliament agrees.\nMinisters say it is a cut for most people. Those who pay now would save at least £30 a year. But homes that only stream shows online, and so do not pay now, would have to pay.\nOpposition politicians disagree. Kemi Badenoch calls it a \"tax on every family\". Nigel Farage wants to get rid of the fee altogether. The plan is part of a review of how the BBC is run and paid for.",
+    "why": "It affects what households pay for the BBC and how the broadcaster is funded."
+   },
+   {
+    "headline": "Government plans to replace the BBC licence fee with a levy on every home",
+    "body": "The government has said it plans to replace the BBC licence fee with a charge on every household. Right now, anyone who watches live TV pays £180 a year. The new charge would be £150 for every home, starting in 2028, if MPs vote for it.\nMinisters say most people who pay now would save at least £30 a year. But homes that do not pay at the moment, such as those that only use streaming, would have to start paying.\nSome opposition leaders are against it. Kemi Badenoch called it a \"tax on every family\", and Nigel Farage wants to abolish the fee. The idea is part of a bigger review of the BBC.",
+    "why": "It affects what households pay for the BBC and how the broadcaster is funded."
+   },
+   {
+    "headline": "Plan to scrap the BBC licence fee for a charge on all homes",
+    "body": "The BBC is paid for mainly by a yearly charge called the licence fee. People pay £180 a year if they watch live TV. The government now wants to change this. It plans a charge of £150 on every home, starting in 2028.\nMinisters say most people who pay now would pay less, at least £30 a year less. But homes that do not pay now, like those who only watch streaming services, would have to pay too.\nSome politicians do not like the idea. One called it a \"tax on every family\". Another wants to get rid of the fee. Parliament must vote before anything changes.",
+    "why": "It affects what families pay for the BBC."
+   },
+   {
+    "headline": "Plan to scrap the BBC licence fee for a charge on all homes",
+    "body": "The BBC makes TV and radio shows. Most of its money comes from a yearly charge called the licence fee. People pay it if they watch live TV. It costs £180 a year. Now the government wants a new charge.\nThe new charge would be £150, and every home would pay it, from 2028. The government says most people who pay now would save at least £30 a year. But some homes that pay nothing now would have to pay.\nSome politicians say it is unfair. They call it a \"tax on every family\". Others want to scrap the charge. Parliament has to vote on it first.",
+    "why": "It affects what families pay for the BBC."
+   },
+   {
+    "headline": "A new way to pay for the BBC is planned",
+    "body": "The BBC makes TV and radio programmes. Many families pay a yearly charge, called the licence fee, to fund it. It costs £180 a year. The government now wants every home to pay a new charge of £150 instead, starting in 2028.\nIt says most people who pay now would pay less. But homes that pay nothing now, like those that only watch streaming services, would have to start paying.\nSome politicians say the plan is unfair and call it a tax on every family. Another wants to scrap the charge altogether. Parliament must vote before anything changes.",
+    "why": "It affects what families pay for the BBC."
+   },
+   {
+    "headline": "A new way to pay for the BBC is planned",
+    "body": "The BBC makes TV and radio programmes. To pay for them, many families pay a yearly charge. It costs £180 a year. The government wants to change how it works.\nThe new charge would be £150. Every home would pay it, not just homes that watch live TV. The government says most people who pay now would pay less. But homes that pay nothing now would have to pay.\nSome people do not like the plan. They say it is a tax on every family. MPs will have to vote before it can start in 2028.",
+    "why": "It affects what families pay for the BBC."
+   },
+   {
+    "headline": "A new way to pay for the BBC is planned",
+    "body": "The BBC makes programmes for us to watch and listen to. Grown-ups pay a yearly charge so it can keep going. It is a bit like everybody in a class putting money into a pot for the class party.\nRight now, only some homes put money in, and it costs £180 a year. The government wants every home to put in £150 instead. Most homes that pay now would pay less.\nBut homes that did not pay before would have to start. Some grown-ups think that is unfair. MPs will vote on it before anything changes.",
+    "why": "It affects what families pay for the BBC."
    }
   ]
  },
  {
   "id": "sp500-christmas-eve-close",
-  "order": 2,
+  "order": 4,
   "topic": "Economy",
   "region": "United States",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-  "headline": "S&P 500 closes up 0.71% at 7,430.93 in the shortened Christmas Eve session",
+  "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
   "terms": [
    {
     "term": "S&P 500",
-    "meaning": "An index tracking the share prices of 500 large US companies."
+    "meaning": "An index tracking the share prices of 500 of the largest companies listed in the United States."
    },
    {
     "term": "Nasdaq Composite",
-    "meaning": "An index of most shares traded on the Nasdaq exchange, heavy with technology firms."
+    "meaning": "An index dominated by technology companies listed on the Nasdaq exchange."
    }
   ],
   "levels": [
    {
-    "headline": "S&P 500 closes up 0.71% at 7,430.93 in the shortened Christmas Eve session",
-    "body": "The S&P 500 rose 0.71% to close at 7,430.93 on Thursday 24 December, the last completed trading session. US markets shut at 1pm Eastern time for the Christmas holiday and were closed on Christmas Day. They are also closed today, a Saturday, so no new session has taken place.\nThe Dow Jones Industrial Average gained 0.86% to finish at 50,539.15, and the Nasdaq Composite added 0.63% to reach 25,187.15, according to CNBC. Trading Economics gives the same Dow and S&P closes.\nBefore the session, the S&P 500 and Nasdaq were each more than 7% higher for the year, and the Dow more than 4% higher. Rising shares outnumbered falling ones in the S&P 500 by about four to one, according to FactSet.\nThe rally followed the extension of the US-China trade truce, announced on 23 December. Markets reopen on Monday 28 December.",
-    "why": "The S&P 500 shapes the value of many pensions and savings, including those held by UK investors."
+    "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
+    "body": "The S&P 500 closed up 0.71% at 7,430.93 on Thursday 24 December, the last completed session. US markets shut at 1pm Eastern Time for Christmas Eve and were closed on Christmas Day, so no later session has taken place. The Dow Jones Industrial Average gained 432.69 points, or 0.86%, to 50,539.15, and the Nasdaq Composite rose 0.63% to 25,187.15.\nDespite the gain, the S&P 500 remains nearly 5% below its record close. December has been volatile: the index fell 1.15% on 14 December to 6,984.58, then rallied during a tech-led, three-day run.\nThe Dow first closed above 50,000 on 22 December, helped by a six-month extension of the US-China trade truce. Earlier in December the Federal Reserve raised interest rates and signalled more increases in 2027.",
+    "why": "Share prices shape pensions and savings, and show how confident investors feel about the economy."
    },
    {
-    "headline": "US shares rise in a half-day Christmas Eve session",
-    "body": "The S&P 500, which tracks 500 large US companies, closed up 0.71% at 7,430.93 on Christmas Eve. US markets shut at 1pm Eastern time and stayed closed on Christmas Day. Because today is Saturday, that remains the latest completed session. Trading resumes on Monday.\nThe Dow Jones Industrial Average, made up of 30 big US firms, rose 0.86% to 50,539.15. The Nasdaq Composite, which is weighted towards technology shares, added 0.63% to close at 25,187.15.\nThe S&P 500 and Nasdaq are each more than 7% higher so far this year, while the Dow is up more than 4%. On Christmas Eve, about four shares rose for every one that fell in the S&P 500.\nInvestors have been encouraged by the extension of the US-China trade truce, announced on 23 December.",
-    "why": "US share prices affect pension funds and investments held around the world."
+    "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
+    "body": "US shares closed higher on Thursday 24 December, the last completed trading day. The S&P 500 gained 0.71% to 7,430.93. The Dow rose 432.69 points, or 0.86%, to 50,539.15, and the Nasdaq Composite added 0.63% to 25,187.15. Trading ended at 1pm Eastern Time, and markets were shut on Christmas Day.\nThe S&P 500 is still nearly 5% below its record close. It fell 1.15% on 14 December to 6,984.58 before a rally led by technology shares.\nThe Dow first closed above 50,000 on 22 December after the US and China agreed to extend their trade truce by six months. The Federal Reserve raised rates earlier this month and signalled more rises in 2027.",
+    "why": "Share prices shape pensions and savings, and show how confident investors feel about the economy."
    },
    {
-    "headline": "Wall Street ends a short Christmas Eve session higher",
-    "body": "Share prices in the United States ended higher on Christmas Eve. The S&P 500, an index that follows 500 big American companies, rose 0.71% to close at 7,430.93. The Dow Jones Industrial Average, which follows 30 large companies, gained 0.86% to 50,539.15. The Nasdaq Composite, which has many technology firms, rose 0.63% to 25,187.15.\nThe stock market shut early, at 1pm New York time, so traders could start the holiday. It stayed closed on Christmas Day and is closed today, so Thursday's close is still the latest.\nAll three indexes are up for the year. The S&P 500 and Nasdaq have each gained more than 7%, and the Dow more than 4%.\nA good mood about the extended trade truce between the US and China has helped. Trading starts again on Monday.",
-    "why": "Many pensions and savings plans are invested in US shares."
+    "headline": "S&P 500 closes up 0.71% at 7,430.93 in shortened Christmas Eve session",
+    "body": "The S&P 500 closed up 0.71% at 7,430.93 on Thursday 24 December, the last full trading day. Markets closed early at 1pm Eastern Time and were shut on Christmas Day. The Dow rose 432.69 points, or 0.86%, to 50,539.15, and the Nasdaq Composite gained 0.63% to 25,187.15.\nThe S&P 500 is still nearly 5% below its all-time high. December has been choppy. It dropped 1.15% on 14 December to 6,984.58 before a strong, tech-led rally over several days.\nThe Dow closed above 50,000 for the first time on 22 December, after the US and China agreed to extend their trade truce by six months. The Federal Reserve also raised interest rates this month and expects more rises in 2027.",
+    "why": "Share prices shape pensions and savings, and show how confident investors feel about the economy."
    },
    {
-    "headline": "American shares rose on Christmas Eve, ending a short trading day",
-    "body": "American share prices went up on Christmas Eve. The main measure, the S&P 500, rose by 0.71%. It finished the day at 7,430.93. This index follows the share prices of 500 of the biggest companies in the United States.\nTwo other well-known measures also rose. The Dow Jones went up 0.86% to 50,539.15. The Nasdaq, which has many technology companies, went up 0.63% to 25,187.15.\nThe stock market only opened for part of the day. It closed at 1pm in New York so people could celebrate Christmas. It was shut on Christmas Day and is shut today. The next trading day is Monday.\nOver the whole year, shares are higher. One reason for good feeling this week was that the US and China agreed to carry on with their trade truce, which keeps taxes on goods from rising.",
-    "why": "Share prices can change the value of pensions and savings."
+    "headline": "Wall Street ends higher in a short pre-Christmas session",
+    "body": "US shares rose on Thursday 24 December, the last completed trading day. The S&P 500 index closed up 0.71% at 7,430.93. The Dow gained 0.86% to 50,539.15, and the Nasdaq rose 0.63% to 25,187.15. The market shut early at 1pm US time and was closed on Christmas Day.\nEven so, the S&P 500 is still almost 5% below its highest ever close. December has had ups and downs. The index fell on 14 December and then rose sharply in a rally led by technology firms.\nThe Dow also closed above 50,000 for the first time on 22 December, after the US and China agreed to extend a trade truce. Earlier this month the Federal Reserve raised interest rates.",
+    "why": "Share prices shape pensions and savings, and show how confident investors feel about the economy."
    },
    {
-    "headline": "US share prices went up on Christmas Eve",
-    "body": "Share prices in the United States went up on Christmas Eve. A share is a small piece of a company. When many companies' shares are worth more, an index, which is a score for a group of shares, goes up too.\nThe most watched score, the S&P 500, rose by 0.71%. It ended the day at 7,430.93. It follows 500 big American firms. The Dow Jones, which follows 30 firms, rose by 0.86%. The Nasdaq, which has lots of tech firms, rose by 0.63%.\nThe market closed early at 1pm in New York for the holiday. It is closed today too, so Monday is the next trading day.\nShares have risen this year overall. People were also pleased that the US and China agreed to keep their trade deal going. A trade deal is an agreement about the taxes charged on goods sold between countries.",
-    "why": "Lots of pensions are invested in shares, so these prices matter."
+    "headline": "Wall Street ends higher in a short pre-Christmas session",
+    "body": "Wall Street ended higher on Thursday 24 December, the last trading day so far. The S&P 500 rose 0.71% to close at 7,430.93. The Dow gained 0.86% to 50,539.15 and the Nasdaq went up 0.63% to 25,187.15. Trading stopped at 1pm US time, and markets were shut on Christmas Day.\nThe S&P 500 is still nearly 5% below its record high. The month has been bumpy, with a fall in the middle of December followed by a big rise led by tech companies.\nThe Dow passed 50,000 for the first time on 22 December after the US and China agreed to extend their trade truce by six months.",
+    "why": "Share prices shape pensions and savings, and show how confident investors feel about the economy."
    },
    {
-    "headline": "Shares in big American companies rose on Christmas Eve",
-    "body": "Share prices in the United States rose a little on Christmas Eve. A share is a small part of a company, and people buy and sell them on the stock market. The most watched measure, the S&P 500, follows 500 of the biggest American companies. It went up by 0.71% and ended the day at 7,430.93.\nTwo other measures rose too. The Dow Jones, which follows 30 large companies, went up 0.86%. The Nasdaq, which has many technology firms, went up 0.63%.\nThe market closed early, at 1pm in New York, so that people could enjoy the holiday. It was shut on Christmas Day and is shut today, a Saturday. Trading starts again on Monday.\nShares have risen over the year as a whole. That matters because many pensions and savings are invested in them, so rising prices can make people's savings worth more.",
-    "why": "Many people's pensions and savings are linked to share prices."
+    "headline": "US shares rose on the last trading day before Christmas",
+    "body": "US share prices went up on Thursday 24 December. This was the last day of trading before the holiday. The S&P 500 is a list of 500 big American companies. Its value rose 0.71% to 7,430.93. The Dow went up 0.86% and the Nasdaq went up 0.63%.\nThe markets shut early at 1pm US time, and they were closed on Christmas Day. So Thursday is still the latest full day of trading.\nShare prices still have not got back to their highest level. The S&P 500 is almost 5% below its record. This month it has gone up and down a lot.",
+    "why": "Share prices affect savings and pensions, and show how confident investors feel."
    },
    {
-    "headline": "American company shares were worth more at the end of Christmas Eve",
-    "body": "A share is a tiny slice of a company. If you own a share, you own a bit of that company. People buy and sell shares in a place called the stock market. Prices go up and down every day.\nOn Christmas Eve, share prices in the United States went up. A score called the S&P 500 follows 500 of the biggest companies. It went up by 0.71%. That is a small rise, less than one penny in every pound. Two other scores, the Dow and the Nasdaq, went up too.\nThe market closed early so people could go home for Christmas. It was shut on Christmas Day and is shut today. It opens again on Monday.\nPrices have gone up over the year. Many grown-ups save money for the future by owning shares, so they like it when prices rise.",
-    "why": "Many people's savings are tied up in shares."
+    "headline": "US shares rose on the last trading day before Christmas",
+    "body": "Shares are small pieces of a company that people can buy. Their prices go up and down every day. On Thursday 24 December, US share prices went up. The S&P 500, a list of 500 large American companies, rose by 0.71%.\nThe Dow, which follows 30 big companies, went up 0.86%. The Nasdaq, which has lots of technology firms, went up 0.63%. The markets closed early for Christmas.\nThey were shut on Christmas Day, so Thursday was the last day of trading. Prices are still a little below their record high.",
+    "why": "Share prices affect savings and pensions, and show how confident investors feel."
    },
    {
-    "headline": "Prices of shares in big American companies rose a little",
-    "body": "What is a share? It is a very small piece of a company. People buy shares and hope they will be worth more later. The place where shares are bought and sold is the stock market.\nOn Christmas Eve, the prices of shares in 500 big American companies went up. They went up a little, by less than one penny in each pound. The market shut early that day so people could go home for Christmas. It was also shut on Christmas Day. It is closed today as well.\nTwo other groups of shares went up too. One has big, old firms. The other has lots of computer firms.\nThis year, prices have gone up overall. Some grown-ups keep their savings in shares. They like it when the prices rise, as their savings are then worth more.",
-    "why": "People can use savings in shares to plan for later in life."
+    "headline": "US shares went up on the last day before Christmas",
+    "body": "Shares are small pieces of companies that people can buy. On Thursday 24 December, US share prices went up. An index called the S&P 500, which follows 500 big American companies, rose 0.71% to 7,430.93.\nThe Dow, which follows large companies, rose 0.86% to 50,539.15. The Nasdaq, with many technology firms, rose 0.63% to 25,187.15. Markets closed early for Christmas and were shut on Christmas Day.\nPrices are still a little below their record high. They have moved up and down a lot this month.",
+    "why": "Share prices affect savings and pensions, and show how confident investors feel."
    },
    {
-    "headline": "Share prices in America went up a bit before Christmas",
-    "body": "Do you know what a share is? It is a tiny piece of a shop or a factory. Many people own little pieces of big companies. When the company does well, the pieces can be worth more.\nOn the day before Christmas, the shares of lots of American companies became worth a bit more. It was only a small rise. It was like a sweet jar getting one more sweet for every hundred.\nThe place where shares are bought is called the stock market. It closed early so that everyone could go home to be with their families. It was shut on Christmas Day, and it is shut today too. It opens again on Monday.\nThis year shares have grown in value. Grown-ups who save money in shares are pleased when that happens.",
-    "why": "It helps grown-ups who are saving money for later."
+    "headline": "US shares went up on the last day before Christmas",
+    "body": "Shares are tiny parts of a company. People buy and sell them. Prices go up and down. On Thursday 24 December, most share prices in America went up. The S&P 500 is a list of 500 big companies. It rose 0.71%.\nTwo other lists, the Dow and the Nasdaq, went up too. The shops for shares, called stock markets, closed early for Christmas. They stayed shut on Christmas Day.\nPrices are still a bit lower than their highest ever level. They have gone up and down a lot this month.",
+    "why": "Share prices affect savings and pensions, and show how confident investors feel."
    },
    {
-    "headline": "The shop for shares shut early and prices were up",
-    "body": "Shares are tiny pieces of a company. A big place called the stock market is like a huge shop where grown-ups buy and sell them.\nOn the day before Christmas, the shop shut early so everybody could go home. Before it closed, shares in many American companies cost a little bit more than before. It is like a toy that cost one pound and now costs one pound and a few pennies.\nPeople watch a special score to see if prices are up or down. On Christmas Eve the score went up. That made many grown-ups happy.\nThe shop was shut on Christmas Day. It is shut today, too. It opens again on Monday.\nIf you keep a bit of your pocket money in a jar and it grows, that is a bit like a good day for shares.",
-    "why": "Some grown-ups save for the future this way."
+    "headline": "US shares went up on the last day before Christmas",
+    "body": "Think of share prices like the price of football stickers in the playground. Sometimes they cost more, sometimes less. On Thursday 24 December, prices of American company shares went up a little.\nA list of 500 big companies, called the S&P 500, went up by 0.71%. That is less than one penny in every pound. Two other lists went up too.\nThe shops for shares closed early for Christmas. They were shut on Christmas Day. Prices are still a bit below their best ever level.",
+    "why": "Share prices affect savings and pensions, and show how confident investors feel."
    }
   ]
  },
  {
-  "id": "burnham-buses-fare-cap",
-  "order": 3,
-  "topic": "Politics",
-  "region": "United Kingdom",
-  "source": "GOV.UK",
-  "url": "https://www.gov.uk/government/news/all-aboard-for-the-holidays-extra-buses-to-help-people-get-out-and-about-this-christmas",
-  "headline": "Government funds extra Christmas buses as the £2 bus fare cap approaches",
-  "terms": [
-   {
-    "term": "Fare cap",
-    "meaning": "A limit on the most a bus passenger can be charged for a single journey."
-   },
-   {
-    "term": "Department for Transport",
-    "meaning": "The government department responsible for transport policy in England."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Government funds extra Christmas buses as the £2 bus fare cap approaches",
-    "body": "The Department for Transport has announced up to £5 million of government funding for extra buses over the holiday period, including on Boxing Day, to help people get out and about. The announcement comes ahead of the £2 bus fare cap coming into force on 1 January 2027.\nThe move is part of a run of Christmas-week announcements from Prime Minister Andy Burnham's government. Mr Burnham has been Prime Minister since 20 July 2026. On 23 December he published letters thanking emergency services workers, Armed Forces personnel, NHS staff and frontline carers.\nOn 21 December he visited a London homelessness charity, where officials said every area in England was confident of meeting his pledge to offer a route off the streets to everyone sleeping rough by Christmas.\nAll of these details come from government sources, so they reflect official messaging rather than independent checks.",
-    "why": "Cheaper and more frequent buses can make a real difference to household budgets, especially outside big cities."
-   },
-   {
-    "headline": "Up to £5 million for extra holiday buses before the £2 fare cap begins",
-    "body": "The Department for Transport has said it will provide up to £5 million so more buses run over the Christmas and New Year period, including on Boxing Day. The aim is to help people get out and about during a time when services are often thin.\nThe funding comes just before the £2 bus fare cap takes effect on 1 January 2027. Under such a cap, the most a passenger pays for a single journey is limited.\nThe announcement sits alongside other Christmas-week government messages. Prime Minister Andy Burnham, in post since 20 July 2026, published thank-you letters on 23 December to emergency services, the Armed Forces, NHS workers and frontline carers.\nThese are government announcements, so they should be read as official statements rather than independent reporting.",
-    "why": "Bus services are a lifeline for many people who do not have a car."
-   },
-   {
-    "headline": "Extra buses over Christmas, and a £2 fare cap from 1 January",
-    "body": "The government is putting up to £5 million into extra bus services over the holidays, including on Boxing Day. The Department for Transport says it will help people get out and about at a time when many services are reduced.\nThe money comes shortly before a new £2 cap on bus fares starts on 1 January 2027. A fare cap means a single bus journey cannot cost more than a set price, here £2.\nIt is part of a series of Christmas announcements from the government of Prime Minister Andy Burnham, who took office on 20 July 2026. He also sent letters on 23 December to workers in the NHS, the emergency services, the Armed Forces and care.\nThe information comes from official government sources, not independent checks.",
-    "why": "Lower fares and more services can help people with the cost of getting to work, school and family."
-   },
-   {
-    "headline": "Government pays for extra holiday buses and promises £2 fares from 1 January",
-    "body": "The government will spend up to £5 million so that extra buses can run over the Christmas holidays, including on Boxing Day. It says the aim is to help people get out and about when buses are often few and far between.\nFrom 1 January 2027, a new £2 cap on bus fares will also begin. That means a single bus trip will not cost more than £2. The government hopes this will help people who rely on buses and are watching what they spend.\nThe announcement is one of several made over Christmas week by Prime Minister Andy Burnham's government. He became Prime Minister in July. He has also written thank-you letters to nurses, firefighters, soldiers and carers.\nThese facts come from the government itself.",
-    "why": "Buses help people reach work, school and friends without a car."
-   },
-   {
-    "headline": "More buses for the holidays, and a £2 cap on fares is coming",
-    "body": "The government has said it will spend up to £5 million on extra buses over Christmas, including on Boxing Day. Many bus routes run less often on public holidays, which can leave people stuck at home. The money is meant to help.\nA new rule is also on the way. From 1 January 2027, a single bus fare will be capped at £2. That means you will never pay more than £2 for one journey, however far you go.\nThe news comes from the government of Prime Minister Andy Burnham, who has been in charge since July. This week he also wrote letters to thank NHS staff, carers, soldiers and the emergency services.\nThe details were published by the government, so they show its own view.",
-    "why": "It could save money for families who use buses a lot."
-   },
-   {
-    "headline": "The government pays for more holiday buses and will cap fares at £2",
-    "body": "The government says it will pay for extra buses over the Christmas holidays, including on Boxing Day. It will spend up to £5 million. Buses often run less on public holidays, which can make it hard for people without a car to get around.\nFrom 1 January 2027, a new rule will also begin. A single bus journey will cost no more than £2. This is called a fare cap, and it means passengers know the most they will pay.\nThe announcements come from the government of Prime Minister Andy Burnham, who has led the country since July. This week he also wrote thank-you letters to NHS staff, care workers, the emergency services and the Armed Forces.\nThese details were published by the government itself, so they show its own account of events.",
-    "why": "Lower, predictable fares could help families who rely on buses."
-   },
-   {
-    "headline": "Extra holiday buses, and bus fares will be limited to £2",
-    "body": "The government says it will pay for extra buses to run over the Christmas holidays. It will spend up to £5 million. Some of the buses will run on Boxing Day. On holidays, buses often run less, so it can be hard to get out and see people.\nThe government has also made a rule about fares. From 1 January, one bus ride will cost no more than £2. This is called a fare cap. It means that you know the most you will have to pay.\nThe Prime Minister is Andy Burnham. A prime minister is the person who leads the government. This week he also wrote letters to say thank you to nurses, carers, soldiers and people who help in emergencies.\nThese facts come from the government, so they are its own news.",
-    "why": "People who use buses could pay less."
-   },
-   {
-    "headline": "Extra buses are coming for the holidays, and bus rides will cost £2 at most",
-    "body": "The government is paying for more buses over the Christmas holidays. It will spend up to £5 million. That is a lot of money. Some of the extra buses will run on Boxing Day, which is the day after Christmas. Usually fewer buses run then.\nFrom 1 January, there is also a new rule. A bus ride cannot cost more than £2. A rule like this is called a cap. It keeps the price from going too high.\nThe person in charge of the government is called the Prime Minister. His name is Andy Burnham. He wrote letters to say thank you to people who work at Christmas, like nurses and firefighters.\nThe news came from the government itself.",
-    "why": "Cheaper bus rides help families who do not have a car."
-   },
-   {
-    "headline": "There will be more buses at Christmas, and bus tickets will cost no more than £2",
-    "body": "Some people do not have a car. They use the bus to go to school, to work and to see their friends. At Christmas, there are fewer buses. That can be a problem.\nThe people who run the country have said they will pay for extra buses. They will give up to £5 million. A million is a very big number. Some buses will run on Boxing Day, the day after Christmas.\nThere is another change coming on 1 January. A bus ticket will never cost more than £2 for one trip. Think of it like a sweet shop that promises no sweet will cost more than £2.\nThe leader of the country is called the Prime Minister. He is Andy Burnham. He also said thank you to nurses and firefighters.",
-    "why": "Families can plan trips knowing the most they will pay."
-   },
-   {
-    "headline": "The government will help more buses to run, so people can go out",
-    "body": "Buses are big vehicles that take lots of people from one place to another. Many families use them to go to school, to the shops and to see their grandparents.\nAt Christmas, not many buses go out. So the people in charge of the country, called the government, will pay for more buses to run. They want everyone to be able to get out and about.\nThe government is also making a new rule that starts after New Year. A bus ride will never cost more than £2. It is like saying that the price of one ride is never more than two pound coins.\nThe leader of the government is called the Prime Minister. His name is Andy Burnham. He also wrote thank-you notes to nurses and firefighters.",
-    "why": "It means more people can visit family and friends."
-   }
-  ]
- },
- {
-  "id": "uk-gilt-yields-borrowing",
-  "order": 4,
-  "topic": "Economy",
-  "region": "United Kingdom",
-  "source": "Trading Economics",
-  "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
-  "headline": "UK 10-year gilt yield at 5.04% as borrowing runs £8.5 billion below forecast",
-  "terms": [
-   {
-    "term": "Gilt",
-    "meaning": "A bond issued by the UK government to borrow money."
-   },
-   {
-    "term": "OBR",
-    "meaning": "The Office for Budget Responsibility, the official forecaster of the public finances."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "UK 10-year gilt yield at 5.04% as borrowing runs £8.5 billion below forecast",
-    "body": "The yield on UK 10-year government bonds, known as gilts, was 5.04% on 24 December, according to Trading Economics. That is 0.10 percentage points lower than a month earlier but 0.53 points higher than a year ago.\nA yield is the return an investor receives, and it rises when a bond's price falls. It sets the cost to the government of borrowing money by issuing bonds.\nPublic finance figures from the Office for National Statistics show cumulative borrowing in the financial year so far reached £117.1 billion. That is £8.5 billion below the projections of the Office for Budget Responsibility (OBR), the official forecaster.\nThe Bank of England held Bank Rate at 4% on 17 December in a 5-4 vote, and its minutes say a further rise early next year remains possible if energy-driven inflation persists.",
-    "why": "Gilt yields influence the government's borrowing costs and, indirectly, mortgage rates."
-   },
-   {
-    "headline": "Gilt yields remain near 5% while public borrowing comes in below forecast",
-    "body": "UK 10-year gilt yields stood at 5.04% on 24 December. That is 0.10 percentage points below a month earlier, but still 0.53 points above where they were a year ago.\nGilts are bonds the government sells to raise money. The yield is the annual return buyers get. When demand falls, bond prices drop and yields rise, which makes it more expensive for the government to borrow.\nThe Office for National Statistics reports that borrowing for the financial year so far totals £117.1 billion. This is £8.5 billion lower than the Office for Budget Responsibility had forecast.\nThe Bank of England kept its rate at 4% on 17 December in a close 5-4 vote. It says another rise early in 2027 is possible if inflation, driven by energy prices, does not ease.",
-    "why": "Government borrowing costs feed through to the tax and spending choices open to ministers."
-   },
-   {
-    "headline": "UK government borrowing costs stay high, though the public finances look a little better",
-    "body": "The cost of UK government borrowing remains high. The yield on 10-year gilts, which are bonds issued by the government, was 5.04% on 24 December. It has fallen slightly over the past month but is still above the level of a year ago.\nThe yield is the return an investor gets for lending to the government. If investors want a higher return, the government pays more interest on what it borrows.\nThere is some better news on the public finances. Official figures show the government has borrowed £117.1 billion so far this financial year, which is £8.5 billion less than the Office for Budget Responsibility predicted.\nThe Bank of England has kept interest rates at 4%, but it says it could raise them again early next year if energy-driven inflation continues.",
-    "why": "Higher borrowing costs leave the government less room to spend or cut taxes."
-   },
-   {
-    "headline": "The cost of government borrowing stays near 5%, but the government is borrowing less than expected",
-    "body": "The UK government borrows money by selling bonds called gilts. Investors who buy them earn a return called the yield. On 24 December the yield on 10-year gilts was 5.04%. That was a little lower than a month ago, but higher than a year ago.\nA high yield means borrowing is expensive for the government, because it has to pay investors more.\nThere is a bit of good news. Official figures show the government has borrowed £117.1 billion since April. That is £8.5 billion less than the official forecaster, the Office for Budget Responsibility, expected.\nMeanwhile, the Bank of England has kept interest rates at 4%. It says it might put them up again early next year if prices keep rising because of high energy costs.",
-    "why": "What the government pays to borrow can affect taxes, services and mortgages."
-   },
-   {
-    "headline": "It still costs the government a lot to borrow money, but it is borrowing less than expected",
-    "body": "Just like people, the government sometimes borrows money. It does this by selling bonds, called gilts. People and firms who buy them get paid interest. The rate of that payment is called the yield. On 24 December, the yield on a 10-year gilt was 5.04%. That is a little lower than a month ago, but higher than a year ago.\nWhen the yield is high, borrowing is dearer for the government. That can leave less money for things like schools or hospitals.\nThe government has borrowed £117.1 billion since April. That is £8.5 billion less than forecasters expected, which is good news.\nThe Bank of England is also keeping interest rates at 4%. It says it may raise them again if prices keep going up.",
-    "why": "The price of borrowing can change what the government can afford."
-   },
-   {
-    "headline": "The government is paying about 5% to borrow money, but borrowing less than expected",
-    "body": "The government borrows money by selling bonds called gilts. People and firms who buy them are paid interest. On 24 December, the rate on 10-year gilts, called the yield, was 5.04%. That is slightly lower than a month ago, but higher than a year ago.\nA high rate means borrowing is costly for the government, because it must pay more interest to the people it borrows from. That leaves less money for other things.\nThere is some better news. The government has borrowed £117.1 billion since April, which is £8.5 billion less than the official forecaster expected.\nThe Bank of England has also kept its own interest rate at 4%. It says it could raise it again early next year if prices keep going up because of energy costs.",
-    "why": "It affects how much the government can spend on services."
-   },
-   {
-    "headline": "The government is borrowing less than expected, but borrowing is still costly",
-    "body": "The government spends more money than it gets from taxes. To fill the gap, it borrows. It does this by selling bonds called gilts. Anyone who buys one lends money to the government and gets paid interest.\nThe interest rate on these loans, called the yield, is now about 5% a year. That is quite high. It was a bit lower a month ago, but higher a year ago. The higher the rate, the more the government has to pay back.\nThere is one piece of good news. Since April, the government has borrowed £117.1 billion. That is £8.5 billion less than the experts guessed it would.\nThe Bank of England is keeping its interest rate at 4%. It may raise it again if prices keep rising.",
-    "why": "If borrowing costs more, there may be less money for schools and hospitals."
-   },
-   {
-    "headline": "The government has to pay quite a lot to borrow money",
-    "body": "When a family wants to buy a house, it often borrows money from a bank. The government borrows too, when it spends more than it gets from taxes. It does this by selling something called a gilt. A gilt is like an IOU. The buyer lends money and the government promises to pay it back with extra.\nThe extra is called interest. At the moment, the government pays about 5 pence extra each year for every pound it borrows for ten years. That is quite a lot.\nThe good news is that the government has borrowed less than experts thought this year. It has borrowed £117.1 billion. Experts had guessed £8.5 billion more.\nThe big bank in charge of money, the Bank of England, is also keeping its own rate at 4%.",
-    "why": "Money the government spends on interest cannot be spent on other things."
-   },
-   {
-    "headline": "The country borrows money, and the cost is a bit high",
-    "body": "Sometimes you need to borrow something. Maybe you borrow a pen from a friend. You give it back later. The government does this with money. It borrows it from people and companies, and it promises to give it back with a little extra. The little extra is called interest.\nRight now, for every £100 the government borrows for ten years, it pays about £5 extra every year. That is more than a year ago. It is a bit less than last month.\nThere is some good news. The government has borrowed £117.1 billion this year. It is about £8.5 billion less than people had thought it would need.\nThe people who run the country have to be careful. Money used to pay back borrowing cannot be spent on other things.",
-    "why": "It affects how much money is left for things like schools."
-   },
-   {
-    "headline": "The country borrows money, and it costs a bit extra to do so",
-    "body": "Imagine you borrow a pound from a friend. You say, \"I will give you back a pound and 5 pence.\" The 5 pence is a thank-you for lending. This is called interest.\nThe government sometimes needs to borrow money to pay for things like schools, roads and hospitals. It borrows from people who are happy to lend it, and it pays them a bit extra back, just like in your game.\nRight now the extra is about 5 pence for every pound, each year. That is a bit high.\nThe good news is that the government has borrowed less than grown-ups thought it would this year.\nIf the government has to pay a lot extra, it has less left for other things, like the playground fund at school.",
-    "why": "Money for interest is money that cannot be used for other things."
-   }
-  ]
- },
- {
-  "id": "hope-for-britain-senate-plan",
+  "id": "boe-holds-4-percent-latest",
   "order": 5,
-  "topic": "Politics",
-  "region": "United Kingdom",
-  "source": "Euronews",
-  "url": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
-  "headline": "Burnham's ten-year 'Hope for Britain' plan would replace the Lords with a Senate of nations and regions",
-  "terms": [
-   {
-    "term": "House of Lords",
-    "meaning": "The UK Parliament's second chamber, whose members are mostly not elected."
-   },
-   {
-    "term": "Senate",
-    "meaning": "A chamber of a parliament; here, one representing the UK's nations and regions."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "Burnham's ten-year 'Hope for Britain' plan would replace the Lords with a Senate of nations and regions",
-    "body": "Prime Minister Andy Burnham launched his 'Hope for Britain' ten-year plan on 17 December and made a statement to the House of Commons the same day. He has been Prime Minister since 20 July 2026 and promised on taking office to set out a long-term plan to stabilise the country.\nEuronews reports that the blueprint rejects the post-Brexit status quo and pledges to set out a preferred model for closer ties with the European Union before the next general election. It would also replace the unelected House of Lords with a Senate representing the UK's nations and regions.\nThe reporting available gives the main outline rather than the full detail. Any such change to Parliament would need approval from MPs and peers, and the Lords has historically been reluctant to vote itself out of existence.\nReplacing the Lords would be one of the biggest changes to how the UK is governed in over a century.",
-    "why": "It could reshape how laws are made and how the nations and regions of the UK are represented."
-   },
-   {
-    "headline": "Burnham's ten-year plan proposes a Senate in place of the House of Lords",
-    "body": "Prime Minister Andy Burnham set out his 'Hope for Britain' ten-year plan on 17 December, in a launch speech and a statement to MPs. He took office on 20 July 2026 and had promised a long-term plan to steady the country.\nAccording to Euronews, the plan rejects the current post-Brexit arrangements with the European Union. Mr Burnham says he will set out a preferred model for closer ties before the next general election. The plan would also abolish the unelected House of Lords and put a Senate in its place, representing the UK's nations and regions.\nThe reports describe the outline, not every detail. Changes of this size would need Parliament's approval, including from the Lords itself.\nIt would be among the largest changes to the UK's system of government in more than a hundred years.",
-    "why": "Changes to Parliament affect who makes the country's laws and how regions are heard."
-   },
-   {
-    "headline": "The Prime Minister wants to replace the House of Lords with a Senate",
-    "body": "Prime Minister Andy Burnham has launched a ten-year plan called 'Hope for Britain'. He presented it on 17 December and spoke about it to the House of Commons that day. He has been Prime Minister since July.\nThe plan makes two big points, according to Euronews. First, it does not accept things as they are with the European Union since Brexit. Mr Burnham says that before the next general election he will say what kind of closer relationship he wants. Second, it would replace the House of Lords, whose members are mostly not elected, with a Senate. This would speak for the nations and regions of the UK.\nFull details are not yet clear. Parliament would have to agree to any change.\nIt would be a very big change to how the country is run.",
-    "why": "It could change how decisions are made in the UK."
-   },
-   {
-    "headline": "Burnham's plan would swap the House of Lords for a Senate",
-    "body": "Prime Minister Andy Burnham has published a long-term plan for the country called 'Hope for Britain'. It covers ten years. He launched it on 17 December and told MPs about it in the House of Commons.\nTwo ideas stand out. One is about the European Union. Mr Burnham does not want to leave things as they are since Brexit. He says he will explain what kind of closer relationship he prefers before the next general election. The other idea is to get rid of the House of Lords and have a Senate instead. A Senate would include people who speak for the UK's nations and regions.\nWe do not yet know all the details. MPs and peers would need to agree before anything changed.\nThe House of Lords has existed for centuries, so replacing it would be a very big step.",
-    "why": "It would change who helps to make the laws that affect everyone."
-   },
-   {
-    "headline": "The Prime Minister has a ten-year plan, and one idea is to replace the House of Lords",
-    "body": "The Prime Minister, Andy Burnham, has shared a plan for the next ten years. He calls it 'Hope for Britain'. He presented it on 17 December and spoke about it to MPs, the people elected to run the country's laws.\nOne idea in the plan is to get rid of the House of Lords. This is a group of people who check the laws that MPs make. Most of its members are not elected by voters. In its place there would be a new group called a Senate. It would speak for England, Scotland, Wales, Northern Ireland and the regions.\nAnother idea is about the European Union. Mr Burnham wants closer links. He says he will explain his plan before the next election.\nParliament would have to agree to these changes first.",
-    "why": "Who makes our laws affects everybody."
-   },
-   {
-    "headline": "The Prime Minister wants to change the group that checks laws in the UK",
-    "body": "The Prime Minister is the leader of the government. The Prime Minister now is Andy Burnham. On 17 December he shared a plan for the next ten years. It is called 'Hope for Britain'.\nThe plan has a big idea. The UK has a group called the House of Lords. It checks the laws that are made by MPs. The people in it are mostly not chosen by voters. Mr Burnham wants to replace it with a Senate, a new group that would speak for all the different parts of the UK.\nHe also says he wants the UK to have closer links with the European Union again. He will say how before the next election.\nMPs and the Lords would have to say yes before anything changes.",
-    "why": "It would change how the UK is run for a long time."
-   },
-   {
-    "headline": "The Prime Minister has a big idea for how the country is run",
-    "body": "The UK has a group of people called the House of Lords. Their job is to look again at the laws that are made, to check they are good ones. Most of them were not picked by voters.\nThe Prime Minister, Andy Burnham, wants to change this. On 17 December he told people about a ten-year plan called 'Hope for Britain'. In it, he says the House of Lords should go. A new group called a Senate would take its place. It would have people who speak for England, Scotland, Wales, Northern Ireland and other parts of the country.\nHe also says he wants closer links with the countries of the European Union. He will explain how before the next election.\nThe MPs would need to agree. It is a very big change.",
-    "why": "It could change how fair and local our laws feel."
-   },
-   {
-    "headline": "The leader of the country has a big plan for the next ten years",
-    "body": "The leader of the country is called the Prime Minister. At the moment it is Andy Burnham. He has made a plan for the next ten years. The plan has a name: 'Hope for Britain'.\nIn the UK, laws are made by a group of people called MPs. Another group, called the House of Lords, checks the laws. Most of the people in the Lords were not chosen by voters. Mr Burnham would like to change that. He wants a new group called the Senate. It would have people from all the parts of the UK, so that every place has a say.\nHe also wants to be friends with the countries nearby in Europe again.\nThe people who make laws have to say yes before anything changes.",
-    "why": "Everyone should have a say about the place they live."
-   },
-   {
-    "headline": "The Prime Minister wants every part of the country to have a say",
-    "body": "A country has lots of parts. The UK has England, Scotland, Wales and Northern Ireland. Think of it like a school with four houses. Each house wants to be heard.\nThere is a group of grown-ups called the House of Lords. They help check the rules that the country makes. Most of them were not chosen by voters. The leader, called the Prime Minister, thinks that is not fair. He is called Andy Burnham.\nHe has a plan. He wants to swap the Lords for a new group called the Senate. It would have people from every part of the country, like a team captain from each house.\nHe also wants to be closer to countries in Europe. First, the grown-ups in charge have to say yes.",
-    "why": "Everyone likes to be listened to."
-   },
-   {
-    "headline": "The Prime Minister has an idea for a team that listens to every part of the country",
-    "body": "Imagine your school has four houses, each with its own colour. The head teacher wants each house to have a say when the school makes rules.\nThe UK is a bit like that. It has four parts: England, Scotland, Wales and Northern Ireland. There is a group of grown-ups who check the country's rules. It is called the House of Lords. Most of the people in it were not picked by voters, which some people think is not fair.\nThe leader of the country is called the Prime Minister. His name is Andy Burnham. He has an idea. He wants a new group to replace the Lords, called a Senate. It would have people from every part of the country.\nFirst the grown-ups in charge have to agree.",
-    "why": "Everyone is happier when they are listened to."
-   }
-  ]
- },
- {
-  "id": "france-election-dates-2027",
-  "order": 6,
-  "topic": "Politics",
-  "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-  "headline": "France moves its 2027 presidential election to 11 and 25 April after May Day concerns",
-  "terms": [
-   {
-    "term": "First round",
-    "meaning": "The first vote in a two-stage election, from which the top candidates go through."
-   },
-   {
-    "term": "Élysée Palace",
-    "meaning": "The official residence and office of the French president."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "France moves its 2027 presidential election to 11 and 25 April after May Day concerns",
-    "body": "The Élysée Palace has announced that France's 2027 presidential election will be held on Sunday 11 April for the first round and Sunday 25 April for the second round. The decision followed a new round of consultations with political forces.\nThe earlier plan, with dates of 18 April and 2 May, drew criticism because the second round would have fallen the day after the traditional May Day demonstrations on 1 May. Several candidates who hope to succeed President Emmanuel Macron had asked for the 11 and 25 April dates instead.\nThe new dates coincide with the spring school holidays, which run from 3 April to 2 May across France's three school holiday zones. That could affect turnout, though the reports do not say how.\nPresident Macron cannot stand again after serving two terms.",
-    "why": "France's presidential election will shape the country's role in Europe, NATO and the response to the war in Ukraine."
-   },
-   {
-    "headline": "France brings forward its 2027 presidential election dates",
-    "body": "France will hold the first round of its 2027 presidential election on Sunday 11 April and the second round on Sunday 25 April. The Élysée Palace announced the change after a new set of consultations with political parties.\nThe original dates were 18 April and 2 May. They were criticised because the run-off would have come just after the May Day demonstrations on 1 May. Several candidates wanted 11 and 25 April.\nThe new dates fall within the spring school holidays, which run from 3 April to 2 May across the three school holiday zones in France.\nPresident Emmanuel Macron, who has served two terms, cannot run again. A field of candidates is competing to succeed him.",
-    "why": "The date can affect how many people vote and how campaigns are run."
-   },
-   {
-    "headline": "France changes the dates of its 2027 presidential election",
-    "body": "France has changed the dates for its next presidential election. The first round will now be held on Sunday 11 April 2027, and the second round on Sunday 25 April. The president's office, the Élysée Palace, announced it after talking to political parties.\nThe first plan was for 18 April and 2 May. People complained, because the second vote would have come right after 1 May, when there are traditional protest marches. Some candidates asked for the earlier dates.\nThe new dates fall during the spring school holidays. These run from 3 April to 2 May, depending on where in France you live.\nPresident Macron cannot stand again. Many people hope to take his place.",
-    "why": "Choosing a date can change how many people turn out to vote."
-   },
-   {
-    "headline": "France moves its presidential election to April",
-    "body": "France will vote for its next president in April 2027. The president's office has announced the dates. The first round will be on Sunday 11 April. The second round will be two weeks later, on Sunday 25 April. The top two candidates from the first round go into the second.\nThe earlier plan was for 18 April and 2 May. That was criticised, because the second vote would have been just after 1 May. On that day there are traditional marches and protests. Several candidates asked for the changed dates, and the government agreed after talking to the political parties.\nThe new dates are during the spring school holidays. These are from 3 April to 2 May, depending on the region.\nPresident Macron cannot run again.",
-    "why": "The result will affect how France works with the UK and the rest of Europe."
-   },
-   {
-    "headline": "France has picked new dates for choosing its next president",
-    "body": "In France, people vote to choose their president. The next vote is in 2027. The government has now said when it will happen. The first vote is on Sunday 11 April. The second vote is on Sunday 25 April. There are two votes because many people stand in the first one. Only the best two candidates go on to the second.\nThe government first planned 18 April and 2 May. But the second date was close to 1 May. On that day, many people march in the streets. People did not like that idea. Some of the people hoping to win asked for different dates.\nThe new dates are in the spring school holidays. President Macron has been president for two terms. He cannot stand again.",
-    "why": "France is a close neighbour of the UK, so its leader matters to us."
-   },
-   {
-    "headline": "France will choose its next president on 11 April, with a second vote on 25 April",
-    "body": "France has decided when it will vote for its next president. The first vote will be on Sunday 11 April 2027, and the second on Sunday 25 April. There are two votes because many candidates stand. If no one is chosen in the first, the top two face each other in the second.\nThe first plan was 18 April and 2 May. People complained that the second vote would come the day after 1 May, when there are traditional marches in the streets. Some candidates asked for the earlier dates, and the president's office agreed after talking to the political parties.\nThe new dates fall in the spring school holidays, which run from 3 April to 2 May in different parts of France.\nPresident Emmanuel Macron has served two terms and cannot stand again, so France will have a new leader.",
-    "why": "France is a close neighbour, and its leader affects Europe."
-   },
-   {
-    "headline": "France will choose a new president in April 2027",
-    "body": "In France, the leader of the country is called the president. People vote for the president. The current president is Emmanuel Macron. He cannot stand again, so a new person will be chosen in 2027.\nThe government has just said when the votes will take place. The first vote will be on Sunday 11 April. The second one will be on Sunday 25 April. There are two votes because a lot of people try to win. After the first vote, only two are left for the second vote.\nThe first plan had later dates. But the second date would have come just after 1 May. On that day there are marches in the streets. People complained, so the dates were changed.",
-    "why": "The French president has an important voice in Europe."
-   },
-   {
-    "headline": "France has decided when it will pick its next leader",
-    "body": "France is a country next to ours, across the sea. It has a leader called a president. The president is picked by voters. The leader now is called Emmanuel Macron, but he is not allowed to stay after two terms. So France will pick a new one.\nThe voting is in April 2027. The first vote is on Sunday 11 April. If nobody wins by enough, there is a second vote on Sunday 25 April. Only the top two people can be in it.\nThe government first planned for later days. Many people did not like that, because it was just after a day when people march in the streets. So the days were changed.",
-    "why": "A new leader in France can change how Europe works together."
-   },
-   {
-    "headline": "France will choose a new leader in the spring",
-    "body": "France is a country in Europe. It is not far from the UK. The leader of France is called the president. People in France choose the president by voting.\nThe president now is Emmanuel Macron. He cannot stay for ever. Soon people will vote for a new president. The votes will take place in April next year. There will be a first vote on 11 April. After that there may be a second vote on 25 April, with only two people left to pick between.\nThe date was first set for a bit later. Some people said that was not a good idea, because it came after a day of marches. So the date was moved.\nSpring school holidays are happening then too.",
-    "why": "We live next to France, so its choices matter to us too."
-   },
-   {
-    "headline": "France will vote for a new leader in April",
-    "body": "Sometimes a class chooses a class captain. Everyone votes. Then the captain stays for a while, and later, there is a new vote.\nFrance has a leader too. He is called the president. His name is Emmanuel Macron, and soon he has to stop. So the people in France will vote for a new one.\nThe vote will take place in April next year. First, many people try to win. Everyone votes for one. Then only two are left. A week later, everyone votes again and one of the two wins. In France, the votes will be on 11 April and 25 April.\nThe grown-ups first chose a different day, but some people did not like it, so they changed it.",
-    "why": "A new leader will make new choices."
-   }
-  ]
- },
- {
-  "id": "un-interim-secretary-general-pollard",
-  "order": 7,
-  "topic": "Politics",
-  "region": "Global",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-  "headline": "UN appoints Catherine Pollard as interim secretary-general after 11 failed Security Council votes",
-  "terms": [
-   {
-    "term": "Secretary-general",
-    "meaning": "The head of the United Nations' administration and its main public voice."
-   },
-   {
-    "term": "Security Council",
-    "meaning": "The UN body with the main say on international peace and security, with five permanent members."
-   }
-  ],
-  "levels": [
-   {
-    "headline": "UN appoints Catherine Pollard as interim secretary-general after 11 failed Security Council votes",
-    "body": "Catherine Pollard, a Guyanese diplomat aged 66, was sworn in on 23 December as the United Nations' interim secretary-general. The General Assembly approved a two-month term for her, beginning on 1 January.\nThe appointment was needed because the Security Council has still not agreed on a successor to Antonio Guterres. It has held 11 unsuccessful votes since July. The Council's resolution did not set out her responsibilities during the interim period, but said she should not be considered a candidate for the permanent post.\nMs Pollard has worked at the UN since 1989 and is currently under-secretary-general for management strategy, policy and compliance, overseeing the organisation's budget. Mr Guterres praised her, saying he had worked with her for the last 10 years.\nShe would be the first woman to head the UN in its 81-year history. This detail comes from a single Euronews report.",
-    "why": "The UN needs a leader to run its work, from peacekeeping to humanitarian aid, while governments argue over a permanent choice."
-   },
-   {
-    "headline": "Catherine Pollard named interim UN secretary-general amid a deadlock over Guterres's successor",
-    "body": "The United Nations has appointed Catherine Pollard, 66, a Guyanese diplomat, as interim secretary-general. She was sworn in on 23 December. The General Assembly approved a two-month term starting on 1 January.\nThe stopgap arrangement follows a deadlock in the Security Council, which has voted 11 times since July without agreeing on a successor to Antonio Guterres. The Council said Ms Pollard must not be considered for the permanent job, though it did not spell out her duties in the interim period.\nShe has been at the UN since 1989 and is currently the under-secretary-general who handles management strategy, policy and compliance, including the budget. Mr Guterres said he had worked closely with her for ten years.\nShe would be the first woman to lead the UN in its 81 years. The details come from one Euronews report.",
-    "why": "A leaderless UN would struggle to coordinate aid, peacekeeping and diplomacy."
-   },
-   {
-    "headline": "The UN picks a temporary leader because countries cannot agree on a permanent one",
-    "body": "The United Nations has chosen Catherine Pollard as its temporary secretary-general. She is 66 and comes from Guyana. She was sworn in on 23 December, and her two-month term begins on 1 January, after the General Assembly approved it.\nA temporary leader is needed because the Security Council has not agreed who should replace Antonio Guterres. It has voted 11 times since July without success. The Council has said Ms Pollard cannot be a candidate for the permanent job.\nShe has worked at the UN since 1989 and now looks after its budget and management. Mr Guterres praised her, saying they have worked together for ten years.\nShe will be the first woman in charge of the UN in its 81-year history. This comes from one news report.",
-    "why": "The UN still needs a leader while countries decide who should take the permanent role."
-   },
-   {
-    "headline": "The UN names a temporary head, the first woman to lead it",
-    "body": "The United Nations has a new temporary leader. She is Catherine Pollard, a 66-year-old diplomat from Guyana. She took her oath on 23 December. Her two-month term starts on 1 January. The General Assembly, where all member countries have a vote, agreed to it.\nThe UN needs a stand-in because the Security Council cannot agree on who should take over from Antonio Guterres. The Council has held 11 votes since July and none has worked. It said Ms Pollard cannot try to get the permanent job.\nShe has worked at the UN since 1989. Her current job is looking after its money and management. Mr Guterres said he has worked with her for ten years.\nShe is the first woman to lead the UN in its 81 years. We have only one news report for this.",
-    "why": "The world's biggest meeting place for countries still needs someone in charge."
-   },
-   {
-    "headline": "The United Nations has a temporary leader, and she is a woman for the first time",
-    "body": "The United Nations, or UN, is a group of almost every country in the world. It tries to keep the peace and to help people in need. It has a leader, called the secretary-general. The leader now is Antonio Guterres, but he is leaving.\nThe countries have not been able to agree on who should take over. A small group of them, called the Security Council, has voted 11 times since July. None of the votes picked someone.\nSo the UN has chosen a temporary leader. Her name is Catherine Pollard. She is 66 and from Guyana. She has worked for the UN since 1989. Her job as leader will start on 1 January and last two months.\nShe is the first woman to lead the UN in its 81 years.",
-    "why": "The UN helps countries to work together instead of fighting."
-   },
-   {
-    "headline": "The UN names Catherine Pollard as a temporary leader, the first woman in the role",
-    "body": "The United Nations has named Catherine Pollard as its temporary leader, called the interim secretary-general. She is 66 and from Guyana. She took her oath on 23 December, and her two-month term begins on 1 January. All member countries in the General Assembly agreed to the choice.\nA stand-in is needed because the Security Council, the UN's most powerful group, cannot agree on who should replace Antonio Guterres. It has voted 11 times since July without success. It said Ms Pollard cannot be a candidate for the permanent job.\nShe has worked at the UN since 1989, and now looks after its budget and management. Mr Guterres said they have worked together for ten years.\nShe is the first woman to lead the UN in its 81 years. This comes from one news report.",
-    "why": "The UN needs someone in charge while countries decide on a permanent leader."
-   },
-   {
-    "headline": "The UN has a stop-gap leader because countries cannot agree on a long-term one",
-    "body": "The United Nations, or UN, is a group where most of the world's countries work together. It tries to keep the peace and help people in trouble. Its main leader is called the secretary-general. Antonio Guterres has been in the job, but he is about to leave.\nSome important countries have to agree on who should take over. They have tried 11 times since July and have not managed it.\nSo for now the UN has picked a temporary leader. She is Catherine Pollard, from the country of Guyana. She is 66 and has worked at the UN since 1989. She will lead for two months from 1 January.\nShe will be the first woman ever to lead the UN. It has been going for 81 years.",
-    "why": "The UN helps countries to talk instead of fight."
-   },
-   {
-    "headline": "A group of countries has chosen a temporary leader",
-    "body": "Lots of countries work together in a group called the United Nations. It helps to keep the peace. It also helps people who are hungry or hurt. The person in charge is called the secretary-general.\nThe person in charge now is leaving. The countries have to choose someone new. But a small, important group of them cannot agree. They have voted 11 times, and still they cannot decide.\nSo the countries have picked a stand-in leader for a short time. Her name is Catherine Pollard. She comes from a country called Guyana. She is 66 years old. She has worked for the UN for a long time, since 1989. She will lead for two months, starting on 1 January.\nNo woman has ever led the UN before.",
-    "why": "It keeps the group of countries running while they decide."
-   },
-   {
-    "headline": "The world's countries have a new temporary boss",
-    "body": "Imagine a big club that nearly all the countries in the world belong to. It is called the United Nations. It tries to stop wars and to help people. The boss of the club is called the secretary-general.\nThe boss is leaving. The countries have to choose a new one. A few of them are in charge of the choice, and they have tried 11 times. They could not agree.\nThey did not want the club to have no boss. So they chose a stand-in. Her name is Catherine Pollard. She is from Guyana. She will be boss for only two months from 1 January. She has worked at the UN for a very long time.\nShe is the first woman to be the boss of the club.",
-    "why": "A club needs someone in charge."
-   },
-   {
-    "headline": "The big club of countries has a stand-in boss",
-    "body": "Think about your class. If your teacher is away, a different teacher comes in for a short time. That teacher is called a supply teacher. They keep the class going until the real teacher is back or a new one arrives.\nThe United Nations is a very big club that nearly all countries belong to. It has a leader, who is leaving. The countries have tried to pick a new leader again and again. They have tried 11 times, and they cannot agree.\nSo they have chosen a stand-in leader, just like a supply teacher. Her name is Catherine Pollard. She comes from Guyana. She will do the job for two months. She has worked at the UN for many years.\nShe is the first woman ever to lead it.",
-    "why": "Someone needs to look after the club in the meantime."
-   }
-  ]
- },
- {
-  "id": "japan-record-defence-budget",
-  "order": 8,
   "topic": "Economy",
-  "region": "Asia",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-  "headline": "Japan's cabinet approves a record defence budget of more than 13.4 trillion yen",
+  "region": "United Kingdom",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+  "headline": "Bank of England holds rates at 4% as inflation stays at 3.6% and growth stalls",
   "terms": [
    {
-    "term": "Defence budget",
-    "meaning": "The amount a government plans to spend on its armed forces in a year."
+    "term": "Bank Rate",
+    "meaning": "The Bank of England's main interest rate, which influences what banks charge and pay."
    },
    {
-    "term": "Stealth strike capability",
-    "meaning": "Weapons designed to reach targets without being easily detected."
+    "term": "CPI inflation",
+    "meaning": "The yearly rise in the prices of everyday goods and services."
    }
   ],
   "levels": [
    {
-    "headline": "Japan's cabinet approves a record defence budget of more than 13.4 trillion yen",
-    "body": "Japan's cabinet approved a record draft defence budget on Friday 25 December for the 2027 fiscal year. It is worth more than 13.4 trillion yen, or about €77.3 billion, and is nearly 50% higher than the 9 trillion yen set for 2026.\nSpending is weighted towards drones and stealth strike capability. The draft sets aside 400 billion yen to develop and mass-produce drones for reconnaissance, targeting and attack. It contains no money for research into a nuclear-powered submarine, and Prime Minister Sanae Takaichi said her government will decide by March 2028 whether to pursue one.\nIt is the first year of a five-year defence programme covering fiscal 2027 to 2031, which involves a 54% rise on the previous 43 trillion yen level. Another report says annual military spending would reach about 20 trillion yen, around 3% of GDP, by 2031, short of the 3.5% or more that Washington has requested.\nChina, Russia and North Korea have reacted adversely. The draft still needs parliamentary approval.",
-    "why": "Japan is among the world's largest economies, so a big rise in military spending affects regional security and public finances."
+    "headline": "Bank of England holds rates at 4% as inflation stays at 3.6% and growth stalls",
+    "body": "The Bank of England held Bank Rate at 4% on 17 December, surprising traders, who had priced in more than an 80% chance of an increase. Reports describe a 5-4 vote to hold, with four members wanting a rise. The Bank had raised rates in November, its first increase since 2023.\nCPI inflation held at 3.6% in November, its highest in a year, below the 3.7% markets expected. Core inflation was 2.8% and services inflation 3.7%. Nearly one percentage point of the 1.6-point overshoot of the 2% target came directly from energy, with motor fuel about 30% dearer than a year earlier.\nThe Bank now sees inflation peaking at around 4% in mid-2027, down from about 5% in its November forecast, but said a further rise as soon as February is possible. The economy recorded no growth in October. The next CPI figures are due on 20 January 2027.",
+    "why": "Interest rates affect mortgages, savings and the cost of borrowing."
    },
    {
-    "headline": "Japan approves a record draft defence budget focused on drones",
-    "body": "Japan's cabinet has approved a record draft defence budget for the 2027 fiscal year. It exceeds 13.4 trillion yen (about €77.3 billion), almost 50% more than the 9 trillion yen budgeted for 2026. The cabinet approved it on Friday 25 December.\nA large share goes to drones and stealth strike capability. The draft includes 400 billion yen to develop and mass-produce drones for reconnaissance, targeting and attack. There is no funding yet for research into a nuclear-powered submarine. Prime Minister Sanae Takaichi said a decision on that will come by March 2028.\nThe budget is the first year of a five-year plan for fiscal 2027 to 2031. Annual spending could reach around 20 trillion yen, or about 3% of GDP, by 2031. Washington has asked for 3.5% or more.\nChina, Russia and North Korea have reacted negatively. Parliament must still approve the budget.",
-    "why": "It signals how quickly Asia's security situation is changing and what governments are willing to pay for defence."
+    "headline": "Bank of England holds rates at 4% as inflation stays at 3.6% and growth stalls",
+    "body": "The Bank of England kept Bank Rate at 4% on 17 December, surprising markets that had priced in more than an 80% chance of a rise. Reports say the vote was 5-4, with four members wanting an increase. It had raised rates in November, for the first time since 2023.\nInflation, measured by CPI, held at 3.6% in November, its highest in a year and just below the 3.7% expected. Energy explains nearly one point of the gap to the 2% target, with motor fuel about 30% more expensive than a year ago.\nThe Bank now expects inflation to peak at around 4% in mid-2027, down from roughly 5% in November. It said another rate rise as soon as February is possible. The economy did not grow in October. The next inflation figures come on 20 January 2027.",
+    "why": "Interest rates affect mortgages, savings and the cost of borrowing."
    },
    {
-    "headline": "Japan plans record military spending, with drones a priority",
-    "body": "Japan's government has agreed a record draft budget for defence in the year ahead. The cabinet approved it on 25 December. It is worth more than 13.4 trillion yen, about €77.3 billion. That is almost half as much again as the 9 trillion yen set for this year.\nMuch of the money is for drones and for weapons that can hit targets without being easily spotted. About 400 billion yen is set aside for drones. There is nothing in this budget for research on a nuclear-powered submarine. Prime Minister Sanae Takaichi says her government will decide by March 2028.\nThe budget is the start of a five-year plan. By 2031 yearly spending could reach about 3% of the country's economic output. The US has asked for 3.5% or more.\nChina, Russia and North Korea have reacted badly. Parliament still has to approve it.",
-    "why": "Defence spending affects taxes, public services and how safe the region feels."
+    "headline": "Bank of England holds rates at 4% as inflation stays at 3.6% and growth stalls",
+    "body": "The Bank of England has kept its main interest rate at 4%. This surprised investors, who had expected a rise. The decision was close: reports say it was 5-4, with four members wanting to raise rates. The Bank had put rates up in November for the first time since 2023.\nInflation, the rise in prices over a year, stayed at 3.6% in November. That is the highest for a year. Higher energy costs are a big reason. Petrol and diesel cost about 30% more than a year ago. The Bank aims for 2%.\nThe Bank now thinks inflation will peak at about 4% in the middle of 2027, lower than its earlier guess of about 5%. It says it might still raise rates in February. The economy did not grow in October.",
+    "why": "Interest rates affect mortgages, savings and the cost of borrowing."
    },
    {
-    "headline": "Japan's government has agreed to spend a record amount on defence",
-    "body": "Japan has agreed to spend more on its armed forces than ever before. The government's cabinet approved the plan on 25 December. The budget for the coming year is more than 13.4 trillion yen, which is about €77.3 billion. Last year's was 9 trillion yen, so this is a jump of nearly 50%.\nA lot of the money will go on drones, which are aircraft with no pilot on board, and on long-range weapons that are hard to detect. It does not include money for a submarine powered by nuclear energy. The Prime Minister, Sanae Takaichi, says she will decide that by March 2028.\nThis is the first year of a five-year plan. By 2031 the country could be spending about 3% of what it earns each year on defence.\nChina, Russia and North Korea are not happy about it.",
-    "why": "It shows how worried many countries are about security."
+    "headline": "Bank of England keeps interest rates at 4% in a split vote",
+    "body": "The Bank of England decided to keep interest rates at 4% on 17 December. Many traders had expected an increase, so it was a surprise. The vote was close, with four of nine members wanting a rise. In November the Bank had raised rates for the first time since 2023.\nPrices are still rising faster than the Bank wants. Inflation was 3.6% in November, against a target of 2%. Fuel costs are a big part of this, with petrol and diesel about 30% dearer than a year ago.\nThe Bank expects inflation to peak at around 4% in mid-2027, lower than it feared. It says another rate rise in February is possible. The economy did not grow at all in October.",
+    "why": "Interest rates affect mortgages, savings and the cost of borrowing."
    },
    {
-    "headline": "Japan will spend a lot more on its armed forces",
-    "body": "Japan's government has agreed to spend a record amount on its army, navy and air force. The plan was approved on 25 December. For the coming year, it comes to more than 13.4 trillion yen. That is about €77.3 billion. It is nearly half as much again as this year's 9 trillion yen.\nA big part of the money is for drones, which are flying machines without a pilot, and for weapons that are hard for others to spot. There is no money yet for a nuclear-powered submarine. The Prime Minister, Sanae Takaichi, says she will decide that by March 2028.\nThe plan is the first year of a five-year plan. By 2031 Japan could be spending about 3% of its yearly income on defence.\nChina, Russia and North Korea do not like the news.",
-    "why": "Countries spend more on defence when they feel less safe."
+    "headline": "Bank of England keeps interest rates at 4% in a split vote",
+    "body": "The Bank of England has kept its main interest rate at 4%. That rate decides how much it costs to borrow money, for example for a mortgage. Many experts thought the Bank would raise it, so this was a surprise.\nPrices are still going up quickly. This is called inflation. It was 3.6% in November, higher than the Bank's goal of 2%. Fuel is a big reason, as it costs about 30% more than a year ago.\nThe Bank thinks price rises will reach about 4% in the middle of next year, then slow. It might raise the rate in February. The economy did not grow in October.",
+    "why": "Interest rates affect mortgages, savings and the cost of borrowing."
    },
    {
-    "headline": "Japan agrees its biggest ever defence budget, with a big focus on drones",
-    "body": "Japan's government has agreed to spend more on defence than ever before. The cabinet approved the budget on 25 December. It is more than 13.4 trillion yen, or about €77.3 billion, for the year ahead. That is nearly 50% more than the 9 trillion yen budgeted for this year.\nA lot of the money is for drones, which are aircraft without a pilot on board, and for weapons that can strike targets without being easily seen. About 400 billion yen is for drones. There is no money yet for a nuclear-powered submarine. The Prime Minister, Sanae Takaichi, says she will decide by March 2028.\nThis is the first year of a five-year plan. By 2031 Japan could be spending around 3% of its yearly economic output on defence.\nChina, Russia and North Korea have reacted badly. Parliament must still agree.",
-    "why": "It shows how much countries are spending to feel safe."
+    "headline": "Bank of England keeps its main interest rate at 4%",
+    "body": "The Bank of England, which helps manage Britain's money, kept its main interest rate at 4% on 17 December. This rate affects how much it costs to borrow, for example on a mortgage. Many people expected a rise, so the decision was a surprise.\nPrices are still rising faster than the Bank wants. This is called inflation. In November prices were 3.6% higher than a year earlier, and the Bank's goal is 2%. High fuel costs are a big reason.\nThe Bank thinks price rises will peak at about 4% in the middle of 2027 and then ease. It says it could raise the rate in February. The economy did not grow at all in October.",
+    "why": "Interest rates affect mortgages, savings and loans."
    },
    {
-    "headline": "Japan will spend nearly half as much again on its armed forces",
-    "body": "A budget is a plan for how to spend money. Japan has made a new budget for its armed forces. The leaders agreed to it on 25 December. It is the biggest ever. The money comes to more than 13.4 trillion yen. That is about €77.3 billion. This year's budget was 9 trillion yen.\nA lot of the money is for drones. A drone is a small aircraft that flies without anyone inside it. The plan also includes weapons that are hard to see. A nuclear-powered submarine is not included yet. The Prime Minister, Sanae Takaichi, will decide about that later.\nThe plan is for five years.\nChina, Russia and North Korea are unhappy about it. Japan's parliament still has to say yes.",
-    "why": "Armies cost money that could be spent on other things."
+    "headline": "Bank of England keeps its main interest rate at 4%",
+    "body": "The Bank of England sets an important interest rate. It is the price of borrowing money. On 17 December, it kept the rate at 4%. People thought it might go up, so this was a surprise.\nInflation means prices going up over time. In November, prices were 3.6% higher than a year before. The Bank wants it to be 2%. Petrol and diesel cost about 30% more than last year.\nThe Bank thinks inflation will reach about 4% next summer and then fall. It may raise the rate in February. The economy did not grow in October.",
+    "why": "Interest rates affect mortgages, savings and loans."
    },
    {
-    "headline": "Japan is going to spend a lot more money on its army, navy and air force",
-    "body": "Japan is a country in Asia, made of islands. It has an army, a navy and an air force. Each year its government makes a plan for how much to spend on them. The plan is called a defence budget.\nThis year, the government has agreed to the biggest one it has ever made. It is nearly half as much again as last year's. The money is for things like drones, which fly without a pilot. A nuclear submarine is not in the plan yet.\nThe plan lasts for five years. The leader, Prime Minister Sanae Takaichi, says it will make Japan safer.\nNot everyone agrees. China, Russia and North Korea do not like it. The Japanese parliament has to say yes before it is final.",
-    "why": "A country's choices about safety can worry its neighbours."
+    "headline": "The Bank of England keeps its rate at 4%",
+    "body": "The Bank of England is a special bank that helps look after the country's money. It sets an interest rate. This is the extra money you pay when you borrow. On 17 December, it kept the rate at 4%.\nPrices are going up. This is called inflation. A year ago, something cost £100. Now it costs about £103.60. The Bank wants prices to go up by only 2%, or £102.\nFuel costs a lot more than last year. The Bank thinks prices may go up faster for a while, then slow. It might raise the rate in February.",
+    "why": "Interest rates affect mortgages, savings and loans."
    },
    {
-    "headline": "Japan is planning to spend more on staying safe",
-    "body": "A country has people who keep it safe. They are soldiers, sailors and pilots. They need ships, planes and other equipment, and that costs money.\nJapan is a country made of islands in Asia. Its leaders have just agreed to spend more on keeping the country safe than ever before. They will spend nearly half as much again as last year. A lot of the money is for drones, which are little aircraft that fly without a pilot.\nThe leader of Japan is called the Prime Minister. Her name is Sanae Takaichi. She says the plan is needed. Some other countries, like China and North Korea, do not like it.\nThe grown-ups who make laws in Japan still have to say yes.",
-    "why": "It is a big choice about how to spend lots of money."
+    "headline": "The Bank of England keeps its rate at 4%",
+    "body": "The Bank of England helps look after the country's money. It has a big dial called the interest rate. If it turns the dial up, borrowing money costs more. This week it kept the dial at 4%.\nPrices in shops have been creeping up. Imagine a sweet that cost £1 last year and now costs a little more. The Bank wants prices to rise only a tiny bit.\nThe cost of petrol has gone up a lot. The Bank thinks prices may rise a bit more next year, then slow down. It may turn the dial up in February.",
+    "why": "Interest rates affect mortgages, savings and loans."
    },
    {
-    "headline": "Japan will spend more money on keeping people safe",
-    "body": "Imagine your school wants to buy new things to keep everyone safe. It could be new gates, or more people to help in the playground. That costs money. The school has to decide how much to spend.\nA country does the same. Japan is a country made of islands. Its leaders have agreed to spend more money than ever before on the people who keep it safe. That includes its soldiers, sailors and pilots.\nSome of the money is for drones. They are small aircraft that fly without a pilot inside.\nThe leader is called Prime Minister Sanae Takaichi. Some other countries are not pleased about this. The people who make laws in Japan still have to agree.",
-    "why": "Money spent on one thing cannot be spent on another."
+    "headline": "The Bank of England keeps its rate at 4%",
+    "body": "Imagine your school has a pocket money bank. The head of the bank can make borrowing cost more or less. In Britain, the Bank of England does this for the whole country. This week it kept the cost the same.\nSweets and toys cost a bit more than last year. Grown-ups call this inflation. The bank wants prices to rise only a tiny bit, but they have risen more than that.\nPetrol has gone up a lot too. The bank may make borrowing cost more in February if prices keep rising.",
+    "why": "Interest rates affect mortgages, savings and loans."
    }
   ]
  },
  {
-  "id": "hormuz-tankers-oil-prices",
-  "order": 9,
+  "id": "oil-hormuz-annual-gain",
+  "order": 6,
   "topic": "Economy",
   "region": "Middle East",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-  "headline": "Iran says tankers hit mines in Hormuz as Brent crude trades around $90 a barrel",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+  "headline": "Oil edges lower as Trump eases Iran fears, but Brent is set for a 48% gain in 2026",
   "terms": [
    {
-    "term": "Brent crude",
-    "meaning": "The main international benchmark price for a barrel of oil."
+    "term": "Brent",
+    "meaning": "The main international benchmark price for a barrel of crude oil."
    },
    {
     "term": "Strait of Hormuz",
-    "meaning": "A narrow sea passage between Iran and Oman through which much of the world's oil is shipped."
+    "meaning": "A narrow sea route between Iran and Oman that a large share of the world's oil passes through."
    }
   ],
   "levels": [
    {
-    "headline": "Iran says tankers hit mines in Hormuz as Brent crude trades around $90 a barrel",
-    "body": "Iran's Revolutionary Guard said on 23 December that three tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. Euronews later reported Iran saying four tankers were hit. The Guard said the ships were using routes it called unauthorised and had US air cover. US Central Command and the UK maritime trade body UKMTO had not commented in the coverage found.\nOil prices fell after President Trump said he had no plans for imminent military action against Iran. Brent crude gained 3.6% to $93.90 on 22 December, then fell. Trading Economics put it at $90.80 on 24 December.\nPrices remain volatile. Brent was above $117 in late October and near $83 in mid-December. It is on course for an annual gain of over 40%, its biggest since 2021, amid disruption linked to the US-Iran conflict. Analysts expect oversupply next year.",
-    "why": "The Strait of Hormuz carries a large share of the world's oil, so attacks there can raise petrol and energy bills."
+    "headline": "Oil edges lower as Trump eases Iran fears, but Brent is set for a 48% gain in 2026",
+    "body": "Oil prices edged lower on 24 December after President Trump said there was no immediate plan for new military action against Iran. Brent crude futures fell 12 cents, or 0.1%, to $90.53 a barrel, and US West Texas Intermediate fell 41 cents, or 0.5%, to $80.88.\nEarlier in the week prices had risen to nearly three-week highs on Houthi attacks on Saudi energy facilities and incidents involving tankers near the Strait of Hormuz. Analysts say supply risks remain, with further Houthi attacks claimed on Saudi infrastructure.\nBoth benchmarks are heading for large annual gains: Brent is on course to rise 48% in 2026 and WTI 40%. Goldman Sachs and Bank of America expect Brent near $80 next year, and the IEA expects supply to exceed demand by 2.5 million barrels a day in 2027.",
+    "why": "Oil prices feed into petrol, heating bills and inflation."
    },
    {
-    "headline": "Tanker blasts in the Strait of Hormuz keep oil prices volatile",
-    "body": "Iran's Revolutionary Guard said on 23 December that three tankers exploded and caught fire in the Strait of Hormuz after hitting sea mines. Euronews has since reported Iran saying four tankers were hit. Iran says the ships took routes it called unauthorised and were under US air cover. US Central Command and UKMTO had not commented in the reports available.\nOil prices dropped after President Trump said he had no plans for new military action against Iran. Brent crude rose 3.6% to $93.90 on 22 December, then fell back to about $90.80 on 24 December.\nPrices have swung widely. Brent was above $117 in late October and about $83 in mid-December. It is heading for a gain of more than 40% this year, its largest since 2021, as the US-Iran conflict disrupts supply. Analysts still expect a surplus next year.",
-    "why": "Energy prices feed into petrol, heating bills and UK inflation."
+    "headline": "Oil edges lower as Trump eases Iran fears, but Brent is set for a 48% gain in 2026",
+    "body": "Oil prices eased on 24 December after President Trump said there was no immediate plan for new military action against Iran. Brent crude futures fell 12 cents, or 0.1%, to $90.53 a barrel. US West Texas Intermediate fell 41 cents, or 0.5%, to $80.88.\nPrices had earlier reached nearly three-week highs after Houthi attacks on Saudi energy sites and tanker incidents near the Strait of Hormuz. Analysts say supply risks persist.\nBrent is heading for a 48% gain in 2026, and WTI for 40%. Goldman Sachs and Bank of America see Brent near $80 next year, and the IEA expects supply to exceed demand by 2.5 million barrels a day in 2027.",
+    "why": "Oil prices feed into petrol, heating bills and inflation."
    },
    {
-    "headline": "Oil stays near $90 after tankers hit mines in the Strait of Hormuz",
-    "body": "Iran said on 23 December that tankers had exploded and caught fire in the Strait of Hormuz after hitting sea mines. First it said three ships, and later reports said four. The Revolutionary Guard, part of Iran's military, said the ships were using routes it called unauthorised and were protected by US aircraft. No comment from the US military or the UK shipping body was found.\nOil prices fell when President Trump said he had no plans to attack Iran straight away. Brent crude, the main international price, had jumped 3.6% to $93.90 on 22 December, then eased to about $90.80 by 24 December.\nPrices have been very bumpy. Brent topped $117 in late October and sank to about $83 in mid-December. It is up more than 40% this year. Experts think there will be too much oil next year.",
-    "why": "Attacks on shipping can push up fuel and energy costs for households."
+    "headline": "Oil edges lower as Trump eases Iran fears, but Brent is set for a 48% gain in 2026",
+    "body": "Oil prices slipped on 24 December after President Trump said there was no immediate plan for new military action against Iran. Brent crude fell 12 cents to $90.53 a barrel, and US West Texas Intermediate fell 41 cents to $80.88.\nPrices had earlier climbed to almost three-week highs after Houthi attacks on Saudi energy sites and tanker incidents near the Strait of Hormuz. Analysts say the risk to supply has not gone away.\nBrent is on track for a 48% rise in 2026 and WTI for 40%. Goldman Sachs and Bank of America expect Brent near $80 next year, and the International Energy Agency forecasts oil supply exceeding demand by 2.5 million barrels a day in 2027.",
+    "why": "Oil prices feed into petrol, heating bills and inflation."
    },
    {
-    "headline": "Oil prices swing as ships are damaged in a key sea route",
-    "body": "Iran's Revolutionary Guard says tankers hit sea mines and caught fire in the Strait of Hormuz on 23 December. The strait is a narrow stretch of sea between Iran and Oman, and a lot of the world's oil travels through it. Iran said three ships were hit. Later reports said four. It said the ships were on routes it had not allowed and had US air cover. The US military and a UK shipping body had not responded in the reports found.\nOil prices fell after President Trump said he did not plan to attack Iran right away. The price of Brent crude, the main global benchmark, was about $90.80 a barrel on 24 December.\nIt has gone up and down a lot. It was above $117 in October and about $83 in December. For the whole year it is up more than 40%.",
-    "why": "When oil costs more, petrol, flights and heating can cost more as well."
+    "headline": "Oil slips after Trump rules out immediate action on Iran",
+    "body": "Oil prices dipped slightly on 24 December after President Trump said the US had no immediate plans for new military action against Iran. A barrel of Brent crude, the main world price, cost $90.53. US oil, called WTI, cost $80.88.\nEarlier in the week prices rose because of attacks by Yemen's Houthi group on Saudi energy sites, and attacks on ships near the Strait of Hormuz. That is a narrow sea route that much of the world's oil passes through.\nOil is still far more expensive than a year ago. Brent is on course to rise 48% this year. Banks such as Goldman Sachs expect prices to fall to about $80 next year, because there may be more oil than buyers need.",
+    "why": "Oil prices feed into petrol, heating bills and inflation."
    },
    {
-    "headline": "Ships were hit by sea mines near Iran, and the price of oil is bumpy",
-    "body": "Iran says some oil tankers hit sea mines and caught fire on 23 December. A sea mine is a hidden bomb in the water. It happened in the Strait of Hormuz, a narrow sea route next to Iran. A big share of the world's oil travels through it by ship. At first Iran said three ships were hit. Later reports said four.\nIran said the ships were on routes it had not agreed to, and that US aircraft were guarding them. Nobody from the US military has said anything in the reports we found.\nThe price of oil went down when President Trump said he was not planning to attack Iran at once. A barrel of the main kind, called Brent, cost about $90.80 on 24 December.\nOil has cost more this year, by over 40%.",
-    "why": "Oil makes the fuel that we use to travel and heat our homes."
+    "headline": "Oil slips after Trump rules out immediate action on Iran",
+    "body": "Oil prices fell a little on 24 December after President Trump said the US had no immediate plan to take new military action against Iran. Brent crude, the main world benchmark, cost $90.53 a barrel, and US crude cost $80.88.\nEarlier this week, prices rose because of attacks on Saudi energy sites by Yemen's Houthis and on ships near the Strait of Hormuz, a key route for oil tankers. Experts say the risk to supplies remains.\nEven so, oil is up about 48% this year. Some big banks expect it to fall to around $80 next year, as the world may be producing more oil than it needs.",
+    "why": "Oil prices feed into petrol, heating bills and inflation."
    },
    {
-    "headline": "Oil tankers were damaged near Iran, and oil is still costing a lot more than last year",
-    "body": "Iran says some oil tankers hit mines in the sea and caught fire on 23 December. A mine is a hidden bomb in the water. The ships were in the Strait of Hormuz, a narrow sea route next to Iran. A large share of the world's oil travels through it. At first Iran said three ships were hit. Later reports said four.\nIran said the ships were on routes it had not allowed, and that US aircraft were guarding them. The US military and a UK shipping body had not said anything in the reports we found.\nThe price of oil fell when the US President, Donald Trump, said he was not planning to attack Iran straight away. A barrel of Brent oil cost about $90.80 on 24 December.\nOil is up by more than 40% this year, which helps explain why petrol and energy bills have been higher.",
-    "why": "Higher oil prices can make fuel and energy more expensive for families."
+    "headline": "Oil prices dip but are far higher than a year ago",
+    "body": "The price of oil dipped a little on 24 December. President Trump said the US had no plans to attack Iran right away. This calmed some worries. A barrel of the main type of oil, called Brent, cost $90.53.\nOil prices matter because oil is used to make petrol, diesel and heating fuel. Earlier in the week, prices rose after attacks on Saudi Arabian oil sites and on ships near a narrow sea route called the Strait of Hormuz.\nOil is still about 48% more expensive than a year ago. Some banks think it will get cheaper next year, because the world may make more oil than it needs.",
+    "why": "Oil prices affect petrol, bills and prices in shops."
    },
    {
-    "headline": "Oil tankers were damaged near Iran, and oil costs a lot more this year",
-    "body": "Oil is a liquid that is dug from under the ground. It is turned into fuel for cars, planes and heating. A lot of it is moved around the world in big ships called tankers.\nOn 23 December, Iran said some tankers hit mines in the sea and caught fire. A mine is a hidden bomb. The ships were in a narrow stretch of water called the Strait of Hormuz. Much of the world's oil goes through it. Iran said three ships were hit. Later it was reported that four were.\nThe price of oil dropped when the US President, Donald Trump, said he was not about to start a fight with Iran. A barrel now costs about $90. This year it has gone up by over 40%.",
-    "why": "A higher oil price can mean higher costs for everyone."
+    "headline": "Oil prices dip but are far higher than a year ago",
+    "body": "Oil is a thick liquid dug from the ground. It is used to make petrol for cars and fuel for heating. On 24 December, the price of oil dipped a little. The US President said America had no plans to attack Iran right away.\nEarlier in the week, the price went up. There were attacks on oil places in Saudi Arabia. Ships were also attacked near the Strait of Hormuz, a narrow sea road that lots of oil ships use.\nOil is still much dearer than a year ago, about 48% more. Some banks think it will cost less next year.",
+    "why": "Oil prices affect petrol, bills and prices in shops."
    },
    {
-    "headline": "Ships carrying oil were damaged, and oil costs more than last year",
-    "body": "Oil is dug from the ground and made into fuel. Ships carry it all over the world. Some of these ships are called tankers.\nIn a narrow part of the sea near Iran, a few tankers were damaged. Iran says they hit mines, which are hidden bombs in the water, and caught fire. People first said three ships were hit. Later they said four. This is a very important place, because a lot of the world's oil goes through it.\nWhen the oil is harder to move, it costs more. But the price went down a bit when the US President said he would not attack Iran right now.\nA barrel of oil costs about $90. At the start of the year it was much cheaper. That is why petrol costs more.",
-    "why": "Fuel prices change what we pay to get around."
+    "headline": "Oil prices dip, but are still much higher than last year",
+    "body": "Oil is used to make petrol, diesel and heating fuel. On 24 December, its price dipped a little. A barrel of Brent oil cost $90.53. The US President had said America had no plan to attack Iran right away.\nEarlier in the week prices rose because of attacks on Saudi oil sites and on ships near the Strait of Hormuz. A lot of the world's oil travels through that narrow sea route.\nOil still costs about 48% more than a year ago. Some banks think it will become cheaper next year.",
+    "why": "Oil prices affect petrol, bills and prices in shops."
    },
    {
-    "headline": "Some ships were damaged, and fuel is costing more money",
-    "body": "Cars, buses and planes need fuel. Fuel comes from something called oil, which is found deep in the ground. Ships carry the oil around the world.\nThere is a very narrow bit of sea near a country called Iran. A lot of the world's oil ships have to go through it. Last week some ships there were damaged. Iran said they hit mines. A mine is a bomb hidden in the water. The ships caught fire.\nWhen oil ships are in danger, the price of oil can go up. The price went down a little when the US President said he did not want to fight Iran just now.\nOil costs more than it did last year. That means petrol costs more, and so do some other things.",
-    "why": "It can change how much we pay for fuel and heating."
+    "headline": "Oil prices dip, but are still much higher than last year",
+    "body": "Oil is a dark liquid from under the ground. It is made into petrol for cars. A barrel of oil cost about $90 on 24 December. That is a bit less than the day before. America's leader said he did not plan to attack Iran soon.\nEarlier in the week, the price went up. There was fighting near places that make and ship oil. A lot of oil goes by ship through a narrow sea road called the Strait of Hormuz.\nOil costs much more than last year. Some banks think it may get cheaper next year.",
+    "why": "Oil prices affect petrol, bills and prices in shops."
    },
    {
-    "headline": "Ships that carry fuel got into trouble, and fuel costs more",
-    "body": "Think of a very narrow corridor at school that everyone has to walk through to get to lunch. If something blocks it, everyone is late and upset.\nThere is a corridor like that in the sea near a country called Iran. Ships carrying oil, which is used to make fuel, must pass through it. Last week, some ships were damaged there. Iran said they hit hidden bombs in the water.\nWhen the corridor is not safe, oil can cost more. Oil is what we use to make the fuel for cars and buses and to heat homes.\nSome grown-ups said they would not start a fight, so the price went down a little. But oil still costs more than last year.",
-    "why": "Oil can make things cost more at the petrol station."
+    "headline": "Oil prices dip, but are still much higher than last year",
+    "body": "Oil is a dark, sticky liquid that comes from under the ground. It is turned into petrol for cars. When there is fighting near the places that make oil, it can become more expensive, a bit like a toy getting rare in the playground.\nThis week there was trouble near some oil places in the Middle East. But the leader of America said he did not plan to attack Iran soon. So the price of oil went down a tiny bit.\nIt still costs a lot more than last year. Some banks think it may get cheaper next year.",
+    "why": "Oil prices affect petrol, bills and prices in shops."
    }
   ]
  },
  {
-  "id": "ukraine-christmas-truce",
-  "order": 10,
+  "id": "kyiv-strikes-after-truce",
+  "order": 7,
   "topic": "Politics",
   "region": "Europe",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-  "headline": "Russia and Ukraine accuse each other of breaking a fragile Christmas ceasefire",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+  "headline": "Russia strikes Kyiv within an hour of the first Christmas ceasefire ending",
   "terms": [
    {
     "term": "Ceasefire",
-    "meaning": "An agreement to stop fighting for a period of time."
+    "meaning": "An agreement to stop fighting, often for a limited time."
    },
    {
-    "term": "Prisoner exchange",
-    "meaning": "A swap of captured soldiers or civilians between two sides in a war."
+    "term": "Ballistic missile",
+    "meaning": "A missile fired high into the air that falls steeply onto its target."
    }
   ],
   "levels": [
    {
-    "headline": "Russia and Ukraine accuse each other of breaking a fragile Christmas ceasefire",
-    "body": "Russia and Ukraine accused each other of breaching their fragile Christmas ceasefire on 25 December, while President Putin said it holds, according to Euronews. Ukraine and Russia agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first began at 23:01 Kyiv time on 23 December and runs until late on Friday 25 December.\nIt began after Russian strikes killed at least 19 people, damaged the Red Cross's main Kyiv office and hit a building housing Canadian diplomats, prompting Canada to summon Russia's ambassador. President Zelenskyy said Russia fired nearly 30 ballistic missiles at Kyiv.\nKyiv and its allies want the truce extended into January. The Kremlin says it has not discussed that. The truces were brokered by the US, alongside a prisoner exchange of 3,404 people.\nIt is a rare pause in the war, and a test of whether wider talks are possible.",
-    "why": "A lasting pause in the fighting could save lives and open the way to peace talks."
+    "headline": "Russia strikes Kyiv within an hour of the first Christmas ceasefire ending",
+    "body": "Russia fired missiles and drones at Kyiv about an hour after the first of three holiday ceasefires ended on 26 December. President Zelenskyy said 11 ballistic missiles and dozens of drones were used. One person was killed and 13 wounded, according to Ukrainian officials, though Euronews cites 14 wounded. Power, water and heating were hit, and at least 3,000 apartment blocks lost heat.\nThe truce, a pause brokered by the United States, covered 24 to 26 December. Two more are planned for 31 December to 2 January and 6 to 8 January. The Kremlin rejected a request to extend the first one to 8 January.\nBoth sides accused the other of violations: Ukraine's General Staff reported 7,383 Russian breaches and Russia's defence ministry claimed 5,924 Ukrainian ones. Neither figure has been independently verified.",
+    "why": "It shows how fragile the holiday truces are and how hard peace talks remain."
    },
    {
-    "headline": "Fragile Christmas truce in Ukraine tested by claims of violations",
-    "body": "Ukraine and Russia have each accused the other of breaking their Christmas ceasefire, while President Putin says it is holding, Euronews reports. The two sides agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January. The first started at 23:01 Kyiv time on 23 December and ends late on 25 December.\nIt followed Russian strikes that killed at least 19 people, damaged the Red Cross's main office in Kyiv and hit a building housing Canadian diplomats. Canada summoned Russia's ambassador. President Zelenskyy said Russia fired nearly 30 ballistic missiles at Kyiv.\nUkraine and its allies want the truce extended into January, but the Kremlin says it has not discussed this. The US brokered the truces, along with an exchange of 3,404 prisoners.",
-    "why": "The truce is a test of whether Russia and Ukraine can move towards wider talks."
+    "headline": "Russia strikes Kyiv within an hour of the first Christmas ceasefire ending",
+    "body": "Russia fired missiles and drones at Kyiv about an hour after the first holiday ceasefire expired on 26 December. President Zelenskyy said 11 ballistic missiles and dozens of drones were used. Ukrainian officials reported one death and 13 injuries; Euronews cites 14. At least 3,000 apartment blocks lost heat, and power and water were disrupted.\nThe truce was the first of three pauses brokered by the US. Two more are planned for 31 December to 2 January and 6 to 8 January. The Kremlin rejected a request to extend the first to 8 January.\nUkraine reported 7,383 Russian violations and Russia claimed 5,924 by Ukraine. Neither is independently verified.",
+    "why": "It shows how fragile the holiday truces are and how hard peace talks remain."
    },
    {
-    "headline": "Ukraine's Christmas ceasefire is shaky as both sides claim breaches",
-    "body": "A Christmas ceasefire between Russia and Ukraine is fragile. Each side says the other has broken it, though President Putin says it holds. The two countries agreed to three separate 48-hour pauses in the fighting, between 24 December and Orthodox Christmas on 6 January. The first started on 23 December and runs until late on 25 December.\nThe truce came after Russian strikes killed at least 19 people. They also damaged the Red Cross's main office in Kyiv and hit a building with Canadian diplomats inside, so Canada called in Russia's ambassador. Ukraine's president, Volodymyr Zelenskyy, said Russia fired nearly 30 ballistic missiles at Kyiv.\nUkraine and its allies want more days added in January. The Kremlin says it has not talked about that. The US helped to arrange the truces and a swap of 3,404 prisoners.",
-    "why": "A pause shows whether peace talks are possible."
+    "headline": "Russia strikes Kyiv within an hour of the first Christmas ceasefire ending",
+    "body": "Russia struck Kyiv with missiles and drones roughly an hour after the first holiday ceasefire expired on 26 December. President Zelenskyy said 11 ballistic missiles and dozens of drones were fired. Ukrainian officials reported one death and 13 injuries, with Euronews citing 14. Power, water and heating were disrupted, and at least 3,000 apartment blocks lost heat.\nThe truce was the first of three US-brokered pauses. The others are planned for 31 December to 2 January and 6 to 8 January. Moscow rejected Kyiv's request to extend the first to 8 January.\nEach side accused the other of breaking the truce. Ukraine counted 7,383 Russian violations, and Russia claimed 5,924 by Ukraine. Neither set of figures has been independently confirmed.",
+    "why": "It shows how fragile the holiday truces are and how hard peace talks remain."
    },
    {
-    "headline": "Russia and Ukraine blame each other as their Christmas truce wobbles",
-    "body": "Russia and Ukraine have agreed to a short break in the fighting for Christmas, but it is shaky. Each says the other has broken the rules. Russia's President Putin says the break is holding. There are three separate pauses of 48 hours each, between 24 December and Orthodox Christmas on 6 January. The first one ends late on 25 December.\nThe truce began after Russian attacks killed at least 19 people in Ukraine. They damaged the Red Cross's main office in Kyiv, and hit a building where Canadian diplomats work. Canada called in Russia's ambassador to complain. Ukraine's president says Russia fired nearly 30 missiles at Kyiv.\nUkraine and its friends want the pauses to carry on into January. Russia says it has not talked about this. The US helped to arrange the deal.",
-    "why": "Even a short pause in a war can save lives."
+    "headline": "Russian missiles hit Kyiv as the first holiday truce expires",
+    "body": "Russia attacked Kyiv with missiles and drones about an hour after a short Christmas ceasefire ended on 26 December. President Zelenskyy said 11 ballistic missiles and dozens of drones were used. Officials said one person died and 13 were hurt. Heating, water and power were cut in parts of the city.\nThe ceasefire was one of three short pauses arranged by the United States. The next two are planned for 31 December to 2 January and for 6 to 8 January. Russia refused to make the first one longer, as Ukraine had asked.\nBoth countries said the other had broken the truce, and each gave big numbers. These claims have not been checked by independent sources.",
+    "why": "It shows how fragile the holiday truces are and how hard peace talks remain."
    },
    {
-    "headline": "A short Christmas pause in the war in Ukraine is wobbly",
-    "body": "Russia and Ukraine are at war. For Christmas, they agreed to stop fighting for a short time. This is called a ceasefire. There are three pauses, each 48 hours long, between 24 December and 6 January, the day of Orthodox Christmas. The first one finishes late on 25 December.\nBut it is not going smoothly. Each country says the other has broken the deal, though Russia's leader, Vladimir Putin, says it is working.\nJust before the pause, Russian attacks killed at least 19 people. They also damaged an office of the Red Cross in Kyiv, the capital of Ukraine. Canada was angry because a building with its diplomats in it was hit.\nUkraine wants the pause to last longer. Russia says it has not talked about it. The US helped to set it up.",
-    "why": "Stopping the fighting even for a while can help people stay safe."
+    "headline": "Russian missiles hit Kyiv as the first holiday truce expires",
+    "body": "Russia fired missiles and drones at Kyiv soon after a Christmas ceasefire ended on 26 December. President Zelenskyy said 11 ballistic missiles and dozens of drones were used. Ukraine said one person was killed and 13 were wounded. Thousands of flats lost heating, and some lost power and water.\nThe ceasefire was the first of three short pauses organised by the US. Two more are planned, around New Year and 6 to 8 January. Ukraine asked Russia to extend the first one, but the Kremlin said no.\nEach side said the other had broken the ceasefire. Their claims have not been checked by outside experts.",
+    "why": "It shows how fragile the holiday truces are and how hard peace talks remain."
    },
    {
-    "headline": "Russia and Ukraine say the other broke their Christmas pause in the fighting",
-    "body": "Russia and Ukraine are at war. For Christmas they agreed to stop fighting for short periods. This is called a ceasefire. There are three pauses of 48 hours each, between 24 December and 6 January, the day of Orthodox Christmas. The first ends late on 25 December.\nThe pause is shaky. Each country says the other has broken the rules. Russia's President Putin says it is holding.\nBefore it began, Russian strikes killed at least 19 people in Ukraine and damaged the Red Cross's main office in Kyiv. A building with Canadian diplomats in it was also hit, so Canada called in Russia's ambassador.\nUkraine and its allies want the pause to last into January. Russia says it has not talked about that. The US helped to arrange the deal and a swap of 3,404 prisoners.",
-    "why": "Even a short pause can save lives and show whether peace talks are possible."
+    "headline": "Russia attacks Kyiv after a short Christmas truce",
+    "body": "Russia attacked the Ukrainian capital, Kyiv, with missiles and drones on 26 December. This happened about an hour after a short Christmas ceasefire ended. A ceasefire is an agreement to stop fighting for a while. One person died and 13 were hurt.\nThe attack also damaged power, water and heating. At least 3,000 blocks of flats were left without heat in winter. Ukraine's president, Volodymyr Zelenskyy, described the attack.\nThe ceasefire was one of three short pauses. The next are planned around New Year and 6 to 8 January. Both sides say the other broke the rules. Nobody independent has checked.",
+    "why": "It shows how hard it is to stop the war."
    },
    {
-    "headline": "The war in Ukraine has a short Christmas break, but it is shaky",
-    "body": "Russia and Ukraine have been at war for a long time. For Christmas, the two sides agreed to stop fighting for a few days. This is called a ceasefire. They made three pauses of two days each. They are between 24 December and 6 January, the day of Orthodox Christmas, which many people in both countries celebrate.\nThe pauses are shaky. Each country says the other has broken the rules. Russia's leader says the pause is working.\nBefore the pause, Russian missiles killed at least 19 people. Ukraine wants the pause to carry on into January. Russia says it has not talked about that.\nThe United States helped to arrange the deal. Thousands of prisoners were also swapped.",
-    "why": "A break from fighting is good for people who live in the war zone."
+    "headline": "Russia attacks Kyiv after a short Christmas truce",
+    "body": "Russia and Ukraine have been at war for years. This week, they agreed to short pauses in the fighting over the holidays. The first one ended on 26 December. About an hour later, Russia fired missiles and drones at Kyiv, Ukraine's capital.\nOne person died and 13 were hurt. Heating, water and electricity stopped working in some places. In winter, that is very hard for families. Thousands of flats had no heating.\nTwo more short pauses are planned, around New Year and on 6 to 8 January. Both sides say the other broke the rules.",
+    "why": "It shows how hard it is to stop the war."
    },
    {
-    "headline": "There is a short stop to the fighting in Ukraine, but people say it is not working well",
-    "body": "Two countries, Russia and Ukraine, are fighting a war. At Christmas, they agreed to stop for a few days. It is called a ceasefire. They will stop for two days, three times, until 6 January. That is the day when many people in those countries have their Christmas.\nBut both sides say the other did not follow the rules. Russia's leader says it is going fine.\nJust before the pause started, missiles from Russia hit a city called Kyiv and killed at least 19 people. A building used by the Red Cross, which helps hurt people, was damaged.\nUkraine wants the pause to be longer. Russia has not agreed. The United States helped to make the deal. Some prisoners were also swapped.",
-    "why": "Many families are waiting for the fighting to stop."
+    "headline": "Russia attacks Kyiv after a short Christmas pause in the war",
+    "body": "Russia and Ukraine have been at war for years. They agreed to short pauses in the fighting over the holidays. The first ended on 26 December. About an hour later, Russia fired missiles and drones at Kyiv, Ukraine's capital.\nOne person died and 13 were hurt. Heating, water and power were cut in some places. In winter, that is very hard for families.\nTwo more short pauses are planned. Both sides say the other broke the rules.",
+    "why": "It shows how hard it is to stop the war."
    },
    {
-    "headline": "Two countries agreed to stop fighting for a little while at Christmas",
-    "body": "Russia and Ukraine are two countries that are at war. This means people are fighting and many people have been hurt. At Christmas, they agreed to stop for a short time. It will be two days, and then a break, and then two days again, until 6 January.\nBut it is not going well. Each country says the other one did not keep its promise. The leader of Russia says it is going fine.\nSome people were hurt just before the pause. Ukraine's friends want the pause to last longer. Russia says it has not talked about that. Another country, the United States, helped them to agree.\nSome prisoners were also given back, so they could go home.",
-    "why": "A pause helps people to stay safe and be with family."
+    "headline": "Russia attacks Kyiv after a short Christmas pause in the war",
+    "body": "Russia and Ukraine are two countries that have been fighting for a long time. For the holidays, they agreed to stop for a few days. The first stop ended on 26 December. Soon after, Russia fired missiles at Kyiv, Ukraine's biggest city.\nOne person died and many were hurt. Some homes lost power, water and heating. It is very cold there in winter, so that is hard for families.\nThere are two more short stops planned. Each country says the other broke the rules.",
+    "why": "It shows how hard it is to stop the war."
    },
    {
-    "headline": "Two countries tried to stop fighting for Christmas",
-    "body": "Sometimes two friends have a big argument. They stop speaking. Then a teacher asks them to stop for a little while and have a calm day.\nRussia and Ukraine are two countries that have been in a war. Over Christmas, they agreed to stop fighting for a short time. But now each one says the other broke the promise.\nOne leader says the calm is holding. The other country is not so sure.\nBefore the pause, many people were hurt. Ukraine and its friends would like the calm to last longer. Russia has not said yes.\nAnother country helped them to agree, a bit like a teacher helping.",
-    "why": "A calm time helps people to feel safer."
+    "headline": "Russia attacks Kyiv after a short Christmas pause in the war",
+    "body": "Imagine two groups arguing in the playground for a long time. A teacher says, stop fighting for two days over Christmas. They stop. But when the two days end, the fighting starts again very quickly.\nThat is what happened with Russia and Ukraine. After a short Christmas pause, Russia attacked Kyiv. Some homes lost heat and water. People were hurt.\nTwo more short pauses are planned. Each side says the other did not follow the rules. Many people hope the fighting will stop for good.",
+    "why": "It shows how hard it is to stop the war."
    }
   ]
  },
  {
-  "id": "us-china-trade-truce-july-2027",
-  "order": 11,
+  "id": "ecb-hike-euro-slump",
+  "order": 8,
   "topic": "Economy",
-  "region": "Asia",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-  "headline": "US and China extend trade truce by six months, to 10 July 2027",
+  "region": "Europe",
+  "source": "Euronews",
+  "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+  "headline": "ECB raises rates for a third time in 2026 as the euro suffers its worst year since 2015",
   "terms": [
    {
-    "term": "Tariff",
-    "meaning": "A tax on goods imported from another country."
+    "term": "Deposit rate",
+    "meaning": "The interest rate the ECB pays banks that leave money with it, its main policy rate."
    },
    {
-    "term": "Rare earths",
-    "meaning": "Minerals used in electronics and other technology, which China mostly supplies."
+    "term": "Eurozone",
+    "meaning": "The group of EU countries that use the euro."
    }
   ],
   "levels": [
    {
-    "headline": "US and China extend trade truce by six months, to 10 July 2027",
-    "body": "The United States and China have extended their trade truce by six months, to 10 July 2027. The truce had been due to expire on 10 January 2027. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced it on 23 December, saying it avoids unnecessary disruption to the economy while the US intensifies efforts to restore critical industries.\nThe deal dates from the October 2025 meeting in Busan. Washington eased trade restrictions, while Beijing relaxed curbs on critical mineral exports and pledged to buy more US farm products. Existing tariffs stay in force, and the US expects China to keep supplying rare earths.\nIt is the second extension since September. Risks remain, including Reuters reporting that China is weighing new rare earth restrictions in response to US chip legislation.\nUS shares rose after the news.",
-    "why": "The world's two largest economies keep trading on stable terms, which affects prices and supply chains everywhere."
+    "headline": "ECB raises rates for a third time in 2026 as the euro suffers its worst year since 2015",
+    "body": "The European Central Bank raised its key deposit rate by 25 basis points to 2.75% on 17 December, its third increase of 2026 after rises in June and September. The main refinancing rate rose to 2.90%. The bank cited an energy shock linked to the Iran war that has pushed inflation above its 2% target.\nEurozone inflation eased to 3.7% in November from 4% in October, with core inflation at 2.4%. ECB staff forecast average inflation of 3.1% in 2026 and 2027, returning to target only in 2029. Growth is projected at 1.1% this year and 1.4% in each of the next three.\nDespite the rises, the euro lost 9.1% against the dollar in 2026, its worst year since 2015. Pablo Hernández de Cos is due to succeed Christine Lagarde in February. Markets see about a 50% chance of another rise in early 2027.",
+    "why": "It affects borrowing costs across the eurozone and the price of holidays and imports for UK travellers."
    },
    {
-    "headline": "Washington and Beijing prolong their trade truce until July 2027",
-    "body": "The US and China have agreed to extend their trade truce by six months, until 10 July 2027. It was due to run out on 10 January 2027. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced the extension on 23 December. They said it avoids needless disruption to the economy while the US works to rebuild critical industries.\nThe truce rests on an October 2025 agreement in Busan. The US eased some trade restrictions, and China relaxed limits on exports of critical minerals and promised to buy more American farm goods. Existing tariffs remain, and the US expects China to keep supplying rare earths.\nThis is the second extension since September. Reuters has reported that China is weighing new rare earth limits in response to US chip legislation.",
-    "why": "A stable US-China relationship supports global trade and prices."
+    "headline": "ECB raises rates for a third time in 2026 as the euro suffers its worst year since 2015",
+    "body": "The European Central Bank raised its deposit rate by 0.25 percentage points to 2.75% on 17 December, its third rise this year after June and September. The main refinancing rate rose to 2.90%. It blamed an energy shock linked to the Iran war for keeping inflation high.\nEurozone inflation fell to 3.7% in November from 4% in October, with core inflation at 2.4%. The ECB expects average inflation of 3.1% in 2026 and 2027, and a return to 2% only in 2029.\nThe euro has lost 9.1% against the dollar in 2026, its worst year since 2015. Pablo Hernández de Cos takes over from Christine Lagarde in February.",
+    "why": "It affects borrowing costs across the eurozone and the price of holidays and imports for UK travellers."
    },
    {
-    "headline": "The US and China agree to keep their trade truce going for six more months",
-    "body": "The United States and China have agreed to keep their trade truce going until 10 July 2027. It was going to end on 10 January. The US Treasury Secretary, Scott Bessent, and Trade Representative, Jamieson Greer, announced it on 23 December. They said it avoids needless damage to the economy while the US tries to rebuild key industries.\nThe truce comes from a deal made in October 2025 in Busan. The US relaxed some trade rules. China eased limits on exports of important minerals and promised to buy more US farm produce. Taxes on imports, called tariffs, stay in place. The US expects China to keep supplying rare earths, minerals used in technology.\nThis is the second extension since September. There are still risks. A news report says China is considering new limits on rare earths.",
-    "why": "It helps keep the prices of goods and the supply of parts steady worldwide."
+    "headline": "ECB raises rates for a third time in 2026 as the euro suffers its worst year since 2015",
+    "body": "The European Central Bank raised its deposit rate by 0.25 percentage points to 2.75% on 17 December, its third rise this year after June and September. The bank blamed an energy shock linked to the Iran war for keeping inflation above its 2% target.\nEurozone inflation slipped to 3.7% in November from 4% in October. The ECB expects it to average 3.1% in 2026 and 2027 and not reach 2% until 2029. It forecasts growth of 1.1% this year and 1.4% in each of the next three.\nThe euro has still fallen 9.1% against the dollar this year, its worst since 2015. Pablo Hernández de Cos is due to replace Christine Lagarde in February. Markets put roughly even odds on another rise in early 2027.",
+    "why": "It affects borrowing costs across the eurozone and the price of holidays and imports for UK travellers."
    },
    {
-    "headline": "The US and China keep their trade truce for another six months",
-    "body": "The two biggest economies in the world, the US and China, have agreed to keep a trade truce going. It will now last until 10 July 2027. It was due to end on 10 January. Two US officials announced the extension on 23 December. They said it avoids upsetting the economy while the US works on rebuilding important industries.\nThe truce comes from an agreement reached in October 2025. The US relaxed some of its trade rules. China eased limits on the sale of key minerals and said it would buy more American farm goods. Tariffs, which are taxes on goods brought into a country, are still there. The US expects China to keep selling it rare earths, which are minerals used in electronics.\nThere is still some risk. China may be thinking about new limits on rare earths.",
-    "why": "Trade between big countries affects the price of things we buy."
+    "headline": "European Central Bank lifts rates again as the euro slides against the dollar",
+    "body": "The European Central Bank has raised interest rates for the third time this year. Its main rate went up by a quarter of a percentage point to 2.75% on 17 December. The bank says high energy prices linked to the war involving Iran are keeping inflation too high.\nPrices in the eurozone were 3.7% higher in November than a year earlier, down from 4% in October. The bank wants 2%, and does not expect to get there until 2029. It forecasts slow growth of about 1.1% this year.\nThe euro has lost 9.1% against the US dollar in 2026, its worst year since 2015. Christine Lagarde will be replaced as ECB president in February by Pablo Hernández de Cos.",
+    "why": "It affects borrowing costs across the eurozone and the price of holidays and imports for UK travellers."
    },
    {
-    "headline": "The US and China agree to keep their trade peace for six more months",
-    "body": "The United States and China trade a lot of goods with each other. Some time ago they argued about taxes on those goods. Taxes on goods that come from another country are called tariffs. In 2025 they made a deal to calm things down. This is called a truce. It was going to end in January.\nOn 23 December, two US leaders said the truce will now last until 10 July 2027. They said this stops harm to the economy while the US works to build up its own important industries.\nUnder the deal, the US eased some rules, and China agreed to sell more minerals that are needed for technology and to buy more American farm goods. The tariffs are still there. There are still some risks.",
-    "why": "It helps to stop prices from jumping."
+    "headline": "European Central Bank lifts rates again as the euro slides against the dollar",
+    "body": "The European Central Bank raised interest rates on 17 December for the third time this year. Its main rate rose by a quarter of a percentage point to 2.75%. The bank says an energy price shock linked to the war involving Iran is keeping inflation high.\nInflation in the countries that use the euro fell to 3.7% in November from 4% in October. The bank expects it to stay above its 2% target until 2029. Growth is expected to be slow, at 1.1% this year.\nThe euro has lost 9.1% of its value against the dollar this year, its worst year since 2015. A new ECB president, Pablo Hernández de Cos, takes over from Christine Lagarde in February.",
+    "why": "It affects borrowing costs across the eurozone and the price of holidays and imports for UK travellers."
    },
    {
-    "headline": "The US and China agree to keep their trade truce for six more months",
-    "body": "The United States and China, the two biggest economies in the world, have agreed to keep their trade truce going until 10 July 2027. It was due to end on 10 January. US officials announced the extension on 23 December and said it avoids harming the economy while the US rebuilds important industries.\nA truce is a pause in a dispute. Here, the dispute is about tariffs, which are taxes on goods brought into a country. Under the deal, made in October 2025, the US eased some rules and China relaxed limits on selling rare earths, minerals used in electronics. China also promised to buy more American farm goods.\nExisting tariffs are still in place. A news report says China is considering new limits on rare earths, so risks remain.\nUS shares rose after the news.",
-    "why": "Calm trade between the two giants helps keep prices and supplies steady."
+    "headline": "European Central Bank raises interest rates again",
+    "body": "The European Central Bank looks after the money used by 20 or so European countries, called the eurozone. On 17 December, it raised its main interest rate to 2.75%. This makes borrowing money a bit more expensive. It did this to fight high prices.\nPrices there were 3.7% higher in November than a year before. The bank wants only 2%. Energy costs have gone up, partly because of the war involving Iran.\nThe euro has also lost value this year. It buys 9.1% fewer US dollars than it did. That is its worst year since 2015. A new boss takes over the bank in February.",
+    "why": "It affects borrowing costs in Europe and holiday prices."
    },
    {
-    "headline": "The US and China will keep calm about trade for a few more months",
-    "body": "Countries buy and sell things to each other. This is called trade. The United States and China trade a huge amount. Sometimes they argue, and each country puts a tax on the other's goods. This kind of tax is called a tariff.\nIn 2025, the two countries made a deal to calm things down. This kind of deal is called a truce. It was going to end in January. Now they have agreed to carry on until July 2027, which is six more months.\nChina sells some special minerals that are used to make phones and computers. The US wants to keep getting them. China promised to buy more American farm food too.\nThe tariffs are still in place. Some people worry about the future.",
-    "why": "It affects the cost of phones, computers and clothes."
+    "headline": "European Central Bank raises interest rates again",
+    "body": "The European Central Bank looks after the money in countries that use the euro, such as France and Germany. On 17 December, it raised its interest rate to 2.75%. An interest rate is the extra money you pay when you borrow. It does this to slow rising prices.\nPrices in these countries were 3.7% higher in November than a year before. That is too fast. The bank wants prices to rise by only 2%. Energy costs have gone up a lot.\nThe euro has also become worth less. This year it has lost 9.1% against the US dollar. A new person will lead the bank from February.",
+    "why": "It affects borrowing costs in Europe and holiday prices."
    },
    {
-    "headline": "The US and China agreed to keep being fair about trade for longer",
-    "body": "The US and China are two very big countries. They buy and sell a lot of things to each other, such as phones, farm food and clothes. This is called trade. A while ago they argued. Each country put an extra tax on things from the other. These taxes are called tariffs.\nThe two countries then made a deal to calm things down. This deal had an end date in January. Now the leaders have said it will go on until July next year.\nChina has special minerals that are needed to make phones and computers. The US wants to keep getting them. China wants to sell more to the US.\nSome of the extra taxes are still there. People are still a bit worried.",
-    "why": "It helps to keep phones and clothes from costing more."
+    "headline": "Europe's central bank raises its interest rate again",
+    "body": "Countries such as France and Germany use the same money, the euro. A bank called the European Central Bank looks after it. On 17 December, it raised its interest rate to 2.75%. That makes borrowing cost more, and it is meant to slow price rises.\nPrices there were 3.7% higher in November than a year before. The bank wants only 2%. Energy costs have jumped, partly because of the war involving Iran.\nThe euro is also worth less. This year it lost 9.1% against the US dollar. A new boss takes over the bank in February.",
+    "why": "It affects borrowing costs in Europe and holiday prices."
    },
    {
-    "headline": "Two big countries agreed to keep their trade deal going",
-    "body": "Countries sell things to one another. America sells farm food. China sells lots of things, such as phones and the special parts inside them. This is called trade.\nA while ago, America and China had an argument about trade. They each put extra costs on the other's goods. Then they made a deal to calm things down. It was going to stop in January. But now the leaders have agreed that it will carry on until July next year.\nThat is good for people who buy things, because prices will probably not jump up. China also keeps selling the American factories important parts. Some of the extra costs are still there.\nThe deal could end again, so leaders must keep talking.",
-    "why": "Calm trade helps to keep shop prices steady."
+    "headline": "Europe's central bank raises its interest rate again",
+    "body": "Many countries in Europe use the same money, called the euro. A bank called the European Central Bank looks after it. On 17 December, it made borrowing cost a bit more. This is to stop prices going up too fast.\nPrices in these countries are going up. Things like fuel and food cost more than last year. The bank wants prices to go up only a little.\nThe euro is also worth less than it was. This year it lost about 9% against American dollars. A new boss will lead the bank from February.",
+    "why": "It affects borrowing costs in Europe and holiday prices."
    },
    {
-    "headline": "Two big countries agreed to keep sharing and swapping things",
-    "body": "Imagine two children in a class who swap things. One has stickers. The other has sweets. They swap so that both get what they like.\nCountries do this as well. It is called trade. America and China swap a lot of things. China sells phones, toys and parts for computers. America sells food from its farms.\nA while ago, they argued, and each one made the other pay extra to swap. Then they agreed to be friendly for a while. That agreement was going to stop soon. But now the two countries have agreed to carry on being friendly until July next year.\nThat is good for shoppers. Things stay about the same price.",
-    "why": "Things cost less when countries get along."
+    "headline": "Europe's central bank raises its interest rate again",
+    "body": "Lots of countries in Europe use the same coins and notes, called euros. A big bank looks after them. This week the bank made borrowing cost a little more. It hopes this will stop prices rising so fast.\nThings in shops cost more than last year. The bank wants prices to rise only a tiny bit. It does not think this will happen until a few years from now.\nThe euro is also worth less than a dollar than it was. It is like swapping a sticker and getting a smaller one back. A new boss will lead the bank soon.",
+    "why": "It affects borrowing costs in Europe and holiday prices."
    }
   ]
  },
  {
-  "id": "pakistan-funeral-bombing",
-  "order": 12,
-  "topic": "Politics",
-  "region": "Asia",
-  "source": "Euronews",
-  "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-  "headline": "Suicide bomber kills at least 27 at a funeral in north-western Pakistan",
+  "id": "fed-second-hike-2027-signal",
+  "order": 9,
+  "topic": "Economy",
+  "region": "United States",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "headline": "Fed raises rates for the second time this year and signals more rises in 2027",
   "terms": [
    {
-    "term": "Pakistani Taliban (TTP)",
-    "meaning": "A militant group that fights the Pakistani state."
+    "term": "Federal Reserve",
+    "meaning": "The central bank of the United States, which sets the country's main interest rate."
    },
    {
-    "term": "Peace committee",
-    "meaning": "A local group of community figures who help to settle disputes."
+    "term": "PCE inflation",
+    "meaning": "The Fed's preferred measure of how fast prices are rising."
    }
   ],
   "levels": [
    {
-    "headline": "Suicide bomber kills at least 27 at a funeral in north-western Pakistan",
-    "body": "A suicide bomber killed at least 27 people and wounded dozens more at a funeral in north-western Pakistan on 24 December, Euronews reports. A provincial government spokeswoman said 37 people were injured.\nMourners had gathered for funeral prayers for a mediator on a local peace committee.\nPolice blamed the Pakistani Taliban (TTP) and other militant groups. The TTP denied involvement, and no one has yet claimed responsibility.\nThe reports do not say whether the bomber was also killed in the blast.\nThe attack is among the deadliest in the region this year, but the coverage found does not give a full count of earlier incidents, so that comparison is not made here.\nIt shows continuing danger from militant violence in north-western Pakistan, particularly for community figures working for peace.",
-    "why": "It shows the continuing threat to ordinary people and community peacemakers in the region."
+    "headline": "Fed raises rates for the second time this year and signals more rises in 2027",
+    "body": "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point to a target range of 4% to 4.25% earlier this month, its second increase of 2026 after one in September. The vote was unanimous. Chair Kevin Warsh led the news conference.\nOfficials projected at least two more rises in 2027: nine members expect two and eight expect three. The Fed's preferred inflation gauge, PCE, accelerated to 3.8% in October, with the core measure at 3.3%, against a 2% target. The Fed expects headline inflation to ease to 2.4% next year.\nMr Warsh said he did not think inflation had worsened. The decision came despite pressure from President Trump for lower rates. The median forecast is for 2.5% growth and 4.2% unemployment in 2027, and US shares fell after the announcement.",
+    "why": "US interest rates influence world borrowing costs, the dollar and global markets."
    },
    {
-    "headline": "At least 27 dead in a suicide attack on a funeral in north-west Pakistan",
-    "body": "A suicide bomber killed at least 27 people at a funeral in north-western Pakistan on 24 December, according to Euronews. Dozens more were wounded. A provincial government spokeswoman said 37 people were injured.\nPeople had gathered for the funeral prayers of a mediator who served on a local peace committee.\nPolice blamed the Pakistani Taliban, known as the TTP, and other militant groups. The TTP has denied any part in the attack. No group has claimed responsibility.\nThe reports found do not say whether the bomber also died.\nThe attack is among the deadliest in the area this year, but there is no full count in the coverage found, so no comparison is made.\nIt highlights the ongoing danger from militancy in the north-west, especially for people who work for peace.",
-    "why": "Violence against mourners and peace workers makes local reconciliation harder."
+    "headline": "Fed raises rates for the second time this year and signals more rises in 2027",
+    "body": "The Federal Reserve raised its benchmark rate by 0.25 percentage points to 4% to 4.25% earlier this month, its second rise of 2026 after September. The vote was unanimous, and Kevin Warsh chaired the news conference.\nNine officials expect two more rises in 2027 and eight expect three. The preferred inflation gauge, PCE, rose to 3.8% in October, with core PCE at 3.3%. The Fed expects headline inflation of 2.4% next year.\nMr Warsh said he did not believe inflation had worsened. President Trump had urged lower rates. The Fed expects 2.5% growth and 4.2% unemployment in 2027.",
+    "why": "US interest rates influence world borrowing costs, the dollar and global markets."
    },
    {
-    "headline": "Suicide bomber kills dozens at a funeral in Pakistan",
-    "body": "A suicide bomber has killed at least 27 people at a funeral in north-western Pakistan. The attack happened on 24 December. Dozens of other people were hurt. An official from the provincial government said 37 were injured.\nThe mourners were there to pray for a man who had helped to settle disputes as part of a local peace committee.\nPolice have blamed the Pakistani Taliban, also called the TTP, and other armed groups. The TTP says it was not involved. Nobody has said they did it.\nThe reports do not say if the bomber died too.\nIt is one of the deadliest attacks in the area this year, but we do not have a full count of earlier attacks.\nIt shows that militant violence remains a danger in the north-west.",
-    "why": "It is a reminder of the risks faced by communities in the area."
+    "headline": "Fed raises rates for the second time this year and signals more rises in 2027",
+    "body": "The Federal Reserve raised interest rates by 0.25 percentage points to a range of 4% to 4.25% earlier this month. It was the second rise of 2026, after September, and the vote was unanimous. Chair Kevin Warsh gave the press conference.\nPolicymakers expect at least two more rises in 2027, with nine seeing two and eight seeing three. The Fed's preferred inflation measure, PCE, rose to 3.8% in October, and core PCE to 3.3%. The Fed forecasts headline inflation falling to 2.4% next year.\nMr Warsh said he did not think inflation had got worse. President Trump had called for lower rates. The Fed expects growth of 2.5% and unemployment of 4.2% in 2027. US shares fell after the decision.",
+    "why": "US interest rates influence world borrowing costs, the dollar and global markets."
    },
    {
-    "headline": "At least 27 people killed by a bomber at a funeral in north-west Pakistan",
-    "body": "A man who was wearing a bomb killed at least 27 people at a funeral in the north-west of Pakistan on 24 December. Dozens more were hurt. A spokeswoman for the local government said 37 people were injured.\nPeople had come together to say prayers for a man who helped solve arguments in his area as part of a local peace committee.\nThe police say the Pakistani Taliban, a group known as the TTP, and other armed groups were to blame. The TTP says it had nothing to do with it. No one has said they did it.\nThe reports do not say if the bomber was killed too.\nIt is one of the worst attacks in the area this year.\nThe attack shows how dangerous life can be there.",
-    "why": "People trying to keep the peace are at risk."
+    "headline": "Federal Reserve lifts rates and forecasts further increases in 2027",
+    "body": "America's central bank, the Federal Reserve, raised interest rates earlier this month by a quarter of a percentage point. The new range is 4% to 4.25%. It is the second rise this year, and every member voted for it. The chair is Kevin Warsh.\nThe Fed expects to raise rates at least twice more next year. Prices are rising faster than it wants. Its favourite measure of inflation reached 3.8% in October, while the target is 2%. It expects this to ease to 2.4% next year.\nPresident Donald Trump wanted lower rates, but the Fed went ahead. US share prices fell after the decision. The Fed expects slower price rises and steady growth next year.",
+    "why": "US interest rates influence world borrowing costs, the dollar and global markets."
    },
    {
-    "headline": "A bomb at a funeral in Pakistan killed at least 27 people",
-    "body": "A very sad thing happened in the north-west of Pakistan on 24 December. A man with a bomb on his body went to a funeral. A funeral is a gathering for someone who has died. The bomb went off and killed at least 27 people. Many more were hurt. An official said 37 people were injured.\nThe funeral was for a man who helped people in his area to stop arguing. He was part of a group called a peace committee.\nThe police say a group called the Pakistani Taliban, and other armed groups, were to blame. The Taliban group says it had nothing to do with it. Nobody has said they did it.\nIt is one of the worst attacks in that area this year.",
-    "why": "People who help to keep the peace are in danger."
+    "headline": "Federal Reserve lifts rates and forecasts further increases in 2027",
+    "body": "The Federal Reserve, the central bank of the United States, raised interest rates by a quarter of a percentage point earlier this month, to between 4% and 4.25%. It was the second rise this year, and all members agreed. Kevin Warsh is the Fed chair.\nOfficials expect at least two more rises in 2027. They are worried because prices are rising too fast. The Fed's favourite measure of inflation hit 3.8% in October, and its target is 2%. It expects the rate to fall to 2.4% next year.\nPresident Trump wanted lower rates, but the Fed did not change course. US shares fell after the news.",
+    "why": "US interest rates influence world borrowing costs, the dollar and global markets."
    },
    {
-    "headline": "A bomb at a funeral in north-west Pakistan kills at least 27 people",
-    "body": "On 24 December, a man wearing a bomb went to a funeral in the north-west of Pakistan and set it off. At least 27 people were killed and dozens more were hurt. A spokeswoman for the local government said 37 people were injured.\nThe funeral was for a man who helped settle disputes in his area as part of a local peace committee. The police blamed a group called the Pakistani Taliban, also known as the TTP, and other armed groups. The TTP said it was not involved. Nobody has said they carried out the attack.\nThe reports do not say whether the bomber also died.\nIt is among the deadliest attacks in the area this year, though we do not have a full count of earlier ones.\nIt shows that violence by armed groups is still a danger there.",
-    "why": "It shows the risk faced by communities and peace workers in the region."
+    "headline": "US central bank raises interest rates again",
+    "body": "The Federal Reserve is America's central bank. It sets the main interest rate, which affects the cost of borrowing. Earlier this month it raised the rate by a quarter of a percentage point, to between 4% and 4.25%. Everyone on the committee agreed.\nIt did this because prices are rising too fast. The Fed's favourite measure of inflation reached 3.8% in October. The Fed wants 2%. It thinks it may need to raise rates two more times next year.\nPresident Trump wanted lower rates. The Fed went ahead anyway. US share prices fell after the news.",
+    "why": "US rates affect borrowing and prices around the world."
    },
    {
-    "headline": "A bomb exploded at a funeral in Pakistan, killing at least 27 people",
-    "body": "Pakistan is a country in Asia. In the north-west of the country, a man with a bomb went to a funeral on 24 December. A funeral is when people gather to say goodbye to someone who has died. At least 27 people were killed. Many more were hurt. An official said 37 people were injured.\nThe person who had died helped settle arguments in his area. He was part of a local group that tried to keep the peace.\nThe police say that a group called the Pakistani Taliban, and some others, are to blame. The Taliban group says it was not them. Nobody has said they did it yet.\nIt is one of the worst attacks in the area this year.",
-    "why": "It is very sad, and it shows how unsafe the area is."
+    "headline": "US central bank raises interest rates again",
+    "body": "The Federal Reserve is the central bank of the United States. It decides on a key interest rate. This is the price of borrowing money. Earlier this month, the Fed raised the rate a little, to between 4% and 4.25%.\nThe Fed does this when prices rise too fast. Higher rates make borrowing cost more, so people spend less, and prices rise more slowly. Prices have been rising by about 3.8%. The Fed wants 2%.\nThe Fed thinks it may need to raise rates two more times next year. The US President wanted lower rates, but the Fed did not agree.",
+    "why": "US rates affect borrowing and prices around the world."
    },
    {
-    "headline": "A bomb hurt many people at a sad gathering in Pakistan",
-    "body": "Pakistan is a country in Asia. Last week, something terrible happened in the north-west. A man hid a bomb on his body. He went to a funeral. A funeral is a time when people come together to say goodbye to someone who has died.\nThe bomb went off. At least 27 people died. Many more were hurt. One official said 37.\nThe person who had died was a man who helped people stop arguing. He worked in a group that tries to keep the peace.\nThe police say that some armed groups are to blame, but one of them says it was not them. No one has said they did it.\nMany people are very sad.",
-    "why": "People who help others should be kept safe."
+    "headline": "America's central bank raises its interest rate again",
+    "body": "The Federal Reserve is the central bank of the United States. Earlier this month, it raised its main interest rate by a quarter of a percentage point, to between 4% and 4.25%. Every member agreed.\nIt did this to slow rising prices. The Fed's favourite measure of inflation was 3.8% in October, and the target is 2%. It thinks it may raise rates at least twice more next year.\nThe US President wanted lower rates, but the Fed went ahead. Share prices fell after the news.",
+    "why": "US rates affect borrowing and prices around the world."
    },
    {
-    "headline": "A very sad event happened at a funeral in Pakistan",
-    "body": "Pakistan is a country far away from the UK. A funeral is when people come together to say goodbye to someone who has died.\nLast week, at one funeral in Pakistan, a man set off a bomb. At least 27 people died. Many more were hurt. It is very sad.\nThe person who had died was someone who helped others to stop arguing. He was in a group that tried to keep the peace.\nThe police say that a group of armed people was to blame. One group says it was not them. Nobody has said they did it yet.\nPeople all over the world are sad when this sort of thing happens. Many hope that the people who live there can be safe.",
-    "why": "People everywhere deserve to feel safe."
+    "headline": "America's central bank raises its interest rate again",
+    "body": "The Federal Reserve is a bank for banks in America. It decides how much it costs to borrow money. This is called the interest rate. Earlier this month, it made borrowing cost a little more.\nIt did this because prices in shops are going up too fast. When borrowing costs more, people spend less. Then prices stop going up so quickly.\nThe Fed thinks it may do this two more times next year. The President of America wanted the opposite, but the Fed decided on its own.",
+    "why": "US rates affect borrowing and prices around the world."
    },
    {
-    "headline": "Something very sad happened in a country far away",
-    "body": "Sometimes sad things happen. A funeral is when people come together to say goodbye to someone who has died. They are sad, and they hold on to each other.\nLast week, at a funeral in a country called Pakistan, a man set off a bomb. It hurt many people. More than 20 people died. Lots of others were hurt.\nThe person who had died was a helper. He used to help people to stop arguing and make friends again.\nThe police are trying to find out who did it. Nobody has said they did it.\nGrown-ups all over the world are sad about it. They hope that the people there can feel safe again soon.",
-    "why": "Everyone should be able to feel safe."
+    "headline": "America's central bank raises its interest rate again",
+    "body": "A bank for banks in America made borrowing money cost a bit more this month. Think of it like turning up the price of borrowing a toy from a toy library. People then borrow less.\nThe bank did this because things in shops cost more than before. It wants prices to rise only a tiny bit each year. Making borrowing dearer can help slow them down.\nThe bank thinks it may do this again next year. The President wanted borrowing to cost less, but the bank made its own choice.",
+    "why": "US rates affect borrowing and prices around the world."
    }
   ]
  }
